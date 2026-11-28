@@ -1,7 +1,11 @@
 {
   "date": "2026-11-28",
-  "tries": {},
-  "alerted": [],
+  "tries": {
+    "cma_night": 1
+  },
+  "alerted": [
+    "cma_night"
+  ],
   "fixed": [],
   "runs_reported": [
     43815006665
