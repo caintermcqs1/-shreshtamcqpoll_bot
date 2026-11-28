@@ -6,8 +6,11 @@
   "alerted": [
     "cma_night"
   ],
-  "fixed": [],
+  "fixed": [
+    "cma_night"
+  ],
   "runs_reported": [
     43815006665
-  ]
+  ],
+  "summary_sent": true
 }
