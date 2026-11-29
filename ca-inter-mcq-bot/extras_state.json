@@ -147,5 +147,11 @@
     "2026-11-28:frat"
   ],
   "promo2_index": 3,
-  "promo2_last_date": "2026-11-28"
+  "promo2_last_date": "2026-11-28",
+  "review_done": [
+    "2026-11-29:ca",
+    "2026-11-29:cma",
+    "2026-11-29:frat"
+  ],
+  "review_last_date": "2026-11-29"
 }
