@@ -54,6 +54,56 @@ def api(method, **params):
     return res["result"]
 
 
+# ---------------------------------------------------------------- exam reminder + motivation (added on top of each concept)
+# ICAI announcement 13-CA (EXAM)/JANUARY/2027 dated 23 Sep 2026: Inter G1 2/4/6 Jan, G2 8/10/12 Jan 2027, 2–5 PM IST.
+PAPERS = {
+    "g1": [("2027-01-02", "Paper 1 – Advanced Accounting"), ("2027-01-04", "Paper 2 – Corporate and Other Laws"),
+           ("2027-01-06", "Paper 3 – Taxation")],
+    "g2": [("2027-01-08", "Paper 4 – Cost and Management Accounting"), ("2027-01-10", "Paper 5 – Auditing and Ethics"),
+           ("2027-01-12", "Paper 6 – Financial Management and Strategic Management")],
+}
+MOTIVATION = [
+    "One concept a day, every day – that is how ranks are built.",
+    "You don't have to be perfect. You have to be consistent.",
+    "Every concept you revise today is a mark you keep in January.",
+    "Tired? Revise one concept anyway. Small wins add up.",
+    "The exam rewards the student who revised, not the one who planned to.",
+    "Your future CA title is earned in these quiet revision hours.",
+    "Don't count the days left – make the days left count.",
+    "Read it, write it, recall it. Three times and it stays.",
+    "Pressure is a privilege – it means you are close.",
+    "Close the phone, open the book. 30 focused minutes beat 3 distracted hours.",
+    "Compare yourself only with who you were yesterday.",
+    "Strong basics = calm exam hall.",
+]
+
+
+def exam_line(g, date):
+    d = datetime.strptime(date, "%Y-%m-%d").date()
+    for pd, name in PAPERS[g]:
+        exam = datetime.strptime(pd, "%Y-%m-%d").date()
+        n = (exam - d).days
+        if n < 0:
+            continue
+        first = pd == PAPERS[g][0][0]
+        when = exam.strftime("%a %d %b").replace(" 0", " ")
+        if n == 0:
+            return f"🔥 <b>EXAM TODAY – {name}</b> (2:00 PM). All the best! 🙌"
+        head = f"⏳ <b>CA INTER JAN 2027 – {n} {'DAY' if n == 1 else 'DAYS'} TO GO!</b>"
+        what = "Your first Group {} paper".format(1 if g == "g1" else 2) if first else "Next paper"
+        return f"{head}\n📅 {what}: {name} – {when}, 2:00 PM"
+    return None
+
+
+def with_reminder(text, g, date):
+    import re
+    d = datetime.strptime(date, "%Y-%m-%d").date()
+    mot = MOTIVATION[d.toordinal() % len(MOTIVATION)]
+    body = re.sub(r"\n+🎯 <i>[^\n]*</i>\s*$", "", text.rstrip())
+    top = exam_line(g, date)
+    return (f"{top}\n\n" if top else "") + body + f"\n\n💪 <i>{mot}</i>"
+
+
 def main():
     mode = sys.argv[1] if len(sys.argv) > 1 else "post"
     now = datetime.now(IST)
@@ -65,7 +115,7 @@ def main():
         return
     if mode == "preview":
         for g in ("g1", "g2"):
-            print(f"--- {g} ---\n{day[g]}\n")
+            print(f"--- {g} ---\n{with_reminder(day[g], g, date)}\n")
         return
     if datetime.strptime(date, "%Y-%m-%d").weekday() == 6 and not os.environ.get("DATE"):
         print("Sunday: no Concept of the Day.")
@@ -85,7 +135,7 @@ def main():
         if key in state["posted"]:
             print(f"{key} already posted.")
             continue
-        api("sendMessage", chat_id=chat, message_thread_id=topics[grp], text=day[g],
+        api("sendMessage", chat_id=chat, message_thread_id=topics[grp], text=with_reminder(day[g], g, date),
             parse_mode="HTML", disable_web_page_preview=True)
         state["posted"].append(key)
         state["posted"] = state["posted"][-400:]
