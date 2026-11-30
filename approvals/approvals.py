@@ -9,6 +9,8 @@ status "new". This script (workflow 18) then:
              "on_reject" workflow dispatch;
              a text reply to the request message is saved as a comment;
   3. remind – a request still pending after 24 h gets one reminder per day.
+  4. join alerts – anyone who joins the CA Inter / CMA Inter ENROLLED groups is reported to
+             the MCQ'S poll group (name, username, id, time, link or who added them).
 Claude sessions read approvals.json to see the decision before making anything live.
 """
 import datetime as dt
@@ -25,6 +27,9 @@ TOKEN = os.environ["BOT_TOKEN"]
 GH_TOKEN = os.environ.get("GH_TOKEN", "")
 REPO = os.environ.get("GITHUB_REPOSITORY", "caintermcqs1/-shreshtamcqpoll_bot")
 CHAT = os.environ.get("APPROVAL_CHAT", "-1004340727881")  # MCQ'S poll group (admins only)
+# Enrolled-student groups: every new member is reported to CHAT so an admin can check them.
+WATCH = {"-1002303769901": "CA Inter ENROLLED Students Group",
+         "-1002255328356": "CMA Inter ENROLLED Course Students"}
 now = dt.datetime.now(IST)
 
 
@@ -155,13 +160,15 @@ def is_admin(user_id):
 def do_poll(d):
     changed = False
     offset = d.get("update_offset", 0)
-    ups = api("getUpdates", offset=offset, timeout=0, allowed_updates=["callback_query", "message"])
+    ups = api("getUpdates", offset=offset, timeout=0, allowed_updates=["callback_query", "message", "chat_member"])
     by_id = {it["id"]: it for it in d["items"]}
     by_msg = {it.get("message_id"): it for it in d["items"] if it.get("message_id")}
     print("updates:", [(u["update_id"], [k for k in u if k != "update_id"][0],
                         (u.get("callback_query") or {}).get("data")) for u in ups])
+    joins = {}
     for u in ups:
         offset = max(offset, u["update_id"] + 1)
+        collect_join(u, joins)
         cq = u.get("callback_query")
         if cq and str(cq.get("data", "")).startswith("apv:"):
             _, iid, ans = cq["data"].split(":", 2)
@@ -197,10 +204,69 @@ def do_poll(d):
                 safe("sendMessage", chat_id=CHAT, reply_to_message_id=msg["message_id"],
                     text=f"📝 Comment saved for #{it['id']}. Claude will act on it in the next session.")
                 changed = True
+    for j in joins.values():
+        report_join(j)
     if offset != d.get("update_offset", 0):
         d["update_offset"] = offset
         changed = True
     return changed
+
+
+def person(u):
+    name = (u.get("first_name", "") + " " + u.get("last_name", "")).strip() or "(no name)"
+    return name, ("@" + u["username"]) if u.get("username") else ""
+
+
+def collect_join(u, joins):
+    """New members of the watched groups, from chat_member updates (reliable) and from
+    "X joined / X added Y" service messages (backup). One alert per person per group."""
+    cm = u.get("chat_member")
+    if cm and str(cm["chat"]["id"]) in WATCH:
+        old, new = cm["old_chat_member"], cm["new_chat_member"]
+        was_in = old["status"] in ("member", "administrator", "creator") or (
+            old["status"] == "restricted" and old.get("is_member"))
+        is_in = new["status"] in ("member", "administrator", "creator") or (
+            new["status"] == "restricted" and new.get("is_member"))
+        if is_in and not was_in:
+            user, by = new["user"], cm.get("from", {})
+            how = "Joined by themselves"
+            if cm.get("invite_link"):
+                lk = cm["invite_link"]
+                how = "Joined with invite link " + (lk.get("name") or lk.get("invite_link", ""))
+                if cm.get("via_join_request"):
+                    how += " (join request approved)"
+            elif by.get("id") and by["id"] != user["id"]:
+                how = "Added by " + " ".join(x for x in person(by) if x)
+            elif cm.get("via_chat_folder_invite_link"):
+                how = "Joined with a chat-folder link"
+            joins[(str(cm["chat"]["id"]), user["id"])] = {
+                "chat": str(cm["chat"]["id"]), "user": user, "how": how, "date": cm.get("date")}
+        return
+    msg = u.get("message")
+    if msg and str(msg["chat"]["id"]) in WATCH and msg.get("new_chat_members"):
+        by = msg.get("from", {})
+        for user in msg["new_chat_members"]:
+            key = (str(msg["chat"]["id"]), user["id"])
+            if key in joins:
+                continue
+            how = ("Added by " + " ".join(x for x in person(by) if x)) if by.get("id") != user["id"] \
+                else "Joined by themselves (link)"
+            joins[key] = {"chat": key[0], "user": user, "how": how, "date": msg.get("date")}
+
+
+def report_join(j):
+    user = j["user"]
+    name, uname = person(user)
+    when = dt.datetime.fromtimestamp(j["date"], IST).strftime("%d %b %Y, %I:%M %p") if j.get("date") else ""
+    lines = [f"🆕 <b>New member joined</b> – {esc(WATCH[j['chat']])}",
+             f"👤 {esc(name)} {esc(uname)}".rstrip(),
+             f"🆔 <code>{user['id']}</code>" + ("  🤖 BOT" if user.get("is_bot") else ""),
+             f"🕒 {esc(when)}",
+             f"🔗 {esc(j['how'])}",
+             "",
+             "Please check whether this student has enrolled. If not, remove them from the group."]
+    safe("sendMessage", chat_id=CHAT, text="\n".join(lines), parse_mode="HTML", disable_web_page_preview=True)
+    print("join alert:", j["chat"], user["id"], j["how"])
 
 
 def do_sync(d):
