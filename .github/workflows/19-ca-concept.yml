@@ -6,6 +6,8 @@ on:
     - cron: "20 2 * * 1-6"    # backup
     - cron: "40 2 * * 1-6"    # backup
     - cron: "0 3 * * 1-6"     # backup
+    - cron: "0 2 10 1 *"      # Sun 10 Jan 2027 – CA Inter G2 Paper 5 exam-day post
+    - cron: "30 2 10 1 *"     # backup for 10 Jan
   workflow_dispatch:
     inputs:
       date:
