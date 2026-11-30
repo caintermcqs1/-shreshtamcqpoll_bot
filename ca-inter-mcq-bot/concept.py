@@ -104,21 +104,35 @@ def with_reminder(text, g, date):
     return (f"{top}\n\n" if top else "") + body + f"\n\n💪 <i>{mot}</i>"
 
 
+def exam_today(g, date):
+    return any(pd == date for pd, _ in PAPERS[g])
+
+
+def build(day, g, date):
+    """Text to post for group g, or None. Sunday: only on that group's exam day (e.g. Sun 10 Jan, G2 P5)."""
+    sunday = datetime.strptime(date, "%Y-%m-%d").weekday() == 6
+    if sunday and not exam_today(g, date):
+        return None
+    if day.get(g):
+        return with_reminder(day[g], g, date)
+    if exam_today(g, date):  # no concept written for this date – post the exam-day wish alone
+        d = datetime.strptime(date, "%Y-%m-%d").date()
+        return exam_line(g, date) + f"\n\n💪 <i>{MOTIVATION[d.toordinal() % len(MOTIVATION)]}</i>"
+    return None
+
+
 def main():
     mode = sys.argv[1] if len(sys.argv) > 1 else "post"
     now = datetime.now(IST)
     date = os.environ.get("DATE") or now.strftime("%Y-%m-%d")
-    content = load(CONTENT, {})
-    day = content.get(date)
-    if not day:
-        print(f"{date}: no Concept of the Day content. Nothing to post.")
+    day = load(CONTENT, {}).get(date) or {}
+    texts = {g: build(day, g, date) for g in ("g1", "g2")}
+    if not any(texts.values()):
+        print(f"{date}: nothing to post (no content, or Sunday without an exam).")
         return
     if mode == "preview":
-        for g in ("g1", "g2"):
-            print(f"--- {g} ---\n{with_reminder(day[g], g, date)}\n")
-        return
-    if datetime.strptime(date, "%Y-%m-%d").weekday() == 6 and not os.environ.get("DATE"):
-        print("Sunday: no Concept of the Day.")
+        for g, t in texts.items():
+            print(f"--- {g} ---\n{t}\n")
         return
     if os.environ.get("WAIT") == "1":
         target = now.replace(hour=9, minute=0, second=0, microsecond=0)
@@ -132,10 +146,13 @@ def main():
     state = load(STATE, {"posted": []})
     for g, grp in (("g1", "Group 1"), ("g2", "Group 2")):
         key = f"{date}:{g}"
+        if not texts[g]:
+            print(f"{key}: nothing to post.")
+            continue
         if key in state["posted"]:
             print(f"{key} already posted.")
             continue
-        api("sendMessage", chat_id=chat, message_thread_id=topics[grp], text=with_reminder(day[g], g, date),
+        api("sendMessage", chat_id=chat, message_thread_id=topics[grp], text=texts[g],
             parse_mode="HTML", disable_web_page_preview=True)
         state["posted"].append(key)
         state["posted"] = state["posted"][-400:]
