@@ -11,8 +11,8 @@ status "new". This script (workflow 18) then:
   3. remind – a request still pending after 24 h gets one reminder per day.
   4. join log  – anyone who joins the CA Inter / CMA Inter ENROLLED groups is logged (no message
              per join; the log is encrypted because the repo is public);
-  5. weekly join report – every Monday from 9 AM IST: one PDF of last week's (Mon–Sun) new
-             members, with anyone added by a student listed first.
+  5. weekly join report – every Sunday from 8 PM IST: one PDF of everyone who joined since the
+             last report (Sunday to Sunday), with anyone added by a student listed first.
 Claude sessions read approvals.json to see the decision before making anything live.
 """
 import base64
@@ -385,11 +385,11 @@ def build_pdf(path, title, period, rows_by_group, flagged):
                             ("BACKGROUND", (0, 0), (-1, 0), colors.HexColor("#e8eef7")),
                             ("GRID", (0, 0), (-1, -1), 0.3, colors.grey)]))
     story += [st, Spacer(1, 6 * mm), Paragraph("1. Added by a student (check these first)", ss["Heading2"])]
-    story += [table(flagged) if flagged else Paragraph("None this week.", ss["Normal"]), Spacer(1, 6 * mm)]
+    story += [table(flagged) if flagged else Paragraph("None in this period.", ss["Normal"]), Spacer(1, 6 * mm)]
     n = 2
     for g, rows in rows_by_group.items():
         story += [Paragraph(f"{n}. {html.escape(g)} – all new members", ss["Heading2"])]
-        story += [table(rows) if rows else Paragraph("No new members this week.", ss["Normal"]), Spacer(1, 6 * mm)]
+        story += [table(rows) if rows else Paragraph("No new members in this period.", ss["Normal"]), Spacer(1, 6 * mm)]
         n += 1
     story += [Paragraph("Check each name against the course buyers on the dashboard. Anyone who has not "
                         "enrolled can be removed from the group.", ss["Normal"])]
@@ -398,18 +398,15 @@ def build_pdf(path, title, period, rows_by_group, flagged):
 
 
 def do_weekly(d, force=False):
-    """Monday from 9 AM IST: one PDF of last week's joins (Mon 00:00 – Sun 23:59 IST)."""
-    monday = (now - dt.timedelta(days=now.weekday())).date()
-    if not force and (now.weekday() != 0 or now.hour < 9 or d.get("join_report_sent") == monday.isoformat()):
+    """Sunday from 8 PM IST: one PDF of everyone who joined since the last report (Sunday to Sunday)."""
+    today = now.date().isoformat()
+    if not force and (now.weekday() != 6 or now.hour < 20 or d.get("join_report_sent") == today):
         return False
-    if force:  # manual run: this week so far (Mon 00:00 IST – now)
-        start = dt.datetime.combine(monday, dt.time(), IST)
-        end = start + dt.timedelta(days=7)
-    else:      # Monday report: last full week, Mon – Sun
-        start = dt.datetime.combine(monday - dt.timedelta(days=7), dt.time(), IST)
-        end = start + dt.timedelta(days=7)
+    first = dt.datetime(2026, 11, 30, tzinfo=IST)  # the join log starts on Mon 30 Nov 2026
+    start = dt.datetime.fromtimestamp(d["join_report_upto"], IST) if d.get("join_report_upto") else first
+    end = now
     week = [e for e in load_joins() if start.timestamp() <= e["date"] < end.timestamp()]
-    period = f"{start:%a %d %b} – {(end - dt.timedelta(days=1)):%a %d %b %Y}" + (" (so far)" if force else "")
+    period = f"{start:%a %d %b, %I:%M %p} – {end:%a %d %b %Y, %I:%M %p}" + (" (so far)" if force else "")
     rows_by_group, flagged = {}, []
     for cid, gname in WATCH.items():
         rows = []
@@ -425,9 +422,9 @@ def do_weekly(d, force=False):
     head = f"📊 <b>Weekly join report</b> – {esc(period)}\n{esc(counts)}\n" + (
         f"⚠️ Added by a student: {len(flagged)} – listed first in the PDF" if flagged else "✅ No one was added by a student.")
     if not week:
-        api("sendMessage", chat_id=CHAT, parse_mode="HTML", text=head + "\n\nNo new members joined last week.")
+        api("sendMessage", chat_id=CHAT, parse_mode="HTML", text=head + "\n\nNo new members joined in this period.")
     else:
-        path = f"/tmp/Weekly_join_report_{start:%d%b}-{(end - dt.timedelta(days=1)):%d%b%Y}.pdf"
+        path = f"/tmp/Weekly_join_report_{start:%d%b}-{end:%d%b%Y}.pdf"
         build_pdf(path, "Weekly join report – CA Inter & CMA Inter ENROLLED groups", period, rows_by_group, flagged)
         boundary = "----wjr" + now.strftime("%H%M%S%f")
         fields = {"chat_id": CHAT, "caption": head, "parse_mode": "HTML"}
@@ -441,7 +438,8 @@ def do_weekly(d, force=False):
                                      headers={"Content-Type": f"multipart/form-data; boundary={boundary}"})
         urllib.request.urlopen(req, timeout=120).read()
     if not force:
-        d["join_report_sent"] = monday.isoformat()
+        d["join_report_sent"] = today
+        d["join_report_upto"] = int(end.timestamp())
     print("weekly join report sent:", period, len(week), "joins")
     return True
 
