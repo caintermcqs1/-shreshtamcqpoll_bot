@@ -65,6 +65,12 @@ def due_today(now):
             continue
         at = now.replace(hour=hh, minute=mm, second=0, microsecond=0) - LEAD
         out.append((at, wf, inp))
+    # "send" from an admin in the MCQ'S poll group is read by approvals.py – run it every 2 min
+    # (7:30 AM – 11:30 PM) so the reply comes quickly.
+    t = now.replace(hour=7, minute=30, second=0, microsecond=0)
+    while t.hour < 23 or (t.hour == 23 and t.minute <= 30):
+        out.append((t, "18-approvals.yml", None))
+        t += dt.timedelta(minutes=2)
     # Watchdog: run the health check 7 and 13 min after each post time. If a post is still
     # missing it re-runs it at once, so nothing is ever more than ~10 min late (user, 1 Dec).
     for t in sorted({a + LEAD for a, _, _ in out}):
