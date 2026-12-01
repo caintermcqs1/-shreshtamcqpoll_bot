@@ -1,23 +1,10 @@
 {
-  "date": "2026-12-01",
-  "tries": {
-    "ca_fact": 1,
-    "cma_fact": 1,
-    "ca_promo": 1
-  },
-  "alerted": [
-    "ca_fact",
-    "cma_fact",
-    "ca_promo"
-  ],
-  "fixed": [
-    "ca_fact",
-    "cma_fact",
-    "ca_promo"
-  ],
+  "date": "2026-12-02",
+  "tries": {},
+  "alerted": [],
+  "fixed": [],
   "runs_reported": [
     43815006665,
     46665468790
-  ],
-  "summary_sent": true
+  ]
 }
