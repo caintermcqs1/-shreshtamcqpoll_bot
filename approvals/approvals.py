@@ -9,14 +9,21 @@ status "new". This script (workflow 18) then:
              "on_reject" workflow dispatch;
              a text reply to the request message is saved as a comment;
   3. remind – a request still pending after 24 h gets one reminder per day.
-  4. join alerts – anyone who joins the CA Inter / CMA Inter ENROLLED groups is reported to
-             the MCQ'S poll group (name, username, id, time, link or who added them).
+  4. join log  – anyone who joins the CA Inter / CMA Inter ENROLLED groups is logged (no message
+             per join; the log is encrypted because the repo is public);
+  5. weekly join report – every Monday from 9 AM IST: one PDF of last week's (Mon–Sun) new
+             members, with anyone added by a student listed first.
 Claude sessions read approvals.json to see the decision before making anything live.
 """
+import base64
 import datetime as dt
+import hashlib
+import hmac
 import html
 import json
 import os
+import subprocess
+import sys
 import urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -27,7 +34,9 @@ TOKEN = os.environ["BOT_TOKEN"]
 GH_TOKEN = os.environ.get("GH_TOKEN", "")
 REPO = os.environ.get("GITHUB_REPOSITORY", "caintermcqs1/-shreshtamcqpoll_bot")
 CHAT = os.environ.get("APPROVAL_CHAT", "-1004340727881")  # MCQ'S poll group (admins only)
-# Enrolled-student groups: every new member is reported to CHAT so an admin can check them.
+JOINS = os.path.join(HERE, "joins.enc")       # encrypted join log (key derived from BOT_TOKEN)
+SEED = os.path.join(HERE, "joins_seed.json")  # one-off: entries to merge into the log, then deleted
+# Enrolled-student groups: every new member is logged and reported weekly to CHAT.
 WATCH = {"-1002303769901": "CA Inter ENROLLED Students Group",
          "-1002255328356": "CMA Inter ENROLLED Course Students"}
 now = dt.datetime.now(IST)
@@ -204,8 +213,7 @@ def do_poll(d):
                 safe("sendMessage", chat_id=CHAT, reply_to_message_id=msg["message_id"],
                     text=f"📝 Comment saved for #{it['id']}. Claude will act on it in the next session.")
                 changed = True
-    for j in joins.values():
-        report_join(j)
+    log_joins(joins)
     if offset != d.get("update_offset", 0):
         d["update_offset"] = offset
         changed = True
@@ -240,7 +248,8 @@ def collect_join(u, joins):
             elif cm.get("via_chat_folder_invite_link"):
                 how = "Joined with a chat-folder link"
             joins[(str(cm["chat"]["id"]), user["id"])] = {
-                "chat": str(cm["chat"]["id"]), "user": user, "how": how, "date": cm.get("date")}
+                "chat": str(cm["chat"]["id"]), "user": user, "how": how, "date": cm.get("date"),
+                "by": by if by.get("id") and by["id"] != user["id"] else None}
         return
     msg = u.get("message")
     if msg and str(msg["chat"]["id"]) in WATCH and msg.get("new_chat_members"):
@@ -251,22 +260,190 @@ def collect_join(u, joins):
                 continue
             how = ("Added by " + " ".join(x for x in person(by) if x)) if by.get("id") != user["id"] \
                 else "Joined by themselves (link)"
-            joins[key] = {"chat": key[0], "user": user, "how": how, "date": msg.get("date")}
+            joins[key] = {"chat": key[0], "user": user, "how": how, "date": msg.get("date"),
+                          "by": by if by.get("id") and by.get("id") != user["id"] else None}
 
 
-def report_join(j):
-    user = j["user"]
-    name, uname = person(user)
-    when = dt.datetime.fromtimestamp(j["date"], IST).strftime("%d %b %Y, %I:%M %p") if j.get("date") else ""
-    lines = [f"🆕 <b>New member joined</b> – {esc(WATCH[j['chat']])}",
-             f"👤 {esc(name)} {esc(uname)}".rstrip(),
-             f"🆔 <code>{user['id']}</code>" + ("  🤖 BOT" if user.get("is_bot") else ""),
-             f"🕒 {esc(when)}",
-             f"🔗 {esc(j['how'])}",
-             "",
-             "Please check whether this student has enrolled. If not, remove them from the group."]
-    safe("sendMessage", chat_id=CHAT, text="\n".join(lines), parse_mode="HTML", disable_web_page_preview=True)
-    print("join alert:", j["chat"], user["id"], j["how"])
+def _keys():
+    k = hashlib.sha256(b"shreshta-joins-log:" + TOKEN.encode()).digest()
+    return hashlib.sha256(b"enc" + k).digest(), hashlib.sha256(b"mac" + k).digest()
+
+
+def _stream(key, nonce, n):
+    out, i = b"", 0
+    while len(out) < n:
+        out += hmac.new(key, nonce + i.to_bytes(8, "big"), hashlib.sha256).digest()
+        i += 1
+    return out[:n]
+
+
+def load_joins():
+    """Returns the join log: a list of {chat, user_id, date, how, by_id, by_admin}."""
+    log = []
+    if os.path.exists(JOINS):
+        ek, mk = _keys()
+        raw = base64.b64decode(open(JOINS, "rb").read())
+        nonce, tag, ct = raw[:16], raw[16:48], raw[48:]
+        if not hmac.compare_digest(tag, hmac.new(mk, nonce + ct, hashlib.sha256).digest()):
+            raise RuntimeError("joins.enc: bad key or damaged file")
+        log = json.loads(bytes(a ^ b for a, b in zip(ct, _stream(ek, nonce, len(ct)))))
+    if os.path.exists(SEED):
+        have = {(e["chat"], e["user_id"], e["date"]) for e in log}
+        for e in json.load(open(SEED, encoding="utf-8")):
+            if (e["chat"], e["user_id"], e["date"]) not in have:
+                log.append(e)
+    return log
+
+
+def save_joins(log):
+    cutoff = (now - dt.timedelta(days=70)).timestamp()
+    log = sorted([e for e in log if e["date"] >= cutoff], key=lambda e: e["date"])
+    ek, mk = _keys()
+    nonce = os.urandom(16)
+    pt = json.dumps(log, ensure_ascii=False).encode()
+    ct = bytes(a ^ b for a, b in zip(pt, _stream(ek, nonce, len(pt))))
+    tag = hmac.new(mk, nonce + ct, hashlib.sha256).digest()
+    with open(JOINS, "wb") as f:
+        f.write(base64.b64encode(nonce + tag + ct))
+    if os.path.exists(SEED):
+        os.remove(SEED)
+
+
+def log_joins(joins):
+    if not joins and not os.path.exists(SEED):
+        return
+    log = load_joins()
+    have = {(e["chat"], e["user_id"], e["date"]) for e in log}
+    for j in joins.values():
+        by = j.get("by") or {}
+        by_admin = None
+        if by.get("id"):
+            try:
+                by_admin = api("getChatMember", chat_id=j["chat"], user_id=by["id"])["status"] in (
+                    "creator", "administrator")
+            except Exception:
+                by_admin = None
+        e = {"chat": j["chat"], "user_id": j["user"]["id"], "date": j.get("date") or int(now.timestamp()),
+             "how": j["how"], "by_id": by.get("id"), "by_admin": by_admin, "is_bot": bool(j["user"].get("is_bot"))}
+        if (e["chat"], e["user_id"], e["date"]) not in have:
+            log.append(e)
+    save_joins(log)
+    print("join log: +%d (total %d)" % (len(joins), len(log)))
+
+
+def who(chat, uid):
+    """Current name / username / status of a member, looked up when the report is made."""
+    try:
+        m = api("getChatMember", chat_id=chat, user_id=uid)
+        u = m["user"]
+        name, uname = person(u)
+        st = {"member": "In group", "administrator": "Admin", "creator": "Owner", "restricted": "In group",
+              "left": "Left", "kicked": "Removed"}.get(m["status"], m["status"])
+        return name, uname, st
+    except Exception:
+        return "?", "", "?"
+
+
+def build_pdf(path, title, period, rows_by_group, flagged):
+    try:
+        import reportlab  # noqa: F401
+    except ImportError:
+        subprocess.run([sys.executable, "-m", "pip", "install", "-q", "reportlab"], check=True)
+    from reportlab.lib import colors
+    from reportlab.lib.pagesizes import A4, landscape
+    from reportlab.lib.styles import getSampleStyleSheet
+    from reportlab.lib.units import mm
+    from reportlab.pdfbase import pdfmetrics
+    from reportlab.pdfbase.ttfonts import TTFont
+    from reportlab.platypus import Paragraph, SimpleDocTemplate, Spacer, Table, TableStyle
+    font, bold = "Helvetica", "Helvetica-Bold"
+    for f in ("/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",):
+        if os.path.exists(f):
+            pdfmetrics.registerFont(TTFont("DV", f))
+            pdfmetrics.registerFont(TTFont("DVB", f.replace("DejaVuSans.ttf", "DejaVuSans-Bold.ttf")))
+            font, bold = "DV", "DVB"
+    ss = getSampleStyleSheet()
+    for st in ss.byName.values():
+        st.fontName = font
+    ss["Title"].fontName = ss["Heading2"].fontName = bold
+    cell = ss["BodyText"].clone("cell", fontSize=8, leading=10)
+
+    def table(rows):
+        head = ["#", "Name", "Username", "Telegram ID", "Joined (IST)", "How joined", "Now"]
+        data = [head] + [[str(i + 1)] + [Paragraph(html.escape(str(x)), cell) for x in r] for i, r in enumerate(rows)]
+        t = Table(data, colWidths=[8 * mm, 55 * mm, 38 * mm, 28 * mm, 34 * mm, 85 * mm, 22 * mm], repeatRows=1)
+        t.setStyle(TableStyle([("FONTNAME", (0, 0), (-1, 0), bold), ("FONTSIZE", (0, 0), (-1, -1), 8),
+                               ("BACKGROUND", (0, 0), (-1, 0), colors.HexColor("#e8eef7")),
+                               ("GRID", (0, 0), (-1, -1), 0.3, colors.grey), ("VALIGN", (0, 0), (-1, -1), "TOP")]))
+        return t
+
+    story = [Paragraph(title, ss["Title"]), Paragraph(period, ss["Normal"]), Spacer(1, 4 * mm)]
+    summ = [["Group", "New members"]] + [[g, str(len(r))] for g, r in rows_by_group.items()] + \
+           [["Added by a student (not admin)", str(len(flagged))]]
+    st = Table(summ, colWidths=[90 * mm, 35 * mm])
+    st.setStyle(TableStyle([("FONTNAME", (0, 0), (-1, -1), font), ("FONTNAME", (0, 0), (-1, 0), bold),
+                            ("BACKGROUND", (0, 0), (-1, 0), colors.HexColor("#e8eef7")),
+                            ("GRID", (0, 0), (-1, -1), 0.3, colors.grey)]))
+    story += [st, Spacer(1, 6 * mm), Paragraph("1. Added by a student (check these first)", ss["Heading2"])]
+    story += [table(flagged) if flagged else Paragraph("None this week.", ss["Normal"]), Spacer(1, 6 * mm)]
+    n = 2
+    for g, rows in rows_by_group.items():
+        story += [Paragraph(f"{n}. {html.escape(g)} – all new members", ss["Heading2"])]
+        story += [table(rows) if rows else Paragraph("No new members this week.", ss["Normal"]), Spacer(1, 6 * mm)]
+        n += 1
+    story += [Paragraph("Check each name against the course buyers on the dashboard. Anyone who has not "
+                        "enrolled can be removed from the group.", ss["Normal"])]
+    SimpleDocTemplate(path, pagesize=landscape(A4), leftMargin=10 * mm, rightMargin=10 * mm,
+                      topMargin=10 * mm, bottomMargin=10 * mm, title=title).build(story)
+
+
+def do_weekly(d, force=False):
+    """Monday from 9 AM IST: one PDF of last week's joins (Mon 00:00 – Sun 23:59 IST)."""
+    monday = (now - dt.timedelta(days=now.weekday())).date()
+    if not force and (now.weekday() != 0 or now.hour < 9 or d.get("join_report_sent") == monday.isoformat()):
+        return False
+    if force:  # manual run: this week so far (Mon 00:00 IST – now)
+        start = dt.datetime.combine(monday, dt.time(), IST)
+        end = start + dt.timedelta(days=7)
+    else:      # Monday report: last full week, Mon – Sun
+        start = dt.datetime.combine(monday - dt.timedelta(days=7), dt.time(), IST)
+        end = start + dt.timedelta(days=7)
+    week = [e for e in load_joins() if start.timestamp() <= e["date"] < end.timestamp()]
+    period = f"{start:%a %d %b} – {(end - dt.timedelta(days=1)):%a %d %b %Y}" + (" (so far)" if force else "")
+    rows_by_group, flagged = {}, []
+    for cid, gname in WATCH.items():
+        rows = []
+        for e in [e for e in week if e["chat"] == cid]:
+            name, uname, status = who(cid, e["user_id"])
+            r = [name + (" (BOT)" if e.get("is_bot") else ""), uname, e["user_id"],
+                 dt.datetime.fromtimestamp(e["date"], IST).strftime("%a %d %b, %I:%M %p"), e["how"], status]
+            rows.append(r)
+            if e.get("by_id") and e.get("by_admin") is False:
+                flagged.append([f"{r[0]} – {gname.split(' ENROLLED')[0]}"] + r[1:])
+        rows_by_group[gname] = rows
+    counts = " | ".join(f"{g.split(' ENROLLED')[0]}: {len(r)}" for g, r in rows_by_group.items())
+    head = f"📊 <b>Weekly join report</b> – {esc(period)}\n{esc(counts)}\n" + (
+        f"⚠️ Added by a student: {len(flagged)} – listed first in the PDF" if flagged else "✅ No one was added by a student.")
+    if not week:
+        api("sendMessage", chat_id=CHAT, parse_mode="HTML", text=head + "\n\nNo new members joined last week.")
+    else:
+        path = f"/tmp/Weekly_join_report_{start:%d%b}-{(end - dt.timedelta(days=1)):%d%b%Y}.pdf"
+        build_pdf(path, "Weekly join report – CA Inter & CMA Inter ENROLLED groups", period, rows_by_group, flagged)
+        boundary = "----wjr" + now.strftime("%H%M%S%f")
+        fields = {"chat_id": CHAT, "caption": head, "parse_mode": "HTML"}
+        parts = [f'--{boundary}\r\nContent-Disposition: form-data; name="{k}"\r\n\r\n{v}\r\n'.encode()
+                 for k, v in fields.items()]
+        parts.append(f'--{boundary}\r\nContent-Disposition: form-data; name="document"; '
+                     f'filename="{os.path.basename(path)}"\r\nContent-Type: application/pdf\r\n\r\n'.encode()
+                     + open(path, "rb").read() + b"\r\n")
+        parts.append(f"--{boundary}--\r\n".encode())
+        req = urllib.request.Request(f"https://api.telegram.org/bot{TOKEN}/sendDocument", data=b"".join(parts),
+                                     headers={"Content-Type": f"multipart/form-data; boundary={boundary}"})
+        urllib.request.urlopen(req, timeout=120).read()
+    if not force:
+        d["join_report_sent"] = monday.isoformat()
+    print("weekly join report sent:", period, len(week), "joins")
+    return True
 
 
 def do_sync(d):
@@ -317,6 +494,7 @@ if __name__ == "__main__":
         c = do_poll(d) or c
         c = do_sync(d) or c
         c = do_remind(d) or c
+        c = do_weekly(d, force=os.environ.get("JOIN_REPORT") == "now") or c
     finally:
         save(d)  # always keep decisions already recorded
     print("pending:", [i["id"] for i in d["items"] if i.get("status") == "pending"])
