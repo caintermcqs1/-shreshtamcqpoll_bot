@@ -18,7 +18,7 @@ TOKEN = os.environ["BOT_TOKEN"]
 GH_TOKEN = os.environ.get("GH_TOKEN", "")
 REPO = os.environ.get("GITHUB_REPOSITORY", "caintermcqs1/-shreshtamcqpoll_bot")
 ALERT_CHAT = os.environ.get("ALERT_CHAT", "-1004340727881")  # MCQ'S poll test group (admins only)
-GRACE = dt.timedelta(minutes=15)
+GRACE = dt.timedelta(minutes=6)  # user (1 Dec): 5–10 min late is the most allowed
 MAX_TRIES = 3
 
 now = dt.datetime.now(IST)
