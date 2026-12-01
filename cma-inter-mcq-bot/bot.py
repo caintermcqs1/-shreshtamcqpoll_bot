@@ -164,19 +164,35 @@ def answer_message(day, results, cfg=None):
     tag = " | General MCQs" if is_general(day) else ""
     lines = [f"✅ <b>ANSWERS – Day {day['day']} | {e(day['group'])}{tag}</b>"]
     for i, q in enumerate(day["items"]):
-        r = results[i] if i < len(results) else None
-        stat = ""
-        if r and r["total"]:
-            pct = round(100 * r["correct"] / r["total"])
-            stat = f"  ({pct}% correct · {r['total']} votes)"
         lines += ["",
-                  f"{NUM[i]} <b>{e(SHORT.get(q['subject'], q['subject']))}: {LETTERS[q['ans']]}) {e(q['o'][q['ans']])}</b>{e(stat)}",
+                  f"{NUM[i]} <b>{e(SHORT.get(q['subject'], q['subject']))}: {LETTERS[q['ans']]}) {e(q['o'][q['ans']])}</b>",
                   f"<b>Why:</b> {e(q['why'])}",
                   f"⚠️ <b>Trap:</b> <i>{e(q['trap'])}</i>"]
         if q.get("source"):
             lines.append(f"📖 <b>Reference:</b> <i>{e(q['source'])}</i>")
-    lines += ["", next_set_line(cfg)]
+    lines += ["", participation_block(day, results), "", next_set_line(cfg)]
     return "\n".join(lines)
+
+
+def participation_block(day, results):
+    """📊 How the group did – votes and % correct per question, plus a total line."""
+    rows, tot_votes, tot_ok, most = [], 0, 0, 0
+    for i, q in enumerate(day["items"]):
+        r = results[i] if i < len(results) else None
+        name = e(SHORT.get(q["subject"], q["subject"]))
+        if r and r.get("total"):
+            pct = round(100 * r["correct"] / r["total"])
+            rows.append(f"Q{i + 1} {name}: <b>{r['total']}</b> answered · <b>{pct}%</b> correct")
+            tot_votes += r["total"]
+            tot_ok += r["correct"]
+            most = max(most, r["total"])
+        else:
+            rows.append(f"Q{i + 1} {name}: no answers")
+    head = "📊 <b>How the group did</b>"
+    if not tot_votes:
+        return head + "\nNo answers this time – try tomorrow's set! 💪"
+    foot = f"👥 Up to <b>{most}</b> students answered · Overall <b>{round(100 * tot_ok / tot_votes)}%</b> correct"
+    return "\n".join([head] + rows + [foot])
 
 
 def split_message(text, limit=4000):
