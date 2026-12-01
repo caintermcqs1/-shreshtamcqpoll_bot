@@ -2,11 +2,13 @@
   "date": "2026-12-01",
   "tries": {
     "ca_fact": 1,
-    "cma_fact": 1
+    "cma_fact": 1,
+    "ca_promo": 1
   },
   "alerted": [
     "ca_fact",
-    "cma_fact"
+    "cma_fact",
+    "ca_promo"
   ],
   "fixed": [
     "ca_fact",
