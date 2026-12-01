@@ -103,6 +103,8 @@
     "2026-12-01:countdown:g1": true,
     "2026-12-01:countdown:g2": true,
     "2026-12-01:study:g1": true,
-    "2026-12-01:study:g2": true
+    "2026-12-01:study:g2": true,
+    "2026-12-01:fact:g1": true,
+    "2026-12-01:fact:g2": true
   }
 }
