@@ -49,7 +49,7 @@ jobs:
             "30 9 * * 1-6"|"50 9 * * 1-6"|"10 10 * * 1-6") echo "mode=study" >> "$GITHUB_OUTPUT"; echo "wait=1" >> "$GITHUB_OUTPUT" ;;
             "30 11 * * 1-6"|"50 11 * * 1-6"|"10 12 * * 1-6") echo "mode=fact" >> "$GITHUB_OUTPUT"; echo "wait=1" >> "$GITHUB_OUTPUT" ;;
             "30 14 * * 1-6"|"50 14 * * 1-6"|"10 15 * * 1-6") echo "mode=night" >> "$GITHUB_OUTPUT"; echo "wait=1" >> "$GITHUB_OUTPUT" ;;
-            *) echo "mode=${{ inputs.mode }}" >> "$GITHUB_OUTPUT"; echo "wait=0" >> "$GITHUB_OUTPUT" ;;
+            *) echo "mode=${{ inputs.mode }}" >> "$GITHUB_OUTPUT"; echo "wait=${{ github.actor == 'github-actions[bot]' && '1' || '0' }}" >> "$GITHUB_OUTPUT" ;;
           esac
       - name: Wait until shortly before the post time
         if: steps.mode.outputs.wait == '1'
