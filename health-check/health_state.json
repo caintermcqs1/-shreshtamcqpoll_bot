@@ -8,7 +8,10 @@
     "ca_fact",
     "cma_fact"
   ],
-  "fixed": [],
+  "fixed": [
+    "ca_fact",
+    "cma_fact"
+  ],
   "runs_reported": [
     43815006665
   ]
