@@ -157,6 +157,14 @@ def do_send(d):
     return changed
 
 
+SEND_WORDS = {"send", "resend", "post", "సెండ్", "పంపు", "पोस्ट", "भेजो"}
+
+
+def is_send(text):
+    t = (text or "").strip().lower().lstrip("/").split("@")[0].strip(" .!")
+    return t in SEND_WORDS
+
+
 def is_admin(user_id):
     try:
         st = api("getChatMember", chat_id=CHAT, user_id=user_id)["status"]
@@ -204,6 +212,18 @@ def do_poll(d):
             changed = True
             continue
         msg = u.get("message")
+        if msg and str(msg["chat"]["id"]) == CHAT and is_send(msg.get("text")):
+            # admin typed "send": re-send every post that is due and missing (health check in force mode)
+            if not is_admin(msg["from"]["id"]):
+                continue
+            r = dispatch({"workflow": "13-health-check.yml",
+                          "inputs": {"force": "1", "reply_to": str(msg["message_id"])}})
+            safe("sendMessage", chat_id=CHAT, reply_to_message_id=msg["message_id"],
+                 text="👍 Checking today's posts – anything missing will be sent now."
+                 if r.startswith("started") else f"❌ Could not start: {r}")
+            print("send command", msg["message_id"], r)
+            changed = True
+            continue
         if msg and str(msg["chat"]["id"]) == CHAT and msg.get("reply_to_message"):
             it = by_msg.get(msg["reply_to_message"]["message_id"])
             if it and msg.get("text"):
