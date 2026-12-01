@@ -20,6 +20,12 @@ REPO = os.environ.get("GITHUB_REPOSITORY", "caintermcqs1/-shreshtamcqpoll_bot")
 ALERT_CHAT = os.environ.get("ALERT_CHAT", "-1004340727881")  # MCQ'S poll test group (admins only)
 GRACE = dt.timedelta(minutes=6)  # user (1 Dec): 5–10 min late is the most allowed
 MAX_TRIES = 3
+# "send" from an admin in the MCQ'S poll group (via approvals.py): re-send everything that is due and missing now
+FORCE = os.environ.get("FORCE") == "1"
+REPLY_TO = os.environ.get("REPLY_TO") or None
+if FORCE:
+    GRACE = dt.timedelta(0)
+    MAX_TRIES = 99
 
 now = dt.datetime.now(IST)
 today = now.date().isoformat()
@@ -36,9 +42,11 @@ def load(rel, default):
         return default
 
 
-def tg(text):
-    data = json.dumps({"chat_id": ALERT_CHAT, "text": text, "parse_mode": "HTML",
-                       "disable_web_page_preview": True}).encode()
+def tg(text, reply_to=None):
+    body = {"chat_id": ALERT_CHAT, "text": text, "parse_mode": "HTML", "disable_web_page_preview": True}
+    if reply_to:
+        body["reply_parameters"] = {"message_id": int(reply_to), "allow_sending_without_reply": True}
+    data = json.dumps(body).encode()
     req = urllib.request.Request(f"https://api.telegram.org/bot{TOKEN}/sendMessage", data=data,
                                  headers={"Content-Type": "application/json"})
     try:
@@ -243,7 +251,7 @@ def main():
             if n < MAX_TRIES:
                 started = dispatch(wf, inputs)
                 tries[name] = n + 1
-                if name not in alerted:
+                if name not in alerted and not FORCE:
                     alerted.append(name)
                     tg(f"⚠️ <b>Health check {now:%H:%M}:</b> {label} was NOT posted on time.\n"
                        f"{'🔁 Re-run started automatically – it will post now.' if started else '❌ Could not start the re-run.'}")
@@ -325,6 +333,15 @@ def main():
         rl, _ = runway_lines()
         txt += "\n\n<b>Content loaded ahead</b>\n" + "\n".join(rl)
         tg(txt)
+
+    if FORCE:  # answer the admin's "send"
+        if lines_bad:
+            txt = "🔁 <b>Sending now:</b>\n" + "\n".join("• " + re.sub(r" \(re-run \d+\)$", "", x) for x in lines_bad)
+            txt += "\n\nIt will be in the group in about 1 minute."
+        else:
+            txt = (f"✅ <b>All {len(lines_ok)} posts due so far today are already posted.</b> Nothing to send."
+                   if lines_ok else "✅ Nothing is due yet today – nothing to send.")
+        tg(txt, REPLY_TO)
 
     print("OK:", lines_ok)
     print("Missing:", lines_bad)
