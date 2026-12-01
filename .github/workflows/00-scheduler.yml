@@ -1,0 +1,27 @@
+name: "00. Scheduler – starts every post on time (keeps itself running)"
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "7 */2 * * *"   # restarts the chain if it ever stops (a running copy is not duplicated)
+
+permissions:
+  contents: read
+  actions: write
+
+concurrency:
+  group: scheduler
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Run scheduler
+        run: python3 scheduler/scheduler.py
+        env:
+          GH_TOKEN: ${{ github.token }}

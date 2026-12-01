@@ -26,7 +26,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Wait until 10:30 AM IST
-        if: github.event_name == 'schedule'
+        if: github.event_name == 'schedule' || github.actor == 'github-actions[bot]'
         working-directory: .
         run: python3 -c "import datetime as d,time;z=d.timezone(d.timedelta(hours=5,minutes=30));n=d.datetime.now(z);t=n.replace(hour=10,minute=30,second=0,microsecond=0);w=max(0,(t-n).total_seconds());print('Waiting',int(w),'seconds');time.sleep(w)"
       - uses: actions/checkout@v4

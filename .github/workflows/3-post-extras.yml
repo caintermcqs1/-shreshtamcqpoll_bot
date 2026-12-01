@@ -62,7 +62,7 @@ jobs:
             *) echo "mode=check" >> "$GITHUB_OUTPUT" ;;
           esac
       - name: Wait until post time
-        if: github.event_name == 'schedule'
+        if: github.event_name == 'schedule' || github.actor == 'github-actions[bot]'
         run: |
           python3 -c "import datetime as d,time;h={'study':16,'fact':18,'promo':20,'review':20}.get('${{ steps.mode.outputs.mode }}');z=d.timezone(d.timedelta(hours=5,minutes=30));n=d.datetime.now(z);w=max(0,(n.replace(hour=h,minute=0,second=0,microsecond=0)-n).total_seconds()) if h else 0;print('Waiting',int(w),'seconds');time.sleep(w)"
       - name: Run extras
