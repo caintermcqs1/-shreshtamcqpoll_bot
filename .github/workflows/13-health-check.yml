@@ -6,6 +6,13 @@ on:
     - cron: "15,45 16 * * *"     # 9:45 PM + 10:15 PM IST – daily posting report backups
     - cron: "5,35 17 * * *"      # 10:35 PM + 11:05 PM IST – late backups (report is sent only once)
   workflow_dispatch:
+    inputs:
+      force:
+        description: "1 = re-send everything that is due and missing now (admin typed send)"
+        default: "0"
+      reply_to:
+        description: "Message id in the MCQ'S poll group to reply to"
+        default: ""
 
 permissions:
   contents: write
@@ -30,6 +37,8 @@ jobs:
         env:
           BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
           GH_TOKEN: ${{ github.token }}
+          FORCE: ${{ inputs.force }}
+          REPLY_TO: ${{ inputs.reply_to }}
       - name: Save state
         if: always()
         run: |
