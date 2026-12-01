@@ -12,7 +12,8 @@
   ],
   "fixed": [
     "ca_fact",
-    "cma_fact"
+    "cma_fact",
+    "ca_promo"
   ],
   "runs_reported": [
     43815006665,
