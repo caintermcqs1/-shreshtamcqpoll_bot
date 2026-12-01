@@ -65,6 +65,11 @@ def due_today(now):
             continue
         at = now.replace(hour=hh, minute=mm, second=0, microsecond=0) - LEAD
         out.append((at, wf, inp))
+    # Watchdog: run the health check 7 and 13 min after each post time. If a post is still
+    # missing it re-runs it at once, so nothing is ever more than ~10 min late (user, 1 Dec).
+    for t in sorted({a + LEAD for a, _, _ in out}):
+        for m in (7, 13):
+            out.append((t + dt.timedelta(minutes=m), "13-health-check.yml", None))
     return out
 
 
@@ -74,7 +79,8 @@ def main():
     print(f"Scheduler started {start:%d %b %H:%M:%S} IST, will hand over at {start + RUN_FOR:%H:%M}")
     while True:
         now = dt.datetime.now(IST)
-        for at, wf, inp in due_today(now):
+        for at, wf, inp in sorted(set((a, w, json.dumps(i)) for a, w, i in due_today(now))):
+            inp = json.loads(inp)
             key = (at.isoformat(), wf, json.dumps(inp))
             # skip slots that were due before this copy started (the previous copy handled them)
             if key in done or not (at <= now < at + WINDOW) or at < start - dt.timedelta(minutes=1):
