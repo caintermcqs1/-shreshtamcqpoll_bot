@@ -24,6 +24,8 @@ import json
 import os
 import subprocess
 import sys
+import time
+import urllib.error
 import urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -57,8 +59,17 @@ def api(method, **params):
     req = urllib.request.Request(f"https://api.telegram.org/bot{TOKEN}/{method}",
                                  data=json.dumps(params).encode(),
                                  headers={"Content-Type": "application/json"})
-    with urllib.request.urlopen(req, timeout=60) as r:
-        res = json.loads(r.read())
+    for attempt in range(4):
+        try:
+            with urllib.request.urlopen(req, timeout=60) as r:
+                res = json.loads(r.read())
+            break
+        except urllib.error.URLError as e:
+            # brief network drops (e.g. "Connection reset by peer" before the request is sent): wait and retry
+            if attempt == 3 or isinstance(getattr(e, "reason", None), TimeoutError) or isinstance(e, urllib.error.HTTPError):
+                raise
+            print(f"{method}: network error ({e}), retrying...")
+            time.sleep(5 * (attempt + 1))
     if not res.get("ok"):
         raise RuntimeError(f"{method}: {res}")
     return res["result"]
