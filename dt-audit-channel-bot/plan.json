@@ -1,0 +1,230 @@
+[
+ {
+  "day": 1,
+  "date": "2026-12-05",
+  "subject": "Audit",
+  "morning": [
+   {
+    "type": "text",
+    "text": "🟩 CA FINAL AUDIT – Daily MCQ | Day 1\n📚 Ch 1 Quality Control – SQC 1 – Leadership, ethics, acceptance & consultation\n👇 Read the case below, then answer the 5 quiz polls.\n🎯 Vote once and see instantly if you are right – only you can see your answer. Tap 💡 for why.\n⏰ Full answers at 4:00 PM"
+   },
+   {
+    "type": "text",
+    "text": "📝 Case Scenario\n\nMehta Kapoor & Co., a firm of 12 partners, audits several listed and unlisted companies. The following matters came up at its annual quality meeting:\n(a) Zenvo Ltd. offered the firm its audit at 30% more than the previous auditor's fee. Two months ago the Enforcement Directorate searched Zenvo's promoters. The Managing Partner, a family friend of the promoter, wants the audit accepted at once, \"as the fee is attractive and the promoter is known to us\".\n(b) Partners' annual bonus is based only on new clients won and fees billed. Quality review results are not considered.\n(c) CA Rohan is the engagement partner of Sitara Ltd., a listed company, for the 8th consecutive year.\n(d) For the last two years the firm has not obtained written independence confirmations from its staff. Its policy covers only partners, not experts it engages or network firm personnel.\n(e) The firm has no in-house expert on a complex Ind AS 115 issue at Sitara Ltd. CA Rohan proposes to seek the view of another firm and the ICAI Expert Advisory Committee."
+   },
+   {
+    "type": "quiz",
+    "question": "Q1. For the proposed audit of Zenvo Ltd. (item a), which course of action is most appropriate as per SQC 1?",
+    "options": [
+     "Accept – the Managing Partner's decision is final as he leads the firm",
+     "Accept – a higher fee shows the client values quality",
+     "Evaluate integrity of promoters & KMP first; if accepted, document how issues were resolved",
+     "Decline automatically – SQC 1 bars any client facing an ED search"
+    ],
+    "correct": 2,
+    "explanation": "SQC 1: before acceptance the firm evaluates client integrity, competence and ethics; if issues exist and it still accepts, it documents how they were resolved."
+   },
+   {
+    "type": "quiz",
+    "question": "Q2. Item (b): the bonus policy of Mehta Kapoor & Co. is:",
+    "options": [
+     "Appropriate – compensation is purely a commercial decision of the firm",
+     "Appropriate – if all audits are completed within the reporting deadline",
+     "Not appropriate – SQC 1 prohibits any incentive linked to fees",
+     "Not appropriate – evaluation & pay must show the firm's overriding commitment to quality"
+    ],
+    "correct": 3,
+    "explanation": "SQC 1: commercial considerations must not override quality; evaluation, compensation and promotion must show the firm's overriding commitment to quality."
+   },
+   {
+    "type": "quiz",
+    "question": "Q3. Item (c): CA Rohan has led the audit of listed Sitara Ltd. for 8 years. What should the firm do as per SQC 1?",
+    "options": [
+     "Nothing – rotation applies only to sole practitioners",
+     "Rotate the engagement partner – normally not more than 7 years for listed entities",
+     "Continue, but obtain a fresh engagement letter every year",
+     "Continue – a familiarity threat arises only after 10 years"
+    ],
+    "correct": 1,
+    "explanation": "For listed entities SQC 1 requires rotation of the engagement partner after a pre-defined period, normally not more than 7 years (sole practitioners excepted)."
+   },
+   {
+    "type": "quiz",
+    "question": "Q4. Item (d): Which statements on independence under SQC 1 are correct?\n(i) Written confirmation at least annually\n(ii) Only partners need to confirm\n(iii) Breaches to be promptly notified to the firm\n(iv) Contracted experts & network firm staff are outside the policy",
+    "options": [
+     "(i) and (iii) only",
+     "(i), (ii) and (iii) only",
+     "(ii) and (iv) only",
+     "(i), (iii) and (iv) only"
+    ],
+    "correct": 0,
+    "explanation": "Annual written confirmation is needed from ALL personnel required to be independent; the policy also covers contracted experts and network firm personnel."
+   },
+   {
+    "type": "quiz",
+    "question": "Q5. Item (e): Which statement on CA Rohan's proposal to consult outside the firm is NOT correct?",
+    "options": [
+     "A firm without internal resources may use advisory services of other firms or bodies",
+     "Issues consulted on and conclusions reached must be fully documented",
+     "Once an outside view is obtained, the engagement partner's responsibility shifts to it",
+     "Consultation should be with persons of appropriate knowledge, seniority and experience"
+    ],
+    "correct": 2,
+    "explanation": "Consultation helps judgment, but responsibility for the engagement and the report stays with the engagement partner."
+   }
+  ],
+  "evening": "✅ CA FINAL AUDIT – Day 1 Answers\n📚 Ch 1 Quality Control – SQC 1 – Leadership, ethics, acceptance & consultation\n\nQ1 – (C) Evaluate integrity of promoters & KMP first; if accepted, document how issues were resolved\nBefore accepting a new client, SQC 1 requires the firm to obtain information on the integrity of the principal owners, key management and those charged with governance, its own competence and ethical compliance. An ED search, an unusually high fee and the leader's personal relationship are red flags, not reasons to accept. SQC 1 does not ban such clients automatically – but if the firm accepts, it must document how the issues were resolved.\n📖 ICAI SM (May 27), Ch 1, Para 2.1.3 (Acceptance and continuance) & 2.1.1 (Leadership)\n\nQ2 – (D) Not appropriate – evaluation & pay must show the firm's overriding commitment to quality\nQuality is non-negotiable under SQC 1. The firm must assign management responsibilities so that commercial considerations do not override quality, and its performance evaluation, compensation and promotion policies (including incentives) must demonstrate its overriding commitment to quality. Incentives are not banned outright – but a bonus based only on fees, ignoring quality reviews, fails this requirement.\n📖 ICAI SM (May 27), Ch 1, Para 2.1.1\n\nQ3 – (B) Rotate the engagement partner – normally not more than 7 years for listed entities\nSQC 1 places special emphasis on the familiarity threat. For audits of listed entities, the engagement partner should be rotated after a pre-defined period, normally not more than seven years. The exception is the other way round – it applies where a sole practitioner audits a listed entity (such firms are covered by mandatory peer review). Mehta Kapoor & Co. has 12 partners, so CA Rohan should be rotated.\n📖 ICAI SM (May 27), Ch 1, Para 2.1.2 (Ethical requirements – familiarity threat)\n\nQ4 – (A) (i) and (iii) only\nStatements (i) and (iii) are correct. At least annually, the firm obtains written confirmation of compliance with its independence policies from all personnel required to be independent – not only partners – so (ii) is wrong. The independence policies cover the firm, its personnel, experts contracted by the firm and network firm personnel – so (iv) is wrong. All breaches must be promptly notified to the firm.\n📖 ICAI SM (May 27), Ch 1, Para 2.1.2\n\nQ5 – (C) Once an outside view is obtained, the engagement partner's responsibility shifts to it\nSQC 1 requires consultation on difficult or contentious matters with people of appropriate knowledge, seniority and experience, inside or outside the firm. A firm without internal resources may use advisory services of other firms or professional and regulatory bodies, and must document the issues and the conclusions. Consultation does not transfer responsibility – the engagement partner remains responsible for the engagement and the auditor's report.\n📖 ICAI SM (May 27), Ch 1, Para 2.1.5 (Consultation) & Para 3.5"
+ },
+ {
+  "day": 2,
+  "date": "2026-12-06",
+  "subject": "Audit",
+  "morning": [
+   {
+    "type": "text",
+    "text": "🟩 CA FINAL AUDIT – Daily MCQ | Day 2\n📚 Ch 1 Quality Control – SA 220 – Engagement partner & EQCR\n👇 Read the case below, then answer the 5 quiz polls.\n🎯 Vote once and see instantly if you are right – only you can see your answer. Tap 💡 for why.\n⏰ Full answers at 4:00 PM"
+   },
+   {
+    "type": "text",
+    "text": "📝 Case Scenario\n\nPRS & Associates audit Rivaan Hydro Power Ltd., a listed company, for FY 2025-26. CA Prakash is the engagement partner and CA Sneha, another partner of the firm, is the engagement quality control reviewer (EQCR).\n(a) The valuation of hydro-power assets needs specialised knowledge. None of the team members has it, and the firm has not engaged any expert.\n(b) CA Sneha attends the team's weekly meetings and has decided how the impairment of a plant should be treated in the accounts.\n(c) To meet the listing deadline, CA Prakash plans to sign and date the auditor's report on 20 May 2026. CA Sneha will complete her review on 24 May 2026.\n(d) CA Sneha has reviewed the financial statements, the draft report and selected working papers on significant judgments. She has not reviewed routine working papers.\n(e) CA Prakash and CA Sneha disagree on whether a Key Audit Matter should be reported. The matter is still unresolved."
+   },
+   {
+    "type": "quiz",
+    "question": "Q1. Item (a): As per SA 220, what is CA Prakash's responsibility regarding the valuation of hydro-power assets?",
+    "options": [
+     "Rely on management's valuation as he lacks the expertise",
+     "Ensure the team and any auditor's experts collectively have the needed competence",
+     "Report the matter as a Key Audit Matter without further work",
+     "Leave the area to the EQCR, who will evaluate it"
+    ],
+    "correct": 1,
+    "explanation": "SA 220: the engagement partner ensures the engagement team and any auditor's experts collectively have appropriate competence and capabilities."
+   },
+   {
+    "type": "quiz",
+    "question": "Q2. Item (b): CA Sneha's involvement in the audit of Rivaan Hydro Power Ltd. is:",
+    "options": [
+     "Appropriate – an EQCR should guide the team on significant judgments",
+     "Appropriate – she is a partner of the firm and is fully qualified",
+     "Not appropriate – making decisions for the team impairs her objectivity",
+     "Not appropriate – an EQCR must always be a person from outside the firm"
+    ],
+    "correct": 2,
+    "explanation": "The EQCR must stay objective – participating in the engagement or making decisions for the team is to be avoided. A partner of the firm can be an EQCR."
+   },
+   {
+    "type": "quiz",
+    "question": "Q3. Item (c): Can CA Prakash date the auditor's report on 20 May 2026?",
+    "options": [
+     "No – the report cannot be dated until the EQCR is completed",
+     "Yes – the engagement partner alone is responsible for the report",
+     "Yes – the EQCR can be completed after the report, before the AGM",
+     "No – the EQCR herself must sign and date the auditor's report"
+    ],
+    "correct": 0,
+    "explanation": "SA 220: for listed entities the engagement partner shall not date the auditor's report until completion of the engagement quality control review."
+   },
+   {
+    "type": "quiz",
+    "question": "Q4. Items (d) & (e): Which statements are correct?\n(i) EQCR considers the team's evaluation of firm independence\n(ii) EQCR must review ALL audit documentation\n(iii) Report is issued only after the KAM difference is resolved\n(iv) Engagement partner's view prevails automatically",
+    "options": [
+     "(i) and (ii) only",
+     "(i) and (iii) only",
+     "(ii) and (iv) only",
+     "(i), (iii) and (iv) only"
+    ],
+    "correct": 1,
+    "explanation": "EQCR reviews SELECTED documentation on significant judgments; differences are resolved under the firm's procedures before the report is issued."
+   },
+   {
+    "type": "quiz",
+    "question": "Q5. Under SA 220, which of the following is NOT part of the EQCR's objective evaluation of the audit of Rivaan Hydro Power Ltd.?",
+    "options": [
+     "Discussing significant matters with the engagement partner",
+     "Reviewing the financial statements and the proposed auditor's report",
+     "Evaluating the conclusions reached in formulating the auditor's report",
+     "Re-performing the team's substantive tests on revenue"
+    ],
+    "correct": 3,
+    "explanation": "EQCR evaluates significant judgments and conclusions; re-performing the team's audit tests is not part of the review."
+   }
+  ],
+  "evening": "✅ CA FINAL AUDIT – Day 2 Answers\n📚 Ch 1 Quality Control – SA 220 – Engagement partner & EQCR\n\nQ1 – (B) Ensure the team and any auditor's experts collectively have the needed competence\nUnder SA 220 (assignment of engagement teams), the engagement partner must be satisfied that the engagement team and any auditor's experts who are not part of the team collectively have the appropriate competence and capabilities to perform the audit. CA Prakash should engage an auditor's expert. Relying on management or passing the area to the EQCR does not meet this responsibility.\n📖 ICAI SM (May 27), Ch 1, Para 3.4 (Assignment of engagement teams)\n\nQ2 – (C) Not appropriate – making decisions for the team impairs her objectivity\nTo maintain the reviewer's objectivity, participation in the engagement or making decisions for the engagement team is to be avoided. The engagement partner may consult the EQCR, but if consultation becomes significant and objectivity cannot be maintained, another person should take over the review. The EQCR can be a partner or other person in the firm, or a suitably qualified external person.\n📖 ICAI SM (May 27), Ch 1, Para 2.1.5 (Engagement quality control review)\n\nQ3 – (A) No – the report cannot be dated until the EQCR is completed\nFor audits of listed entities, SA 220 requires the engagement partner to determine that an EQCR has been appointed, discuss significant matters with the reviewer, and not date the auditor's report until the EQCR is complete. The reviewer documents that the review was completed on or before the date of the auditor's report. The report can be dated 24 May 2026 or later.\n📖 ICAI SM (May 27), Ch 1, Para 3.6 & 3.8\n\nQ4 – (B) (i) and (iii) only\nStatements (i) and (iii) are correct. For listed entities the EQCR considers the team's evaluation of the firm's independence, whether appropriate consultation took place, and whether selected documentation on significant judgments supports the conclusions – a review of all documentation is not required, so (ii) is wrong. Differences of opinion are resolved by following the firm's policies (e.g. consulting another practitioner or a professional body), and the report is issued only after resolution – the engagement partner's view does not prevail automatically, so (iv) is wrong.\n📖 ICAI SM (May 27), Ch 1, Para 3.6 (incl. Differences of opinion) & 2.1.5\n\nQ5 – (D) Re-performing the team's substantive tests on revenue\nThe EQCR performs an objective evaluation of the significant judgments made by the engagement team and the conclusions reached. It involves (a) discussion of significant matters with the engagement partner, (b) review of the financial statements and the proposed report, (c) review of selected documentation on significant judgments and (d) evaluation of the conclusions and whether the proposed report is appropriate. Re-performing the team's tests is not required.\n📖 ICAI SM (May 27), Ch 1, Para 3.6"
+ },
+ {
+  "day": 3,
+  "date": "2026-12-07",
+  "subject": "Audit",
+  "morning": [
+   {
+    "type": "text",
+    "text": "🟩 CA FINAL AUDIT – Daily MCQ | Day 3\n📚 Ch 1 Quality Control – Documentation & quality review mechanisms\n👇 Read the case below, then answer the 5 quiz polls.\n🎯 Vote once and see instantly if you are right – only you can see your answer. Tap 💡 for why.\n⏰ Full answers at 4:00 PM"
+   },
+   {
+    "type": "text",
+    "text": "📝 Case Scenario\n\nSharma Gupta & Associates audit Kavya Textiles Ltd., a listed company that is a component of the Kavya Group.\n(a) The firm issued its report on Kavya Textiles' financial information for group consolidation on 30 April 2026, and its statutory audit report on the same financial information on 30 May 2026.\n(b) The final engagement file for the statutory audit was assembled on 15 August 2026.\n(c) Kavya Textiles later changed auditors and sent a legal notice demanding that the firm hand over all its working papers, citing confidentiality.\n(d) The firm's policy is to destroy audit files 5 years after the date of the auditor's report. The group auditor's report on the Kavya Group was dated 25 June 2026.\n(e) The firm's peer reviewer has issued a qualified report. Separately, the firm wants to know which body may review the quality of its audit of Kavya Textiles Ltd."
+   },
+   {
+    "type": "quiz",
+    "question": "Q1. Item (b): The statutory audit report was dated 30 May 2026. By when should the final engagement file have been assembled as per SQC 1?",
+    "options": [
+     "By 29 June 2026 – within 30 days",
+     "By 29 July 2026 – within 60 days",
+     "By 28 August 2026 – within 90 days",
+     "No limit – any time before the next audit"
+    ],
+    "correct": 1,
+    "explanation": "Audit engagement files should be completed not more than 60 days after the date of the auditor's report. 15 August 2026 is late."
+   },
+   {
+    "type": "quiz",
+    "question": "Q2. Item (a): Two reports were issued on the same financial information. How does the file-assembly time limit apply?",
+    "options": [
+     "Once – from the date of the later report (30 May 2026)",
+     "Once – from the date of the earlier report (30 April 2026)",
+     "Separately for each report, as if each were a separate engagement",
+     "Only to the statutory report; the consolidation report needs no file"
+    ],
+    "correct": 2,
+    "explanation": "Where two or more reports are issued on the same subject matter, the assembly time limit is considered for each report as if it were a separate engagement."
+   },
+   {
+    "type": "quiz",
+    "question": "Q3. Item (c): Should Sharma Gupta & Associates hand over its working papers to Kavya Textiles Ltd.?",
+    "options": [
+     "No – papers are the firm's property; it may give extracts at its discretion",
+     "Yes – the company paid for the audit, so it owns the papers",
+     "Yes – the confidentiality clause makes the company the owner",
+     "No – the firm can never share any part of its papers with the client"
+    ],
+    "correct": 0,
+    "explanation": "Unless law says otherwise, engagement documentation is the firm's property; it may give extracts if this does not undermine validity of work or independence."
+   },
+   {
+    "type": "quiz",
+    "question": "Q4. Item (d): Is the firm's 5-year file destruction policy correct? Until when, at the least, should the Kavya Textiles audit file be retained?",
+    "options": [
+     "Correct – until 30 May 2031",
+     "Not correct – until at least 30 May 2033",
+     "Not correct – until at least 30 April 2034",
+     "Not correct – until at least 25 June 2033"
+    ],
+    "correct": 3,
+    "explanation": "Retention is ordinarily no shorter than 7 years from the auditor's report or, if later, the group auditor's report – here 25 June 2026."
+   },
+   {
+    "type": "quiz",
+    "question": "Q5. Item (e): Which statement is correct?",
+    "options": [
+     "The Peer Review Board will still issue the certificate with remarks",
+     "QRB reviews the audit quality of Kavya Textiles as it is a listed company",
+     "NFRA can oversee audit quality of Kavya Textiles under Sec. 132 & NFRA Rule 3",
+     "The Peer Review Board is constituted by the Central Government"
+    ],
+    "correct": 2,
+    "explanation": "Listed companies fall under NFRA (Sec. 132, Rule 3 of NFRA Rules, 2018). A qualified peer review means no certificate; PRB is set up by the ICAI Council."
+   }
+  ],
+  "evening": "✅ CA FINAL AUDIT – Day 3 Answers\n📚 Ch 1 Quality Control – Documentation & quality review mechanisms\n\nQ1 – (B) By 29 July 2026 – within 60 days\nSQC 1 requires audit engagement files to be completed not more than 60 days after the date of the auditor's report. From 30 May 2026, the file should have been assembled by 29 July 2026. Assembly on 15 August 2026 breaches the time limit.\n📖 ICAI SM (May 27), Ch 1, Para 2.1.5 (Engagement documentation)\n\nQ2 – (C) Separately for each report, as if each were a separate engagement\nSQC 1 says that where two or more different reports are issued on the same subject matter information – for example a component report for group consolidation and later a statutory report – the time limit for assembling the final file is considered for each report as if it were a separate engagement.\n📖 ICAI SM (May 27), Ch 1, Para 2.1.5\n\nQ3 – (A) No – papers are the firm's property; it may give extracts at its discretion\nUnless otherwise specified by law or regulation, engagement documentation is the property of the firm. The firm may, at its discretion, make portions or extracts available to clients, provided this does not undermine the validity of the work performed or, for assurance engagements, the firm's independence. The company cannot demand the working papers.\n📖 ICAI SM (May 27), Ch 1, Para 2.1.5 | Pattern: Model Test Paper 03, Q12\n\nQ4 – (D) Not correct – until at least 25 June 2033\nFor audit engagements, the retention period ordinarily is no shorter than seven years from the date of the auditor's report or, if later, the date of the group auditor's report. The group auditor's report (25 June 2026) is later than the firm's report (30 May 2026), so the file should be kept at least until 25 June 2033. A 5-year policy is not correct.\n📖 ICAI SM (May 27), Ch 1, Para 2.1.5\n\nQ5 – (C) NFRA can oversee audit quality of Kavya Textiles under Sec. 132 & NFRA Rule 3\nOverseeing the audit quality of listed companies falls under NFRA (Section 132 of the Companies Act, 2013 read with Rule 3 of the NFRA Rules, 2018). QRB, set up by the Central Government, reviews only other entities. The Peer Review Board is constituted by the Council of ICAI; on a qualified report the certificate is not issued – the practice unit is told the reasons and the due date of a follow-on review.\n📖 ICAI SM (May 27), Ch 1, Para 5.1–5.3"
+ }
+]
