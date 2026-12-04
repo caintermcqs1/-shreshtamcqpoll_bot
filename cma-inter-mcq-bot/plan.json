@@ -3406,5 +3406,431 @@
     "exp": "Uniform costing enables inter-firm comparison through common methods."
    }
   ]
+ },
+ {
+  "day": 25,
+  "group": "Group 1",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Business Laws & Ethics (P5)",
+    "topic": "Wagering agreement",
+    "q": "An agreement by way of wager is:",
+    "o": [
+     "Valid if made in writing",
+     "Voidable at the option of the loser",
+     "Void",
+     "Valid if the amount is below ₹10,000"
+    ],
+    "ans": 2,
+    "why": "Sec 30: agreements by way of wager are void. They are not illegal (except where a State law says so), so collateral agreements stay valid.",
+    "trap": "Void is not the same as illegal – a loan taken to pay a wager can still be recovered.",
+    "source": "CMA Inter P5 – Indian Contract Act, Sec 30",
+    "exp": "Sec 30: agreements by way of wager are void. They are not illegal (except where a State law says so), so collateral agreements stay valid."
+   },
+   {
+    "subject": "Business Laws & Ethics (P5)",
+    "topic": "Caveat emptor – exception",
+    "q": "The rule of caveat emptor does NOT apply when:",
+    "o": [
+     "Goods are bought by description from a seller who deals in such goods",
+     "The buyer examined the goods and the defect was visible",
+     "The buyer chose the goods on his own judgement",
+     "Goods are sold 'as is where is'"
+    ],
+    "ans": 0,
+    "why": "Sec 16(2): goods bought by description from a seller who deals in them carry an implied condition of merchantable quality.",
+    "trap": "If the buyer examined the goods, there is no implied condition about defects the examination should have revealed.",
+    "source": "CMA Inter P5 – Sale of Goods Act, Sec 16",
+    "exp": "Sec 16(2): goods bought by description from a seller who deals in them carry an implied condition of merchantable quality."
+   },
+   {
+    "subject": "Business Laws & Ethics (P5)",
+    "topic": "Promissory note – payable to bearer",
+    "q": "Which of these can a private person NOT make?",
+    "o": [
+     "A promissory note payable to a named person",
+     "A cheque payable to bearer",
+     "A bill of exchange payable to order",
+     "A promissory note payable to bearer on demand"
+    ],
+    "ans": 3,
+    "why": "Sec 31 of the RBI Act: only the RBI (or the Central Government, as provided) can make a promissory note payable to bearer on demand.",
+    "trap": "A cheque payable to bearer is allowed – the bar is only on bearer promissory notes payable on demand.",
+    "source": "CMA Inter P5 – Negotiable Instruments Act, Sec 4",
+    "exp": "Sec 31 of the RBI Act: only the RBI (or the Central Government, as provided) can make a promissory note payable to bearer on demand."
+   },
+   {
+    "subject": "Business Laws & Ethics (P5)",
+    "topic": "Agency coupled with interest",
+    "q": "An agency CANNOT be revoked by the principal to the prejudice of the agent when:",
+    "o": [
+     "The principal dies",
+     "The agent has an interest in the subject matter of the agency",
+     "The principal becomes insolvent",
+     "The business of agency is completed"
+    ],
+    "ans": 1,
+    "why": "Sec 202: where the agent himself has an interest in the property that is the subject matter, the agency cannot be terminated to his prejudice.",
+    "trap": "Death or insolvency of the principal normally ends an agency – but not one coupled with interest.",
+    "source": "CMA Inter P5 – Indian Contract Act, Sec 202",
+    "exp": "Sec 202: where the agent himself has an interest in the property that is the subject matter, the agency cannot be terminated to his prejudice."
+   }
+  ]
+ },
+ {
+  "day": 25,
+  "group": "Group 2",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Operations Management (P9A)",
+    "topic": "Forecasting – moving average",
+    "q": "Demand for the last 3 months: 120, 150 and 180 units. The 3-month moving average forecast for next month is:",
+    "o": [
+     "180 units",
+     "150 units",
+     "160 units",
+     "165 units"
+    ],
+    "ans": 1,
+    "why": "Moving average = (120 + 150 + 180) ÷ 3 = 150 units.",
+    "trap": "180 is only the latest month – a moving average smooths all 3 months.",
+    "source": "CMA Inter P9 – Forecasting",
+    "exp": "Moving average = (120 + 150 + 180) ÷ 3 = 150 units."
+   },
+   {
+    "subject": "Operations Management (P9A)",
+    "topic": "Transportation – initial solution",
+    "q": "Which method usually gives the best initial basic feasible solution to a transportation problem?",
+    "o": [
+     "North-West Corner Rule",
+     "Least Cost Method",
+     "MODI method",
+     "Vogel's Approximation Method"
+    ],
+    "ans": 3,
+    "why": "VAM uses penalty costs and usually gives a solution close to the optimum. MODI is used to TEST optimality, not to find an initial solution.",
+    "trap": "MODI is an optimality test, not an initial-solution method.",
+    "source": "CMA Inter P9 – Transportation problem",
+    "exp": "VAM uses penalty costs and usually gives a solution close to the optimum. MODI is used to TEST optimality, not to find an initial solution."
+   },
+   {
+    "subject": "Strategic Management (P9B)",
+    "topic": "Mission statement",
+    "q": "The question 'What business are we in?' is answered by the firm's:",
+    "o": [
+     "Mission",
+     "Vision",
+     "Objectives",
+     "Budget"
+    ],
+    "ans": 0,
+    "why": "The mission states the firm's purpose and the business it is in. The vision describes what it wants to become.",
+    "trap": "Vision = future aspiration; mission = present purpose.",
+    "source": "CMA Inter P9 – Strategic intent",
+    "exp": "The mission states the firm's purpose and the business it is in. The vision describes what it wants to become."
+   },
+   {
+    "subject": "Strategic Management (P9B)",
+    "topic": "McKinsey 7S",
+    "q": "Which of these is a 'hard' element in the McKinsey 7S framework?",
+    "o": [
+     "Style",
+     "Shared values",
+     "Strategy",
+     "Staff"
+    ],
+    "ans": 2,
+    "why": "Hard elements: strategy, structure and systems. Soft elements: shared values, style, staff and skills.",
+    "trap": "Shared values sit at the centre of the model but are a SOFT element.",
+    "source": "CMA Inter P9 – McKinsey 7S",
+    "exp": "Hard elements: strategy, structure and systems. Soft elements: shared values, style, staff and skills."
+   }
+  ]
+ },
+ {
+  "day": 26,
+  "group": "Group 1",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Financial Accounting (P6)",
+    "topic": "Bank reconciliation",
+    "q": "Cash book shows a debit balance of ₹50,000. Cheques issued ₹8,000 are not yet presented and cheques deposited ₹5,000 are not yet credited. Balance as per pass book:",
+    "o": [
+     "₹63,000",
+     "₹47,000",
+     "₹53,000",
+     "₹37,000"
+    ],
+    "ans": 2,
+    "why": "Pass book = 50,000 + 8,000 (issued, not presented) − 5,000 (deposited, not credited) = ₹53,000.",
+    "trap": "Cheques issued but not presented are ADDED when starting from the cash book debit balance.",
+    "source": "CMA Inter P6 – Bank reconciliation statement",
+    "exp": "Pass book = 50,000 + 8,000 (issued, not presented) − 5,000 (deposited, not credited) = ₹53,000."
+   },
+   {
+    "subject": "Financial Accounting (P6)",
+    "topic": "Depreciation – straight line",
+    "q": "Machine cost ₹1,00,000, residual value ₹10,000, useful life 5 years. Annual depreciation (SLM):",
+    "o": [
+     "₹18,000",
+     "₹20,000",
+     "₹22,000",
+     "₹10,000"
+    ],
+    "ans": 0,
+    "why": "SLM = (Cost − Residual value) ÷ Life = (1,00,000 − 10,000) ÷ 5 = ₹18,000.",
+    "trap": "₹20,000 ignores the residual value.",
+    "source": "CMA Inter P6 – Depreciation",
+    "exp": "SLM = (Cost − Residual value) ÷ Life = (1,00,000 − 10,000) ÷ 5 = ₹18,000."
+   },
+   {
+    "subject": "Financial Accounting (P6)",
+    "topic": "Rectification – suspense account",
+    "q": "The sales book is undercast by ₹1,000 and the difference was put to suspense. The rectification entry is:",
+    "o": [
+     "Sales A/c Dr. To Suspense A/c",
+     "Suspense A/c Dr. To Debtors A/c",
+     "Debtors A/c Dr. To Sales A/c",
+     "Suspense A/c Dr. To Sales A/c"
+    ],
+    "ans": 3,
+    "why": "Sales were credited ₹1,000 short, so the trial balance credit side was short and suspense was credited. Fix: debit Suspense, credit Sales.",
+    "trap": "Debtors are posted individually from the sales book, so they are already correct.",
+    "source": "CMA Inter P6 – Rectification of errors",
+    "exp": "Sales were credited ₹1,000 short, so the trial balance credit side was short and suspense was credited. Fix: debit Suspense, credit Sales."
+   },
+   {
+    "subject": "Financial Accounting (P6)",
+    "topic": "Capital vs revenue expenditure",
+    "q": "Wages paid to workers for installing a new machine are:",
+    "o": [
+     "Revenue expenditure",
+     "Capital expenditure",
+     "Deferred revenue expenditure",
+     "A loss"
+    ],
+    "ans": 1,
+    "why": "Costs needed to bring an asset to working condition (installation, freight, erection) are capitalised as part of its cost.",
+    "trap": "They are wages in name, but they create the asset – so they are capital.",
+    "source": "CMA Inter P6 – Capital and revenue",
+    "exp": "Costs needed to bring an asset to working condition (installation, freight, erection) are capitalised as part of its cost."
+   }
+  ]
+ },
+ {
+  "day": 26,
+  "group": "Group 2",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Operations Management (P9A)",
+    "topic": "PERT – activity variance",
+    "q": "An activity has optimistic time 4 days and pessimistic time 16 days. Its variance is:",
+    "o": [
+     "2",
+     "4",
+     "12",
+     "16"
+    ],
+    "ans": 1,
+    "why": "Variance = [(tp − to) ÷ 6]² = (12 ÷ 6)² = 4.",
+    "trap": "2 is the standard deviation, not the variance.",
+    "source": "CMA Inter P9 – PERT",
+    "exp": "Variance = [(tp − to) ÷ 6]² = (12 ÷ 6)² = 4."
+   },
+   {
+    "subject": "Operations Management (P9A)",
+    "topic": "Job evaluation vs merit rating",
+    "q": "Job evaluation rates the ______, while merit rating rates the ______.",
+    "o": [
+     "worker, job",
+     "job, machine",
+     "machine, worker",
+     "job, worker"
+    ],
+    "ans": 3,
+    "why": "Job evaluation fixes the relative worth of a JOB for wage fixation. Merit rating assesses the WORKER doing the job.",
+    "trap": "Students often reverse the two – job evaluation is about the job, not the person.",
+    "source": "CMA Inter P9 – Work study and wages",
+    "exp": "Job evaluation fixes the relative worth of a JOB for wage fixation. Merit rating assesses the WORKER doing the job."
+   },
+   {
+    "subject": "Strategic Management (P9B)",
+    "topic": "Industry life cycle – decline",
+    "q": "In the decline stage of an industry, the usual strategy is:",
+    "o": [
+     "Harvest or divest",
+     "Aggressive capacity expansion",
+     "Heavy advertising to build awareness",
+     "Penetration pricing"
+    ],
+    "ans": 0,
+    "why": "In decline, firms usually harvest cash flows or divest. Building awareness and expansion suit the introduction and growth stages.",
+    "trap": "Penetration pricing is an introduction-stage tool.",
+    "source": "CMA Inter P9 – Industry life cycle",
+    "exp": "In decline, firms usually harvest cash flows or divest. Building awareness and expansion suit the introduction and growth stages."
+   },
+   {
+    "subject": "Strategic Management (P9B)",
+    "topic": "Strategic business unit",
+    "q": "A Strategic Business Unit (SBU) is best described as:",
+    "o": [
+     "A department that only manages costs",
+     "The firm's board of directors",
+     "A unit of a diversified firm with its own mission, competitors and strategy",
+     "A temporary project team"
+    ],
+    "ans": 2,
+    "why": "An SBU is a separate business within a diversified firm that has its own market, competitors and strategy, and can be planned independently.",
+    "trap": "A cost centre controls only costs – an SBU is run like a business.",
+    "source": "CMA Inter P9 – Organisation structure",
+    "exp": "An SBU is a separate business within a diversified firm that has its own market, competitors and strategy, and can be planned independently."
+   }
+  ]
+ },
+ {
+  "day": 27,
+  "group": "Group 1",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Financial Accounting (P6)",
+    "topic": "Retirement – gaining ratio",
+    "q": "A, B and C share profits 3:2:1. C retires and A and B continue at 3:2. Their gaining ratio is:",
+    "o": [
+     "2:3",
+     "1:1",
+     "3:2",
+     "3:1"
+    ],
+    "ans": 2,
+    "why": "A gains 3/5 − 3/6 = 3/30; B gains 2/5 − 2/6 = 2/30. Gaining ratio = 3:2.",
+    "trap": "When the old ratio between continuing partners is kept, the gaining ratio equals that ratio.",
+    "source": "CMA Inter P6 – Partnership: retirement",
+    "exp": "A gains 3/5 − 3/6 = 3/30; B gains 2/5 − 2/6 = 2/30. Gaining ratio = 3:2."
+   },
+   {
+    "subject": "Financial Accounting (P6)",
+    "topic": "AS 10 – change in depreciation method",
+    "q": "Under AS 10, a change in the method of depreciation is treated as:",
+    "o": [
+     "A change in accounting estimate, applied prospectively",
+     "A change in accounting policy, applied retrospectively",
+     "A prior period item",
+     "An extraordinary item"
+    ],
+    "ans": 0,
+    "why": "AS 10 (revised) treats a change in depreciation method as a change in accounting estimate – applied prospectively.",
+    "trap": "Older rules treated it as a change in policy – the revised AS 10 does not.",
+    "source": "CMA Inter P6 – AS 10",
+    "exp": "AS 10 (revised) treats a change in depreciation method as a change in accounting estimate – applied prospectively."
+   },
+   {
+    "subject": "Financial Accounting (P6)",
+    "topic": "Inventory – FIFO in rising prices",
+    "q": "When prices are rising, FIFO values closing stock:",
+    "o": [
+     "Lower than weighted average",
+     "At replacement cost",
+     "At the same value as weighted average",
+     "Higher than weighted average"
+    ],
+    "ans": 3,
+    "why": "Under FIFO the oldest (cheaper) units are issued first, so closing stock is made of the latest, higher prices.",
+    "trap": "Higher closing stock under FIFO also means higher profit in rising prices.",
+    "source": "CMA Inter P6 – Inventory valuation",
+    "exp": "Under FIFO the oldest (cheaper) units are issued first, so closing stock is made of the latest, higher prices."
+   },
+   {
+    "subject": "Financial Accounting (P6)",
+    "topic": "Consignment – commission",
+    "q": "Consignee sells goods for ₹1,00,000. Commission: 5% ordinary + 2% del credere on sales. Total commission:",
+    "o": [
+     "₹5,000",
+     "₹7,000",
+     "₹2,000",
+     "₹10,000"
+    ],
+    "ans": 1,
+    "why": "Total = 5% + 2% of ₹1,00,000 = ₹7,000. Del credere commission covers the risk of bad debts.",
+    "trap": "Once del credere is paid, any bad debt is borne by the consignee, not the consignor.",
+    "source": "CMA Inter P6 – Consignment",
+    "exp": "Total = 5% + 2% of ₹1,00,000 = ₹7,000. Del credere commission covers the risk of bad debts."
+   }
+  ]
+ },
+ {
+  "day": 27,
+  "group": "Group 2",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Corporate Accounting (P10A)",
+    "topic": "Bonus issue – sources",
+    "q": "Bonus shares can NOT be issued out of:",
+    "o": [
+     "Free reserves",
+     "Revaluation reserve",
+     "Capital redemption reserve",
+     "Securities premium received in cash"
+    ],
+    "ans": 1,
+    "why": "Sec 63: bonus shares may be issued from free reserves, securities premium (cash) or CRR – never by capitalising revaluation reserves.",
+    "trap": "Securities premium IS allowed, as long as it was received in cash.",
+    "source": "CMA Inter P10 – Companies Act, Sec 63",
+    "exp": "Sec 63: bonus shares may be issued from free reserves, securities premium (cash) or CRR – never by capitalising revaluation reserves."
+   },
+   {
+    "subject": "Corporate Accounting (P10A)",
+    "topic": "Goodwill – super profit",
+    "q": "Average profit ₹1,20,000; capital employed ₹10,00,000; normal rate 10%. Goodwill at 3 years' purchase of super profit:",
+    "o": [
+     "₹1,20,000",
+     "₹20,000",
+     "₹3,60,000",
+     "₹60,000"
+    ],
+    "ans": 3,
+    "why": "Normal profit = 10% × 10,00,000 = 1,00,000. Super profit = 20,000. Goodwill = 20,000 × 3 = ₹60,000.",
+    "trap": "₹3,60,000 multiplies average profit, not super profit.",
+    "source": "CMA Inter P10 – Valuation of goodwill",
+    "exp": "Normal profit = 10% × 10,00,000 = 1,00,000. Super profit = 20,000. Goodwill = 20,000 × 3 = ₹60,000."
+   },
+   {
+    "subject": "Auditing (P10B)",
+    "topic": "Removal of auditor",
+    "q": "An auditor appointed u/s 139 can be removed before the expiry of his term by:",
+    "o": [
+     "A special resolution, after prior approval of the Central Government",
+     "An ordinary resolution only",
+     "A Board resolution",
+     "The audit committee"
+    ],
+    "ans": 0,
+    "why": "Sec 140(1): removal before the end of the term needs prior approval of the Central Government and then a special resolution.",
+    "trap": "Board or audit committee cannot remove a statutory auditor.",
+    "source": "CMA Inter P10 – Companies Act, Sec 140",
+    "exp": "Sec 140(1): removal before the end of the term needs prior approval of the Central Government and then a special resolution."
+   },
+   {
+    "subject": "Auditing (P10B)",
+    "topic": "Services auditor cannot render",
+    "q": "Under Sec 144, a statutory auditor can NOT provide the company with:",
+    "o": [
+     "Tax audit",
+     "Certification of documents required by law",
+     "Internal audit",
+     "Representation before tax authorities"
+    ],
+    "ans": 2,
+    "why": "Internal audit is one of the services prohibited u/s 144 (others include accounting, actuarial, investment advisory and management services).",
+    "trap": "Tax audit and tax representation are not in the Sec 144 list.",
+    "source": "CMA Inter P10 – Companies Act, Sec 144",
+    "exp": "Internal audit is one of the services prohibited u/s 144 (others include accounting, actuarial, investment advisory and management services)."
+   }
+  ]
  }
 ]
