@@ -275,6 +275,28 @@ def do_test():
     print(f"Test: sent Day {day['day']} ({day['date']}) to the test group.")
 
 
+def do_announce():
+    """Post the messages in announce.json (in order) from the bot and pin each one. Runs once (state 'announced')."""
+    cfg = load(CONFIG)
+    state = load(STATE, {"days": {}})
+    items = load(os.path.join(HERE, "announce.json"), [])
+    done = state.setdefault("announced", [])
+    t = target(cfg)
+    for i, text in enumerate(items):
+        if i < len(done):
+            continue
+        mid = api("sendMessage", **t, text=text, disable_web_page_preview=True)["message_id"]
+        time.sleep(1)
+        try:
+            api("pinChatMessage", chat_id=t["chat_id"], message_id=mid, disable_notification=False)
+        except RuntimeError as err:
+            print(f"Could not pin message {mid}: {err}")
+        done.append(mid)
+        save(STATE, state)
+        time.sleep(1)
+    print(f"Announcements posted: {len(done)} of {len(items)}.")
+
+
 if __name__ == "__main__":
     mode = sys.argv[1] if len(sys.argv) > 1 else "preview"
-    {"post": do_post, "answers": do_answers, "preview": do_preview, "test": do_test}[mode]()
+    {"post": do_post, "answers": do_answers, "preview": do_preview, "test": do_test, "announce": do_announce}[mode]()
