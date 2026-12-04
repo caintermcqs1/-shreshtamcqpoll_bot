@@ -92,6 +92,10 @@ cd_done = load("cma-inter-mcq-bot/cma_daily_state.json", {}).get("done", {})
 CAF_DIR = "upload_to_github/ca-final-audit-bot"
 caf_cfg = load(f"{CAF_DIR}/config.json", {})
 caf_day = load(f"{CAF_DIR}/state.json", {"days": {}}).get("days", {}).get(today)
+DTA_DIR = "dt-audit-channel-bot"
+dta_cfg = load(f"{DTA_DIR}/config.json", {})
+dta_day = load(f"{DTA_DIR}/state.json", {"days": {}}).get("days", {}).get(today)
+dta_planned = today >= dta_cfg.get("start_date", "9999") and any(d.get("date") == today for d in load(f"{DTA_DIR}/plan.json", []))
 CMA_RECAP_STOP = "2026-12-10"  # same date as EXTRAS_STOP_FROM in cma_daily.py
 
 
@@ -220,9 +224,13 @@ CHECKS = [
      "14-ca-final-post-mcqs.yml", None),
     ("caf_answers", "CA Final Audit 5:30 PM answers", ANS_DUE, caf_applies,
      lambda: bool(caf_day and caf_day.get("answered")), "15-ca-final-post-answers.yml", None),
+    ("dta_mcq", "DT & Audit channel 10 AM MCQs", (10, 0), lambda: dta_planned or bool(dta_day), lambda: bool(dta_day),
+     "21-dt-audit-post-mcqs.yml", None),
+    ("dta_answers", "DT & Audit channel 4 PM answers", (16, 0), lambda: bool(dta_day),
+     lambda: bool(dta_day and dta_day.get("answered")), "22-dt-audit-post-answers.yml", None),
 ]
 
-SECTIONS = [("CA Inter", "ca_"), ("CMA Inter", "cma_"), ("CA Final Audit (FRATERNITY)", "caf_")]
+SECTIONS = [("CA Inter", "ca_"), ("CMA Inter", "cma_"), ("CA Final Audit (FRATERNITY)", "caf_"), ("DT & Audit channel", "dta_")]
 
 
 def main():
@@ -235,7 +243,7 @@ def main():
     status = {}  # name -> True (posted) / False (missing)
     if True:
         for name, label, (h, m), applies, ok, wf, inputs in CHECKS:
-            if weekday == 6 and not name.startswith("caf_"):
+            if weekday == 6 and not name.startswith(("caf_", "dta_")):
                 continue  # Sunday: CA Inter / CMA Inter holiday (CA Final follows its own plan)
             due = now.replace(hour=h, minute=m, second=0, microsecond=0)
             if now < due + GRACE or not applies():
@@ -315,7 +323,7 @@ def main():
             if not rows:
                 if pre == "caf_" and today < caf_cfg.get("start_date", "9999"):
                     txt += f"\n➖ Starts {dt.date.fromisoformat(caf_cfg['start_date']):%a %d %b}"
-                elif weekday == 6 and pre != "caf_":
+                elif weekday == 6 and pre not in ("caf_", "dta_"):
                     txt += "\n➖ Sunday holiday – no posts"
                 else:
                     txt += "\n➖ No posts scheduled today"
