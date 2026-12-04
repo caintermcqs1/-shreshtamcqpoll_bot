@@ -21,9 +21,11 @@ SLOTS = [
     (9, 0, ALL, "19-ca-concept.yml", None, {"2027-01-10"}),           # Sun 10 Jan exam-day post
     (9, 0, MON_SAT, "11-cma-daily.yml", {"mode": "countdown"}, None),
     (9, 0, ALL, "11-cma-daily.yml", {"mode": "countdown"}, {"2026-12-13"}),
+    (10, 0, ALL, "21-dt-audit-post-mcqs.yml", None, None),          # DT & Audit channel (from 5 Dec)
     (10, 30, MON_SAT, "1-post-mcqs.yml", None, None),
     (10, 30, MON_SAT, "4-cma-post-mcqs.yml", None, None),
     (10, 30, ALL, "14-ca-final-post-mcqs.yml", None, None),
+    (16, 0, ALL, "22-dt-audit-post-answers.yml", None, None),
     (16, 0, MON_SAT, "3-post-extras.yml", {"mode": "study"}, None),
     (16, 0, MON_SAT, "11-cma-daily.yml", {"mode": "study"}, None),
     (17, 30, MON_SAT, "2-post-answers.yml", None, None),
