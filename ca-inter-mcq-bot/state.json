@@ -1,56 +1,6 @@
 {
-  "next_index": 40,
-  "pending": {
-    "date": "2026-12-04",
-    "sets": [
-      {
-        "index": 40,
-        "case_message_id": 6454,
-        "poll_message_ids": [
-          6456,
-          6458,
-          6460,
-          6462
-        ],
-        "mirrors": [
-          {
-            "chat_id": -1001311488542,
-            "thread": 166242,
-            "case_message_id": 168174,
-            "poll_message_ids": [
-              168178,
-              168181,
-              168184,
-              168186
-            ]
-          }
-        ]
-      },
-      {
-        "index": 41,
-        "case_message_id": 6464,
-        "poll_message_ids": [
-          6466,
-          6468,
-          6470,
-          6472
-        ],
-        "mirrors": [
-          {
-            "chat_id": -1001311488542,
-            "thread": 166242,
-            "case_message_id": 168187,
-            "poll_message_ids": [
-              168191,
-              168195,
-              168198,
-              168200
-            ]
-          }
-        ]
-      }
-    ]
-  },
+  "next_index": 42,
+  "pending": null,
   "history": [
     {
       "date": "2026-11-10",
@@ -1008,6 +958,54 @@
         {
           "total": 27,
           "correct": 15
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "day": 22,
+      "group": "Group 1",
+      "kind": "case",
+      "results": [
+        {
+          "total": 13,
+          "correct": 5
+        },
+        {
+          "total": 13,
+          "correct": 6
+        },
+        {
+          "total": 12,
+          "correct": 6
+        },
+        {
+          "total": 15,
+          "correct": 5
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "day": 22,
+      "group": "Group 2",
+      "kind": "case",
+      "results": [
+        {
+          "total": 11,
+          "correct": 5
+        },
+        {
+          "total": 16,
+          "correct": 15
+        },
+        {
+          "total": 12,
+          "correct": 8
+        },
+        {
+          "total": 13,
+          "correct": 10
         }
       ]
     }
