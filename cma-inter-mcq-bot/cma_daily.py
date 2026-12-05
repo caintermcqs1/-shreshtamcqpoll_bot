@@ -1,5 +1,6 @@
 """CMA Inter daily posts (both G1 and G2 topics, Mon–Sat):
-  countdown – 9:00 AM exam countdown + today's revision target (exam days 10–17 Dec: All the best + last-minute points)
+  countdown – 9:00 AM exam countdown + today's revision target (+ the Concept/Formula/Section of the Day from 7 Dec)
+              (exam days 10–17 Dec: All the best + last-minute points)
   study     – 4:00 PM study content linked to today's MCQs
   fact      – 6:00 PM fun fact / study tip (alternate days)
   night     – 9:00 PM Concept of the Day + Formula/Section of the Day; on Saturday also the weekly recap at 9:30 PM
@@ -126,6 +127,20 @@ def notice():
 
 
 EXTRAS_STOP_FROM = "2026-12-10"
+# User (5 Dec): the 9 PM Concept/Formula/Section post is merged into the 9 AM countdown post; no separate 9 PM
+# post from this date (the Saturday 9:30 PM recap still runs until EXTRAS_STOP_FROM).
+NIGHT_MERGED_FROM = "2026-12-07"
+
+
+def merged_countdown(base, night):
+    """9 AM countdown + today's concept/formula/section (its own motivation line dropped – the countdown has one)."""
+    if not night:
+        return base
+    lines = night.rstrip().splitlines()
+    while lines and (not lines[-1].strip() or lines[-1].startswith("💪")):
+        lines.pop()
+    head, mot = base.rsplit("\n💪 ", 1)
+    return f"{head}\n\n" + "\n".join(lines) + f"\n\n💪 {mot}"
 # User (17 Nov): on exam days (10–17 Dec, Sunday 13 Dec included) the 9 AM slot posts "All the best + last-minute
 # points" for that day's paper (paper's group) and a "your next paper" note (other group). The content in
 # cma_exam_day.json goes live only after the approval request "cma-exam-day-posts" is approved in approvals.json.
@@ -195,7 +210,12 @@ def main():
     state = load("cma_daily_state.json", {})
     done = state.setdefault("done", {})
     try:
-        for m in (["night", "recap"] if mode == "night" and today.weekday() == 5 and key < EXTRAS_STOP_FROM else [mode]):
+        modes = ["night", "recap"] if mode == "night" and today.weekday() == 5 and key < EXTRAS_STOP_FROM else [mode]
+        if mode == "night" and key >= NIGHT_MERGED_FROM:
+            modes = [m for m in modes if m != "night"]  # concept already went out with the 9 AM post
+            if not modes:
+                print(f"{key}: 9 PM concept is merged into the 9 AM post – nothing to post now.")
+        for m in modes:
             if m == "recap" and wait and mode == "night":
                 wait_until(*times["recap"])
             for g in ("g1", "g2"):
@@ -206,6 +226,8 @@ def main():
                 if m == "countdown":
                     c = content.get("countdown", {}).get(key)
                     text = countdown_text(g, c, today) if c else None
+                    if text and key >= NIGHT_MERGED_FROM:
+                        text = merged_countdown(text, content.get("night", {}).get(key, {}).get(g))
                 elif m == "recap":
                     text = recap_text(g, today)
                 else:
