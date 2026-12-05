@@ -4,7 +4,8 @@
     "cma_night": 3
   },
   "alerted": [
-    "cma_night"
+    "cma_night",
+    "cma_night:gaveup"
   ],
   "fixed": [],
   "runs_reported": [
