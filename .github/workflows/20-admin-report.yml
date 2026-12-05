@@ -16,6 +16,10 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: PDF tools (long texts are sent as one PDF)
+        run: |
+          pip install -q reportlab || true
+          ls /usr/share/fonts/truetype/dejavu/DejaVuSans.ttf || (sudo apt-get update && sudo apt-get install -y fonts-dejavu-core) || true
       - name: Send admin-report/report.txt
         run: python admin-report/send_report.py
         env:
