@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
 """CA Final Audit Daily MCQ bot (SHRESHTA's FRATERNITY! – topic "CA Final Audit MCQs").
+Same code as dt-audit-channel-bot/bot.py plus "auto_format": plain-text plan items (Google Sheet or
+plan.json) are turned into the spaced HTML layout at send time.
 
 plan.json  : list of days. Each day = {"day", "date" (YYYY-MM-DD), "morning": [messages], "evening": "answers text"}
              morning message = {"type": "text", "text": ...}  or
@@ -12,7 +14,7 @@ Modes:
   preview  – print today's (or DATE=YYYY-MM-DD) posts without sending
   test     – send a day's posts to TEST_CHAT only (DATE=YYYY-MM-DD optional); saves nothing
 """
-import csv, io, json, os, re, sys, time, urllib.request, urllib.error
+import csv, html, io, json, os, re, sys, time, urllib.request, urllib.error
 from datetime import datetime, timedelta, timezone
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -153,10 +155,68 @@ def day_for(plan, date):
     return next((d for d in plan if d["date"] == date), None)
 
 
+SEP_LINE = "━━━━━━━━━━━━━━"
+_TIME = re.compile(r"(\d{1,2}:\d{2} [AP]M)")
+
+
+def _e(x):
+    return html.escape(x, quote=False)
+
+
+def fmt_text(t):
+    """Plain text item -> spaced HTML: bold title/chapter lines, bold (a)/(i) labels, a blank line between lines."""
+    if "<b>" in t or "<i>" in t:
+        return t
+    lines = [l.strip() for l in t.split("\n") if l.strip()]
+    out = []
+    for k, l in enumerate(lines):
+        if k == 0 and l[:1] in ("🟦", "🟩", "✅"):
+            x = l[:1] + " <b>" + _e(l[1:].strip()) + "</b>"
+        elif l.startswith("📚"):
+            x = "📚 <b>" + _e(l[1:].strip()) + "</b>"
+        elif l.startswith("📝"):
+            x = "📝 <b>" + _e(l[1:].strip()) + "</b>"
+        else:
+            m = re.match(r"^\(([a-z]|i{1,3}|iv|v|vi{0,3}|ix|x)\)\s*(.*)", l)
+            x = f"<b>({m.group(1)})</b>  {_e(m.group(2))}" if m else _e(l)
+        out.append(_TIME.sub(r"<b>\1</b>", x))
+    return "\n\n".join(out)
+
+
+def fmt_evening(t):
+    """Plain answers text -> spaced HTML with a separator and 'Q1 ➜ Answer (B)' block per question."""
+    if "<b>" in t or "<i>" in t:
+        return t
+    blocks = [b for b in t.split("\n\n") if b.strip()]
+    if not blocks:
+        return t
+    parts = [fmt_text(blocks[0])]
+    for b in blocks[1:]:
+        ls = [l.strip() for l in b.split("\n") if l.strip()]
+        m = re.match(r"^Q(\d+)\s*[–-]\s*\(([A-D])\)\s*(.*)$", ls[0])
+        if not m:
+            parts.append(fmt_text(b))
+            continue
+        s = f"<b>Q{m.group(1)}  ➜  Answer ({m.group(2)})</b>"
+        if m.group(3):
+            s += f"\n✔️ <b>{_e(m.group(3))}</b>"
+        for l in ls[1:]:
+            if l.startswith("📖"):
+                ref = l[1:].strip()
+                s += "\n\n📖 <i>" + "</i>\n🔎 <i>".join(_e(x.strip()) for x in ref.split(" | ")) + "</i>"
+            else:
+                s += "\n\n" + _e(l)
+        parts.append(SEP_LINE + "\n\n" + s)
+    return "\n\n".join(parts)
+
+
 def send_item(t, m, cfg):
     if m["type"] == "text":
         text = m["text"].replace("answers at 8:30 PM", "answers at " + cfg.get("answer_time_label", "5:30 PM"))
-        return api("sendMessage", **t, text=text, disable_web_page_preview=True)["message_id"]
+        if cfg.get("auto_format"):
+            text = fmt_text(text)
+        return api("sendMessage", **t, text=text, disable_web_page_preview=True,
+                   parse_mode="HTML" if cfg.get("html") else None)["message_id"]
     return api("sendPoll", **t, question=m["question"], options=[{"text": o} for o in m["options"]],
                is_anonymous=cfg.get("anonymous_polls", True), type="quiz",
                correct_option_id=m["correct"], explanation=(m.get("explanation") or "")[:200] or None)["message_id"]
@@ -205,6 +265,52 @@ def do_post():
     print(f"{date}: posted Day {day['day']} ({len(day['morning'])} messages).")
 
 
+def exam_trap(day, results):
+    """results: list of (n, pct or None, total votes, poll dict, correct index). Pick the most-missed question.
+    Returns HTML."""
+    esc = lambda x: html.escape(x, quote=False)
+    traps = day.get("traps") or []
+    voted = [r for r in results if r[1] is not None]
+    if voted:
+        n, pct, tot, poll, correct = min(voted, key=lambda r: (r[1], r[0]))
+        if n - 1 >= len(traps):
+            return ""
+        opts = poll.get("options", [])
+        wrong = [(o.get("voter_count", 0), k) for k, o in enumerate(opts) if k != correct]
+        line = f"⚠️ <b>Exam Trap – Q{n}</b> (only {round(pct)}% got it right)"
+        if wrong and max(wrong)[0] > 0:
+            k = max(wrong)[1]
+            line += (f"\nMost picked <b>({'ABCD'[k]})</b> \u201c{esc(opts[k].get('text', ''))}\u201d"
+                     f" – but the answer is <b>({'ABCD'[correct]})</b>.")
+        return line + "\n\n" + esc(traps[n - 1])
+    if traps:
+        k = int(day.get("trap_default", 0))
+        return f"⚠️ <b>Exam Trap – Q{k + 1}</b>\n\n" + esc(traps[k])
+    return ""
+
+
+def build_answers(cfg, day, stats, results):
+    is_html = bool(cfg.get("html"))
+    esc = (lambda x: html.escape(x, quote=False)) if is_html else (lambda x: x)
+    line = "\n\n━━━━━━━━━━━━━━\n\n" if is_html else "\n\n"
+    text = fmt_evening(day["evening"]) if cfg.get("auto_format") else day["evening"]
+    if stats:
+        if is_html:
+            text += line + "📊 <b>" + esc(cfg.get("results_label", "How the group did")) + "</b>\n" + "\n".join(stats)
+        else:
+            text += "\n\n📊 " + cfg.get("results_label", "How the group did") + ": " + " · ".join(stats)
+    trap = exam_trap(day, results)
+    if trap and not is_html:
+        trap = re.sub(r"</?b>", "", html.unescape(trap))
+    if trap:
+        text += line + trap
+    if day.get("remember"):
+        rem = esc(day["remember"])
+        text += (line + "🧠 <b>Remember this</b>\n• " + rem.replace(" | ", "\n• ")) if is_html else "\n\n🧠 Remember this: " + rem
+    text += line + "🔥 Next set tomorrow at " + esc(cfg.get("next_post_label", "10:30 AM")) + ". Keep practising!"
+    return text, is_html
+
+
 def do_answers():
     cfg = load(CONFIG); plan = get_plan(cfg)
     state = load(STATE, {"days": {}})
@@ -218,25 +324,33 @@ def do_answers():
         print(f"{date}: answers already posted.")
         return
     t = target(cfg)
-    stats = []
+    stats, results = [], []
     for n, p in enumerate(st["polls"], 1):
         try:
             poll = api("stopPoll", chat_id=t["chat_id"], message_id=p["id"])
             tot = poll.get("total_voter_count", 0)
             ok = poll["options"][p["correct"]]["voter_count"]
             stats.append(f"Q{n}: {round(100 * ok / tot)}% correct ({tot} votes)" if tot else f"Q{n}: no votes")
+            results.append((n, (100 * ok / tot) if tot else None, tot, poll, p["correct"]))
         except RuntimeError as err:
             print(f"Could not close poll {p['id']}: {err}")
-    text = day["evening"]
-    if stats:
-        text += "\n\n📊 How the group did: " + " · ".join(stats)
-    text += "\n\n🔥 Next set tomorrow at 10:30 AM. Keep practising!"
+    text, is_html = build_answers(cfg, day, stats, results)
     for part in split(text):
-        api("sendMessage", **t, text=part, disable_web_page_preview=True,
+        api("sendMessage", **t, text=part, disable_web_page_preview=True, parse_mode="HTML" if is_html else None,
             reply_parameters={"message_id": st.get("head"), "allow_sending_without_reply": True} if st.get("head") else None)
     st["answered"] = True
     save(STATE, state)
     print(f"{date}: posted answers for Day {day['day']}.")
+    fq = cfg.get("feedback_question")
+    if fq and not st.get("feedback"):
+        try:
+            mid = api("sendPoll", **t, question=fq.format(subject=day.get("subject", "")),
+                      options=[{"text": o} for o in cfg.get("feedback_options", ["😊 Easy", "🤔 Medium", "😰 Tough"])],
+                      is_anonymous=True, type="regular")["message_id"]
+            st["feedback"] = mid
+            save(STATE, state)
+        except RuntimeError as err:
+            print(f"Could not send the feedback poll: {err}")
 
 
 def do_preview():
@@ -253,7 +367,11 @@ def do_preview():
             for k, o in enumerate(m["options"]):
                 print(f"   {'ABCD'[k]}. {o}{'  <-- correct' if k == m['correct'] else ''}")
             print("   💡", m.get("explanation", ""), "\n")
-    print("--- 8:30 PM ---\n" + day["evening"])
+    print("--- 4:00 PM ---\n" + day["evening"])
+    if day.get("remember"):
+        print("🧠 Remember this: " + day["remember"])
+    for k, tr in enumerate(day.get("traps") or [], 1):
+        print(f"[trap Q{k}] {tr}")
 
 
 def do_test():
@@ -268,12 +386,41 @@ def do_test():
     for m in day["morning"]:
         send_item(t, m, cfg)
         time.sleep(1)
-    for part in split(day["evening"]):
-        api("sendMessage", **t, text=part)
+    text, is_html = build_answers(cfg, day, [], [])
+    for part in split(text):
+        api("sendMessage", **t, text=part, disable_web_page_preview=True, parse_mode="HTML" if is_html else None)
+        time.sleep(1)
+    fq = cfg.get("feedback_question")
+    if fq:
+        api("sendPoll", **t, question=fq.format(subject=day.get("subject", "")),
+            options=[{"text": o} for o in cfg.get("feedback_options", ["😊 Easy", "🤔 Medium", "😰 Tough"])],
+            is_anonymous=True, type="regular")
     api("sendMessage", **t, text=f"🧪 Test OK – Day {day['day']} ({day['date']}). Plan source: {os.environ.get('PLAN_SOURCE', 'repo plan.json')}")
     print(f"Test: sent Day {day['day']} ({day['date']}) to the test group.")
 
 
+def do_announce():
+    """Post the messages in announce.json (in order) from the bot and pin each one. Runs once (state 'announced')."""
+    cfg = load(CONFIG)
+    state = load(STATE, {"days": {}})
+    items = load(os.path.join(HERE, "announce.json"), [])
+    done = state.setdefault("announced", [])
+    t = target(cfg)
+    for i, text in enumerate(items):
+        if i < len(done):
+            continue
+        mid = api("sendMessage", **t, text=text, disable_web_page_preview=True)["message_id"]
+        time.sleep(1)
+        try:
+            api("pinChatMessage", chat_id=t["chat_id"], message_id=mid, disable_notification=False)
+        except RuntimeError as err:
+            print(f"Could not pin message {mid}: {err}")
+        done.append(mid)
+        save(STATE, state)
+        time.sleep(1)
+    print(f"Announcements posted: {len(done)} of {len(items)}.")
+
+
 if __name__ == "__main__":
     mode = sys.argv[1] if len(sys.argv) > 1 else "preview"
-    {"post": do_post, "answers": do_answers, "preview": do_preview, "test": do_test}[mode]()
+    {"post": do_post, "answers": do_answers, "preview": do_preview, "test": do_test, "announce": do_announce}[mode]()
