@@ -178,7 +178,7 @@ def build(start, end, path):
         ds = d.isoformat()
         ca_sets, cma_sets = mcq_sets("ca-inter-mcq-bot", ds), mcq_sets("cma-inter-mcq-bot", ds)
         ca_s = ca_study.get(ds) if ds <= (ex.get("study_last_date") or "") else None
-        cma_items = [(m, g) for m in ("countdown", "study", "fact", "night", "recap") for g in ("g1", "g2") if f"{ds}:{m}:{g}" in done]
+        cma_items = [(m, g) for m in ("examday", "countdown", "study", "fact", "night", "recap") for g in ("g1", "g2") if f"{ds}:{m}:{g}" in done]
         if not (ca_sets or ca_s or ca_ft.get(ds) or cma_sets or cma_items):
             d += dt.timedelta(days=1)
             continue
@@ -214,7 +214,10 @@ def build(start, end, path):
         # ---- CMA Inter
         if cma_sets or cma_items:
             story.append(P("CMA INTER", "course"))
-            labels = {"countdown": "9:00 AM – Countdown", "study": "4:00 PM – Study content", "fact": "6:00 PM – Fun Fact / Study Tip",
+            merged = ds >= getattr(cma_daily, "NIGHT_MERGED_FROM", "9999")
+            labels = {"examday": "9:00 AM – Exam-day post (All the best + last-minute points)",
+                      "countdown": "9:00 AM – Countdown + Concept / Formula / Section of the Day" if merged else "9:00 AM – Countdown",
+                      "study": "4:00 PM – Study content", "fact": "6:00 PM – Fun Fact / Study Tip",
                       "night": "9:00 PM – Concept + Formula / Section of the Day", "recap": "9:30 PM – Weekly recap"}
 
             def daily(mode):
@@ -224,15 +227,21 @@ def build(start, end, path):
                 for m, g in cma_items:
                     if m != mode:
                         continue
-                    if m == "countdown":
-                        c = cdc.get("countdown", {}).get(ds)
-                        txt = cma_daily.countdown_text(g, c, d) if c else None
+                    if m == "examday":
+                        txt = (load("cma-inter-mcq-bot/cma_exam_day.json", {}).get(ds) or {}).get(g)
+                    elif m == "countdown":
+                        if hasattr(cma_daily, "countdown_post"):
+                            txt = cma_daily.countdown_post(g, cdc, d)
+                        else:
+                            c = cdc.get("countdown", {}).get(ds)
+                            txt = cma_daily.countdown_text(g, c, d) if c else None
                     elif m == "recap":
                         txt = cma_daily.recap_text(g, d)
                     else:
                         txt = cdc.get(m, {}).get(ds, {}).get(g)
                     if txt:
                         story.append(P(f"<b>{'Group 1' if g == 'g1' else 'Group 2'}</b><br/>" + from_html(txt)))
+            daily("examday")
             daily("countdown")
             if cma_sets:
                 story.append(P("10:30 AM – MCQ polls (answers posted at 5:30 PM)", "slot"))
