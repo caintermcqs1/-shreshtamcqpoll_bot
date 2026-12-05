@@ -7,6 +7,7 @@
   recap     – weekly recap only (manual)
   notice    – edit the pinned welcome message and send a schedule announcement (manual)
   pinalert  – re-pin the welcome message with a notification to all members (manual)
+  editpin   – only edit the pinned welcome message from cma_notice.txt (manual)
 Content: cma_daily_content.json (date-wise). State: cma_daily_state.json. Exam dates: ICMAI Dec 2026 time table.
 """
 import datetime as dt, html, json, os, sys, time, urllib.error, urllib.parse, urllib.request
@@ -132,15 +133,30 @@ EXTRAS_STOP_FROM = "2026-12-10"
 NIGHT_MERGED_FROM = "2026-12-07"
 
 
-def merged_countdown(base, night):
-    """9 AM countdown + today's concept/formula/section (its own motivation line dropped – the countdown has one)."""
-    if not night:
-        return base
-    lines = night.rstrip().splitlines()
-    while lines and (not lines[-1].strip() or lines[-1].startswith("💪")):
-        lines.pop()
-    head, mot = base.rsplit("\n💪 ", 1)
-    return f"{head}\n\n" + "\n".join(lines) + f"\n\n💪 {mot}"
+def countdown_post(g, content, today):
+    """The 9 AM post. From NIGHT_MERGED_FROM: a shorter countdown + today's Concept/Formula/Section of the Day
+    (user, 5 Dec – the separate 9 PM post is gone). Used by main() and by backup/make_backup.py."""
+    key = today.isoformat()
+    c = content.get("countdown", {}).get(key)
+    if not c:
+        return None
+    if key < NIGHT_MERGED_FROM:
+        return countdown_text(g, c, today)
+    exam, label = FIRST_PAPER[g]
+    n = (exam - today).days
+    if n < 1:
+        return None
+    parts = [f"⏳ <b>{n} {'DAY' if n == 1 else 'DAYS'} TO GO – CMA Inter Dec 2026</b>\n"
+             f"📅 First {GNAME[g]} paper: {E(label.replace(', 2:00 PM', ', 2 PM'))}\n"
+             f"🎯 Today: {E(c[g])}"]
+    night = (content.get("night", {}).get(key, {}) or {}).get(g)
+    if night:
+        lines = night.rstrip().splitlines()
+        while lines and (not lines[-1].strip() or lines[-1].startswith("💪")):
+            lines.pop()
+        parts.append("\n".join(lines))
+    parts.append(f"💪 <i>{E(c['mot'])}</i>")
+    return "\n\n".join(parts)
 # User (17 Nov): on exam days (10–17 Dec, Sunday 13 Dec included) the 9 AM slot posts "All the best + last-minute
 # points" for that day's paper (paper's group) and a "your next paper" note (other group). The content in
 # cma_exam_day.json goes live only after the approval request "cma-exam-day-posts" is approved in approvals.json.
@@ -160,6 +176,17 @@ def exam_day_texts(key):
     return days[key]
 
 
+def edit_pinned():
+    """Only edit the pinned welcome message with cma_notice.txt (no announcement, no notification)."""
+    with open(os.path.join(HERE, "cma_notice.txt"), encoding="utf-8") as f:
+        pinned = f.read().strip()
+    mid = load("cma_daily_state.json", {}).get("pinned_id", 722)
+    res = tg("editMessageText", {"chat_id": CHAT, "message_id": mid, "text": pinned, "parse_mode": "HTML",
+                                 "disable_web_page_preview": "true"})
+    if not res.get("ok") and "not modified" not in res.get("description", ""):
+        raise RuntimeError(res)
+
+
 def pin_alert():
     """Re-pin the welcome message WITH notification so every member gets an alert (Telegram has no @all)."""
     mid = load("cma_daily_state.json", {}).get("pinned_id", 722)
@@ -176,6 +203,9 @@ def main():
         return
     if mode == "pinalert":
         pin_alert()
+        return
+    if mode == "editpin":
+        edit_pinned()
         return
     wait = os.environ.get("WAIT", "") == "1"
     times = {"countdown": (9, 0), "study": (16, 0), "fact": (18, 0), "night": (21, 0), "recap": (21, 30)}
@@ -224,10 +254,7 @@ def main():
                     print("Already posted", tag)
                     continue
                 if m == "countdown":
-                    c = content.get("countdown", {}).get(key)
-                    text = countdown_text(g, c, today) if c else None
-                    if text and key >= NIGHT_MERGED_FROM:
-                        text = merged_countdown(text, content.get("night", {}).get(key, {}).get(g))
+                    text = countdown_post(g, content, today)
                 elif m == "recap":
                     text = recap_text(g, today)
                 else:
