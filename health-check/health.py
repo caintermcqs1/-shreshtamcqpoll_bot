@@ -187,6 +187,8 @@ def cma_daily(mode):
 
 
 def cma_has(mode):
+    if mode == "night" and today >= "2026-12-07":
+        return False  # merged into the 9 AM countdown post (NIGHT_MERGED_FROM in cma_daily.py)
     if mode == "countdown":
         return today in cd_content.get("countdown", {})
     return bool(cd_content.get(mode, {}).get(today))
