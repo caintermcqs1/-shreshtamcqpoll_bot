@@ -1,5 +1,6 @@
 """Send admin-report/report.txt (trusted HTML written by us) to the MCQ'S poll admin group (workflow 20).
-Long reports are split into several messages (max ~3,900 chars each) at blank lines. A line '=====' forces a new message."""
+A report that fits in one message is sent as text. A longer one is sent as ONE PDF file (text_pdf.py) with a short
+caption (user, 5 Dec 2026 – no long series of messages in the group). A line '=====' starts a new section."""
 import json, os, time, urllib.parse, urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -39,9 +40,32 @@ def send(text):
         raise SystemExit(1)
 
 
+def caption_for(text):
+    """Short message that goes with the PDF: the report's first section if it is short, else its first line."""
+    first = text.split("\n=====\n", 1)[0].strip()
+    if len(first) > 900:
+        first = first.splitlines()[0]
+    return first + "\n\n📎 <i>Full details are in the PDF above – open it only if you need it.</i>"
+
+
 with open(os.path.join(HERE, "report.txt"), encoding="utf-8") as f:
-    parts = chunks(f.read().strip())
-for i, p in enumerate(parts):
-    send(p)
-    time.sleep(1.2)
-print(len(parts), "message(s) sent")
+    report = f.read().strip()
+parts = chunks(report)
+if len(parts) == 1:
+    send(parts[0])
+    print("1 message sent")
+else:
+    # User (5 Dec): no long series of messages in the MCQ'S poll group – a long report goes as ONE PDF file.
+    import re
+    import sys
+    sys.path.insert(0, HERE)
+    from text_pdf import send_document, text_to_pdf
+    title = re.sub(r"<[^>]+>", "", report.splitlines()[0]).strip(" 📦📋🔔")
+    name = re.sub(r"[^A-Za-z0-9]+", "_", title).strip("_")[:80] or "Report"
+    out = text_to_pdf(report, os.path.join(HERE, name + ".pdf"), title, "SHRESHTA – admin report (MCQ'S poll group)")
+    try:
+        send_document(TOKEN, CHAT, out, caption_for(report))
+    except Exception as e:  # caption HTML problem → retry with a plain caption
+        print("caption retry:", e)
+        send_document(TOKEN, CHAT, out, re.sub(r"<[^>]+>", "", caption_for(report)), parse_mode=None)
+    print("PDF sent instead of", len(parts), "messages")
