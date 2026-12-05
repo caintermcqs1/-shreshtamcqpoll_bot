@@ -13,7 +13,7 @@ Modes:
   preview  – print today's (or DATE=YYYY-MM-DD) posts without sending
   test     – send a day's posts to TEST_CHAT only (DATE=YYYY-MM-DD optional); saves nothing
 """
-import csv, io, json, os, re, sys, time, urllib.request, urllib.error
+import csv, html, io, json, os, re, sys, time, urllib.request, urllib.error
 from datetime import datetime, timedelta, timezone
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -157,7 +157,8 @@ def day_for(plan, date):
 def send_item(t, m, cfg):
     if m["type"] == "text":
         text = m["text"].replace("answers at 8:30 PM", "answers at " + cfg.get("answer_time_label", "5:30 PM"))
-        return api("sendMessage", **t, text=text, disable_web_page_preview=True)["message_id"]
+        return api("sendMessage", **t, text=text, disable_web_page_preview=True,
+                   parse_mode="HTML" if cfg.get("html") else None)["message_id"]
     return api("sendPoll", **t, question=m["question"], options=[{"text": o} for o in m["options"]],
                is_anonymous=cfg.get("anonymous_polls", True), type="quiz",
                correct_option_id=m["correct"], explanation=(m.get("explanation") or "")[:200] or None)["message_id"]
@@ -207,7 +208,9 @@ def do_post():
 
 
 def exam_trap(day, results):
-    """results: list of (n, pct or None, total votes, poll dict, correct index). Pick the most-missed question."""
+    """results: list of (n, pct or None, total votes, poll dict, correct index). Pick the most-missed question.
+    Returns HTML."""
+    esc = lambda x: html.escape(x, quote=False)
     traps = day.get("traps") or []
     voted = [r for r in results if r[1] is not None]
     if voted:
@@ -216,14 +219,15 @@ def exam_trap(day, results):
             return ""
         opts = poll.get("options", [])
         wrong = [(o.get("voter_count", 0), k) for k, o in enumerate(opts) if k != correct]
-        line = f"⚠️ Exam Trap – Q{n} (only {round(pct)}% got it right)"
+        line = f"⚠️ <b>Exam Trap – Q{n}</b> (only {round(pct)}% got it right)"
         if wrong and max(wrong)[0] > 0:
             k = max(wrong)[1]
-            line += f"\nMost picked ({'ABCD'[k]}) \u201c{opts[k].get('text', '')}\u201d – but the answer is ({'ABCD'[correct]})."
-        return line + "\n" + traps[n - 1]
+            line += (f"\nMost picked <b>({'ABCD'[k]})</b> \u201c{esc(opts[k].get('text', ''))}\u201d"
+                     f" – but the answer is <b>({'ABCD'[correct]})</b>.")
+        return line + "\n\n" + esc(traps[n - 1])
     if traps:
         k = int(day.get("trap_default", 0))
-        return f"⚠️ Exam Trap – Q{k + 1}\n" + traps[k]
+        return f"⚠️ <b>Exam Trap – Q{k + 1}</b>\n\n" + esc(traps[k])
     return ""
 
 
@@ -250,17 +254,26 @@ def do_answers():
             results.append((n, (100 * ok / tot) if tot else None, tot, poll, p["correct"]))
         except RuntimeError as err:
             print(f"Could not close poll {p['id']}: {err}")
+    is_html = bool(cfg.get("html"))
+    esc = (lambda x: html.escape(x, quote=False)) if is_html else (lambda x: x)
+    line = "\n\n━━━━━━━━━━━━━━\n\n" if is_html else "\n\n"
     text = day["evening"]
     if stats:
-        text += "\n\n📊 " + cfg.get("results_label", "How the group did") + ": " + " · ".join(stats)
+        if is_html:
+            text += line + "📊 <b>" + esc(cfg.get("results_label", "How the group did")) + "</b>\n" + "\n".join(stats)
+        else:
+            text += "\n\n📊 " + cfg.get("results_label", "How the group did") + ": " + " · ".join(stats)
     trap = exam_trap(day, results)
+    if trap and not is_html:
+        trap = re.sub(r"</?b>", "", html.unescape(trap))
     if trap:
-        text += "\n\n" + trap
+        text += line + trap
     if day.get("remember"):
-        text += "\n\n🧠 Remember this: " + day["remember"]
-    text += "\n\n🔥 Next set tomorrow at " + cfg.get("next_post_label", "10:30 AM") + ". Keep practising!"
+        rem = esc(day["remember"])
+        text += (line + "🧠 <b>Remember this</b>\n• " + rem.replace(" | ", "\n• ")) if is_html else "\n\n🧠 Remember this: " + rem
+    text += line + "🔥 Next set tomorrow at " + esc(cfg.get("next_post_label", "10:30 AM")) + ". Keep practising!"
     for part in split(text):
-        api("sendMessage", **t, text=part, disable_web_page_preview=True,
+        api("sendMessage", **t, text=part, disable_web_page_preview=True, parse_mode="HTML" if is_html else None,
             reply_parameters={"message_id": st.get("head"), "allow_sending_without_reply": True} if st.get("head") else None)
     st["answered"] = True
     save(STATE, state)

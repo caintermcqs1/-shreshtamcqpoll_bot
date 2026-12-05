@@ -1,16 +1,17 @@
 {
-  "chat_id": -1001604051665,
-  "thread_id": null,
-  "name": "DT and Audit_by Ram Harsha_Final (channel)",
-  "start_date": "2026-12-05",
-  "anonymous_polls": true,
-  "answer_time_label": "4:00 PM",
-  "next_post_label": "10:00 AM",
-  "results_label": "How the channel did",
-  "feedback_question": "How was today's {subject} set? 🤔",
-  "feedback_options": [
-    "😊 Easy",
-    "🤔 Medium",
-    "😰 Tough"
-  ]
+ "chat_id": -1001604051665,
+ "thread_id": null,
+ "name": "DT and Audit_by Ram Harsha_Final (channel)",
+ "start_date": "2026-12-05",
+ "anonymous_polls": true,
+ "answer_time_label": "4:00 PM",
+ "next_post_label": "10:00 AM",
+ "results_label": "How the channel did",
+ "feedback_question": "How was today's {subject} set? 🤔",
+ "feedback_options": [
+  "😊 Easy",
+  "🤔 Medium",
+  "😰 Tough"
+ ],
+ "html": true
 }
