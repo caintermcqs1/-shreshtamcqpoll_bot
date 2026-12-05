@@ -194,7 +194,7 @@ def style_case(text):
 
 
 def style_answers(text):
-    """Answers -> correct option under a spoiler, explanation in a tap-to-expand quote box."""
+    """Answers -> explanation in a tap-to-expand quote box."""
     if "<blockquote" in text:
         return text
     out = []
@@ -204,8 +204,8 @@ def style_answers(text):
             out.append(blk)
             continue
         lead, q, letter, opt, expl, ref, trail = m.groups()
-        out.append(f"{lead}<b>{q}  ➜  Answer</b> <tg-spoiler><b>({letter})</b></tg-spoiler>\n"
-                   f"✔️ <tg-spoiler><b>{opt}</b></tg-spoiler>\n\n"
+        out.append(f"{lead}<b>{q}  ➜  Answer ({letter})</b>\n"
+                   f"✔️ <b>{opt}</b>\n\n"
                    f"<blockquote expandable>{re.sub(r'\n\s*\n', '\n', expl)}</blockquote>"
                    + (("\n" + ref.strip()) if ref else "") + trail)
     return "━━━━━━━━━━━━━━".join(out)
