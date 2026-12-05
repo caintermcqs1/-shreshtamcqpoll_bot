@@ -231,6 +231,28 @@ def exam_trap(day, results):
     return ""
 
 
+def build_answers(cfg, day, stats, results):
+    is_html = bool(cfg.get("html"))
+    esc = (lambda x: html.escape(x, quote=False)) if is_html else (lambda x: x)
+    line = "\n\n━━━━━━━━━━━━━━\n\n" if is_html else "\n\n"
+    text = day["evening"]
+    if stats:
+        if is_html:
+            text += line + "📊 <b>" + esc(cfg.get("results_label", "How the group did")) + "</b>\n" + "\n".join(stats)
+        else:
+            text += "\n\n📊 " + cfg.get("results_label", "How the group did") + ": " + " · ".join(stats)
+    trap = exam_trap(day, results)
+    if trap and not is_html:
+        trap = re.sub(r"</?b>", "", html.unescape(trap))
+    if trap:
+        text += line + trap
+    if day.get("remember"):
+        rem = esc(day["remember"])
+        text += (line + "🧠 <b>Remember this</b>\n• " + rem.replace(" | ", "\n• ")) if is_html else "\n\n🧠 Remember this: " + rem
+    text += line + "🔥 Next set tomorrow at " + esc(cfg.get("next_post_label", "10:30 AM")) + ". Keep practising!"
+    return text, is_html
+
+
 def do_answers():
     cfg = load(CONFIG); plan = get_plan(cfg)
     state = load(STATE, {"days": {}})
@@ -254,24 +276,7 @@ def do_answers():
             results.append((n, (100 * ok / tot) if tot else None, tot, poll, p["correct"]))
         except RuntimeError as err:
             print(f"Could not close poll {p['id']}: {err}")
-    is_html = bool(cfg.get("html"))
-    esc = (lambda x: html.escape(x, quote=False)) if is_html else (lambda x: x)
-    line = "\n\n━━━━━━━━━━━━━━\n\n" if is_html else "\n\n"
-    text = day["evening"]
-    if stats:
-        if is_html:
-            text += line + "📊 <b>" + esc(cfg.get("results_label", "How the group did")) + "</b>\n" + "\n".join(stats)
-        else:
-            text += "\n\n📊 " + cfg.get("results_label", "How the group did") + ": " + " · ".join(stats)
-    trap = exam_trap(day, results)
-    if trap and not is_html:
-        trap = re.sub(r"</?b>", "", html.unescape(trap))
-    if trap:
-        text += line + trap
-    if day.get("remember"):
-        rem = esc(day["remember"])
-        text += (line + "🧠 <b>Remember this</b>\n• " + rem.replace(" | ", "\n• ")) if is_html else "\n\n🧠 Remember this: " + rem
-    text += line + "🔥 Next set tomorrow at " + esc(cfg.get("next_post_label", "10:30 AM")) + ". Keep practising!"
+    text, is_html = build_answers(cfg, day, stats, results)
     for part in split(text):
         api("sendMessage", **t, text=part, disable_web_page_preview=True, parse_mode="HTML" if is_html else None,
             reply_parameters={"message_id": st.get("head"), "allow_sending_without_reply": True} if st.get("head") else None)
@@ -323,8 +328,15 @@ def do_test():
     for m in day["morning"]:
         send_item(t, m, cfg)
         time.sleep(1)
-    for part in split(day["evening"]):
-        api("sendMessage", **t, text=part)
+    text, is_html = build_answers(cfg, day, [], [])
+    for part in split(text):
+        api("sendMessage", **t, text=part, disable_web_page_preview=True, parse_mode="HTML" if is_html else None)
+        time.sleep(1)
+    fq = cfg.get("feedback_question")
+    if fq:
+        api("sendPoll", **t, question=fq.format(subject=day.get("subject", "")),
+            options=[{"text": o} for o in cfg.get("feedback_options", ["😊 Easy", "🤔 Medium", "😰 Tough"])],
+            is_anonymous=True, type="regular")
     api("sendMessage", **t, text=f"🧪 Test OK – Day {day['day']} ({day['date']}). Plan source: {os.environ.get('PLAN_SOURCE', 'repo plan.json')}")
     print(f"Test: sent Day {day['day']} ({day['date']}) to the test group.")
 
