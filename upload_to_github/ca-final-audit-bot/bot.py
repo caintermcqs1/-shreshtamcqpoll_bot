@@ -155,6 +155,69 @@ def day_for(plan, date):
     return next((d for d in plan if d["date"] == date), None)
 
 
+_MONTHS = "January|February|March|April|May|June|July|August|September|October|November|December"
+_KEY = re.compile(r"(₹\s?[\d,]+(?:\.\d+)?(?:\s?(?:lakh|crore|cr))?"
+                  r"|\b\d{1,2}(?:st|nd|rd|th)? (?:" + _MONTHS + r")(?: \d{4})?"
+                  r"|\b(?:" + _MONTHS + r") \d{4}"
+                  r"|\bFY \d{4}-\d{2}"
+                  r"|\b\d+(?:\.\d+)?\s?%"
+                  r"|\b\d+ (?:days|months|years)\b"
+                  r"|\b(?:NOT|unlisted|listed)\b)")
+
+
+def style_v2(cfg):
+    """New style: always with STYLE_V2=1 (previews) or config "style_v2": true; or from config "style_v2_from" (YYYY-MM-DD)."""
+    if os.environ.get("STYLE_V2", "").strip() == "1" or cfg.get("style_v2"):
+        return True
+    frm = str(cfg.get("style_v2_from") or "")
+    return bool(frm) and today() >= frm
+
+
+def _bold_keys(x):
+    """Bold amounts, dates, %, periods and key words in text that is outside existing tags."""
+    parts = re.split(r"(<[^>]+>)", x)
+    depth = 0
+    for k, p in enumerate(parts):
+        if p.startswith("<"):
+            depth += -1 if p.startswith("</") else 1
+        elif depth == 0:
+            parts[k] = _KEY.sub(r"<b>\1</b>", p)
+    return "".join(parts)
+
+
+def style_case(text):
+    """Case message -> quote box, all text bold, key facts underlined."""
+    head = "📝 <b>Case Scenario</b>"
+    if not text.startswith(head) or "<blockquote" in text:
+        return text
+    body = text[len(head):].strip()
+    tail = ""
+    k = body.rfind("\n\n👇")
+    if k != -1:
+        body, tail = body[:k], body[k:]
+    body = body.replace("<b>", "").replace("</b>", "")
+    body = _KEY.sub(r"<u>\1</u>", body)
+    return head + "\n<blockquote><b>" + body + "</b></blockquote>" + tail
+
+
+def style_answers(text):
+    """Answers -> explanation in a tap-to-expand quote box."""
+    if "<blockquote" in text:
+        return text
+    out = []
+    for blk in text.split("━━━━━━━━━━━━━━"):
+        m = re.match(r"^(\s*)<b>(Q\d+)  ➜  Answer \(([A-D])\)</b>\n✔️ <b>(.*?)</b>\n\n(.*?)(\n\n📖 <i>.*?</i>)?(\s*)$", blk, re.S)
+        if not m:
+            out.append(blk)
+            continue
+        lead, q, letter, opt, expl, ref, trail = m.groups()
+        out.append(f"{lead}<b>{q}  ➜  Answer ({letter})</b>\n"
+                   f"✔️ <b>{opt}</b>\n\n"
+                   f"<blockquote expandable>{re.sub(r'\n\s*\n', '\n', expl)}</blockquote>"
+                   + (("\n" + ref.strip()) if ref else "") + trail)
+    return "━━━━━━━━━━━━━━".join(out)
+
+
 SEP_LINE = "━━━━━━━━━━━━━━"
 _TIME = re.compile(r"(\d{1,2}:\d{2} [AP]M)")
 
@@ -210,11 +273,27 @@ def fmt_evening(t):
     return "\n\n".join(parts)
 
 
+def box_item(text):
+    """Numbered case text ('2️⃣ ...') -> number + bold quote box with key facts underlined."""
+    if "<blockquote" in text or text[:1] in ("🟦", "🟩", "✅"):
+        return text
+    num, rest = "", text
+    m = re.match(r"^(\d\ufe0f?\u20e3)\s*", text)
+    if m:
+        num, rest = m.group(1) + " ", text[m.end():]
+    rest = rest.replace("<b>", "").replace("</b>", "")
+    return num + "<blockquote><b>" + _KEY.sub(r"<u>\1</u>", rest) + "</b></blockquote>"
+
+
 def send_item(t, m, cfg):
     if m["type"] == "text":
         text = m["text"].replace("answers at 8:30 PM", "answers at " + cfg.get("answer_time_label", "5:30 PM"))
         if cfg.get("auto_format"):
             text = fmt_text(text)
+        if cfg.get("html") and style_v2(cfg):
+            text = style_case(text)
+            if cfg.get("auto_format"):
+                text = box_item(text)
         return api("sendMessage", **t, text=text, disable_web_page_preview=True,
                    parse_mode="HTML" if cfg.get("html") else None)["message_id"]
     return api("sendPoll", **t, question=m["question"], options=[{"text": o} for o in m["options"]],
@@ -222,12 +301,16 @@ def send_item(t, m, cfg):
                correct_option_id=m["correct"], explanation=(m.get("explanation") or "")[:200] or None)["message_id"]
 
 
+def _vis(x):
+    return len(re.sub(r"<[^>]+>", "", x))
+
+
 def split(text, limit=4000):
-    if len(text) <= limit:
+    if _vis(text) <= limit:
         return [text]
     parts, cur = [], ""
     for block in text.split("\n\n"):
-        if cur and len(cur) + len(block) + 2 > limit:
+        if cur and _vis(cur) + _vis(block) + 2 > limit:
             parts.append(cur)
             cur = block
         else:
@@ -294,6 +377,8 @@ def build_answers(cfg, day, stats, results):
     esc = (lambda x: html.escape(x, quote=False)) if is_html else (lambda x: x)
     line = "\n\n━━━━━━━━━━━━━━\n\n" if is_html else "\n\n"
     text = fmt_evening(day["evening"]) if cfg.get("auto_format") else day["evening"]
+    if is_html and style_v2(cfg):
+        text = style_answers(text)
     if stats:
         if is_html:
             text += line + "📊 <b>" + esc(cfg.get("results_label", "How the group did")) + "</b>\n" + "\n".join(stats)
