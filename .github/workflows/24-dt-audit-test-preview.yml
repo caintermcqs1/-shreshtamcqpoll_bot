@@ -11,6 +11,10 @@ on:
         description: "Chat id to send the preview to (default: MCQ'S AND TELEGRAM POSTING REPORTS)"
         required: false
         default: "-1004340727881"
+      style:
+        description: "1 = new style (quote box, key facts bold, tap-to-expand, answer spoiler); 0 = current live style"
+        required: false
+        default: "1"
 
 permissions:
   contents: read
@@ -35,3 +39,4 @@ jobs:
           BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
           TEST_CHAT: ${{ inputs.chat }}
           DATE: ${{ inputs.date }}
+          STYLE_V2: ${{ inputs.style }}
