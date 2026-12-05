@@ -1,0 +1,37 @@
+name: "24. DT & Audit channel – Send preview to MCQ'S group (test)"
+
+on:
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "Day to preview (YYYY-MM-DD). Empty = today, or the next day with content."
+        required: false
+        default: ""
+      chat:
+        description: "Chat id to send the preview to (default: MCQ'S AND TELEGRAM POSTING REPORTS)"
+        required: false
+        default: "-1004340727881"
+
+permissions:
+  contents: read
+
+defaults:
+  run:
+    working-directory: dt-audit-channel-bot
+
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Send the day's posts and answers to the test chat (no state saved)
+        run: python bot.py test
+        env:
+          BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
+          TEST_CHAT: ${{ inputs.chat }}
+          DATE: ${{ inputs.date }}
