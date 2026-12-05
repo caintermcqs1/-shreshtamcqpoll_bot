@@ -151,7 +151,20 @@ def do_send(d):
         if it.get("status") != "new":
             continue
         first = None
-        for t in it.get("attachment_text", []):
+        texts = it.get("attachment_text", [])
+        if texts:
+            # User (5 Dec): full content goes as ONE PDF file, not a series of messages (fallback: messages).
+            try:
+                import sys
+                sys.path.insert(0, os.path.join(ROOT, "admin-report"))
+                from text_pdf import send_document, text_to_pdf
+                pdf = text_to_pdf("\n=====\n".join(texts), os.path.join(HERE, f"{it['id']}.pdf"),
+                                  f"Approval needed – {it.get('title', it['id'])}", f"#{it['id']}")
+                send_document(TOKEN, CHAT, pdf, f"📄 #{it['id']} – full details for the approval below.", parse_mode=None)
+                texts = []
+            except Exception as e:
+                print("PDF failed, sending as messages:", e)
+        for t in texts:
             api("sendMessage", chat_id=CHAT, text=t[:4000], disable_web_page_preview=True)
         for p in it.get("files", []):
             try:
