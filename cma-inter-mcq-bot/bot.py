@@ -125,19 +125,21 @@ def header_message(day, cfg):
     g = "🟦" if day["group"].endswith("1") else "🟩"
     subs = " · ".join(SHORT.get(x["subject"], x["subject"]) for x in day["items"])
     if is_general(day):
-        return "\n".join([f"{g} <b>{cfg.get('course_label', 'CA INTER DAILY MCQ')} – Day {day['day']} | {e(day['group'])} | General MCQs</b>",
-                          f"📚 Today: {e(subs)}",
-                          f"👇 4 quick MCQs – answer the polls below. ⏰ Full answers at {cfg['answer_time_label']}"]
+        return "\n\n".join([f"{g} <b>{cfg.get('course_label', 'CA INTER DAILY MCQ')} – Day {day['day']} | {e(day['group'])} | General MCQs</b>",
+                          f"📚 <b>Today:</b> {e(subs)}",
+                          f"👇 4 quick MCQs – answer the polls below.",
+                          f"⏰ Full answers at <b>{cfg['answer_time_label']}</b>"]
                          + ([QUIZ_LINE] if cfg.get("quiz_mode") else []))
-    return "\n".join([f"{g} <b>{cfg.get('course_label', 'CA INTER DAILY MCQ')} – Day {day['day']} | {e(day['group'])}</b>",
-                      f"📚 Today: {e(subs)}",
-                      f"👇 4 mini-cases, each followed by its poll. ⏰ Full answers at {cfg['answer_time_label']}"]
+    return "\n\n".join([f"{g} <b>{cfg.get('course_label', 'CA INTER DAILY MCQ')} – Day {day['day']} | {e(day['group'])}</b>",
+                      f"📚 <b>Today:</b> {e(subs)}",
+                      f"👇 4 mini-cases, each followed by its poll.",
+                      f"⏰ Full answers at <b>{cfg['answer_time_label']}</b>"]
                      + ([QUIZ_LINE] if cfg.get("quiz_mode") else []))
 
 
 def item_message(i, it):
     lines = [f"{NUM[i]} <b>{e(it['subject'])}</b> – <i>{e(it['topic'])}</i>",
-             f"<b>Case: {e(it['title'])}</b>"] + blocks_text(it["caseBlocks"])
+             "", f"📝 <b>Case: {e(it['title'])}</b>"] + blocks_text(it["caseBlocks"])
     return "\n".join(lines)
 
 
@@ -160,17 +162,21 @@ def next_set_line(cfg):
     return f"🔥 Next set {when} at 10:30 AM. Keep practising!"
 
 
+SEP = "━━━━━━━━━━━━━━"
+
+
 def answer_message(day, results, cfg=None):
     tag = " | General MCQs" if is_general(day) else ""
     lines = [f"✅ <b>ANSWERS – Day {day['day']} | {e(day['group'])}{tag}</b>"]
     for i, q in enumerate(day["items"]):
-        lines += ["",
-                  f"{NUM[i]} <b>{e(SHORT.get(q['subject'], q['subject']))}: {LETTERS[q['ans']]}) {e(q['o'][q['ans']])}</b>",
-                  f"<b>Why:</b> {e(q['why'])}",
-                  f"⚠️ <b>Trap:</b> <i>{e(q['trap'])}</i>"]
+        lines += ["", SEP, "",
+                  f"{NUM[i]} <b>{e(SHORT.get(q['subject'], q['subject']))}  ➜  Answer ({LETTERS[q['ans']]})</b>",
+                  f"✔️ <b>{e(q['o'][q['ans']])}</b>",
+                  "", f"💡 <b>Why:</b> {e(q['why'])}",
+                  "", f"⚠️ <b>Trap:</b> <i>{e(q['trap'])}</i>"]
         if q.get("source"):
-            lines.append(f"📖 <b>Reference:</b> <i>{e(q['source'])}</i>")
-    lines += ["", participation_block(day, results), "", next_set_line(cfg)]
+            lines += ["", f"📖 <i>{e(q['source'])}</i>"]
+    lines += ["", SEP, "", participation_block(day, results), "", SEP, "", next_set_line(cfg)]
     return "\n".join(lines)
 
 
