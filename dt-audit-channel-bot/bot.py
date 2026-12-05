@@ -206,6 +206,27 @@ def do_post():
     print(f"{date}: posted Day {day['day']} ({len(day['morning'])} messages).")
 
 
+def exam_trap(day, results):
+    """results: list of (n, pct or None, total votes, poll dict, correct index). Pick the most-missed question."""
+    traps = day.get("traps") or []
+    voted = [r for r in results if r[1] is not None]
+    if voted:
+        n, pct, tot, poll, correct = min(voted, key=lambda r: (r[1], r[0]))
+        if n - 1 >= len(traps):
+            return ""
+        opts = poll.get("options", [])
+        wrong = [(o.get("voter_count", 0), k) for k, o in enumerate(opts) if k != correct]
+        line = f"⚠️ Exam Trap – Q{n} (only {round(pct)}% got it right)"
+        if wrong and max(wrong)[0] > 0:
+            k = max(wrong)[1]
+            line += f"\nMost picked ({'ABCD'[k]}) \u201c{opts[k].get('text', '')}\u201d – but the answer is ({'ABCD'[correct]})."
+        return line + "\n" + traps[n - 1]
+    if traps:
+        k = int(day.get("trap_default", 0))
+        return f"⚠️ Exam Trap – Q{k + 1}\n" + traps[k]
+    return ""
+
+
 def do_answers():
     cfg = load(CONFIG); plan = get_plan(cfg)
     state = load(STATE, {"days": {}})
@@ -219,18 +240,24 @@ def do_answers():
         print(f"{date}: answers already posted.")
         return
     t = target(cfg)
-    stats = []
+    stats, results = [], []
     for n, p in enumerate(st["polls"], 1):
         try:
             poll = api("stopPoll", chat_id=t["chat_id"], message_id=p["id"])
             tot = poll.get("total_voter_count", 0)
             ok = poll["options"][p["correct"]]["voter_count"]
             stats.append(f"Q{n}: {round(100 * ok / tot)}% correct ({tot} votes)" if tot else f"Q{n}: no votes")
+            results.append((n, (100 * ok / tot) if tot else None, tot, poll, p["correct"]))
         except RuntimeError as err:
             print(f"Could not close poll {p['id']}: {err}")
     text = day["evening"]
     if stats:
         text += "\n\n📊 " + cfg.get("results_label", "How the group did") + ": " + " · ".join(stats)
+    trap = exam_trap(day, results)
+    if trap:
+        text += "\n\n" + trap
+    if day.get("remember"):
+        text += "\n\n🧠 Remember this: " + day["remember"]
     text += "\n\n🔥 Next set tomorrow at " + cfg.get("next_post_label", "10:30 AM") + ". Keep practising!"
     for part in split(text):
         api("sendMessage", **t, text=part, disable_web_page_preview=True,
@@ -238,6 +265,16 @@ def do_answers():
     st["answered"] = True
     save(STATE, state)
     print(f"{date}: posted answers for Day {day['day']}.")
+    fq = cfg.get("feedback_question")
+    if fq and not st.get("feedback"):
+        try:
+            mid = api("sendPoll", **t, question=fq.format(subject=day.get("subject", "")),
+                      options=[{"text": o} for o in cfg.get("feedback_options", ["😊 Easy", "🤔 Medium", "😰 Tough"])],
+                      is_anonymous=True, type="regular")["message_id"]
+            st["feedback"] = mid
+            save(STATE, state)
+        except RuntimeError as err:
+            print(f"Could not send the feedback poll: {err}")
 
 
 def do_preview():
@@ -254,7 +291,11 @@ def do_preview():
             for k, o in enumerate(m["options"]):
                 print(f"   {'ABCD'[k]}. {o}{'  <-- correct' if k == m['correct'] else ''}")
             print("   💡", m.get("explanation", ""), "\n")
-    print("--- 8:30 PM ---\n" + day["evening"])
+    print("--- 4:00 PM ---\n" + day["evening"])
+    if day.get("remember"):
+        print("🧠 Remember this: " + day["remember"])
+    for k, tr in enumerate(day.get("traps") or [], 1):
+        print(f"[trap Q{k}] {tr}")
 
 
 def do_test():
