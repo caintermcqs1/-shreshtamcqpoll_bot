@@ -7,7 +7,9 @@
     "cma_night",
     "cma_night:gaveup"
   ],
-  "fixed": [],
+  "fixed": [
+    "cma_night"
+  ],
   "runs_reported": [
     43815006665,
     46665468790,
