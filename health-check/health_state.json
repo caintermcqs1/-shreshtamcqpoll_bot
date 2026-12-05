@@ -1,7 +1,7 @@
 {
   "date": "2026-12-05",
   "tries": {
-    "cma_night": 1
+    "cma_night": 2
   },
   "alerted": [
     "cma_night"
