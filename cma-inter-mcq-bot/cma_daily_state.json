@@ -101,6 +101,8 @@
     "2026-12-04:night:g1": true,
     "2026-12-04:night:g2": true,
     "2026-12-05:countdown:g1": true,
-    "2026-12-05:countdown:g2": true
+    "2026-12-05:countdown:g2": true,
+    "2026-12-05:study:g1": true,
+    "2026-12-05:study:g2": true
   }
 }
