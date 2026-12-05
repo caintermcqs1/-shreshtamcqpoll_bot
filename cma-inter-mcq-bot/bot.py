@@ -13,7 +13,7 @@ Settings come from environment variables (GitHub Secrets / Variables):
   CHAT_ID    (secret, required)   group id like -1001234567890
   TOPIC_ID   (optional)           topic (thread) id if the group uses Topics
 """
-import html, json, os, sys, time, urllib.request, urllib.error
+import html, json, os, re, sys, time, urllib.request, urllib.error
 from datetime import datetime, timedelta, timezone
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -137,7 +137,54 @@ def header_message(day, cfg):
                      + ([QUIZ_LINE] if cfg.get("quiz_mode") else []))
 
 
+_MONTHS = "January|February|March|April|May|June|July|August|September|October|November|December"
+_KEY = re.compile(r"(₹\s?[\d,]+(?:\.\d+)?(?:\s?(?:lakh|crore|cr))?"
+                  r"|\b\d{1,2}(?:st|nd|rd|th)? (?:" + _MONTHS + r")(?: \d{4})?"
+                  r"|\b(?:" + _MONTHS + r") \d{4}"
+                  r"|\bFY \d{4}-\d{2}"
+                  r"|\b\d+(?:\.\d+)?\s?%"
+                  r"|\b\d+ (?:days|months|years)\b"
+                  r"|\b(?:NOT|unlisted|listed)\b)")
+
+
+def style_on(cfg=None):
+    """New style (case in a bold quote box with key facts underlined, tap-to-expand Why, Remember block):
+    on from config 'style_v2_from' (YYYY-MM-DD), or always when STYLE_V2=1 (previews)."""
+    if os.environ.get("STYLE_V2", "").strip() == "1":
+        return True
+    frm = str((cfg or load(CONFIG, {}) or {}).get("style_v2_from") or "")
+    return bool(frm) and today_ist().strftime("%Y-%m-%d") >= frm
+
+
+def _first_sentence(t, cap=170):
+    t = (t or "").strip()
+    m = re.search(r"(?<=[.!?])\s+(?=[A-Z(₹])", t)
+    if m and m.start() >= 25:
+        t = t[:m.start()]
+    if len(t) > cap:
+        t = t[:cap].rsplit(" ", 1)[0].rstrip(",;:–-") + "…"
+    return t
+
+
+def _rule_line(q):
+    """One-line takeaway: the rule/formula part of 'why' (no worked numbers); falls back to the trap line."""
+    t = _first_sentence(q.get("why"))
+    m = re.search(r"\s=\s*[\d₹(]", t)
+    if m and m.start() >= 12:
+        return t[:m.start()].strip()
+    digits = sum(c.isdigit() for c in t)
+    if digits > 0.15 * max(len(t), 1) and q.get("trap"):
+        return _first_sentence(q["trap"])
+    return t
+
+
 def item_message(i, it):
+    if style_on():
+        body = "\n".join(blocks_text(it["caseBlocks"])).strip().replace("<b>", "").replace("</b>", "")
+        body = _KEY.sub(r"<u>\1</u>", body)
+        return "\n".join([f"{NUM[i]} <b>{e(it['subject'])}</b> – <i>{e(it['topic'])}</i>",
+                          "", f"📝 <b>Case: {e(it['title'])}</b>",
+                          f"<blockquote><b>{body}</b></blockquote>"])
     lines = [f"{NUM[i]} <b>{e(it['subject'])}</b> – <i>{e(it['topic'])}</i>",
              "", f"📝 <b>Case: {e(it['title'])}</b>"] + blocks_text(it["caseBlocks"])
     return "\n".join(lines)
@@ -167,15 +214,29 @@ SEP = "━━━━━━━━━━━━━━"
 
 def answer_message(day, results, cfg=None):
     tag = " | General MCQs" if is_general(day) else ""
+    v2 = style_on(cfg)
     lines = [f"✅ <b>ANSWERS – Day {day['day']} | {e(day['group'])}{tag}</b>"]
     for i, q in enumerate(day["items"]):
         lines += ["", SEP, "",
                   f"{NUM[i]} <b>{e(SHORT.get(q['subject'], q['subject']))}  ➜  Answer ({LETTERS[q['ans']]})</b>",
                   f"✔️ <b>{e(q['o'][q['ans']])}</b>",
-                  "", f"💡 <b>Why:</b> {e(q['why'])}",
+                  "", (f"<blockquote expandable>💡 <b>Why:</b> {e(q['why'])}</blockquote>" if v2
+                       else f"💡 <b>Why:</b> {e(q['why'])}"),
                   "", f"⚠️ <b>Trap:</b> <i>{e(q['trap'])}</i>"]
         if q.get("source"):
             lines += ["", f"📖 <i>{e(q['source'])}</i>"]
+    if v2:
+        rem = day.get("remember")
+        if rem:
+            pts = []
+            for x in (y.strip() for y in rem.split(" | ")):
+                if x:
+                    k, sep, v = x.partition(": ")
+                    pts.append(f"<b>{e(k)}:</b> {e(v)}" if sep and len(k) <= 22 else e(x))
+        else:
+            pts = [f"<b>{e(SHORT.get(q['subject'], q['subject']))}:</b> {e(_rule_line(q))}"
+                   for q in day["items"]]
+        lines += ["", SEP, "", "🧠 <b>Remember this</b>"] + [f"• {p}" for p in pts]
     lines += ["", SEP, "", participation_block(day, results), "", SEP, "", next_set_line(cfg)]
     return "\n".join(lines)
 
@@ -369,7 +430,7 @@ def do_test():
     if not os.environ.get("TEST_CHAT", "").strip():
         sys.exit("TEST_CHAT is not set.")
     ann = os.path.join(HERE, "announce.txt")
-    if os.path.exists(ann):
+    if os.path.exists(ann) and os.environ.get("TEST_ANSWERS", "").strip() != "1":
         with open(ann, encoding="utf-8") as f:
             api("sendMessage", **target(), text=f.read().strip(), parse_mode="HTML")
     idx = state.get("next_index", 0)
@@ -377,6 +438,9 @@ def do_test():
         idx = max(s["index"] for s in (state["pending"].get("sets") or [state["pending"]])) + 1
     for i, d in todays_sets(plan, idx):
         post_set(i, d, dict(cfg, pin_case=False))
+        if os.environ.get("TEST_ANSWERS", "").strip() == "1":
+            for part in split_message(answer_message(d, [], cfg)):
+                api("sendMessage", **target(d), text=part, parse_mode="HTML", disable_web_page_preview=True)
         print(f"Test: sent Day {d['day']} ({d['group']}, {d.get('kind', 'case')})")
 
 

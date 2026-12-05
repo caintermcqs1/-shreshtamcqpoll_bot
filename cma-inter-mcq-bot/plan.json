@@ -2908,7 +2908,8 @@
     "source": "CMA Inter P8 – Marginal costing",
     "exp": "Contribution = Sales − Variable cost = 2,00,000. Profit = Contribution − Fixed = 80,000."
    }
-  ]
+  ],
+  "remember": "Laws: Sec 138 – drawer gets 15 days from receipt of notice to pay | Fin. Accounting: Stock reserve on branch closing stock is credited to Branch A/c to bring it to cost | DT: 80D – ₹25,000 for self/family (₹50,000 if senior citizen); separate limit for parents | Costing: Contribution = Sales − Variable cost; Profit = Contribution − Fixed cost"
  },
  {
   "day": 21,
@@ -2979,7 +2980,8 @@
     "source": "CMA Inter P12 – Cash budget",
     "exp": "Cash budgets include only cash receipts and payments."
    }
-  ]
+  ],
+  "remember": "OM: Capacity utilisation = Actual output ÷ Design capacity | Corp. Accounting: Life insurer's policy liability is measured by actuarial valuation | FM: Gordon model – P = D1 ÷ (Ke − g) | Mgmt. Accounting: Cash budget has only cash receipts and payments – no depreciation"
  },
  {
   "day": 22,
@@ -3050,7 +3052,8 @@
     "source": "CMA Inter P8 – Reconciliation of cost and financial accounts",
     "exp": "If cost accounts absorb more overheads than actual (over-absorption), cost profit is lower than financial profit."
    }
-  ]
+  ],
+  "remember": "Laws: Sec 19(2) – submitting a firm dispute to arbitration is outside a partner's implied authority | Fin. Accounting: Departmental rent is apportioned on floor area | IDT: Import duty rate = date of bill of entry, or entry inwards if later | Costing: Over-absorption in cost books makes cost profit lower than financial profit"
  },
  {
   "day": 22,
@@ -3121,7 +3124,8 @@
     "source": "CMA Inter P12 – CVP analysis",
     "exp": "MOS = (8 − 5) ÷ 8 = 37.5%."
    }
-  ]
+  ],
+  "remember": "SM: Premise control checks the validity of planning premises | Audit: External confirmation obtained directly by the auditor is highly reliable | BDA: VLOOKUP searches the first column vertically and returns a value from another column | Mgmt. Accounting: Margin of safety = (Actual sales − BEP sales) ÷ Actual sales"
  },
  {
   "day": 23,
@@ -3192,7 +3196,8 @@
     "source": "CAS 4 (ICMAI)",
     "exp": "CAS 4 – Cost of Production for Captive Consumption; CAS 6 material, CAS 7 employee cost, CAS 3 production overheads."
    }
-  ]
+  ],
+  "remember": "Laws: Close family relationship = threat to objectivity | Fin. Accounting: Sale on approval – revenue when buyer accepts or the return period expires | DT: House property loss – inter-head set-off max ₹2,00,000; carry forward 8 years | Costing: CAS 4 = Cost of production for captive consumption"
  },
  {
   "day": 23,
@@ -3263,7 +3268,8 @@
     "source": "CMA Inter P12 – Pricing decisions",
     "exp": "Skimming charges high early to capture early adopters, then lowers price."
    }
-  ]
+  ],
+  "remember": "OM: Hungarian method = optimal one-to-one assignment | Corp. Accounting: Dividends paid = financing cash outflow (AS 3) | FM: MM (no taxes) – firm value is independent of capital structure | Mgmt. Accounting: Skimming = high price at launch, lowered later"
  },
  {
   "day": 24,
@@ -3334,7 +3340,8 @@
     "source": "CMA Inter P8 – Activity-based costing",
     "exp": "A cost driver (e.g. number of set-ups) causes activity costs; a cost pool collects costs of an activity."
    }
-  ]
+  ],
+  "remember": "Laws: OPC – one member, a natural person and Indian citizen | Fin. Accounting: NPO life membership fees are capitalised | IDT: Advocate's services to a business entity – recipient pays GST under RCM | Costing: ABC – cost driver causes the activity cost; cost pool collects it"
  },
  {
   "day": 24,
@@ -3405,7 +3412,8 @@
     "source": "CMA Inter P12 – Uniform costing and inter-firm comparison",
     "exp": "Uniform costing enables inter-firm comparison through common methods."
    }
-  ]
+  ],
+  "remember": "SM: Ansoff – new product + new market = diversification (highest risk) | Audit: Auditor has a particular lien on client documents worked on, for unpaid fees | BDA: Dashboards show KPIs at a glance | Mgmt. Accounting: Uniform costing enables inter-firm comparison"
  },
  {
   "day": 25,
@@ -3476,7 +3484,8 @@
     "source": "CMA Inter P5 – Indian Contract Act, Sec 202",
     "exp": "Sec 202: where the agent himself has an interest in the property that is the subject matter, the agency cannot be terminated to his prejudice."
    }
-  ]
+  ],
+  "remember": "Laws: Wagering agreements are void, not illegal (Sec 30) | Laws: Goods bought by description from a dealer – implied condition of merchantable quality (Sec 16(2)) | Laws: Only RBI/Central Govt can make a promissory note payable to bearer on demand | Laws: Agency coupled with interest cannot be terminated to the agent's prejudice (Sec 202)"
  },
  {
   "day": 25,
@@ -3547,7 +3556,8 @@
     "source": "CMA Inter P9 – McKinsey 7S",
     "exp": "Hard elements: strategy, structure and systems. Soft elements: shared values, style, staff and skills."
    }
-  ]
+  ],
+  "remember": "OM: Moving average = average of the latest n periods | OM: VAM gives the initial solution; MODI tests optimality | SM: Mission = purpose and business today; vision = what the firm wants to become | SM: 7S hard = strategy, structure, systems; soft = shared values, style, staff, skills"
  },
  {
   "day": 26,
@@ -3618,7 +3628,8 @@
     "source": "CMA Inter P6 – Capital and revenue",
     "exp": "Costs needed to bring an asset to working condition (installation, freight, erection) are capitalised as part of its cost."
    }
-  ]
+  ],
+  "remember": "Fin. Accounting: BRS – add cheques issued not presented, deduct deposits not credited | Fin. Accounting: SLM depreciation = (Cost − Residual value) ÷ Life | Fin. Accounting: Sales short-credited – Suspense A/c Dr. To Sales A/c | Fin. Accounting: Installation, freight, erection = capital expenditure"
  },
  {
   "day": 26,
@@ -3689,7 +3700,8 @@
     "source": "CMA Inter P9 – Organisation structure",
     "exp": "An SBU is a separate business within a diversified firm that has its own market, competitors and strategy, and can be planned independently."
    }
-  ]
+  ],
+  "remember": "OM: PERT variance = [(tp − to) ÷ 6]² | OM: Job evaluation rates the JOB; merit rating rates the WORKER | SM: Decline stage – harvest or divest | SM: SBU = separate business with its own market, competitors and strategy"
  },
  {
   "day": 27,
@@ -3760,7 +3772,8 @@
     "source": "CMA Inter P6 – Consignment",
     "exp": "Total = 5% + 2% of ₹1,00,000 = ₹7,000. Del credere commission covers the risk of bad debts."
    }
-  ]
+  ],
+  "remember": "Fin. Accounting: Gaining ratio = New share − Old share | Fin. Accounting: Change in depreciation method = change in estimate, applied prospectively (AS 10) | Fin. Accounting: Rising prices – FIFO closing stock is higher than weighted average | Fin. Accounting: Del credere commission covers the risk of bad debts"
  },
  {
   "day": 27,
@@ -3831,6 +3844,7 @@
     "source": "CMA Inter P10 – Companies Act, Sec 144",
     "exp": "Internal audit is one of the services prohibited u/s 144 (others include accounting, actuarial, investment advisory and management services)."
    }
-  ]
+  ],
+  "remember": "Corp. Accounting: Bonus shares never from revaluation reserve (Sec 63) | Corp. Accounting: Goodwill = Super profit × Years' purchase | Audit: Removal before term – Central Govt approval + special resolution (Sec 140(1)) | Audit: Sec 144 – auditor cannot do internal audit for the company"
  }
 ]
