@@ -105,6 +105,10 @@
     "2026-12-05:study:g1": true,
     "2026-12-05:study:g2": true,
     "2026-12-05:fact:g1": true,
-    "2026-12-05:fact:g2": true
+    "2026-12-05:fact:g2": true,
+    "2026-12-05:night:g1": true,
+    "2026-12-05:night:g2": true,
+    "2026-12-05:recap:g1": true,
+    "2026-12-05:recap:g2": true
   }
 }
