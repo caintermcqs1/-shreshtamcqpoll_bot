@@ -181,7 +181,7 @@ def _bold_keys(x):
 
 
 def style_case(text):
-    """Case message -> quote box with key facts in bold."""
+    """Case message -> quote box, all text bold, key facts underlined."""
     head = "📝 <b>Case Scenario</b>"
     if not text.startswith(head) or "<blockquote" in text:
         return text
@@ -190,7 +190,9 @@ def style_case(text):
     k = body.rfind("\n\n👇")
     if k != -1:
         body, tail = body[:k], body[k:]
-    return head + "\n<blockquote>" + _bold_keys(body) + "</blockquote>" + tail
+    body = body.replace("<b>", "").replace("</b>", "")
+    body = _KEY.sub(r"<u>\1</u>", body)
+    return head + "\n<blockquote><b>" + body + "</b></blockquote>" + tail
 
 
 def style_answers(text):
