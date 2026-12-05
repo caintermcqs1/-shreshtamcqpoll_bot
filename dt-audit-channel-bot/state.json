@@ -1,5 +1,33 @@
 {
-  "days": {},
+  "days": {
+    "2026-12-05": {
+      "day": 1,
+      "sent": 7,
+      "polls": [
+        {
+          "id": 629,
+          "correct": 2
+        },
+        {
+          "id": 630,
+          "correct": 3
+        },
+        {
+          "id": 631,
+          "correct": 1
+        },
+        {
+          "id": 632,
+          "correct": 0
+        },
+        {
+          "id": 633,
+          "correct": 2
+        }
+      ],
+      "head": 627
+    }
+  },
   "announced": [
     623,
     625
