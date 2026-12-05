@@ -3688,7 +3688,8 @@
     "exp": "Limit is ₹1.5 crore (₹75 lakh in specified special category States); for service providers under Sec 10(2A), ₹50 lakh."
    }
   ],
-  "day": 23
+  "day": 23,
+  "remember": "Accounts: Defined contribution plan – expense = contribution payable for the period; no actuarial valuation | Law: Sec 26(4) – prospectus copy delivered to the Registrar on or before the date of publication | Income Tax: Gifts from non-relatives above ₹50,000 in a year – the WHOLE amount is taxable | GST: Composition limit ₹1.5 crore (₹75 lakh special category States); services u/s 10(2A) ₹50 lakh"
  },
  {
   "group": "Group 2",
@@ -3759,7 +3760,8 @@
     "exp": "Related diversification adds businesses linked by technology or markets."
    }
   ],
-  "day": 23
+  "day": 23,
+  "remember": "Costing: COGS = Cost of production ± finished goods stock; add S&D overheads for cost of sales | Audit: Subsequent events = SA 560 | FM: EBIT-EPS indifference point = EBIT at which EPS is the same under both plans | SM: Concentric diversification = related businesses (same technology or markets)"
  },
  {
   "group": "Group 1",
@@ -3854,7 +3856,8 @@
     "exp": "Motor vehicles for transport of goods are not blocked; motor vehicles for passengers (≤13 seats) are blocked unless used for specified purposes. Furniture is a capital good used in business."
    }
   ],
-  "day": 24
+  "day": 24,
+  "remember": "Accounts: AS 4 – if going concern fails after the B/S date, do NOT prepare accounts on going-concern basis | Law: Sec 180(1)(c) – borrowing beyond paid-up capital + free reserves + securities premium needs a special resolution | Income Tax: Self-occupied house – annual value nil; interest deduction max ₹2,00,000 (old regime) | GST: Goods-transport vehicles and office furniture – ITC allowed; passenger vehicles (≤13 seats) blocked"
  },
  {
   "group": "Group 2",
@@ -3949,7 +3952,8 @@
     "exp": "A strategic group is a set of firms in an industry following similar strategies on similar dimensions."
    }
   ],
-  "day": 24
+  "day": 24,
+  "remember": "Costing: Absorbed overheads > actual overheads = over-absorption | Audit: Indebtedness to the company above ₹5 lakh disqualifies the auditor; office is vacated | FM: Cost of retained earnings = cost of equity (opportunity cost to shareholders) | SM: Strategic group = firms in an industry following similar strategies"
  },
  {
   "group": "Group 1",
@@ -4020,7 +4024,8 @@
     "exp": "Rule 47: within 30 days from the date of supply of service (45 days for banks/insurers etc.)."
    }
   ],
-  "day": 25
+  "day": 25,
+  "remember": "Accounts: AS 19 – substantially all risks and rewards transferred = finance lease | Law: Sec 62 rights issue – offer open for 15 to 30 days | Income Tax: Speculation loss – set off only against speculation profit; carry forward 4 years | GST: Rule 47 – service invoice within 30 days of supply (45 days for banks/insurers)"
  },
  {
   "group": "Group 2",
@@ -4091,7 +4096,8 @@
     "exp": "Functional strategies are made for each function (finance, marketing, HR, production) to support business strategy."
    }
   ],
-  "day": 25
+  "day": 25,
+  "remember": "Costing: Contract 50%–90% complete – profit = 2/3 × Notional profit × Cash received ÷ Work certified | Audit: Inability to pay creditors on due dates = financial indicator under SA 570 | FM: NI approach – more debt lowers WACC and raises firm value | SM: Functional strategy = strategy for each function (finance, marketing, HR, production)"
  },
  {
   "group": "Group 1",
@@ -4186,7 +4192,8 @@
     "exp": "Under RCM for goods, time of supply is the earliest of: receipt of goods (10 Aug), payment (25 Aug), or 31st day after invoice (4 Sept)."
    }
   ],
-  "day": 26
+  "day": 26,
+  "remember": "Accounts: AS 13 – current investments at lower of cost and fair value | Law: Listed public company – at least 1/3 of total directors must be independent | Income Tax: Spouse's salary from a concern with substantial interest (≥20%) is clubbed, unless due to technical/professional skill | GST: RCM on goods – time of supply = earliest of receipt, payment or 31st day after invoice"
  },
  {
   "group": "Group 2",
@@ -4281,7 +4288,8 @@
     "exp": "Products from other industries that meet the same need (refreshment) are substitutes."
    }
   ],
-  "day": 26
+  "day": 26,
+  "remember": "Costing: Key factor – rank products by contribution per unit of the key factor | Audit: Required written representations not given – disclaimer of opinion (SA 580 with SA 705) | FM: DOL = Contribution ÷ EBIT; % change in EBIT = DOL × % change in sales | SM: Products from other industries meeting the same need = threat of substitutes"
  },
  {
   "group": "Group 1",
@@ -4352,7 +4360,8 @@
     "exp": "IGST credit is used first for IGST, then for CGST and SGST/UTGST in any order (Sec 49 & Rule 88A)."
    }
   ],
-  "day": 27
+  "day": 27,
+  "remember": "Accounts: Basic EPS = (PAT − preference dividend) ÷ weighted average equity shares | Law: Sec 117 – specified resolutions filed within 30 days of passing | Income Tax: Advance tax payable if tax liability (after TDS/TCS) is ₹10,000 or more | GST: IGST credit first for IGST, then CGST and SGST in any order (Sec 49, Rule 88A)"
  },
  {
   "group": "Group 2",
@@ -4423,7 +4432,8 @@
     "exp": "SBUs are semi-autonomous units with their own mission, competitors and strategy."
    }
   ],
-  "day": 27
+  "day": 27,
+  "remember": "Costing: Absolute tonne-km = Σ (tonnes × km of each trip) | Audit: Sec 143(3) – auditor reports whether proper books of account have been kept | FM: Profitability index = PV of inflows ÷ initial outlay; accept if > 1 | SM: SBU = semi-autonomous unit with its own mission, competitors and strategy"
  },
  {
   "group": "Group 1",
@@ -4518,7 +4528,8 @@
     "exp": "Exports are zero-rated; under LUT, the exporter claims refund of unutilised ITC (Sec 54 / IGST Sec 16)."
    }
   ],
-  "day": 28
+  "day": 28,
+  "remember": "Accounts: AS 16 – borrowing cost = interest less income on temporary investment of specific borrowings | Law: A subsidiary of a subsidiary is also a subsidiary of the holding company | Income Tax: LTCG on listed shares – exempt up to ₹1,25,000; balance taxed at 12.5% | GST: Exports are zero-rated – under LUT, claim refund of unutilised ITC"
  },
  {
   "group": "Group 2",
@@ -4613,7 +4624,8 @@
     "exp": "Unique features valued by customers, allowing premium pricing = differentiation."
    }
   ],
-  "day": 28
+  "day": 28,
+  "remember": "Costing: Physical units method – joint cost shared in the ratio of output quantity | Audit: Audit working papers are the property of the auditor (SA 230) | FM: Payback with uneven cash flows = full years + balance ÷ next year's cash flow | SM: Unique features with premium pricing = differentiation strategy"
  },
  {
   "group": "Group 1",
@@ -4684,7 +4696,8 @@
     "exp": "GSTR-1 is the statement of outward supplies; GSTR-3B is the summary return with tax payment."
    }
   ],
-  "day": 29
+  "day": 29,
+  "remember": "Accounts: AS 29 – probable outflow = provision; possible = disclose contingent liability; remote = nothing | Law: A proviso carves out an exception from the main provision | Income Tax: Non-audit individuals – return due by 31 July of the assessment year | GST: GSTR-1 = outward supplies; GSTR-3B = summary return with tax payment"
  },
  {
   "group": "Group 2",
@@ -4755,6 +4768,7 @@
     "exp": "Transformational leaders inspire change and higher-order goals; transactional leaders use rewards for performance."
    }
   ],
-  "day": 29
+  "day": 29,
+  "remember": "Costing: Labour efficiency variance = (SH − AH) × SR | Audit: CARO 2020 does NOT apply to OPCs, small companies, banks, insurers and Sec 8 companies | FM: Baumol model = EOQ logic applied to cash | SM: Transformational leaders inspire change; transactional leaders use rewards"
  }
 ]
