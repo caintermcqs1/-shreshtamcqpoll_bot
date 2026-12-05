@@ -165,7 +165,11 @@ _KEY = re.compile(r"(₹\s?[\d,]+(?:\.\d+)?(?:\s?(?:lakh|crore|cr))?"
 
 
 def style_v2(cfg):
-    return bool(cfg.get("style_v2")) or os.environ.get("STYLE_V2", "").strip() == "1"
+    """New style: always with STYLE_V2=1 (previews) or config "style_v2": true; or from config "style_v2_from" (YYYY-MM-DD)."""
+    if os.environ.get("STYLE_V2", "").strip() == "1" or cfg.get("style_v2"):
+        return True
+    frm = str(cfg.get("style_v2_from") or "")
+    return bool(frm) and today() >= frm
 
 
 def _bold_keys(x):
