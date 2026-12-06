@@ -1,19 +1,11 @@
 {
-  "date": "2026-12-05",
-  "tries": {
-    "cma_night": 3
-  },
-  "alerted": [
-    "cma_night",
-    "cma_night:gaveup"
-  ],
-  "fixed": [
-    "cma_night"
-  ],
+  "date": "2026-12-06",
+  "tries": {},
+  "alerted": [],
+  "fixed": [],
   "runs_reported": [
     43815006665,
     46665468790,
     46829915632
-  ],
-  "summary_sent": true
+  ]
 }
