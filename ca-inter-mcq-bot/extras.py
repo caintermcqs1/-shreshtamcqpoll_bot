@@ -53,6 +53,27 @@ def fetch(url):
         return r.read().decode("utf-8", errors="replace")
 
 
+def send_video(vid, caption, where="updates"):
+    """Post a YouTube video as its thumbnail photo + caption (no generic link card). Falls back to text."""
+    for q in ("maxresdefault", "hqdefault"):
+        data = {"chat_id": CHAT_ID, "photo": f"https://i.ytimg.com/vi/{vid}/{q}.jpg",
+                "caption": caption, "parse_mode": "HTML"}
+        thread = (load(CFG_FILE, {}).get("topics", {}).get(CHAT_ID, {}) or {}).get(where)
+        if thread:
+            data["message_thread_id"] = thread
+        elif TOPIC_ID:
+            data["message_thread_id"] = TOPIC_ID
+        try:
+            req = urllib.request.Request(f"https://api.telegram.org/bot{TOKEN}/sendPhoto",
+                                         data=urllib.parse.urlencode(data).encode())
+            with urllib.request.urlopen(req, timeout=30) as r:
+                if json.load(r).get("ok"):
+                    return
+        except Exception as e:
+            print("YouTube photo", q, "failed:", e)
+    send(caption, preview=False, where=where)
+
+
 def send(text, preview=False, where="general"):
     data = {
         "chat_id": CHAT_ID,
@@ -520,7 +541,7 @@ def check_youtube(state, cfg):
         if vid in shared:
             continue
         try:
-            send(text, preview=True, where="updates")
+            send_video(vid, text, where="updates")
         except Exception as e:
             print("YouTube send failed (will retry next run):", vid, e)
             continue
