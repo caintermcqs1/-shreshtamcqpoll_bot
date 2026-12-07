@@ -154,6 +154,18 @@ def post_video(vid, title):
         f"\u25b6\ufe0f Watch now: https://www.youtube.com/watch?v={vid}\n"
         "\U0001f44d Like, share with your friends & subscribe for more!"
     )
+    # thumbnail photo + caption instead of the link card (the card showed only YouTube's generic text)
+    for q in ("maxresdefault", "hqdefault"):
+        data = {"chat_id": CFG["chat_id"], "photo": f"https://i.ytimg.com/vi/{vid}/{q}.jpg",
+                "caption": text, "parse_mode": "HTML"}
+        if CFG.get("topic_id"):
+            data["message_thread_id"] = CFG["topic_id"]
+        try:
+            tg("sendPhoto", data)
+            print("Sent video photo:", vid)
+            return
+        except Exception as e:
+            print("YouTube photo", q, "failed:", e)
     send(text)
 
 
