@@ -166,7 +166,7 @@ _KEY = re.compile(r"(₹\s?[\d,]+(?:\.\d+)?(?:\s?(?:lakh|crore|cr))?"
 
 def style_v2(cfg):
     """New style: always with STYLE_V2=1 (previews) or config "style_v2": true; or from config "style_v2_from" (YYYY-MM-DD)."""
-    if os.environ.get("STYLE_V2", "").strip() == "1" or cfg.get("style_v2"):
+    if os.environ.get("STYLE_V2", "").strip() in ("1", "2") or cfg.get("style_v2"):
         return True
     frm = str(cfg.get("style_v2_from") or "")
     return bool(frm) and today() >= frm
@@ -217,14 +217,98 @@ def style_answers(text):
     return "━━━━━━━━━━━━━━".join(out)
 
 
-def send_item(t, m, cfg):
+def style_v3(cfg):
+    """Banner image + bold poll questions with a tag line: STYLE_V2=2 (previews), config "style_v3": true,
+    or from config "style_v3_from" (YYYY-MM-DD)."""
+    if os.environ.get("STYLE_V2", "").strip() == "2" or cfg.get("style_v3"):
+        return True
+    frm = str(cfg.get("style_v3_from") or "")
+    return bool(frm) and today() >= frm
+
+
+_UB = {**{chr(65 + i): chr(0x1D5D4 + i) for i in range(26)},
+       **{chr(97 + i): chr(0x1D5EE + i) for i in range(26)},
+       **{chr(48 + i): chr(0x1D7EC + i) for i in range(10)}}
+
+
+def ubold(x):
+    """Bold-looking text for places Telegram can't format (poll questions)."""
+    return "".join(_UB.get(c, c) for c in x)
+
+
+def _u16(x):
+    return len(x.encode("utf-16-le")) // 2
+
+
+def style_poll_q(q, total):
+    """'Q1. Item (b): ...' -> '🎯 Q1 of 5 · Case (b)' tag line + bold question stem (kept within 300)."""
+    m = re.match(r"^Q(\d+)\.\s*(?:Item \(([a-z])\):\s*)?(.*)$", q, re.S)
+    if not m:
+        return q
+    n, item, body = m.groups()
+    tag = ubold(f"Q{n} of {total}" + (f" · Case ({item})" if item else ""))
+    tag = "🎯 " + tag
+    stem, sep, rest = body.partition("\n\n")
+    for cand in (tag + "\n\n" + ubold(stem) + sep + rest, tag + "\n\n" + body):
+        if _u16(cand) <= 300:
+            return cand
+    return q
+
+
+def send_photo_file(t, path, caption=None):
+    """sendPhoto with a local file (multipart upload)."""
+    token = os.environ.get("BOT_TOKEN", "").strip()
+    if not token:
+        sys.exit("BOT_TOKEN is not set.")
+    bnd = "----mcqbot" + str(int(time.time() * 1000))
+    parts = []
+    for k, v in {**t, "caption": caption}.items():
+        if v is None:
+            continue
+        parts.append(f'--{bnd}\r\nContent-Disposition: form-data; name="{k}"\r\n\r\n{v}\r\n'.encode())
+    with open(path, "rb") as f:
+        data = f.read()
+    parts.append(f'--{bnd}\r\nContent-Disposition: form-data; name="photo"; filename="banner.png"\r\n'
+                 f'Content-Type: image/png\r\n\r\n'.encode() + data + b"\r\n")
+    parts.append(f"--{bnd}--\r\n".encode())
+    req = urllib.request.Request(f"https://api.telegram.org/bot{token}/sendPhoto", data=b"".join(parts),
+                                 headers={"Content-Type": f"multipart/form-data; boundary={bnd}"})
+    for attempt in range(3):
+        try:
+            with urllib.request.urlopen(req, timeout=60) as r:
+                res = json.load(r)
+        except urllib.error.HTTPError as err:
+            res = json.load(err)
+        except (urllib.error.URLError, TimeoutError) as err:
+            res = {"ok": False, "description": str(err)}
+        if res.get("ok"):
+            return res["result"]["message_id"]
+        time.sleep(5)
+    raise RuntimeError(f"Telegram sendPhoto failed: {res.get('description')}")
+
+
+def send_banner(t, cfg, day):
+    """Day banner made with banner.py (Pillow). Skipped quietly if Pillow is missing or anything fails."""
+    try:
+        import banner
+        path = banner.make(day, os.path.join(HERE, f"banner-day-{int(day['day']):02d}.png"),
+                           answer_label=cfg.get("answer_time_label", "4:00 PM").replace(":00", "") + " Answers",
+                           question_label=cfg.get("next_post_label", "10:00 AM").replace(":00", "") + " Questions")
+        return send_photo_file(t, path)
+    except Exception as ex:
+        print("banner skipped:", ex)
+        return None
+
+
+def send_item(t, m, cfg, total=5):
     if m["type"] == "text":
         text = m["text"].replace("answers at 8:30 PM", "answers at " + cfg.get("answer_time_label", "5:30 PM"))
         if cfg.get("html") and style_v2(cfg):
             text = style_case(text)
         return api("sendMessage", **t, text=text, disable_web_page_preview=True,
                    parse_mode="HTML" if cfg.get("html") else None)["message_id"]
-    return api("sendPoll", **t, question=m["question"], options=[{"text": o} for o in m["options"]],
+    q = style_poll_q(m["question"], total) if style_v3(cfg) else m["question"]
+    return api("sendPoll", **t, question=q, options=[{"text": o} for o in m["options"]],
                is_anonymous=cfg.get("anonymous_polls", True), type="quiz",
                correct_option_id=m["correct"], explanation=(m.get("explanation") or "")[:200] or None)["message_id"]
 
@@ -263,9 +347,14 @@ def do_post():
     if st["sent"] >= len(day["morning"]):
         print(f"{date}: Day {day['day']} already posted.")
         return
+    total = sum(1 for x in day["morning"] if x["type"] == "quiz")
+    if st["sent"] == 0 and "banner" not in st and style_v3(cfg):
+        st["banner"] = send_banner(t, cfg, day)
+        save(STATE, state)
+        time.sleep(1)
     for i in range(st["sent"], len(day["morning"])):
         m = day["morning"][i]
-        mid = send_item(t, m, cfg)
+        mid = send_item(t, m, cfg, total)
         if i == 0:
             st["head"] = mid
         if m["type"] == "quiz":
@@ -396,8 +485,11 @@ def do_test():
     if not day:
         sys.exit("No day found.")
     t = target(cfg)
+    total = sum(1 for x in day["morning"] if x["type"] == "quiz")
+    if style_v3(cfg):
+        send_banner(t, cfg, day)
     for m in day["morning"]:
-        send_item(t, m, cfg)
+        send_item(t, m, cfg, total)
         time.sleep(1)
     text, is_html = build_answers(cfg, day, [], [])
     for part in split(text):
