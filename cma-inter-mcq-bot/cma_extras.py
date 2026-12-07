@@ -40,6 +40,24 @@ def fetch(url):
         return r.read().decode("utf-8", errors="replace")
 
 
+def send_video(cfg, vid, caption, topic):
+    """Post a YouTube video as its thumbnail photo + caption (no generic link card). Falls back to text."""
+    for q in ("maxresdefault", "hqdefault"):
+        data = {"chat_id": cfg["chat_id"], "photo": f"https://i.ytimg.com/vi/{vid}/{q}.jpg",
+                "caption": caption, "parse_mode": "HTML"}
+        if topic:
+            data["message_thread_id"] = topic
+        try:
+            req = urllib.request.Request(f"https://api.telegram.org/bot{TOKEN}/sendPhoto",
+                                         data=urllib.parse.urlencode(data).encode())
+            with urllib.request.urlopen(req, timeout=30) as r:
+                if json.load(r).get("ok"):
+                    return
+        except Exception as e:
+            print("YouTube photo", q, "failed:", e)
+    send(cfg, caption, topic, preview=False)
+
+
 def send(cfg, text, topic, preview=False):
     data = {"chat_id": cfg["chat_id"], "text": text, "parse_mode": "HTML",
             "disable_web_page_preview": "false" if preview else "true"}
@@ -162,7 +180,7 @@ def check_youtube(state, cfg):
                 f"{html.escape(title)}\n\n"
                 f"▶️ Watch now: https://www.youtube.com/watch?v={vid}\n"
                 "👍 Like, share with your friends & subscribe for more!")
-        send(cfg, text, cfg["topics"]["updates"], preview=True)
+        send_video(cfg, vid, text, cfg["topics"]["updates"])
 
 
 def post_notice(cfg):
