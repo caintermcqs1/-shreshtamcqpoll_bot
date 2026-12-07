@@ -77,7 +77,22 @@ def make(day, out, answer_label="4 PM Answers", question_label="10 AM Questions"
         d.rounded_rectangle((x, cy, x + w, cy + 50), radius=25, outline=GOLD, width=2)
         d.text((x + 22, cy + 8), chip, font=cf, fill=WHITE)
         x += w + 16
-    d.text((W - 70, 590), "SHRESHTA", font=_font(True, 34), fill=GOLD, anchor="rs")
+    logo = os.path.join(HERE, "logo.jpg")
+    if os.path.exists(logo):
+        lg = Image.open(logo).convert("RGB")
+        lw = 300
+        lg = lg.resize((lw, int(lw * lg.height / lg.width)), Image.LANCZOS)
+        pad = 18
+        cw, ch = lg.width + 2 * pad, lg.height + 2 * pad
+        card = Image.new("RGB", (cw, ch), (255, 255, 255))
+        card.paste(lg, (pad, pad))
+        mask = Image.new("L", (cw, ch), 0)
+        ImageDraw.Draw(mask).rounded_rectangle((0, 0, cw - 1, ch - 1), radius=28, fill=255)
+        cx, cy0 = W - cw - 60, 52
+        d.rounded_rectangle((cx - 4, cy0 - 4, cx + cw + 3, cy0 + ch + 3), radius=32, fill=GOLD)
+        im.paste(card, (cx, cy0), mask)
+    else:
+        d.text((W - 70, 590), "SHRESHTA", font=_font(True, 34), fill=GOLD, anchor="rs")
     d.text((W - 70, 612), date.fromisoformat(day["date"]).strftime("%a, %d %b %Y"), font=_font(False, 22),
            fill=LIGHT, anchor="rs")
     im.save(out, optimize=True)
