@@ -35,6 +35,12 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Banner tools (Pillow + font)
+        continue-on-error: true
+        run: |
+          pip install -q pillow
+          mkdir -p fonts
+          for f in Bold Medium; do curl -sfL -o fonts/Poppins-$f.ttf https://raw.githubusercontent.com/google/fonts/main/ofl/poppins/Poppins-$f.ttf || true; done
       - name: Post today's case / MCQs and polls
         run: python bot.py post
         env:
