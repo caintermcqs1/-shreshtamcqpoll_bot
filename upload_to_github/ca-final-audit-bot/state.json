@@ -313,7 +313,8 @@
           "correct": 1
         }
       ],
-      "head": 168311
+      "head": 168311,
+      "answered": true
     }
   }
 }
