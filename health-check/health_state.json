@@ -1,7 +1,7 @@
 {
   "date": "2026-12-08",
   "tries": {
-    "dta_mcq": 2
+    "dta_mcq": 3
   },
   "alerted": [
     "dta_mcq"
