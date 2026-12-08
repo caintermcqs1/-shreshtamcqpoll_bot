@@ -4,7 +4,8 @@
     "dta_mcq": 3
   },
   "alerted": [
-    "dta_mcq"
+    "dta_mcq",
+    "dta_mcq:gaveup"
   ],
   "fixed": [],
   "runs_reported": [
