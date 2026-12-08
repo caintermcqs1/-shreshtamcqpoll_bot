@@ -1,6 +1,6 @@
 {
   "fact_index": 1,
-  "last_fact_date": "2026-12-07",
+  "last_fact_date": "2026-12-08",
   "icai_fail_count": 0,
   "yt_channel_id": "UCWknnb47A6xz1vXUaheVm0g",
   "icai_seen": [
@@ -43,7 +43,8 @@
     "Advanced Integrated Course on Information Technology and Soft Skills (Advanced ICITSS) - Adv. Information Technology Test – Computer Based Mode (CBT) - (14-11-2026)",
     "Illustrative Format of the Practitioner's Report on Independent Validation of the process adopted for implementation of Ind AS - (28-11-2026)",
     "Success at CA. Exam - Virtual Sessions for students appearing in CA Intermediate for January 2027 Examinations starting from 15th December, 2026. - (30-11-2026)",
-    "Recruitment of Managing Director in Indian Institute of Insolvency Professionals of ICAI (IIIPI). - (07-12-2026)"
+    "Recruitment of Managing Director in Indian Institute of Insolvency Professionals of ICAI (IIIPI). - (07-12-2026)",
+    "Success at CA Exam BoS - Virtual Sessions for students appearing in CA Foundation January 2027 Examination. - (08-12-2026)"
   ],
   "yt_seen": [
     "5s8kirlXceY",
@@ -99,9 +100,9 @@
     "hj7BNJ4KB48",
     "UXSkq9-OvKA"
   ],
-  "next_kind_g1": "fact",
-  "next_kind_g2": "fact",
-  "fact_cycle": 23,
+  "next_kind_g1": "tip",
+  "next_kind_g2": "tip",
+  "fact_cycle": 24,
   "motivation_index": 25,
   "tip_index_g1": 13,
   "promo_index": 2,
@@ -109,8 +110,8 @@
   "study_last_date": "2026-12-08",
   "tip_index_g2": 12,
   "yt_page_seeded": true,
-  "fact_index_g1": 11,
-  "fact_index_g2": 11,
+  "fact_index_g1": 12,
+  "fact_index_g2": 12,
   "icai_seeded": [
     "https://www.icai.org/category/announcements",
     "https://www.icai.org/category/bos-important-announcements"
