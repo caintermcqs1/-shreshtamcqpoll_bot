@@ -11,7 +11,8 @@
     "cma_study:gaveup"
   ],
   "fixed": [
-    "dta_mcq"
+    "dta_mcq",
+    "cma_study"
   ],
   "runs_reported": [
     43815006665,
