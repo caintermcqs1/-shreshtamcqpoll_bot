@@ -279,8 +279,17 @@ def send_document(path, caption):
     parts.append(f"--{b}--\r\n".encode())
     req = urllib.request.Request(f"https://api.telegram.org/bot{token}/sendDocument", data=b"".join(parts),
                                  headers={"Content-Type": f"multipart/form-data; boundary={b}"})
-    with urllib.request.urlopen(req, timeout=120) as r:
-        print("sendDocument:", json.load(r).get("ok"))
+    for attempt in range(4):          # retry: Telegram uploads sometimes get "connection reset"
+        try:
+            with urllib.request.urlopen(req, timeout=120) as r:
+                print("sendDocument:", json.load(r).get("ok"))
+            return
+        except Exception as e:
+            print("sendDocument attempt", attempt + 1, "failed:", e)
+            if attempt == 3:
+                raise
+            import time
+            time.sleep(15)
 
 
 def parse(a, today):
@@ -293,7 +302,14 @@ def parse(a, today):
 
 if __name__ == "__main__":
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
-    today = dt.datetime.now(IST).date()
+    now = dt.datetime.now(IST)
+    today = now.date()
+    if args and args[0] == "auto":
+        # scheduled run (10 PM). GitHub sometimes starts it hours late – after midnight it is still for the day before.
+        if now.hour < 12:
+            today -= dt.timedelta(days=1)
+        args = ["week"] if today.weekday() == 6 else [today.isoformat()]
+        print("auto ->", args[0], "(for", today, ")")
     if args and args[0] == "week":
         end = today
         start = today - dt.timedelta(days=today.weekday())
