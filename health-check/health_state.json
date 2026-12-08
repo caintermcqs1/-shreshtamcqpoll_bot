@@ -2,7 +2,7 @@
   "date": "2026-12-08",
   "tries": {
     "dta_mcq": 3,
-    "cma_study": 1
+    "cma_study": 2
   },
   "alerted": [
     "dta_mcq",
