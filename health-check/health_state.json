@@ -1,7 +1,11 @@
 {
   "date": "2026-12-08",
-  "tries": {},
-  "alerted": [],
+  "tries": {
+    "dta_mcq": 1
+  },
+  "alerted": [
+    "dta_mcq"
+  ],
   "fixed": [],
   "runs_reported": [
     43815006665,
