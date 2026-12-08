@@ -34,7 +34,7 @@ jobs:
           BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
         run: |
           if [ "${{ github.event_name }}" = "schedule" ]; then
-            if [ "$(TZ=Asia/Kolkata date +%u)" = "7" ]; then python backup/make_backup.py week --send; else python backup/make_backup.py today --send; fi
+            python backup/make_backup.py auto --send   # today (or yesterday if GitHub started it after midnight); Sunday = whole week
           else
             python backup/make_backup.py ${{ inputs.start }} ${{ inputs.end }} --send
           fi
