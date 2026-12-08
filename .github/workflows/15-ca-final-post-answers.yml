@@ -13,22 +13,43 @@ on:
 permissions:
   contents: write
 
-concurrency:
-  group: ca-final-bot
-  cancel-in-progress: false
-
 defaults:
   run:
     working-directory: upload_to_github/ca-final-audit-bot
 
 jobs:
-  answers:
+  wait:
+    # waits OUTSIDE the lock, so a waiting run never blocks the other CA Final Audit workflow
     runs-on: ubuntu-latest
+    outputs:
+      go: ${{ steps.w.outputs.go }}
     steps:
-      - name: Wait until 5:30 PM IST
-        if: github.event_name == 'schedule' || github.actor == 'github-actions[bot]'
+      - name: Wait until 5:30 PM IST (skip if this run started more than 2.5 hours early)
+        id: w
         working-directory: .
-        run: python3 -c "import datetime as d,time;z=d.timezone(d.timedelta(hours=5,minutes=30));n=d.datetime.now(z);t=n.replace(hour=17,minute=30,second=0,microsecond=0);w=max(0,(t-n).total_seconds());print('Waiting',int(w),'seconds');time.sleep(w)"
+        env:
+          TIMED: ${{ github.event_name == 'schedule' || github.actor == 'github-actions[bot]' }}
+        run: |
+          python3 - <<'PY'
+          import datetime as d, os, time
+          z = d.timezone(d.timedelta(hours=5, minutes=30))
+          n = d.datetime.now(z)
+          t = n.replace(hour=17, minute=30, second=0, microsecond=0)
+          w = max(0, (t - n).total_seconds()) if os.environ.get("TIMED") == "true" else 0
+          go = w <= 9000
+          print("Waiting", int(w), "seconds" if go else "seconds – too early, skipping (a later run will post)")
+          if go:
+              time.sleep(w)
+          open(os.environ["GITHUB_OUTPUT"], "a").write(f"go={'true' if go else 'false'}\n")
+          PY
+  answers:
+    needs: wait
+    if: needs.wait.outputs.go == 'true'
+    runs-on: ubuntu-latest
+    concurrency:
+      group: ca-final-bot
+      cancel-in-progress: false
+    steps:
       - uses: actions/checkout@v4
         with:
           ref: main
