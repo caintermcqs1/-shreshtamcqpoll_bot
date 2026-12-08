@@ -7,7 +7,8 @@
   "alerted": [
     "dta_mcq",
     "dta_mcq:gaveup",
-    "cma_study"
+    "cma_study",
+    "cma_study:gaveup"
   ],
   "fixed": [
     "dta_mcq"
