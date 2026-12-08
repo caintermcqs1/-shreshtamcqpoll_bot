@@ -99,6 +99,8 @@
     "2026-12-07:fact:g1": true,
     "2026-12-07:fact:g2": true,
     "2026-12-08:countdown:g1": true,
-    "2026-12-08:countdown:g2": true
+    "2026-12-08:countdown:g2": true,
+    "2026-12-08:study:g1": true,
+    "2026-12-08:study:g2": true
   }
 }
