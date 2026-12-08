@@ -7,7 +7,9 @@
     "dta_mcq",
     "dta_mcq:gaveup"
   ],
-  "fixed": [],
+  "fixed": [
+    "dta_mcq"
+  ],
   "runs_reported": [
     43815006665,
     46665468790,
