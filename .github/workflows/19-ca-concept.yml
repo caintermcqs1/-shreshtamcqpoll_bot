@@ -38,21 +38,24 @@ jobs:
           import datetime as d,time
           z=d.timezone(d.timedelta(hours=5,minutes=30)); n=d.datetime.now(z)
           t=n.replace(hour=8,minute=58,second=0,microsecond=0)
-          w=max(0,(t-n).total_seconds()); print('Waiting',int(w),'seconds'); time.sleep(w)"
+          w=max(0,(t-n).total_seconds()); print('Waiting',int(w),'seconds'); (open(__import__('os').environ['GITHUB_ENV'],'a').write('SKIP_RUN=1\n'),print('Too early (over 2.5 h before post time) - skipping; a later run will post')) if w>9000 else time.sleep(w)"
       - uses: actions/checkout@v4
+        if: env.SKIP_RUN != '1'
         with:
           ref: main
       - uses: actions/setup-python@v5
+        if: env.SKIP_RUN != '1'
         with:
           python-version: "3.12"
       - name: Post Concept of the Day
+        if: env.SKIP_RUN != '1'
         run: python concept.py post
         env:
           BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
           WAIT: ${{ (github.event_name == 'schedule' || github.actor == 'github-actions[bot]') && '1' || '0' }}
           DATE: ${{ inputs.date }}
       - name: Save progress
-        if: always()
+        if: (always()) && env.SKIP_RUN != '1'
         run: |
           git config user.name mcq-bot
           git config user.email mcq-bot@users.noreply.github.com
