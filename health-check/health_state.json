@@ -1,11 +1,13 @@
 {
   "date": "2026-12-08",
   "tries": {
-    "dta_mcq": 3
+    "dta_mcq": 3,
+    "cma_study": 1
   },
   "alerted": [
     "dta_mcq",
-    "dta_mcq:gaveup"
+    "dta_mcq:gaveup",
+    "cma_study"
   ],
   "fixed": [
     "dta_mcq"
