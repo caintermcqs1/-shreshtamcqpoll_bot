@@ -98,6 +98,31 @@ def send(text, preview=False, where="general"):
     return res["result"]["message_id"]
 
 
+def post_broadcast(state):
+    """One-off message (broadcast.json, trusted HTML) to all promo targets: CA Inter, CMA Inter and FRATERNITY General.
+    Each target is sent once per broadcast id, so a re-run only retries the groups that failed."""
+    b = load(os.path.join(HERE, "broadcast.json"), {})
+    bid, text = b.get("id"), (b.get("text") or "").strip()
+    if not bid or not text:
+        print("broadcast.json is empty")
+        return
+    targets = load(os.path.join(HERE, "promos_v2.json"), {}).get("targets", [])
+    done = state.setdefault("broadcast_done", [])
+    for t in targets:
+        key = f"{bid}:{t['id']}"
+        if key in done:
+            continue
+        try:
+            if t["chat_id"] == "main":
+                send(text, preview=False)
+            else:
+                tg_send(t["chat_id"], text, preview=False)
+            done.append(key)
+            print("Broadcast sent to", t["name"])
+        except Exception as ex:
+            print(f"Broadcast to {t['id']} failed:", ex)
+
+
 def post_notice():
     """Post notice.txt (trusted HTML written by us) and pin it with a notification to all members."""
     with open(os.path.join(HERE, "notice.txt"), encoding="utf-8") as f:
@@ -587,6 +612,15 @@ def main():
             check_youtube(state, cfg)
         finally:
             save_state(state)
+        return
+    if mode == "broadcast":
+        try:
+            post_broadcast(state)
+        finally:
+            save_state(state)
+        return
+    if mode == "broadcastpreview":
+        tg_send("-1004340727881", load(os.path.join(HERE, "broadcast.json"), {}).get("text", ""), preview=False)
         return
     if mode == "promopreview":
         # show the approved promos exactly as students get them, in the MCQ'S poll group (admin preview)
