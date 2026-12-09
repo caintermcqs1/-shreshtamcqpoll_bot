@@ -23,7 +23,7 @@ on:
       mode:
         description: "What to post"
         type: choice
-        options: [check, fact, study, promo, all, notice, announce, youtube, promopreview, review, reviewpreview]
+        options: [check, fact, study, promo, all, notice, announce, youtube, promopreview, review, reviewpreview, broadcast, broadcastpreview]
         default: check
 
 permissions:
