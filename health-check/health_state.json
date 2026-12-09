@@ -1,24 +1,12 @@
 {
-  "date": "2026-12-08",
-  "tries": {
-    "dta_mcq": 3,
-    "cma_study": 3
-  },
-  "alerted": [
-    "dta_mcq",
-    "dta_mcq:gaveup",
-    "cma_study",
-    "cma_study:gaveup"
-  ],
-  "fixed": [
-    "dta_mcq",
-    "cma_study"
-  ],
+  "date": "2026-12-09",
+  "tries": {},
+  "alerted": [],
+  "fixed": [],
   "runs_reported": [
     43815006665,
     46665468790,
     46829915632,
     47992980584
-  ],
-  "summary_sent": true
+  ]
 }
