@@ -262,7 +262,7 @@ def send_photo_file(t, path, caption=None):
         sys.exit("BOT_TOKEN is not set.")
     bnd = "----mcqbot" + str(int(time.time() * 1000))
     parts = []
-    for k, v in {**t, "caption": caption}.items():
+    for k, v in {**t, "caption": caption, "parse_mode": "HTML" if caption else None}.items():
         if v is None:
             continue
         parts.append(f'--{bnd}\r\nContent-Disposition: form-data; name="{k}"\r\n\r\n{v}\r\n'.encode())
@@ -287,14 +287,14 @@ def send_photo_file(t, path, caption=None):
     raise RuntimeError(f"Telegram sendPhoto failed: {res.get('description')}")
 
 
-def send_banner(t, cfg, day):
+def send_banner(t, cfg, day, caption=None):
     """Day banner made with banner.py (Pillow). Skipped quietly if Pillow is missing or anything fails."""
     try:
         import banner
         path = banner.make(day, os.path.join(HERE, f"banner-day-{int(day['day']):02d}.png"),
                            answer_label=cfg.get("answer_time_label", "4:00 PM").replace(":00", "") + " Answers",
                            question_label=cfg.get("next_post_label", "10:00 AM").replace(":00", "") + " Questions")
-        return send_photo_file(t, path)
+        return send_photo_file(t, path, caption)
     except Exception as ex:
         print("banner skipped:", ex)
         return None
@@ -349,7 +349,13 @@ def do_post():
         return
     total = sum(1 for x in day["morning"] if x["type"] == "quiz")
     if st["sent"] == 0 and "banner" not in st and style_v3(cfg):
-        st["banner"] = send_banner(t, cfg, day)
+        # the header text goes as the banner's caption (one post instead of image + repeated text)
+        m0 = day["morning"][0]
+        cap = m0["text"] if m0["type"] == "text" and len(re.sub(r"<[^>]+>", "", m0["text"])) <= 1000 else None
+        st["banner"] = send_banner(t, cfg, day, caption=cap)
+        if st["banner"] and cap:
+            st["head"] = st["banner"]
+            st["sent"] = 1
         save(STATE, state)
         time.sleep(1)
     for i in range(st["sent"], len(day["morning"])):
@@ -486,9 +492,13 @@ def do_test():
         sys.exit("No day found.")
     t = target(cfg)
     total = sum(1 for x in day["morning"] if x["type"] == "quiz")
+    items = day["morning"]
     if style_v3(cfg):
-        send_banner(t, cfg, day)
-    for m in day["morning"]:
+        m0 = items[0]
+        cap = m0["text"] if m0["type"] == "text" and len(re.sub(r"<[^>]+>", "", m0["text"])) <= 1000 else None
+        if send_banner(t, cfg, day, caption=cap) and cap:
+            items = items[1:]
+    for m in items:
         send_item(t, m, cfg, total)
         time.sleep(1)
     text, is_html = build_answers(cfg, day, [], [])
