@@ -114,11 +114,12 @@ def post_broadcast(state):
             continue
         try:
             if t["chat_id"] == "main":
-                send(text, preview=False)
+                mid = send(text, preview=False)
             else:
-                tg_send(t["chat_id"], text, preview=False)
+                mid = tg_send(t["chat_id"], text, preview=False)
             done.append(key)
-            print("Broadcast sent to", t["name"])
+            state.setdefault("broadcast_ids", {})[key] = mid   # kept so the message can be edited later
+            print("Broadcast sent to", t["name"], "message", mid)
         except Exception as ex:
             print(f"Broadcast to {t['id']} failed:", ex)
 
@@ -269,6 +270,7 @@ def tg_send(chat_id, text, preview=True):
     if not res.get("ok"):
         raise RuntimeError(res)
     print("Sent to", chat_id, ":", text.splitlines()[0][:60])
+    return res["result"]["message_id"]
 
 
 def promo_v2_approved():
