@@ -177,6 +177,14 @@
   "broadcast_done": [
     "econ-marathon-2026-12-09:ca",
     "econ-marathon-2026-12-09:cma",
-    "econ-marathon-2026-12-09:frat"
-  ]
+    "econ-marathon-2026-12-09:frat",
+    "econ-marathon-2026-12-09-www:ca",
+    "econ-marathon-2026-12-09-www:cma",
+    "econ-marathon-2026-12-09-www:frat"
+  ],
+  "broadcast_ids": {
+    "econ-marathon-2026-12-09-www:ca": 6611,
+    "econ-marathon-2026-12-09-www:cma": 1346,
+    "econ-marathon-2026-12-09-www:frat": 168522
+  }
 }
