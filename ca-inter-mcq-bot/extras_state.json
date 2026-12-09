@@ -173,5 +173,10 @@
     "2026-12-06:cma",
     "2026-12-06:frat"
   ],
-  "review_last_date": "2026-12-06"
+  "review_last_date": "2026-12-06",
+  "broadcast_done": [
+    "econ-marathon-2026-12-09:ca",
+    "econ-marathon-2026-12-09:cma",
+    "econ-marathon-2026-12-09:frat"
+  ]
 }
