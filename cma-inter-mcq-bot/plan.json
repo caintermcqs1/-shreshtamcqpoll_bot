@@ -3846,5 +3846,509 @@
    }
   ],
   "remember": "Corp. Accounting: Bonus shares never from revaluation reserve (Sec 63) | Corp. Accounting: Goodwill = Super profit × Years' purchase | Audit: Removal before term – Central Govt approval + special resolution (Sec 140(1)) | Audit: Sec 144 – auditor cannot do internal audit for the company"
+ },
+ {
+  "day": 28,
+  "group": "Group 1",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Direct Taxation (P7A)",
+    "topic": "Sec 80TTB – senior citizens",
+    "q": "Under the old regime, deduction u/s 80TTB for a resident senior citizen on interest on deposits is up to:",
+    "o": [
+     "₹10,000",
+     "₹1,00,000",
+     "₹50,000",
+     "₹40,000"
+    ],
+    "ans": 2,
+    "why": "Sec 80TTB allows up to ₹50,000 of interest on deposits for resident senior citizens (80TTA does not apply to them).",
+    "trap": "₹10,000 is the 80TTA limit on savings account interest for others.",
+    "source": "CMA Inter P7 – Deductions",
+    "exp": "Sec 80TTB allows up to ₹50,000 of interest on deposits for resident senior citizens (80TTA does not apply to them)."
+   },
+   {
+    "subject": "Direct Taxation (P7A)",
+    "topic": "Long-term capital loss – set-off",
+    "q": "A long-term capital loss can be set off against:",
+    "o": [
+     "Only long-term capital gains",
+     "Short-term and long-term capital gains",
+     "Any income",
+     "Salary income"
+    ],
+    "ans": 0,
+    "why": "Sec 70(3) and 74: LTCL can be set off only against LTCG, and the balance is carried forward for 8 years.",
+    "trap": "A short-term capital loss can be set off against both STCG and LTCG – not the other way round.",
+    "source": "CMA Inter P7 – Set-off and carry forward",
+    "exp": "Sec 70(3) and 74: LTCL can be set off only against LTCG, and the balance is carried forward for 8 years."
+   },
+   {
+    "subject": "Indirect Taxation (P7B)",
+    "topic": "Place of supply – general rule",
+    "q": "A supplier in Delhi provides a service (general rule applies) to a registered recipient in Mumbai. Place of supply:",
+    "o": [
+     "Delhi",
+     "Supplier's choice",
+     "Where the service is performed",
+     "Maharashtra"
+    ],
+    "ans": 3,
+    "why": "Sec 12(2) IGST Act: for a registered recipient, place of supply is the location of the recipient – Maharashtra. So it is an inter-State supply (IGST).",
+    "trap": "For an unregistered recipient, use the address on record, else the supplier's location.",
+    "source": "CMA Inter P7 – GST place of supply",
+    "exp": "Sec 12(2) IGST Act: for a registered recipient, place of supply is the location of the recipient – Maharashtra. So it is an inter-State supply (IGST)."
+   },
+   {
+    "subject": "Indirect Taxation (P7B)",
+    "topic": "Tax invoice – services",
+    "q": "A tax invoice for a taxable service (normal supplier) must be issued within:",
+    "o": [
+     "45 days",
+     "30 days from the date of supply",
+     "60 days",
+     "7 days"
+    ],
+    "ans": 1,
+    "why": "Rule 47: within 30 days of supply of services. Insurers, banks, financial institutions and NBFCs get 45 days.",
+    "trap": "45 days applies only to the notified financial sector suppliers.",
+    "source": "CMA Inter P7 – GST invoice",
+    "exp": "Rule 47: within 30 days of supply of services. Insurers, banks, financial institutions and NBFCs get 45 days."
+   }
+  ],
+  "remember": "Direct Tax: Sec 80TTB – up to ₹50,000 interest on deposits for resident senior citizens | Direct Tax: LTCL can be set off only against LTCG; carry forward 8 years | Indirect Tax: Registered recipient – place of supply = recipient's location | Indirect Tax: Service invoice within 30 days (45 days for banks, insurers, NBFCs)"
+ },
+ {
+  "day": 28,
+  "group": "Group 2",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Financial Management (P11A)",
+    "topic": "Cost of equity – Gordon",
+    "q": "Expected dividend D1 = ₹5, share price ₹50, growth 8%. Cost of equity:",
+    "o": [
+     "10%",
+     "18%",
+     "8%",
+     "18.8%"
+    ],
+    "ans": 1,
+    "why": "Ke = D1 ÷ P0 + g = 5 ÷ 50 + 8% = 10% + 8% = 18%.",
+    "trap": "Use D1 (next year's dividend). If D0 is given, first grow it: D1 = D0 × (1 + g).",
+    "source": "CMA Inter P11 – Cost of capital",
+    "exp": "Ke = D1 ÷ P0 + g = 5 ÷ 50 + 8% = 10% + 8% = 18%."
+   },
+   {
+    "subject": "Financial Management (P11A)",
+    "topic": "Payback period",
+    "q": "Investment ₹1,00,000; annual cash inflow ₹25,000 (even). Payback period:",
+    "o": [
+     "25 years",
+     "2.5 years",
+     "5 years",
+     "4 years"
+    ],
+    "ans": 3,
+    "why": "Payback = Investment ÷ Annual cash inflow = 1,00,000 ÷ 25,000 = 4 years.",
+    "trap": "Payback ignores cash flows after the payback period and the time value of money.",
+    "source": "CMA Inter P11 – Capital budgeting",
+    "exp": "Payback = Investment ÷ Annual cash inflow = 1,00,000 ÷ 25,000 = 4 years."
+   },
+   {
+    "subject": "Business Data Analytics (P11B)",
+    "topic": "Median",
+    "q": "The median of 4, 8, 6, 10 and 2 is:",
+    "o": [
+     "6",
+     "8",
+     "5",
+     "30"
+    ],
+    "ans": 0,
+    "why": "Arrange in order: 2, 4, 6, 8, 10. The middle (3rd) value is 6.",
+    "trap": "Always sort the data first – the middle of the unsorted list (6) matches here only by chance.",
+    "source": "CMA Inter P11 – Descriptive statistics",
+    "exp": "Arrange in order: 2, 4, 6, 8, 10. The middle (3rd) value is 6."
+   },
+   {
+    "subject": "Business Data Analytics (P11B)",
+    "topic": "Correlation coefficient – range",
+    "q": "The value of Karl Pearson's correlation coefficient lies between:",
+    "o": [
+     "0 and 1",
+     "−∞ and +∞",
+     "−1 and +1",
+     "0 and 100"
+    ],
+    "ans": 2,
+    "why": "r lies between −1 (perfect negative) and +1 (perfect positive). r = 0 means no linear relationship.",
+    "trap": "r = 0 does not mean no relationship at all – only no LINEAR one.",
+    "source": "CMA Inter P11 – Correlation",
+    "exp": "r lies between −1 (perfect negative) and +1 (perfect positive). r = 0 means no linear relationship."
+   }
+  ],
+  "remember": "FM: Gordon – Ke = D1 ÷ P0 + g | FM: Payback (even inflows) = Investment ÷ Annual inflow | BDA: Median – sort the data first, then take the middle value | BDA: Pearson's r lies between −1 and +1"
+ },
+ {
+  "day": 29,
+  "group": "Group 1",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Cost Accounting (P8)",
+    "topic": "Material issue – FIFO",
+    "q": "Opening stock 100 units @ ₹10; purchase 200 units @ ₹12; issue 150 units. Value of issue under FIFO:",
+    "o": [
+     "₹1,750",
+     "₹1,800",
+     "₹1,600",
+     "₹1,500"
+    ],
+    "ans": 2,
+    "why": "FIFO: 100 × ₹10 + 50 × ₹12 = 1,000 + 600 = ₹1,600.",
+    "trap": "₹1,800 prices all 150 units at the latest rate (that is LIFO here).",
+    "source": "CMA Inter P8 – Material pricing",
+    "exp": "FIFO: 100 × ₹10 + 50 × ₹12 = 1,000 + 600 = ₹1,600."
+   },
+   {
+    "subject": "Cost Accounting (P8)",
+    "topic": "Blanket overhead rate",
+    "q": "A single overhead absorption rate used for the whole factory is called a:",
+    "o": [
+     "Blanket rate",
+     "Departmental rate",
+     "Supplementary rate",
+     "Standard rate"
+    ],
+    "ans": 0,
+    "why": "A blanket (plant-wide) rate uses one rate for all departments. It is accurate only when products pass through departments uniformly.",
+    "trap": "A supplementary rate is used to adjust under- or over-absorption.",
+    "source": "CMA Inter P8 – Overheads",
+    "exp": "A blanket (plant-wide) rate uses one rate for all departments. It is accurate only when products pass through departments uniformly."
+   },
+   {
+    "subject": "Cost Accounting (P8)",
+    "topic": "Bin card",
+    "q": "A bin card records:",
+    "o": [
+     "Only issues to production",
+     "Value only",
+     "Both quantity and value",
+     "Quantity only"
+    ],
+    "ans": 3,
+    "why": "The bin card, kept by the storekeeper, records receipts, issues and balance in QUANTITY only. The stores ledger (costing dept.) records quantity and value.",
+    "trap": "Stores ledger = quantity + value; bin card = quantity only.",
+    "source": "CMA Inter P8 – Material control",
+    "exp": "The bin card, kept by the storekeeper, records receipts, issues and balance in QUANTITY only. The stores ledger (costing dept.) records quantity and value."
+   },
+   {
+    "subject": "Cost Accounting (P8)",
+    "topic": "Economic batch quantity",
+    "q": "In the Economic Batch Quantity formula, which cost replaces the 'ordering cost' of EOQ?",
+    "o": [
+     "Carrying cost",
+     "Set-up cost per batch",
+     "Material cost",
+     "Labour cost"
+    ],
+    "ans": 1,
+    "why": "EBQ = √(2 × Annual demand × Set-up cost per batch ÷ Carrying cost per unit per year).",
+    "trap": "The structure is the same as EOQ – only ordering cost becomes set-up cost.",
+    "source": "CMA Inter P8 – Batch costing",
+    "exp": "EBQ = √(2 × Annual demand × Set-up cost per batch ÷ Carrying cost per unit per year)."
+   }
+  ],
+  "remember": "Cost Acc.: FIFO – issue the oldest stock first | Cost Acc.: Blanket rate = one overhead rate for the whole factory | Cost Acc.: Bin card = quantity only; stores ledger = quantity + value | Cost Acc.: EBQ uses set-up cost per batch in place of ordering cost"
+ },
+ {
+  "day": 29,
+  "group": "Group 2",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Financial Management (P11A)",
+    "topic": "Factoring",
+    "q": "Factoring is a source of finance based on:",
+    "o": [
+     "Inventory",
+     "Receivables",
+     "Fixed assets",
+     "Equity shares"
+    ],
+    "ans": 1,
+    "why": "In factoring, the firm sells or assigns its receivables to a factor, which collects them and may also finance against them.",
+    "trap": "In 'without recourse' factoring, the factor bears the bad-debt risk.",
+    "source": "CMA Inter P11 – Working capital finance",
+    "exp": "In factoring, the firm sells or assigns its receivables to a factor, which collects them and may also finance against them."
+   },
+   {
+    "subject": "Financial Management (P11A)",
+    "topic": "Cost of irredeemable preference shares",
+    "q": "10% preference shares of ₹100 each (irredeemable) are quoted at ₹80. Cost of preference capital:",
+    "o": [
+     "10%",
+     "20%",
+     "8%",
+     "12.5%"
+    ],
+    "ans": 3,
+    "why": "Kp = Preference dividend ÷ Market price = 10 ÷ 80 = 12.5%.",
+    "trap": "Use the market price, not the face value, for the current cost.",
+    "source": "CMA Inter P11 – Cost of capital",
+    "exp": "Kp = Preference dividend ÷ Market price = 10 ÷ 80 = 12.5%."
+   },
+   {
+    "subject": "Business Data Analytics (P11B)",
+    "topic": "Regression – slope",
+    "q": "In the regression equation y = a + bx, 'b' is the:",
+    "o": [
+     "Regression coefficient (slope)",
+     "Intercept",
+     "Correlation coefficient",
+     "Error term"
+    ],
+    "ans": 0,
+    "why": "b shows the change in y for a one-unit change in x. 'a' is the intercept (value of y when x = 0).",
+    "trap": "b and r always have the same sign, but they are not the same thing.",
+    "source": "CMA Inter P11 – Regression",
+    "exp": "b shows the change in y for a one-unit change in x. 'a' is the intercept (value of y when x = 0)."
+   },
+   {
+    "subject": "Business Data Analytics (P11B)",
+    "topic": "Mode",
+    "q": "The mode of 3, 5, 5, 7 and 9 is:",
+    "o": [
+     "7",
+     "5.8",
+     "5",
+     "3"
+    ],
+    "ans": 2,
+    "why": "The mode is the most frequent value – 5 appears twice.",
+    "trap": "5.8 is the mean, not the mode.",
+    "source": "CMA Inter P11 – Descriptive statistics",
+    "exp": "The mode is the most frequent value – 5 appears twice."
+   }
+  ],
+  "remember": "FM: Factoring = finance against receivables | FM: Irredeemable preference – Kp = Dividend ÷ Market price | BDA: In y = a + bx, b is the slope (regression coefficient) | BDA: Mode = the most frequent value"
+ },
+ {
+  "day": 30,
+  "group": "Group 1",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Cost Accounting (P8)",
+    "topic": "Cost-plus contract",
+    "q": "A cost-plus contract mainly protects:",
+    "o": [
+     "Only the Government",
+     "The contractee against rising costs",
+     "The contractor against rising costs",
+     "The sub-contractor"
+    ],
+    "ans": 2,
+    "why": "The contract price is cost + an agreed profit, so the contractor is protected against cost increases. The contractee bears that risk.",
+    "trap": "Cost-plus is common where costs cannot be estimated in advance (e.g. defence work).",
+    "source": "CMA Inter P8 – Contract costing",
+    "exp": "The contract price is cost + an agreed profit, so the contractor is protected against cost increases. The contractee bears that risk."
+   },
+   {
+    "subject": "Cost Accounting (P8)",
+    "topic": "Integrated accounts",
+    "q": "In an integrated accounting system, there is no need to:",
+    "o": [
+     "Reconcile cost and financial profits",
+     "Prepare a cost sheet",
+     "Maintain a stores ledger",
+     "Record wages"
+    ],
+    "ans": 0,
+    "why": "Integrated accounts keep cost and financial records in one set of books, so there is no separate reconciliation of profits.",
+    "trap": "Reconciliation is needed only in non-integrated (separate) systems.",
+    "source": "CMA Inter P8 – Integrated accounts",
+    "exp": "Integrated accounts keep cost and financial records in one set of books, so there is no separate reconciliation of profits."
+   },
+   {
+    "subject": "Cost Accounting (P8)",
+    "topic": "Works cost",
+    "q": "Prime cost ₹50,000; factory overheads ₹20,000; opening WIP ₹5,000; closing WIP ₹8,000. Works (factory) cost:",
+    "o": [
+     "₹62,000",
+     "₹70,000",
+     "₹73,000",
+     "₹67,000"
+    ],
+    "ans": 3,
+    "why": "Works cost = 50,000 + 20,000 + 5,000 − 8,000 = ₹67,000.",
+    "trap": "Adjust WIP at the works-cost stage, not after adding office overheads.",
+    "source": "CMA Inter P8 – Cost sheet",
+    "exp": "Works cost = 50,000 + 20,000 + 5,000 − 8,000 = ₹67,000."
+   },
+   {
+    "subject": "Cost Accounting (P8)",
+    "topic": "Composite cost unit – transport",
+    "q": "The usual composite cost unit for goods transport is:",
+    "o": [
+     "Per trip",
+     "Tonne-km",
+     "Passenger-km",
+     "Per vehicle"
+    ],
+    "ans": 1,
+    "why": "Goods transport is costed per tonne-km (tonnes carried × kilometres). Passenger-km is used for passenger transport.",
+    "trap": "Passenger-km is for buses, not goods trucks.",
+    "source": "CMA Inter P8 – Operating costing",
+    "exp": "Goods transport is costed per tonne-km (tonnes carried × kilometres). Passenger-km is used for passenger transport."
+   }
+  ],
+  "remember": "Cost Acc.: Cost-plus contract protects the contractor against rising costs | Cost Acc.: Integrated accounts – no reconciliation of profits needed | Cost Acc.: Works cost = Prime cost + Factory OH + Opening WIP − Closing WIP | Cost Acc.: Goods transport cost unit = tonne-km"
+ },
+ {
+  "day": 30,
+  "group": "Group 2",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Management Accounting (P12)",
+    "topic": "Principal budget factor",
+    "q": "The factor that limits the activities of a business and is considered first in budgeting is the:",
+    "o": [
+     "Master budget",
+     "Principal budget factor",
+     "Fixed budget",
+     "Cash budget"
+    ],
+    "ans": 1,
+    "why": "The principal (key) budget factor – often sales demand – limits activity, so its budget is prepared first.",
+    "trap": "The master budget is the final summary, not the starting point.",
+    "source": "CMA Inter P12 – Budgetary control",
+    "exp": "The principal (key) budget factor – often sales demand – limits activity, so its budget is prepared first."
+   },
+   {
+    "subject": "Management Accounting (P12)",
+    "topic": "Opportunity cost",
+    "q": "The benefit given up when one alternative is chosen over another is the:",
+    "o": [
+     "Sunk cost",
+     "Historical cost",
+     "Committed cost",
+     "Opportunity cost"
+    ],
+    "ans": 3,
+    "why": "Opportunity cost is the value of the next best alternative forgone. It is relevant for decisions even though it is not recorded in the books.",
+    "trap": "Sunk costs are past costs – always irrelevant.",
+    "source": "CMA Inter P12 – Decision making",
+    "exp": "Opportunity cost is the value of the next best alternative forgone. It is relevant for decisions even though it is not recorded in the books."
+   },
+   {
+    "subject": "Management Accounting (P12)",
+    "topic": "Sales price variance",
+    "q": "Standard price ₹50; actual price ₹48; actual quantity sold 1,000 units. Sales price variance:",
+    "o": [
+     "₹2,000 (A)",
+     "₹2,000 (F)",
+     "₹50,000 (A)",
+     "₹48,000 (F)"
+    ],
+    "ans": 0,
+    "why": "SPV = (Actual price − Standard price) × Actual quantity = (48 − 50) × 1,000 = ₹2,000 Adverse.",
+    "trap": "Lower selling price = adverse for sales variances (the opposite of cost variances).",
+    "source": "CMA Inter P12 – Sales variances",
+    "exp": "SPV = (Actual price − Standard price) × Actual quantity = (48 − 50) × 1,000 = ₹2,000 Adverse."
+   },
+   {
+    "subject": "Management Accounting (P12)",
+    "topic": "P/V ratio from two periods",
+    "q": "Period 1: sales ₹1,00,000, profit ₹10,000. Period 2: sales ₹1,50,000, profit ₹20,000. P/V ratio:",
+    "o": [
+     "13.33%",
+     "10%",
+     "20%",
+     "30%"
+    ],
+    "ans": 2,
+    "why": "P/V ratio = Change in profit ÷ Change in sales = 10,000 ÷ 50,000 = 20%.",
+    "trap": "Profit ÷ sales (10%) is the profit margin, not the P/V ratio.",
+    "source": "CMA Inter P12 – CVP analysis",
+    "exp": "P/V ratio = Change in profit ÷ Change in sales = 10,000 ÷ 50,000 = 20%."
+   }
+  ],
+  "remember": "Mgmt. Acc.: Principal budget factor limits activity – budget it first | Mgmt. Acc.: Opportunity cost = next best alternative forgone | Mgmt. Acc.: Sales price variance = (AP − SP) × AQ; lower price = adverse | Mgmt. Acc.: P/V ratio = Change in profit ÷ Change in sales"
+ },
+ {
+  "day": 31,
+  "group": "Group 2",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Management Accounting (P12)",
+    "topic": "Idle time variance",
+    "q": "Idle time 100 hours; standard rate ₹20 per hour. Idle time variance:",
+    "o": [
+     "₹200 (A)",
+     "₹2,000 (F)",
+     "₹2,000 (A)",
+     "Nil"
+    ],
+    "ans": 2,
+    "why": "Idle time variance = Idle hours × Standard rate = 100 × 20 = ₹2,000. It is always adverse.",
+    "trap": "Idle time can never be favourable – paid hours were not worked.",
+    "source": "CMA Inter P12 – Labour variances",
+    "exp": "Idle time variance = Idle hours × Standard rate = 100 × 20 = ₹2,000. It is always adverse."
+   },
+   {
+    "subject": "Management Accounting (P12)",
+    "topic": "Angle of incidence",
+    "q": "The angle of incidence in a break-even chart is the angle between the:",
+    "o": [
+     "Sales line and total cost line",
+     "Fixed cost line and sales line",
+     "Variable cost line and X-axis",
+     "Total cost line and Y-axis"
+    ],
+    "ans": 0,
+    "why": "It is formed where the sales line cuts the total cost line at BEP. A large angle means a high rate of profit after BEP.",
+    "trap": "It is measured at the break-even point, not at the origin.",
+    "source": "CMA Inter P12 – Break-even chart",
+    "exp": "It is formed where the sales line cuts the total cost line at BEP. A large angle means a high rate of profit after BEP."
+   },
+   {
+    "subject": "Management Accounting (P12)",
+    "topic": "Penetration pricing",
+    "q": "Setting a low price to win a large market share quickly is called:",
+    "o": [
+     "Skimming pricing",
+     "Premium pricing",
+     "Cost-plus pricing",
+     "Penetration pricing"
+    ],
+    "ans": 3,
+    "why": "Penetration pricing uses a low initial price to gain market share fast, suiting price-sensitive markets.",
+    "trap": "Skimming is the opposite – a high initial price for early adopters.",
+    "source": "CMA Inter P12 – Pricing decisions",
+    "exp": "Penetration pricing uses a low initial price to gain market share fast, suiting price-sensitive markets."
+   },
+   {
+    "subject": "Management Accounting (P12)",
+    "topic": "Investment centre",
+    "q": "A manager responsible for revenues, costs AND the capital invested runs a(n):",
+    "o": [
+     "Cost centre",
+     "Investment centre",
+     "Profit centre",
+     "Revenue centre"
+    ],
+    "ans": 1,
+    "why": "An investment centre is judged on profit relative to capital employed (ROI or residual income).",
+    "trap": "A profit centre covers revenues and costs, but not the investment.",
+    "source": "CMA Inter P12 – Responsibility accounting",
+    "exp": "An investment centre is judged on profit relative to capital employed (ROI or residual income)."
+   }
+  ],
+  "remember": "Mgmt. Acc.: Idle time variance = Idle hours × SR – always adverse | Mgmt. Acc.: Angle of incidence = sales line vs total cost line at BEP | Mgmt. Acc.: Penetration pricing = low price to win market share fast | Mgmt. Acc.: Investment centre = revenue + cost + capital employed"
  }
 ]
