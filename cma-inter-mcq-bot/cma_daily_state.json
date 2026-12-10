@@ -101,6 +101,8 @@
     "2026-12-09:study:g1": true,
     "2026-12-09:study:g2": true,
     "2026-12-09:fact:g1": true,
-    "2026-12-09:fact:g2": true
+    "2026-12-09:fact:g2": true,
+    "2026-12-10:examday:g1": true,
+    "2026-12-10:examday:g2": true
   }
 }
