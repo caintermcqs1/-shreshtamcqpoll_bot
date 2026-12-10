@@ -1,6 +1,6 @@
 {
   "fact_index": 1,
-  "last_fact_date": "2026-12-09",
+  "last_fact_date": "2026-12-10",
   "icai_fail_count": 0,
   "yt_channel_id": "UCWknnb47A6xz1vXUaheVm0g",
   "icai_seen": [
@@ -106,9 +106,9 @@
     "ymsa6DomAwA",
     "_c2Ti3wzuXE"
   ],
-  "next_kind_g1": "fact",
-  "next_kind_g2": "fact",
-  "fact_cycle": 25,
+  "next_kind_g1": "tip",
+  "next_kind_g2": "tip",
+  "fact_cycle": 26,
   "motivation_index": 27,
   "tip_index_g1": 14,
   "promo_index": 2,
@@ -116,8 +116,8 @@
   "study_last_date": "2026-12-10",
   "tip_index_g2": 13,
   "yt_page_seeded": true,
-  "fact_index_g1": 12,
-  "fact_index_g2": 12,
+  "fact_index_g1": 13,
+  "fact_index_g2": 13,
   "icai_seeded": [
     "https://www.icai.org/category/announcements",
     "https://www.icai.org/category/bos-important-announcements"
