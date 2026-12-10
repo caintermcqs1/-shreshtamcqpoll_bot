@@ -4770,5 +4770,869 @@
   ],
   "day": 29,
   "remember": "Costing: Labour efficiency variance = (SH − AH) × SR | Audit: CARO 2020 does NOT apply to OPCs, small companies, banks, insurers and Sec 8 companies | FM: Baumol model = EOQ logic applied to cash | SM: Transformational leaders inspire change; transactional leaders use rewards"
+ },
+ {
+  "day": 30,
+  "group": "Group 1",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Advanced Accounting",
+    "topic": "AS 7 – Outcome not reliable",
+    "q": "Under AS 7, when the outcome of a construction contract cannot be estimated reliably, revenue is recognised:",
+    "o": [
+     "Only on completion of the contract",
+     "On the percentage of completion basis",
+     "To the extent of contract costs incurred that are probable of recovery",
+     "Not at all until the outcome is known"
+    ],
+    "ans": 2,
+    "why": "AS 7: if the outcome cannot be estimated reliably, recognise revenue only to the extent of recoverable costs incurred; costs are expensed as incurred.",
+    "trap": "No profit is recognised in this case – but revenue is not nil either.",
+    "source": "AS 7 – Construction Contracts",
+    "exp": "AS 7: if the outcome cannot be estimated reliably, recognise revenue only to the extent of recoverable costs incurred; costs are expensed as incurred."
+   },
+   {
+    "subject": "Corporate & Other Laws",
+    "topic": "Sec 2(40) – Cash flow statement",
+    "q": "Which company may exclude the cash flow statement from its financial statements?",
+    "o": [
+     "A One Person Company",
+     "A listed company",
+     "A public company with turnover of ₹100 crore",
+     "A Government company"
+    ],
+    "ans": 0,
+    "why": "Sec 2(40) proviso: a cash flow statement is not required for an OPC, a small company, a dormant company and a private start-up company.",
+    "trap": "Listed and Government companies always prepare a cash flow statement.",
+    "source": "Companies Act, 2013 – Sec 2(40)",
+    "exp": "Sec 2(40) proviso: a cash flow statement is not required for an OPC, a small company, a dormant company and a private start-up company."
+   },
+   {
+    "subject": "Taxation – Income Tax",
+    "topic": "Gratuity – exemption limit",
+    "q": "The maximum exemption for gratuity u/s 10(10) for a non-Government employee is:",
+    "o": [
+     "₹10 lakh",
+     "No limit",
+     "₹25 lakh",
+     "₹20 lakh"
+    ],
+    "ans": 3,
+    "why": "The monetary ceiling for gratuity exemption u/s 10(10)(ii)/(iii) is ₹20 lakh.",
+    "trap": "₹25 lakh is the limit for leave encashment u/s 10(10AA), not gratuity.",
+    "source": "Income-tax Act – Sec 10(10), A.Y. 2026-27",
+    "exp": "The monetary ceiling for gratuity exemption u/s 10(10)(ii)/(iii) is ₹20 lakh."
+   },
+   {
+    "subject": "Taxation – GST",
+    "topic": "Sec 2(52) – Goods",
+    "q": "Which of these is NOT 'goods' under GST?",
+    "o": [
+     "Actionable claims",
+     "Money",
+     "Growing crops agreed to be severed before supply",
+     "Electricity"
+    ],
+    "ans": 1,
+    "why": "Sec 2(52): goods means every kind of movable property other than money and securities, but includes actionable claims and growing crops agreed to be severed.",
+    "trap": "Electricity is goods (it is exempt, but still goods).",
+    "source": "CGST Act, 2017 – Sec 2(52)",
+    "exp": "Sec 2(52): goods means every kind of movable property other than money and securities, but includes actionable claims and growing crops agreed to be severed."
+   }
+  ],
+  "remember": "Accounts: AS 7 – outcome not reliable: revenue only to the extent of recoverable costs | Law: No cash flow statement needed for OPC, small, dormant and private start-up companies | Income Tax: Gratuity exemption cap ₹20 lakh; leave encashment cap ₹25 lakh | GST: Money and securities are NOT goods; actionable claims are"
+ },
+ {
+  "day": 30,
+  "group": "Group 2",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Cost & Management Accounting",
+    "topic": "ABC analysis of inventory",
+    "q": "In ABC analysis, 'A' category items are:",
+    "o": [
+     "Many items with low total value",
+     "Few items with high total value",
+     "Items with no value",
+     "Items held for sale only"
+    ],
+    "ans": 1,
+    "why": "'A' items are few in number (about 10%) but account for most of the value (about 70%), so they get the tightest control.",
+    "trap": "ABC is based on VALUE, not on number of items.",
+    "source": "Material cost – Inventory control",
+    "exp": "'A' items are few in number (about 10%) but account for most of the value (about 70%), so they get the tightest control."
+   },
+   {
+    "subject": "Auditing & Ethics",
+    "topic": "SA 220 – Engagement partner",
+    "q": "Overall responsibility for quality on an audit engagement lies with the:",
+    "o": [
+     "Article assistant",
+     "Audit committee",
+     "Client's CFO",
+     "Engagement partner"
+    ],
+    "ans": 3,
+    "why": "SA 220: the engagement partner takes responsibility for the overall quality on each audit engagement assigned to him.",
+    "trap": "The firm's quality system supports, but does not replace, the engagement partner's responsibility.",
+    "source": "SA 220",
+    "exp": "SA 220: the engagement partner takes responsibility for the overall quality on each audit engagement assigned to him."
+   },
+   {
+    "subject": "Financial Management",
+    "topic": "Time value – Future value",
+    "q": "₹10,000 is invested at 10% p.a. compounded annually for 2 years. Future value:",
+    "o": [
+     "₹12,100",
+     "₹12,000",
+     "₹12,210",
+     "₹11,000"
+    ],
+    "ans": 0,
+    "why": "FV = 10,000 × (1.10)² = ₹12,100.",
+    "trap": "₹12,000 is simple interest.",
+    "source": "Time value of money",
+    "exp": "FV = 10,000 × (1.10)² = ₹12,100."
+   },
+   {
+    "subject": "Strategic Management",
+    "topic": "PESTLE – Legal factor",
+    "q": "Which of these is a LEGAL factor in PESTLE analysis?",
+    "o": [
+     "Inflation rate",
+     "Ageing population",
+     "Consumer protection laws",
+     "Automation trends"
+    ],
+    "ans": 2,
+    "why": "Legal factors include laws such as consumer protection, labour and competition laws.",
+    "trap": "Inflation is economic; ageing population is social; automation is technological.",
+    "source": "Strategic analysis – External environment",
+    "exp": "Legal factors include laws such as consumer protection, labour and competition laws."
+   }
+  ],
+  "remember": "Costing: ABC – 'A' items are few in number but high in value | Audit: SA 220 – engagement partner owns overall audit quality | FM: FV = P × (1 + r)ⁿ | SM: PESTLE Legal = laws such as consumer protection, labour, competition"
+ },
+ {
+  "day": 31,
+  "group": "Group 1",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Advanced Accounting",
+    "topic": "AS 7 – Expected loss",
+    "q": "Total contract costs are expected to exceed total contract revenue. The expected loss is:",
+    "o": [
+     "Recognised in proportion to work completed",
+     "Deferred until completion",
+     "Recognised as an expense immediately",
+     "Disclosed only in notes"
+    ],
+    "ans": 2,
+    "why": "AS 7: when it is probable that total costs will exceed total revenue, the whole expected loss is recognised as an expense immediately.",
+    "trap": "Do not spread the loss over the stage of completion – prudence requires it at once.",
+    "source": "AS 7 – Construction Contracts",
+    "exp": "AS 7: when it is probable that total costs will exceed total revenue, the whole expected loss is recognised as an expense immediately."
+   },
+   {
+    "subject": "Corporate & Other Laws",
+    "topic": "Sec 2(51) – KMP",
+    "q": "Which of these is NOT a Key Managerial Personnel under Sec 2(51)?",
+    "o": [
+     "Internal auditor",
+     "Company Secretary",
+     "Chief Financial Officer",
+     "Managing Director / CEO"
+    ],
+    "ans": 0,
+    "why": "KMP: CEO/MD/manager, company secretary, whole-time director, CFO, officers one level below directors designated as KMP by the Board, and other prescribed officers.",
+    "trap": "The internal auditor is not a KMP.",
+    "source": "Companies Act, 2013 – Sec 2(51)",
+    "exp": "KMP: CEO/MD/manager, company secretary, whole-time director, CFO, officers one level below directors designated as KMP by the Board, and other prescribed officers."
+   },
+   {
+    "subject": "Taxation – Income Tax",
+    "topic": "Leave encashment – limit",
+    "q": "For a non-Government employee, leave encashment on retirement is exempt u/s 10(10AA) up to a maximum of:",
+    "o": [
+     "₹3 lakh",
+     "₹10 lakh",
+     "₹20 lakh",
+     "₹25 lakh"
+    ],
+    "ans": 3,
+    "why": "The limit u/s 10(10AA)(ii) was raised to ₹25 lakh with effect from 1 April 2023.",
+    "trap": "Government employees get full exemption – the ₹25 lakh cap is for others.",
+    "source": "Income-tax Act – Sec 10(10AA), A.Y. 2026-27",
+    "exp": "The limit u/s 10(10AA)(ii) was raised to ₹25 lakh with effect from 1 April 2023."
+   },
+   {
+    "subject": "Taxation – GST",
+    "topic": "Sec 24 – Compulsory registration",
+    "q": "Which person must register irrespective of turnover?",
+    "o": [
+     "An agriculturist supplying own produce",
+     "A person making inter-State taxable supply of goods",
+     "A person supplying only exempt goods",
+     "An employee"
+    ],
+    "ans": 1,
+    "why": "Sec 24(i): persons making inter-State taxable supply must register irrespective of the threshold (service suppliers have a notified exemption up to the threshold).",
+    "trap": "Inter-State SERVICE suppliers below the threshold are exempted by notification – goods suppliers are not.",
+    "source": "CGST Act, 2017 – Sec 24",
+    "exp": "Sec 24(i): persons making inter-State taxable supply must register irrespective of the threshold (service suppliers have a notified exemption up to the threshold)."
+   }
+  ],
+  "remember": "Accounts: AS 7 – expected contract loss is expensed immediately | Law: Internal auditor is NOT a KMP u/s 2(51) | Income Tax: Leave encashment (non-Govt) exempt up to ₹25 lakh | GST: Inter-State supplier of goods must register irrespective of turnover"
+ },
+ {
+  "day": 31,
+  "group": "Group 2",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Cost & Management Accounting",
+    "topic": "Re-order level",
+    "q": "Maximum usage 300 units per week; maximum lead time 4 weeks. Re-order level:",
+    "o": [
+     "900 units",
+     "1,200 units",
+     "1,500 units",
+     "750 units"
+    ],
+    "ans": 1,
+    "why": "ROL = Maximum usage × Maximum lead time = 300 × 4 = 1,200 units.",
+    "trap": "Use MAXIMUM usage and MAXIMUM lead time for ROL.",
+    "source": "Material cost – Stock levels",
+    "exp": "ROL = Maximum usage × Maximum lead time = 300 × 4 = 1,200 units."
+   },
+   {
+    "subject": "Auditing & Ethics",
+    "topic": "SA 265 – Significant deficiencies",
+    "q": "Significant deficiencies in internal control are communicated to those charged with governance:",
+    "o": [
+     "Orally only",
+     "Only if management agrees",
+     "Only in the audit report",
+     "In writing, on a timely basis"
+    ],
+    "ans": 3,
+    "why": "SA 265: significant deficiencies must be communicated in writing to TCWG on a timely basis.",
+    "trap": "Other deficiencies may be communicated to management at an appropriate level.",
+    "source": "SA 265",
+    "exp": "SA 265: significant deficiencies must be communicated in writing to TCWG on a timely basis."
+   },
+   {
+    "subject": "Financial Management",
+    "topic": "Cost of trade credit",
+    "q": "Credit terms '2/10, net 30'. The approximate annual cost of NOT taking the discount (365 days) is:",
+    "o": [
+     "37.24%",
+     "24.49%",
+     "2%",
+     "18.62%"
+    ],
+    "ans": 0,
+    "why": "Cost = 2/98 × 365/20 = 2.04% × 18.25 = 37.24% p.a.",
+    "trap": "The period is 30 − 10 = 20 days, not 30.",
+    "source": "Working capital – Trade credit",
+    "exp": "Cost = 2/98 × 365/20 = 2.04% × 18.25 = 37.24% p.a."
+   },
+   {
+    "subject": "Strategic Management",
+    "topic": "Strategic alliance",
+    "q": "Two firms share resources for a common goal while remaining independent. This is a:",
+    "o": [
+     "Merger",
+     "Takeover",
+     "Strategic alliance",
+     "Divestment"
+    ],
+    "ans": 2,
+    "why": "In a strategic alliance, partners cooperate (e.g. joint R&D or distribution) but keep their separate identities.",
+    "trap": "In a merger, the firms combine into one entity.",
+    "source": "Strategic choices – Alliances",
+    "exp": "In a strategic alliance, partners cooperate (e.g. joint R&D or distribution) but keep their separate identities."
+   }
+  ],
+  "remember": "Costing: ROL = Maximum usage × Maximum lead time | Audit: SA 265 – significant deficiencies to TCWG in writing, on time | FM: Cost of forgoing discount = d ÷ (100 − d) × 365 ÷ (credit − discount days) | SM: Strategic alliance – cooperate but stay independent"
+ },
+ {
+  "day": 32,
+  "group": "Group 1",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Advanced Accounting",
+    "topic": "AS 17 – Reportable segment",
+    "q": "Under AS 17, a segment is reportable (revenue test) if its revenue from external and internal sales is at least ___ of total revenue of all segments:",
+    "o": [
+     "5%",
+     "15%",
+     "10%",
+     "25%"
+    ],
+    "ans": 2,
+    "why": "AS 17 uses 10% thresholds for revenue, result and assets. Reportable segments must also cover at least 75% of total external revenue.",
+    "trap": "75% is the overall external-revenue coverage test, not the single-segment test.",
+    "source": "AS 17 – Segment Reporting",
+    "exp": "AS 17 uses 10% thresholds for revenue, result and assets. Reportable segments must also cover at least 75% of total external revenue."
+   },
+   {
+    "subject": "Corporate & Other Laws",
+    "topic": "Sec 3 – Minimum members",
+    "q": "The minimum number of persons required to form a public company is:",
+    "o": [
+     "7",
+     "2",
+     "1",
+     "50"
+    ],
+    "ans": 0,
+    "why": "Sec 3(1): public company – 7 or more persons; private company – 2 or more; OPC – 1 person.",
+    "trap": "50 has nothing to do with formation – it was the old limit on members of a private company.",
+    "source": "Companies Act, 2013 – Sec 3",
+    "exp": "Sec 3(1): public company – 7 or more persons; private company – 2 or more; OPC – 1 person."
+   },
+   {
+    "subject": "Taxation – Income Tax",
+    "topic": "HRA – exemption limits",
+    "q": "Which is NOT one of the three limits for HRA exemption u/s 10(13A)?",
+    "o": [
+     "Actual HRA received",
+     "Rent paid minus 10% of salary",
+     "50% of salary (metro) / 40% (others)",
+     "30% of basic salary"
+    ],
+    "ans": 3,
+    "why": "Exempt HRA = least of: actual HRA, rent paid − 10% of salary, and 50% (metro) / 40% (others) of salary. Not available in the default regime.",
+    "trap": "'Salary' here = basic + DA (if forming part of retirement benefits) + turnover commission.",
+    "source": "Income-tax Act – Sec 10(13A), A.Y. 2026-27",
+    "exp": "Exempt HRA = least of: actual HRA, rent paid − 10% of salary, and 50% (metro) / 40% (others) of salary. Not available in the default regime."
+   },
+   {
+    "subject": "Taxation – GST",
+    "topic": "Sec 25 – Time to apply",
+    "q": "A person liable to register must apply within ___ from the date he becomes liable:",
+    "o": [
+     "7 days",
+     "30 days",
+     "15 days",
+     "60 days"
+    ],
+    "ans": 1,
+    "why": "Sec 25(1): apply within 30 days. Casual and non-resident taxable persons must apply at least 5 days before starting business.",
+    "trap": "Casual taxable persons have a different (advance) rule.",
+    "source": "CGST Act, 2017 – Sec 25",
+    "exp": "Sec 25(1): apply within 30 days. Casual and non-resident taxable persons must apply at least 5 days before starting business."
+   }
+  ],
+  "remember": "Accounts: AS 17 – 10% tests for revenue, result, assets; 75% external revenue coverage | Law: Minimum members – public 7, private 2, OPC 1 | Income Tax: HRA exempt = least of actual HRA, rent − 10% salary, 50%/40% of salary | GST: Apply for registration within 30 days of becoming liable"
+ },
+ {
+  "day": 32,
+  "group": "Group 2",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Cost & Management Accounting",
+    "topic": "Minimum stock level",
+    "q": "ROL 1,200 units; normal usage 200 units per week; normal lead time 3 weeks. Minimum level:",
+    "o": [
+     "1,000 units",
+     "600 units",
+     "800 units",
+     "400 units"
+    ],
+    "ans": 1,
+    "why": "Minimum level = ROL − (Normal usage × Normal lead time) = 1,200 − 600 = 600 units.",
+    "trap": "Minimum level uses NORMAL (average) usage and lead time.",
+    "source": "Material cost – Stock levels",
+    "exp": "Minimum level = ROL − (Normal usage × Normal lead time) = 1,200 − 600 = 600 units."
+   },
+   {
+    "subject": "Auditing & Ethics",
+    "topic": "SA 299 – Joint audit",
+    "q": "In a joint audit, each joint auditor is responsible for:",
+    "o": [
+     "The entire audit, individually",
+     "Nothing, if the other signs first",
+     "Only reviewing the other auditor's work",
+     "The work allocated to him"
+    ],
+    "ans": 3,
+    "why": "SA 299: each joint auditor is responsible for the work allocated to him; certain matters (e.g. decisions on common areas) are joint responsibility.",
+    "trap": "Division of work must be documented and communicated to the entity.",
+    "source": "SA 299 – Joint Audit",
+    "exp": "SA 299: each joint auditor is responsible for the work allocated to him; certain matters (e.g. decisions on common areas) are joint responsibility."
+   },
+   {
+    "subject": "Financial Management",
+    "topic": "Combined leverage",
+    "q": "DOL = 2 and DFL = 1.5. Degree of combined leverage:",
+    "o": [
+     "3",
+     "3.5",
+     "0.75",
+     "1.33"
+    ],
+    "ans": 0,
+    "why": "DCL = DOL × DFL = 2 × 1.5 = 3. A 1% change in sales gives a 3% change in EPS.",
+    "trap": "Leverages multiply – they are not added.",
+    "source": "Leverages",
+    "exp": "DCL = DOL × DFL = 2 × 1.5 = 3. A 1% change in sales gives a 3% change in EPS."
+   },
+   {
+    "subject": "Strategic Management",
+    "topic": "Vertical merger",
+    "q": "A merger of firms at different stages of the same value chain (e.g. a steel maker and an iron ore miner) is a:",
+    "o": [
+     "Horizontal merger",
+     "Conglomerate merger",
+     "Vertical merger",
+     "Concentric merger"
+    ],
+    "ans": 2,
+    "why": "Vertical integration combines firms at different stages of production of the same product.",
+    "trap": "Horizontal = same stage, same industry.",
+    "source": "Strategic choices – Mergers",
+    "exp": "Vertical integration combines firms at different stages of production of the same product."
+   }
+  ],
+  "remember": "Costing: Minimum level = ROL − (Normal usage × Normal lead time) | Audit: SA 299 – each joint auditor answers for the work allocated to him | FM: DCL = DOL × DFL | SM: Vertical merger = different stages of the same value chain"
+ },
+ {
+  "day": 33,
+  "group": "Group 1",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Advanced Accounting",
+    "topic": "AS 18 – Related party",
+    "q": "Which of these is NOT a related party under AS 18?",
+    "o": [
+     "A subsidiary",
+     "Key management personnel",
+     "A single major customer on whom the entity depends economically",
+     "A relative of a KMP"
+    ],
+    "ans": 2,
+    "why": "AS 18 excludes a single customer, supplier, franchisor or distributor with whom the entity has a large volume of business, merely because of economic dependence.",
+    "trap": "Economic dependence alone does not create a related-party relationship.",
+    "source": "AS 18 – Related Party Disclosures",
+    "exp": "AS 18 excludes a single customer, supplier, franchisor or distributor with whom the entity has a large volume of business, merely because of economic dependence."
+   },
+   {
+    "subject": "Corporate & Other Laws",
+    "topic": "Sec 12 – Registered office",
+    "q": "A company must have a registered office capable of receiving communications within:",
+    "o": [
+     "30 days of incorporation",
+     "15 days of incorporation",
+     "60 days of incorporation",
+     "90 days of incorporation"
+    ],
+    "ans": 0,
+    "why": "Sec 12(1): on and from the 30th day of its incorporation and at all times after, a company shall have a registered office.",
+    "trap": "Notice of a later change of registered office is also filed within 30 days.",
+    "source": "Companies Act, 2013 – Sec 12",
+    "exp": "Sec 12(1): on and from the 30th day of its incorporation and at all times after, a company shall have a registered office."
+   },
+   {
+    "subject": "Taxation – Income Tax",
+    "topic": "House property – arrears of rent",
+    "q": "Arrears of rent received from a tenant are taxable in the year of receipt after a deduction of:",
+    "o": [
+     "Nil",
+     "25%",
+     "50%",
+     "30%"
+    ],
+    "ans": 3,
+    "why": "Sec 25A: arrears of rent and unrealised rent later recovered are taxed in the year of receipt, with a deduction of 30% of the amount.",
+    "trap": "It is taxable even if the assessee no longer owns the property.",
+    "source": "Income-tax Act – Sec 25A, A.Y. 2026-27",
+    "exp": "Sec 25A: arrears of rent and unrealised rent later recovered are taxed in the year of receipt, with a deduction of 30% of the amount."
+   },
+   {
+    "subject": "Taxation – GST",
+    "topic": "Sec 31 – Invoice for goods",
+    "q": "For a supply involving movement of goods, the tax invoice must be issued:",
+    "o": [
+     "Within 30 days of removal",
+     "Before or at the time of removal of goods",
+     "At the end of the month",
+     "On receipt of payment"
+    ],
+    "ans": 1,
+    "why": "Sec 31(1)(a): before or at the time of removal of goods for supply where supply involves movement.",
+    "trap": "30 days is the time limit for services, not goods.",
+    "source": "CGST Act, 2017 – Sec 31",
+    "exp": "Sec 31(1)(a): before or at the time of removal of goods for supply where supply involves movement."
+   }
+  ],
+  "remember": "Accounts: AS 18 – economic dependence alone does not make a related party | Law: Registered office required within 30 days of incorporation (Sec 12) | Income Tax: Arrears of rent taxed on receipt, less 30% (Sec 25A) | GST: Goods invoice – before or at the time of removal"
+ },
+ {
+  "day": 33,
+  "group": "Group 2",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Cost & Management Accounting",
+    "topic": "Taylor's differential piece rate",
+    "q": "Under Taylor's differential piece rate system, a worker who reaches the standard gets:",
+    "o": [
+     "83% of the piece rate",
+     "125% of the piece rate",
+     "A guaranteed time wage only",
+     "A bonus of 50% of time saved"
+    ],
+    "ans": 1,
+    "why": "Taylor: 83% of the piece rate below standard efficiency, 125% at or above standard.",
+    "trap": "50% of time saved is the Halsey plan.",
+    "source": "Employee cost – Incentive plans",
+    "exp": "Taylor: 83% of the piece rate below standard efficiency, 125% at or above standard."
+   },
+   {
+    "subject": "Auditing & Ethics",
+    "topic": "SA 315 – RMM",
+    "q": "Inherent risk and control risk together are called the:",
+    "o": [
+     "Detection risk",
+     "Business risk",
+     "Sampling risk",
+     "Risk of material misstatement"
+    ],
+    "ans": 3,
+    "why": "RMM = inherent risk + control risk (the entity's risks). Detection risk is the auditor's risk.",
+    "trap": "The auditor controls detection risk – not RMM.",
+    "source": "SA 315 / SA 200",
+    "exp": "RMM = inherent risk + control risk (the entity's risks). Detection risk is the auditor's risk."
+   },
+   {
+    "subject": "Financial Management",
+    "topic": "WACC",
+    "q": "Equity 60% at cost 15%; debt 40% at post-tax cost 8%. WACC:",
+    "o": [
+     "12.2%",
+     "11.5%",
+     "23%",
+     "10.8%"
+    ],
+    "ans": 0,
+    "why": "WACC = 0.6 × 15% + 0.4 × 8% = 9% + 3.2% = 12.2%.",
+    "trap": "Use the POST-tax cost of debt.",
+    "source": "Cost of capital – WACC",
+    "exp": "WACC = 0.6 × 15% + 0.4 × 8% = 9% + 3.2% = 12.2%."
+   },
+   {
+    "subject": "Strategic Management",
+    "topic": "Backward integration",
+    "q": "A car manufacturer acquires a tyre manufacturer that supplies it. This is:",
+    "o": [
+     "Forward integration",
+     "Horizontal integration",
+     "Backward integration",
+     "Unrelated diversification"
+    ],
+    "ans": 2,
+    "why": "Moving towards suppliers (inputs) is backward integration. Moving towards customers/distribution is forward integration.",
+    "trap": "Buying a car dealership would be forward integration.",
+    "source": "Strategic choices – Integration",
+    "exp": "Moving towards suppliers (inputs) is backward integration. Moving towards customers/distribution is forward integration."
+   }
+  ],
+  "remember": "Costing: Taylor – 83% below standard, 125% at or above standard | Audit: RMM = inherent risk + control risk | FM: WACC uses the POST-tax cost of debt | SM: Acquiring a supplier = backward integration"
+ },
+ {
+  "day": 34,
+  "group": "Group 1",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Advanced Accounting",
+    "topic": "AS 25 – Interim report",
+    "q": "Which is NOT a minimum component of an interim financial report under AS 25?",
+    "o": [
+     "Condensed balance sheet",
+     "Condensed statement of profit and loss",
+     "Directors' report",
+     "Condensed cash flow statement"
+    ],
+    "ans": 2,
+    "why": "AS 25 minimum components: condensed balance sheet, condensed P&L, condensed cash flow statement and selected explanatory notes.",
+    "trap": "The directors' report is not part of the interim financial report.",
+    "source": "AS 25 – Interim Financial Reporting",
+    "exp": "AS 25 minimum components: condensed balance sheet, condensed P&L, condensed cash flow statement and selected explanatory notes."
+   },
+   {
+    "subject": "Corporate & Other Laws",
+    "topic": "Sec 13 – Alteration of objects",
+    "q": "Alteration of the objects clause of the memorandum requires:",
+    "o": [
+     "A special resolution",
+     "An ordinary resolution",
+     "A Board resolution only",
+     "An order of the Central Government only"
+    ],
+    "ans": 0,
+    "why": "Sec 13(1): a company may alter its memorandum by special resolution (and complying with the procedure).",
+    "trap": "A change of registered office within the same city needs only a Board resolution – not an object change.",
+    "source": "Companies Act, 2013 – Sec 13",
+    "exp": "Sec 13(1): a company may alter its memorandum by special resolution (and complying with the procedure)."
+   },
+   {
+    "subject": "Taxation – Income Tax",
+    "topic": "Sec 43B – Bonus",
+    "q": "Bonus to employees for P.Y. 2025-26 is paid on 15 July 2026, before the due date of the return. It is deductible in:",
+    "o": [
+     "Over 5 years",
+     "P.Y. 2026-27",
+     "Not deductible",
+     "P.Y. 2025-26"
+    ],
+    "ans": 3,
+    "why": "Sec 43B proviso: payment made on or before the due date of filing the return for that year is allowed in the year of accrual.",
+    "trap": "Paid after the return due date → allowed only in the year of payment.",
+    "source": "Income-tax Act – Sec 43B, A.Y. 2026-27",
+    "exp": "Sec 43B proviso: payment made on or before the due date of filing the return for that year is allowed in the year of accrual."
+   },
+   {
+    "subject": "Taxation – GST",
+    "topic": "Sec 34 – Credit note",
+    "q": "A credit note relating to FY 2025-26 must be declared in the return not later than:",
+    "o": [
+     "31 March 2026",
+     "30 November 2026 or the date of annual return, whichever is earlier",
+     "30 September 2026",
+     "31 December 2026"
+    ],
+    "ans": 1,
+    "why": "Sec 34(2) (as amended): not later than 30 November following the end of the FY, or the date of furnishing the annual return, whichever is earlier.",
+    "trap": "The old 30 September deadline was changed to 30 November.",
+    "source": "CGST Act, 2017 – Sec 34",
+    "exp": "Sec 34(2) (as amended): not later than 30 November following the end of the FY, or the date of furnishing the annual return, whichever is earlier."
+   }
+  ],
+  "remember": "Accounts: AS 25 – condensed BS, P&L, cash flow + selected notes; no directors' report | Law: Altering the objects clause needs a special resolution | Income Tax: 43B – paid by return due date = allowed in the year of accrual | GST: Credit note – declare by 30 Nov after FY end or annual return, if earlier"
+ },
+ {
+  "day": 34,
+  "group": "Group 2",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Cost & Management Accounting",
+    "topic": "Normal idle time",
+    "q": "The cost of normal idle time (e.g. tea breaks, tool setting) is:",
+    "o": [
+     "Charged to Costing P&L",
+     "Included in employee cost by inflating the wage rate",
+     "Ignored",
+     "Treated as abnormal loss"
+    ],
+    "ans": 1,
+    "why": "Normal idle time is unavoidable, so it is absorbed in the cost of production (via a higher effective hourly rate or overheads).",
+    "trap": "Only ABNORMAL idle time goes to Costing P&L.",
+    "source": "Employee cost – Idle time",
+    "exp": "Normal idle time is unavoidable, so it is absorbed in the cost of production (via a higher effective hourly rate or overheads)."
+   },
+   {
+    "subject": "Auditing & Ethics",
+    "topic": "SA 330 – Substantive procedures",
+    "q": "Irrespective of the assessed risk of material misstatement, the auditor must perform substantive procedures for:",
+    "o": [
+     "Only high-risk areas",
+     "Nothing if controls are strong",
+     "Only cash and bank",
+     "Each material class of transactions, account balance and disclosure"
+    ],
+    "ans": 3,
+    "why": "SA 330: risk assessment is judgemental, so substantive procedures are always required for each material class, balance and disclosure.",
+    "trap": "Strong controls reduce – but never remove – substantive testing.",
+    "source": "SA 330",
+    "exp": "SA 330: risk assessment is judgemental, so substantive procedures are always required for each material class, balance and disclosure."
+   },
+   {
+    "subject": "Financial Management",
+    "topic": "NOI approach",
+    "q": "Under the Net Operating Income approach, as debt increases, the overall cost of capital:",
+    "o": [
+     "Remains constant",
+     "Rises",
+     "Falls",
+     "First falls, then rises"
+    ],
+    "ans": 0,
+    "why": "NOI approach: WACC and firm value stay constant; any benefit of cheaper debt is offset by a rise in cost of equity.",
+    "trap": "'First falls, then rises' is the traditional approach.",
+    "source": "Capital structure theories",
+    "exp": "NOI approach: WACC and firm value stay constant; any benefit of cheaper debt is offset by a rise in cost of equity."
+   },
+   {
+    "subject": "Strategic Management",
+    "topic": "Turnaround strategy",
+    "q": "A turnaround strategy is adopted when:",
+    "o": [
+     "The firm is growing fast",
+     "The firm decides to sell the whole business",
+     "Performance is declining but the business can still be revived",
+     "The industry is in the introduction stage"
+    ],
+    "ans": 2,
+    "why": "Turnaround (a retrenchment strategy) reverses a declining trend through cost cuts, restructuring and new leadership.",
+    "trap": "Selling the business is divestment/liquidation.",
+    "source": "Strategic choices – Retrenchment",
+    "exp": "Turnaround (a retrenchment strategy) reverses a declining trend through cost cuts, restructuring and new leadership."
+   }
+  ],
+  "remember": "Costing: Normal idle time is absorbed in cost; abnormal goes to Costing P&L | Audit: SA 330 – substantive procedures for every material class, balance, disclosure | FM: NOI approach – WACC and firm value stay constant | SM: Turnaround = revive a declining but viable business"
+ },
+ {
+  "day": 35,
+  "group": "Group 1",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Advanced Accounting",
+    "topic": "AS 26 – Research phase",
+    "q": "Expenditure in the research phase of an internal project is:",
+    "o": [
+     "Capitalised as an intangible asset",
+     "Capitalised once the project succeeds",
+     "Recognised as an expense when incurred",
+     "Treated as deferred revenue expenditure"
+    ],
+    "ans": 2,
+    "why": "AS 26: no intangible asset arises from research; research expenditure is expensed when incurred. Only development costs meeting the criteria are capitalised.",
+    "trap": "Costs expensed earlier cannot be capitalised later when the project succeeds.",
+    "source": "AS 26 – Intangible Assets",
+    "exp": "AS 26: no intangible asset arises from research; research expenditure is expensed when incurred. Only development costs meeting the criteria are capitalised."
+   },
+   {
+    "subject": "Corporate & Other Laws",
+    "topic": "Sec 14 – Public to private",
+    "q": "Conversion of a public company into a private company becomes effective only after approval of the:",
+    "o": [
+     "Central Government",
+     "NCLT",
+     "Registrar alone",
+     "SEBI"
+    ],
+    "ans": 0,
+    "why": "Sec 14(1) second proviso: alteration of articles converting a public company into a private company needs approval of the Central Government (power delegated to the Regional Director).",
+    "trap": "The special resolution alone is not enough for public → private.",
+    "source": "Companies Act, 2013 – Sec 14",
+    "exp": "Sec 14(1) second proviso: alteration of articles converting a public company into a private company needs approval of the Central Government (power delegated to the Regional Director)."
+   },
+   {
+    "subject": "Taxation – Income Tax",
+    "topic": "Sec 40A(3) – Cash payment",
+    "q": "A business pays ₹15,000 in cash to a supplier in a single day (not a transporter). The deduction allowed is:",
+    "o": [
+     "₹15,000",
+     "₹5,000",
+     "₹10,000",
+     "Nil"
+    ],
+    "ans": 3,
+    "why": "Sec 40A(3): expenditure above ₹10,000 paid to a person in a day otherwise than by account payee cheque/draft/electronic mode is disallowed in full.",
+    "trap": "The whole payment is disallowed – not just the excess over ₹10,000.",
+    "source": "Income-tax Act – Sec 40A(3), A.Y. 2026-27",
+    "exp": "Sec 40A(3): expenditure above ₹10,000 paid to a person in a day otherwise than by account payee cheque/draft/electronic mode is disallowed in full."
+   },
+   {
+    "subject": "Taxation – GST",
+    "topic": "Sec 16(4) – ITC time limit",
+    "q": "ITC on an invoice of FY 2025-26 can be availed up to:",
+    "o": [
+     "31 March 2026",
+     "30 November 2026 or date of annual return, whichever is earlier",
+     "30 September 2027",
+     "Any time"
+    ],
+    "ans": 1,
+    "why": "Sec 16(4): ITC cannot be taken after 30 November following the end of the FY to which the invoice relates, or the annual return date, if earlier.",
+    "trap": "The date is linked to the INVOICE year, not the payment year.",
+    "source": "CGST Act, 2017 – Sec 16(4)",
+    "exp": "Sec 16(4): ITC cannot be taken after 30 November following the end of the FY to which the invoice relates, or the annual return date, if earlier."
+   }
+  ],
+  "remember": "Accounts: AS 26 – research cost is always expensed | Law: Public → private conversion needs Central Govt (RD) approval | Income Tax: 40A(3) – cash above ₹10,000 a day is disallowed in FULL | GST: ITC time limit – 30 Nov after FY end or annual return, if earlier"
+ },
+ {
+  "day": 35,
+  "group": "Group 2",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Cost & Management Accounting",
+    "topic": "Machine hour rate",
+    "q": "Overheads of a machine ₹1,20,000 per year; machine hours 6,000. Machine hour rate:",
+    "o": [
+     "₹2",
+     "₹20",
+     "₹200",
+     "₹50"
+    ],
+    "ans": 1,
+    "why": "Machine hour rate = 1,20,000 ÷ 6,000 = ₹20 per hour.",
+    "trap": "Use machine hours, not labour hours, for a machine hour rate.",
+    "source": "Overheads – Absorption",
+    "exp": "Machine hour rate = 1,20,000 ÷ 6,000 = ₹20 per hour."
+   },
+   {
+    "subject": "Auditing & Ethics",
+    "topic": "SA 450 – Clearly trivial",
+    "q": "Under SA 450, misstatements that are clearly trivial:",
+    "o": [
+     "Must always be corrected",
+     "Make the opinion qualified",
+     "Must be reported to the regulator",
+     "Need not be accumulated"
+    ],
+    "ans": 3,
+    "why": "SA 450: the auditor accumulates misstatements identified, other than those that are clearly trivial.",
+    "trap": "'Clearly trivial' is much smaller than 'not material'.",
+    "source": "SA 450 – Evaluation of Misstatements",
+    "exp": "SA 450: the auditor accumulates misstatements identified, other than those that are clearly trivial."
+   },
+   {
+    "subject": "Financial Management",
+    "topic": "MM – Without taxes",
+    "q": "Under Modigliani-Miller (no taxes), the value of a levered firm is:",
+    "o": [
+     "Equal to an identical unlevered firm",
+     "Lower than an unlevered firm",
+     "Higher than an unlevered firm",
+     "Zero"
+    ],
+    "ans": 0,
+    "why": "MM (1958, no taxes): capital structure is irrelevant; arbitrage keeps the values of identical levered and unlevered firms equal.",
+    "trap": "With corporate taxes, Vl = Vu + Debt × tax rate.",
+    "source": "Capital structure – MM",
+    "exp": "MM (1958, no taxes): capital structure is irrelevant; arbitrage keeps the values of identical levered and unlevered firms equal."
+   },
+   {
+    "subject": "Strategic Management",
+    "topic": "Multidomestic strategy",
+    "q": "High pressure for local responsiveness and low pressure for cost reduction suits a:",
+    "o": [
+     "Global strategy",
+     "Transnational strategy",
+     "Multidomestic strategy",
+     "International (export) strategy"
+    ],
+    "ans": 2,
+    "why": "Multidomestic: products and marketing are adapted to each country.",
+    "trap": "High pressure on BOTH cost and local responsiveness points to a transnational strategy.",
+    "source": "Strategic choices – International strategies",
+    "exp": "Multidomestic: products and marketing are adapted to each country."
+   }
+  ],
+  "remember": "Costing: Machine hour rate = Machine overheads ÷ Machine hours | Audit: SA 450 – accumulate all misstatements except clearly trivial ones | FM: MM without taxes – Vl = Vu | SM: Multidomestic = high local responsiveness, low cost pressure"
  }
 ]
