@@ -1426,5 +1426,593 @@
    "Report states division of responsibility; statutory branch auditor reliance is stated expressly."
   ],
   "remember": "Principal auditor → Competence · Advise · Review · Findings · Document | Can't use work → Qualified/Disclaimer | Report → Division of responsibility"
+ },
+ {
+  "day": 18,
+  "date": "2026-12-22",
+  "subject": "Audit",
+  "morning": [
+   {
+    "type": "text",
+    "text": "🟩 <b>CA FINAL AUDIT – Daily MCQ | Day 18</b>\n\n📚 <b>Ch 3 Audit Planning, Strategy &amp; Execution – SA 610 – Using the work of internal auditors: can it be used &amp; how much</b>\n\n👇 Read the case below, then answer the 5 quiz polls.\n\n🎯 Vote once and see instantly if you are right – only you can see your answer. Tap 💡 for why.\n\n⏰ Full answers at <b>4:00 PM</b>"
+   },
+   {
+    "type": "text",
+    "text": "📝 <b>Case Scenario</b>\n\nNova Chemicals Ltd. has an in-house internal audit (IA) department. CA Ritu is its statutory auditor for FY 2025-26.\n\n<b>(a)</b>  Ritu wants to use the IA department's work on inventory and controls, and asks what she must evaluate first.\n\n<b>(b)</b>  She finds that the IA head reports to the CFO, whose own areas IA audits, and IA has no review or quality control over its work.\n\n<b>(c)</b>  In another unit with a sound IA function, she lists areas where IA work may be used.\n\n<b>(d)</b>  Revenue recognition at Nova is a significant risk and needs a lot of judgment.\n\n<b>(e)</b>  The audit committee asks how IA's work will be used in the statutory audit.\n\n👇 <i>Answer the 5 polls below</i>"
+   },
+   {
+    "type": "quiz",
+    "question": "Q1. Item (a): To decide whether IA work can be used, what shall the external auditor evaluate?",
+    "options": [
+     "Only the number of internal auditors employed",
+     "Only whether management is happy with internal audit",
+     "Objectivity support (status & policies), competence, and a systematic, disciplined approach incl. QC",
+     "Only whether the internal auditor is a Chartered Accountant"
+    ],
+    "correct": 2,
+    "explanation": "Evaluate: status & policies supporting objectivity, competence of the IAF, and a systematic and disciplined approach incl. quality control.\n📖 ICAI SM Ch 3, Para 4.5.2"
+   },
+   {
+    "type": "quiz",
+    "question": "Q2. Item (b): IA reports to the CFO it audits and has no quality control. What should Ritu do?",
+    "options": [
+     "Not use the work of the internal audit function",
+     "Use the work, but add an EOM paragraph",
+     "Use the work, as IA is part of the company",
+     "Use the work only for significant risks"
+    ],
+    "correct": 0,
+    "explanation": "Shall not use IAF work if status/policies don't support objectivity, competence is lacking, or no systematic approach incl. QC.\n📖 ICAI SM Ch 3, Para 4.5.2"
+   },
+   {
+    "type": "quiz",
+    "question": "Q3. Item (c): Which is LEAST suitable for using the work of the internal audit function?",
+    "options": [
+     "Testing the operating effectiveness of controls",
+     "Substantive procedures involving limited judgment",
+     "Observation of inventory counts",
+     "Evaluating significant accounting estimates needing high judgment"
+    ],
+    "correct": 3,
+    "explanation": "IAF work usable: tests of controls, limited-judgment substantive work, inventory observation, tracing, compliance tests. Not high-judgment areas.\n📖 ICAI SM Ch 3, Para 4.5.2"
+   },
+   {
+    "type": "quiz",
+    "question": "Q4. Item (d): For revenue recognition (significant risk, high judgment), how much IA work should be used?",
+    "options": [
+     "More – IA knows the business better",
+     "Less – the external auditor should perform more of the work directly",
+     "All of it – SA 610 allows full reliance",
+     "It makes no difference to the extent of use"
+    ],
+    "correct": 1,
+    "explanation": "More judgment, higher RoMM, weaker objectivity or lower competence → use less IAF work and do more directly.\n📖 ICAI SM Ch 3, Para 4.5.2"
+   },
+   {
+    "type": "quiz",
+    "question": "Q5. Item (e): What should Ritu tell the audit committee?",
+    "options": [
+     "Nothing – IA work is an internal matter",
+     "That IA is now jointly responsible for the opinion",
+     "How she plans to use IA work, as part of the overview of planned scope and timing",
+     "Only the names of the internal auditors"
+    ],
+    "correct": 2,
+    "explanation": "While sharing the overview of planned scope and timing (SA 260), communicate how IAF work is planned to be used.\n📖 ICAI SM Ch 3, Para 4.5.2"
+   }
+  ],
+  "evening": "✅ <b>CA FINAL AUDIT – Day 18 Answers</b>\n\n📚 <b>Ch 3 Audit Planning, Strategy &amp; Execution – SA 610 – Using the work of internal auditors: can it be used &amp; how much</b>\n\n━━━━━━━━━━━━━━\n\n<b>Q1  ➜  Answer (C)</b>\n✔️ <b>Objectivity support (status &amp; policies), competence, and a systematic, disciplined approach incl. QC</b>\n\nSA 610 requires the external auditor to evaluate (a) the extent to which the internal audit function's organisational status and relevant policies and procedures support the objectivity of internal auditors, (b) the level of competence of the function, and (c) whether it applies a systematic and disciplined approach, including quality control.\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 4.5.2</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q2  ➜  Answer (A)</b>\n✔️ <b>Not use the work of the internal audit function</b>\n\nThe external auditor shall not use the work of the internal audit function if its organisational status and policies do not adequately support objectivity, if it lacks sufficient competence, or if it does not apply a systematic and disciplined approach, including quality control. Here both objectivity and QC fail.\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 4.5.2</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q3  ➜  Answer (D)</b>\n✔️ <b>Evaluating significant accounting estimates needing high judgment</b>\n\nWork that may be used includes testing operating effectiveness of controls, substantive procedures involving limited judgment, observing inventory counts, tracing transactions, testing regulatory compliance and, in some cases, audits of non-significant subsidiaries. The external auditor makes all significant judgments, so high-judgment estimates are done directly.\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 4.5.2</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q4  ➜  Answer (B)</b>\n✔️ <b>Less – the external auditor should perform more of the work directly</b>\n\nTo prevent undue use, the external auditor plans to use less IAF work and perform more directly the more judgment is involved, the higher the assessed risk of material misstatement (especially significant risks), the less objectivity is supported and the lower the competence. He also checks he stays sufficiently involved overall.\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 4.5.2</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q5  ➜  Answer (C)</b>\n✔️ <b>How she plans to use IA work, as part of the overview of planned scope and timing</b>\n\nIn communicating with TCWG an overview of the planned scope and timing of the audit under SA 260, the external auditor communicates how he has planned to use the work of the internal audit function. His sole responsibility for the opinion is not reduced by using that work.\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 4.5.2</i>",
+  "traps": [
+   "Three tests: objectivity (status & policies), competence, systematic approach incl. QC.",
+   "Fail any one test → do not use the IAF's work at all.",
+   "Use IAF for limited-judgment work – not for significant judgments.",
+   "More judgment / higher risk / weaker objectivity / lower competence → use less, do more yourself.",
+   "Tell TCWG how IAF work is planned to be used (with scope & timing)."
+  ],
+  "remember": "Can use? → Objectivity · Competence · Systematic + QC | More judgment / risk → Use less | Tell TCWG the planned use"
+ },
+ {
+  "day": 19,
+  "date": "2026-12-23",
+  "subject": "Audit",
+  "morning": [
+   {
+    "type": "text",
+    "text": "🟩 <b>CA FINAL AUDIT – Daily MCQ | Day 19</b>\n\n📚 <b>Ch 3 Audit Planning, Strategy &amp; Execution – SA 610 – Using IAF work &amp; internal auditors for direct assistance</b>\n\n👇 Read the case below, then answer the 5 quiz polls.\n\n🎯 Vote once and see instantly if you are right – only you can see your answer. Tap 💡 for why.\n\n⏰ Full answers at <b>4:00 PM</b>"
+   },
+   {
+    "type": "text",
+    "text": "📝 <b>Case Scenario</b>\n\nCA Manoj audits Sigma Foods Ltd. He plans to use the internal audit function's (IAF) work on purchases and to take direct assistance from two internal auditors.\n\n<b>(a)</b>  Before using IAF work, Manoj asks what he should do with the IAF and its reports.\n\n<b>(b)</b>  He lists procedures to check whether the IAF's work is adequate for his audit.\n\n<b>(c)</b>  Internal auditor Mr. Shah's brother heads the purchase department. Manoj wants Shah's direct assistance on purchase testing.\n\n<b>(d)</b>  Ms. Rao, another internal auditor, will give direct assistance on debtor confirmations.\n\n<b>(e)</b>  Sigma's MD says that since internal auditors did much of the work, the auditor's responsibility is shared.\n\n👇 <i>Answer the 5 polls below</i>"
+   },
+   {
+    "type": "quiz",
+    "question": "Q1. Item (a): Before using the IAF's work, Manoj shall:",
+    "options": [
+     "Ask management to approve which IA work he uses",
+     "Discuss the planned use with the IAF and read its relevant reports",
+     "Re-perform all IA work in full",
+     "Use the work without any discussion"
+    ],
+    "correct": 1,
+    "explanation": "Discuss planned use with the IAF to coordinate, and read IAF reports on the work to be used.\n📖 ICAI SM Ch 3, Para 4.5.2"
+   },
+   {
+    "type": "quiz",
+    "question": "Q2. Item (b): Which is NOT a procedure to determine the adequacy of IAF work under SA 610?",
+    "options": [
+     "Whether the work was properly planned, performed, supervised, reviewed and documented",
+     "Whether sufficient appropriate evidence was obtained for reasonable conclusions",
+     "Whether conclusions are appropriate and reports match the work done",
+     "Checking whether management agrees with the IAF's conclusions"
+    ],
+    "correct": 3,
+    "explanation": "Adequacy: properly planned/performed/supervised/reviewed/documented; sufficient evidence; appropriate conclusions consistent with reports.\n📖 ICAI SM Ch 3, Para 4.5.2"
+   },
+   {
+    "type": "quiz",
+    "question": "Q3. Item (c): Can Manoj use Mr. Shah for direct assistance on purchases?",
+    "options": [
+     "No – a significant threat to objectivity exists, so he shall not use Shah for this work",
+     "Yes – internal auditors are always objective",
+     "Yes – if Shah gives a written undertaking to be fair",
+     "Yes – the family link only matters for listed companies"
+    ],
+    "correct": 0,
+    "explanation": "Family relationship with the person responsible for the area = threat to objectivity. Significant threat → no direct assistance.\n📖 ICAI SM Ch 3, Para 4.5.2"
+   },
+   {
+    "type": "quiz",
+    "question": "Q4. Item (d): How should Manoj handle Ms. Rao's direct assistance work?",
+    "options": [
+     "Accept her work without review, as she is experienced",
+     "Ask the IA head to review it instead",
+     "Direct, supervise and review it under SA 220, checking back to evidence for some of the work",
+     "Treat her as an independent member of his team"
+    ],
+    "correct": 2,
+    "explanation": "Direct, supervise and review per SA 220, recognising she is not independent; check back to underlying evidence for some work.\n📖 ICAI SM Ch 3, Para 4.5.2"
+   },
+   {
+    "type": "quiz",
+    "question": "Q5. Item (e): Is the MD right that responsibility is shared?",
+    "options": [
+     "Yes – responsibility is shared in proportion to IA work",
+     "Yes – the internal auditor signs the audit report too",
+     "Only if the internal auditor is a CA",
+     "No – the external auditor has sole responsibility for the opinion; using IA work does not reduce it"
+    ],
+    "correct": 3,
+    "explanation": "External auditor has sole responsibility for the opinion; not reduced by using IAF work or direct assistance.\n📖 ICAI SM Ch 3, Para 4.5.2"
+   }
+  ],
+  "evening": "✅ <b>CA FINAL AUDIT – Day 19 Answers</b>\n\n📚 <b>Ch 3 Audit Planning, Strategy &amp; Execution – SA 610 – Using IAF work &amp; internal auditors for direct assistance</b>\n\n━━━━━━━━━━━━━━\n\n<b>Q1  ➜  Answer (B)</b>\n✔️ <b>Discuss the planned use with the IAF and read its relevant reports</b>\n\nIf the external auditor plans to use IAF work, he discusses the planned use with the function as a basis for coordinating activities, and reads the IAF reports on that work to understand the nature and extent of procedures performed and the related findings.\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 4.5.2</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q2  ➜  Answer (D)</b>\n✔️ <b>Checking whether management agrees with the IAF's conclusions</b>\n\nThe external auditor performs sufficient procedures to evaluate whether the IAF's work was properly planned, performed, supervised, reviewed and documented; sufficient appropriate evidence was obtained to draw reasonable conclusions; and conclusions are appropriate and reports are consistent with the work. Management's agreement is not a test.\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 4.5.2</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q3  ➜  Answer (A)</b>\n✔️ <b>No – a significant threat to objectivity exists, so he shall not use Shah for this work</b>\n\nThe external auditor evaluates threats to objectivity, including inquiry of internal auditors about interests and relationships. Family and personal relationships with someone responsible for the area concerned are a relevant factor. He shall not use an internal auditor for direct assistance if there are significant threats to objectivity or if competence is lacking.\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 4.5.2</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q4  ➜  Answer (C)</b>\n✔️ <b>Direct, supervise and review it under SA 220, checking back to evidence for some of the work</b>\n\nThe external auditor directs, supervises and reviews the work of internal auditors giving direct assistance in accordance with SA 220. The extent recognises that internal auditors are not independent of the entity, and review includes checking back to the underlying audit evidence for some of the work.\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 4.5.2</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q5  ➜  Answer (D)</b>\n✔️ <b>No – the external auditor has sole responsibility for the opinion; using IA work does not reduce it</b>\n\nThe external auditor has sole responsibility for the audit opinion, and it is not reduced by using the work of the IAF or internal auditors for direct assistance. Internal auditors are not independent of the entity as required of the external auditor under SA 200.\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 4.5.2</i>",
+  "traps": [
+   "Discuss the planned use with the IAF and read its reports before using its work.",
+   "Adequacy = planned, performed, supervised, reviewed & documented + sufficient evidence + consistent conclusions.",
+   "Significant threat to objectivity or lack of competence → no direct assistance.",
+   "Direct assistance work: direct, supervise, review (SA 220) and check back to evidence.",
+   "Responsibility for the opinion stays solely with the external auditor."
+  ],
+  "remember": "Use IAF → Discuss · Read reports · Test adequacy | Direct assistance → Objectivity + Competence · Supervise & review | Sole responsibility"
+ },
+ {
+  "day": 20,
+  "date": "2026-12-24",
+  "subject": "Audit",
+  "morning": [
+   {
+    "type": "text",
+    "text": "🟩 <b>CA FINAL AUDIT – Daily MCQ | Day 20</b>\n\n📚 <b>Ch 3 Audit Planning, Strategy &amp; Execution – SA 620 – Auditor's expert: need, procedures &amp; agreement</b>\n\n👇 Read the case below, then answer the 5 quiz polls.\n\n🎯 Vote once and see instantly if you are right – only you can see your answer. Tap 💡 for why.\n\n⏰ Full answers at <b>4:00 PM</b>"
+   },
+   {
+    "type": "text",
+    "text": "📝 <b>Case Scenario</b>\n\nCA Vikram audits Orbit Infra Ltd. The company used a valuer to value its investment property. Vikram is thinking of using experts too.\n\n<b>(a)</b>  Vikram engages an independent actuary to check the gratuity liability.\n\n<b>(b)</b>  His audit team has a manager who specialises in Ind AS accounting for financial instruments.\n\n<b>(c)</b>  For a land valuation, Vikram has audited many real-estate companies and has done a valuation course.\n\n<b>(d)</b>  The actuary is new to Vikram, is external to his firm, and will perform procedures integral to the audit on a significant, subjective area.\n\n<b>(e)</b>  Vikram drafts an agreement with the actuary.\n\n👇 <i>Answer the 5 polls below</i>"
+   },
+   {
+    "type": "quiz",
+    "question": "Q1. Item (a): In SA 620 terms, the actuary engaged by Vikram is:",
+    "options": [
+     "An auditor's expert",
+     "A management's expert",
+     "Another auditor under SA 600",
+     "An internal auditor under SA 610"
+    ],
+    "correct": 0,
+    "explanation": "Auditor's expert: expertise in a field other than accounting/auditing, used by the AUDITOR to obtain evidence. Valuer used by the company = management's expert.\n📖 ICAI SM Ch 3, Para 4.5.3"
+   },
+   {
+    "type": "quiz",
+    "question": "Q2. Item (b): Does SA 620 apply to the manager specialising in Ind AS for financial instruments?",
+    "options": [
+     "Yes – every specialist in the team is an auditor's expert",
+     "Yes – but only if the manager is a CA",
+     "No – SA 620 does not cover team members with expertise in accounting or auditing",
+     "No – such work must be given to a management's expert"
+    ],
+    "correct": 2,
+    "explanation": "SA 620 is for expertise in fields OTHER than accounting or auditing. A team member expert in a specialised area of accounting is outside it.\n📖 ICAI SM Ch 3, Para 4.5.3"
+   },
+   {
+    "type": "quiz",
+    "question": "Q3. Item (c): Must Vikram use an expert for the land valuation?",
+    "options": [
+     "Yes – an expert is mandatory for every valuation",
+     "Not necessarily – he may obtain enough understanding through experience, education and discussion",
+     "Yes – SA 620 bars the auditor from judging valuations",
+     "No – land valuation needs no audit evidence"
+    ],
+    "correct": 1,
+    "explanation": "An auditor who is not an expert may still understand the field through experience, education/training or discussion with auditors of similar engagements.\n📖 ICAI SM Ch 3, Para 4.5.3"
+   },
+   {
+    "type": "quiz",
+    "question": "Q4. Item (d): Which factor does NOT suggest more extensive procedures on the expert's work?",
+    "options": [
+     "The work relates to a significant, subjective and complex matter",
+     "The auditor has no prior knowledge of the expert",
+     "The expert performs procedures integral to the audit",
+     "The expert is an internal expert subject to the firm's quality control"
+    ],
+    "correct": 3,
+    "explanation": "More extensive procedures: significant subjective matter, no prior knowledge, integral procedures, external expert outside firm QC.\n📖 ICAI SM Ch 3, Para 4.5.3"
+   },
+   {
+    "type": "quiz",
+    "question": "Q5. Item (e): Which is NOT a matter to agree with the auditor's expert under SA 620?",
+    "options": [
+     "The opinion the auditor will finally express",
+     "Nature, scope and objectives of the expert's work",
+     "Respective roles and responsibilities, and communication incl. form of report",
+     "The need for the expert to observe confidentiality"
+    ],
+    "correct": 0,
+    "explanation": "Agree (in writing when appropriate): nature/scope/objectives, roles and responsibilities, communication incl. report, confidentiality.\n📖 ICAI SM Ch 3, Para 4.5.3"
+   }
+  ],
+  "evening": "✅ <b>CA FINAL AUDIT – Day 20 Answers</b>\n\n📚 <b>Ch 3 Audit Planning, Strategy &amp; Execution – SA 620 – Auditor's expert: need, procedures &amp; agreement</b>\n\n━━━━━━━━━━━━━━\n\n<b>Q1  ➜  Answer (A)</b>\n✔️ <b>An auditor's expert</b>\n\nAn auditor's expert is an individual or organisation with expertise in a field other than accounting or auditing whose work is used by the auditor to obtain sufficient appropriate evidence. It may be internal (partner/staff of the firm or network firm) or external. The company's valuer is a management's expert, dealt with in SA 500.\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 4.5.3</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q2  ➜  Answer (C)</b>\n✔️ <b>No – SA 620 does not cover team members with expertise in accounting or auditing</b>\n\nSA 620 does not deal with situations where the engagement team includes a member with expertise in a specialised area of accounting or auditing, nor with the use of a management's expert (SA 500). It covers expertise in other fields such as valuation, actuarial work or engineering.\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 4.5.3</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q3  ➜  Answer (B)</b>\n✔️ <b>Not necessarily – he may obtain enough understanding through experience, education and discussion</b>\n\nAn auditor who is not an expert may obtain sufficient understanding through experience auditing such entities, education or professional development in the field, and discussion with auditors who did similar engagements. In other cases he may decide, or need, to use an auditor's expert.\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 4.5.3</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q4  ➜  Answer (D)</b>\n✔️ <b>The expert is an internal expert subject to the firm's quality control</b>\n\nFactors suggesting different or more extensive procedures include: the work relates to a significant matter with subjective and complex judgments; the auditor has not used the expert before; the expert performs procedures integral to the audit; and the expert is external, so not subject to the firm's quality control. An internal expert under firm QC points the other way.\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 4.5.3</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q5  ➜  Answer (A)</b>\n✔️ <b>The opinion the auditor will finally express</b>\n\nThe auditor agrees, in writing when appropriate, on: the nature, scope and objectives of the expert's work; respective roles and responsibilities; the nature, timing and extent of communication including the form of any report; and the expert's need to observe confidentiality. The audit opinion is solely the auditor's.\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 4.5.3</i>",
+  "traps": [
+   "Auditor's expert = used by the auditor; management's expert = used by the entity (SA 500).",
+   "Expertise in accounting or auditing within the team → outside SA 620.",
+   "An expert is not always needed – experience, training and discussion can give enough understanding.",
+   "New, external expert doing integral work on a subjective area → more extensive procedures.",
+   "Agreement: scope, roles, communication & report, confidentiality – never the opinion."
+  ],
+  "remember": "SA 620 → Field other than accounting/auditing | More work → Significant · New · Integral · External | Agree → Scope · Roles · Communication · Confidentiality"
+ },
+ {
+  "day": 21,
+  "date": "2026-12-25",
+  "subject": "Audit",
+  "morning": [
+   {
+    "type": "text",
+    "text": "🟩 <b>CA FINAL AUDIT – Daily MCQ | Day 21</b>\n\n📚 <b>Ch 3 Audit Planning, Strategy &amp; Execution – SA 620 – Expert's competence, objectivity, adequacy of work &amp; reporting</b>\n\n👇 Read the case below, then answer the 5 quiz polls.\n\n🎯 Vote once and see instantly if you are right – only you can see your answer. Tap 💡 for why.\n\n⏰ Full answers at <b>4:00 PM</b>"
+   },
+   {
+    "type": "text",
+    "text": "📝 <b>Case Scenario</b>\n\nCA Sonia audits Delta Gas Ltd. She engages an external petroleum engineer to evaluate the company's estimate of gas reserves.\n\n<b>(a)</b>  Sonia wants to check the engineer's objectivity.\n\n<b>(b)</b>  The engineer is a well-known expert in offshore fields, but Delta's reserves are onshore shale gas.\n\n<b>(c)</b>  The engineer's report conflicts with production data and other audit evidence.\n\n<b>(d)</b>  After further work by both, the engineer's work is still not adequate for Sonia's purposes.\n\n<b>(e)</b>  Sonia plans an unmodified opinion. The CFO wants the report to mention the engineer's work.\n\n👇 <i>Answer the 5 polls below</i>"
+   },
+   {
+    "type": "quiz",
+    "question": "Q1. Item (a): Evaluating the objectivity of an external expert shall include:",
+    "options": [
+     "Only checking the expert's fee",
+     "Asking management to certify the expert",
+     "Nothing, as external experts are always objective",
+     "Inquiry about interests and relationships that may threaten the expert's objectivity"
+    ],
+    "correct": 3,
+    "explanation": "For an external expert, evaluating objectivity includes inquiry about interests and relationships; a written representation may help.\n📖 ICAI SM Ch 3, Para 4.5.3"
+   },
+   {
+    "type": "quiz",
+    "question": "Q2. Item (b): What does the offshore-vs-onshore point relate to?",
+    "options": [
+     "The expert's independence from the auditor",
+     "Relevance of the expert's competence to the specific matter, including specialty",
+     "The confidentiality agreement",
+     "Nothing – any petroleum expert is acceptable"
+    ],
+    "correct": 1,
+    "explanation": "Competence must be relevant to the matter, incl. specialty within the field – like an actuary in P&C insurance but not pensions.\n📖 ICAI SM Ch 3, Para 4.5.3"
+   },
+   {
+    "type": "quiz",
+    "question": "Q3. Item (c): The findings conflict with other audit evidence. Which procedure is specifically suggested?",
+    "options": [
+     "Ignoring the other audit evidence",
+     "Accepting the expert's view as final",
+     "Discussion with another expert with relevant expertise",
+     "Asking the expert to change the findings"
+    ],
+    "correct": 2,
+    "explanation": "Evaluate relevance, reasonableness and consistency of findings; if inconsistent, discuss with another expert.\n📖 ICAI SM Ch 3, Para 4.5.3"
+   },
+   {
+    "type": "quiz",
+    "question": "Q4. Item (d): The expert's work is still not adequate and the matter can't be resolved. Sonia should:",
+    "options": [
+     "Consider a modified opinion under SA 705 for lack of sufficient appropriate evidence",
+     "Give an unmodified opinion relying on management",
+     "Include only an Emphasis of Matter paragraph",
+     "Refer the matter to the expert's professional body"
+    ],
+    "correct": 0,
+    "explanation": "Not adequate → agree further work or do further procedures; if still unresolved → modified opinion (SA 705).\n📖 ICAI SM Ch 3, Para 4.5.3"
+   },
+   {
+    "type": "quiz",
+    "question": "Q5. Item (e): Can Sonia refer to the engineer's work in her unmodified report?",
+    "options": [
+     "Yes – it shows the audit was done with care",
+     "No – unless required by law; if required, say it does not reduce her responsibility",
+     "Yes – it shifts responsibility for reserves to the expert",
+     "Only in the Key Audit Matters section, always"
+    ],
+    "correct": 1,
+    "explanation": "No reference to an auditor's expert in an unmodified report unless law requires; then state it does not reduce responsibility.\n📖 ICAI SM Ch 3, Para 4.5.3"
+   }
+  ],
+  "evening": "✅ <b>CA FINAL AUDIT – Day 21 Answers</b>\n\n📚 <b>Ch 3 Audit Planning, Strategy &amp; Execution – SA 620 – Expert's competence, objectivity, adequacy of work &amp; reporting</b>\n\n━━━━━━━━━━━━━━\n\n<b>Q1  ➜  Answer (D)</b>\n✔️ <b>Inquiry about interests and relationships that may threaten the expert's objectivity</b>\n\nThe auditor evaluates whether the expert has the necessary competence, capabilities and objectivity. For an external expert this includes inquiry about interests and relationships – financial interests, business and personal relationships, other services – and may include a written representation from the expert.\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 4.5.3</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q2  ➜  Answer (B)</b>\n✔️ <b>Relevance of the expert's competence to the specific matter, including specialty</b>\n\nRelevant matters include the relevance of the expert's competence to the matter, including areas of specialty within the field. SA 620 gives the example of an actuary specialising in property and casualty insurance with limited expertise in pension calculations.\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 4.5.3</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q3  ➜  Answer (C)</b>\n✔️ <b>Discussion with another expert with relevant expertise</b>\n\nThe auditor evaluates the relevance and reasonableness of the expert's findings and their consistency with other evidence. Procedures include inquiries, review of working papers, corroborative procedures, discussion with another expert when findings are inconsistent with other evidence, and discussing the report with management.\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 4.5.3</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q4  ➜  Answer (A)</b>\n✔️ <b>Consider a modified opinion under SA 705 for lack of sufficient appropriate evidence</b>\n\nIf the expert's work is not adequate, the auditor agrees further work with the expert or performs further procedures. If the matter still cannot be resolved – even with another expert – a modified opinion under SA 705 may be necessary, as sufficient appropriate evidence has not been obtained.\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 4.5.3</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q5  ➜  Answer (B)</b>\n✔️ <b>No – unless required by law; if required, say it does not reduce her responsibility</b>\n\nThe auditor shall not refer to the work of an auditor's expert in a report with an unmodified opinion unless required by law or regulation; if so required, the report states that the reference does not reduce the auditor's responsibility. The same statement is needed if reference is made to explain a modification.\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 4.5.3</i>",
+  "traps": [
+   "External expert's objectivity → inquire about interests & relationships; a written representation may help.",
+   "Competence must fit the exact matter – specialty within the field matters.",
+   "Findings inconsistent with other evidence → discuss with another expert.",
+   "Inadequate work that can't be fixed → modified opinion (SA 705).",
+   "Unmodified report: no reference to the expert unless law requires it."
+  ],
+  "remember": "Evaluate → Competence · Capabilities · Objectivity | Adequacy → Findings · Assumptions & methods · Source data | Report → No reference (unmodified)"
+ },
+ {
+  "day": 22,
+  "date": "2026-12-26",
+  "subject": "Audit",
+  "morning": [
+   {
+    "type": "text",
+    "text": "🟩 <b>CA FINAL AUDIT – Daily MCQ | Day 22</b>\n\n📚 <b>Ch 3 Audit Planning, Strategy &amp; Execution – SA 540 – Accounting estimates: uncertainty, bias &amp; risk assessment</b>\n\n👇 Read the case below, then answer the 5 quiz polls.\n\n🎯 Vote once and see instantly if you are right – only you can see your answer. Tap 💡 for why.\n\n⏰ Full answers at <b>4:00 PM</b>"
+   },
+   {
+    "type": "text",
+    "text": "📝 <b>Case Scenario</b>\n\nCA Arjun audits Zeta Pharma Ltd. for FY 2025-26. The financial statements contain many accounting estimates.\n\n<b>(a)</b>  Estimates include depreciation, a provision for a pending lawsuit, investments in listed shares, and fair value of unlisted derivative contracts.\n\n<b>(b)</b>  Last year's warranty provision was ₹40 lakh, but actual warranty claims turned out to be ₹55 lakh.\n\n<b>(c)</b>  Over the last three years, almost every estimate of Zeta has been at the most optimistic end of the range.\n\n<b>(d)</b>  Arjun is planning his risk assessment procedures for estimates.\n\n<b>(e)</b>  The lawsuit provision is a significant risk. Management has not considered other possible outcomes.\n\n👇 <i>Answer the 5 polls below</i>"
+   },
+   {
+    "type": "quiz",
+    "question": "Q1. Item (a): Which estimate is likely to have relatively HIGH estimation uncertainty?",
+    "options": [
+     "Listed shares valued at exchange-traded prices",
+     "Routine estimates updated frequently",
+     "Fair value of derivative contracts not publicly traded",
+     "Estimates using published interest rate data"
+    ],
+    "correct": 2,
+    "explanation": "High uncertainty: litigation outcomes, unlisted derivatives, entity-developed models, unobservable inputs. Observable data = low.\n📖 ICAI SM Ch 3, Para 4.5.4"
+   },
+   {
+    "type": "quiz",
+    "question": "Q2. Item (b): Actual warranty claims differ from last year's provision. This means:",
+    "options": [
+     "Last year's financial statements were definitely misstated",
+     "The previous auditor must be reported to ICAI",
+     "Last year's audit opinion must be withdrawn",
+     "Not necessarily a misstatement – prior judgments are not questioned with hindsight"
+    ],
+    "correct": 3,
+    "explanation": "A difference between outcome and the amount recognised is not necessarily a misstatement. Reviewing prior outcomes is not to question past judgments.\n📖 ICAI SM Ch 3, Para 4.5.4"
+   },
+   {
+    "type": "quiz",
+    "question": "Q3. Item (c): What does the consistent optimism across three years suggest?",
+    "options": [
+     "Possible management bias – often seen only in aggregate or over several periods",
+     "Nothing – each estimate looked fine on its own",
+     "Fraud is proved in every case",
+     "The auditor must predict next year's results"
+    ],
+    "correct": 0,
+    "explanation": "Bias is hard to detect at account level; may appear only in aggregate or over periods. If intended to mislead, it is fraudulent.\n📖 ICAI SM Ch 3, Para 4.5.4"
+   },
+   {
+    "type": "quiz",
+    "question": "Q4. Item (d): Which is NOT something Arjun must understand for estimates under SA 540?",
+    "options": [
+     "Requirements of the financial reporting framework for estimates",
+     "The actual future outcome of the lawsuit",
+     "How management identifies the need for estimates",
+     "How management makes estimates – method, controls, expert, assumptions"
+    ],
+    "correct": 1,
+    "explanation": "Understand framework requirements, how management identifies and makes estimates. The auditor is not responsible for predicting the future.\n📖 ICAI SM Ch 3, Para 4.5.4"
+   },
+   {
+    "type": "quiz",
+    "question": "Q5. Item (e): Management has not addressed estimation uncertainty on the lawsuit (a significant risk). Arjun should:",
+    "options": [
+     "Accept the estimate as management's responsibility",
+     "Issue a disclaimer of opinion immediately",
+     "If necessary, develop a range to evaluate the reasonableness of the estimate",
+     "Replace the estimate with his own figure in the accounts"
+    ],
+    "correct": 2,
+    "explanation": "If management hasn't adequately addressed uncertainty for a significant-risk estimate, the auditor, if necessary, develops a range.\n📖 ICAI SM Ch 3, Para 4.5.4"
+   }
+  ],
+  "evening": "✅ <b>CA FINAL AUDIT – Day 22 Answers</b>\n\n📚 <b>Ch 3 Audit Planning, Strategy &amp; Execution – SA 540 – Accounting estimates: uncertainty, bias &amp; risk assessment</b>\n\n━━━━━━━━━━━━━━\n\n<b>Q1  ➜  Answer (C)</b>\n✔️ <b>Fair value of derivative contracts not publicly traded</b>\n\nEstimates based on observable data (exchange-traded prices, published interest rates) or routine, frequently updated ones usually have low estimation uncertainty. High uncertainty arises in litigation outcomes, fair values of derivatives not publicly traded, and fair values using specialised entity models or unobservable inputs.\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 4.5.4</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q2  ➜  Answer (D)</b>\n✔️ <b>Not necessarily a misstatement – prior judgments are not questioned with hindsight</b>\n\nA difference between the outcome of an estimate and the amount originally recognised does not necessarily mean a misstatement. The auditor reviews outcomes of prior period estimates to help assess current risks, but this is not meant to question judgments made on information available at that time.\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 4.5.4</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q3  ➜  Answer (A)</b>\n✔️ <b>Possible management bias – often seen only in aggregate or over several periods</b>\n\nManagement bias is a lack of neutrality. It can be hard to detect at account level and may only be identified in aggregate or over several periods. Not all bias is intentional, but where there is intention to mislead, it is fraudulent. Indicators from prior periods affect current planning.\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 4.5.4</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q4  ➜  Answer (B)</b>\n✔️ <b>The actual future outcome of the lawsuit</b>\n\nThe auditor understands the framework requirements, how management identifies the need for estimates, and how it makes them – method or model, controls, use of experts, assumptions, changes from the prior period, and how uncertainty is assessed. The auditor is not responsible for predicting future conditions or events.\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 4.5.4</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q5  ➜  Answer (C)</b>\n✔️ <b>If necessary, develop a range to evaluate the reasonableness of the estimate</b>\n\nFor significant-risk estimates, the auditor evaluates how management considered alternative assumptions or outcomes, whether significant assumptions are reasonable, and management's intent and ability. If management has not adequately addressed estimation uncertainty, the auditor, if necessary, develops a range to evaluate reasonableness.\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 4.5.4</i>",
+  "traps": [
+   "Observable data → low uncertainty; unlisted derivatives, litigation, own models → high.",
+   "Outcome ≠ amount recognised is not automatically a misstatement. No hindsight on prior judgments.",
+   "Bias shows in aggregate or over periods; intent to mislead = fraud.",
+   "The auditor is not responsible for predicting the future.",
+   "Uncertainty not addressed on a significant-risk estimate → develop an auditor's range if needed."
+  ],
+  "remember": "Uncertainty → Observable = Low · Unobservable = High | Bias → Aggregate · Over periods | Significant risk → Alternatives · Assumptions · Intent · Range"
+ },
+ {
+  "day": 23,
+  "date": "2026-12-27",
+  "subject": "Audit",
+  "morning": [
+   {
+    "type": "text",
+    "text": "🟩 <b>CA FINAL AUDIT – Daily MCQ | Day 23</b>\n\n📚 <b>Ch 3 Audit Planning, Strategy &amp; Execution – SA 540 – Responses, disclosure &amp; representations; SA 520 analytical procedures</b>\n\n👇 Read the case below, then answer the 5 quiz polls.\n\n🎯 Vote once and see instantly if you are right – only you can see your answer. Tap 💡 for why.\n\n⏰ Full answers at <b>4:00 PM</b>"
+   },
+   {
+    "type": "text",
+    "text": "📝 <b>Case Scenario</b>\n\nCA Meenal audits Lotus Retail Ltd. for FY 2025-26. Her report is due on 25 May 2026.\n\n<b>(a)</b>  A lawsuit provided for at ₹2 crore on 31 March was settled for ₹2.1 crore on 10 May.\n\n<b>(b)</b>  Disclosure of an estimate with significant risk technically meets Ind AS, but says almost nothing about the uncertainty.\n\n<b>(c)</b>  The team asks which written representation SA 540 requires.\n\n<b>(d)</b>  Near the end of the audit, Meenal performs overall analytical procedures, and they reveal an unexpected risk in inventory.\n\n<b>(e)</b>  Gross margin jumped from 18% to 27%. Management's explanation is vague and not supported.\n\n👇 <i>Answer the 5 polls below</i>"
+   },
+   {
+    "type": "quiz",
+    "question": "Q1. Item (a): How can Meenal use the 10 May settlement?",
+    "options": [
+     "Ignore it, as it happened after year-end",
+     "As evidence on the estimate – events up to the date of the report can be used",
+     "Use it only for next year's audit",
+     "Use it only if management agrees"
+    ],
+    "correct": 1,
+    "explanation": "One response to RoMM: check whether events up to the date of the auditor's report provide evidence on the estimate.\n📖 ICAI SM Ch 3, Para 4.5.4"
+   },
+   {
+    "type": "quiz",
+    "question": "Q2. Item (b): The disclosure meets Ind AS but says little about uncertainty. What may Meenal conclude?",
+    "options": [
+     "The disclosure of estimation uncertainty may still be inadequate in the circumstances",
+     "It is adequate, as it meets Ind AS",
+     "Disclosure is not the auditor's concern",
+     "She must give an adverse opinion"
+    ],
+    "correct": 0,
+    "explanation": "For significant-risk estimates, even framework-compliant disclosure of estimation uncertainty may be inadequate in the circumstances.\n📖 ICAI SM Ch 3, Para 4.5.4"
+   },
+   {
+    "type": "quiz",
+    "question": "Q3. Item (c): Which written representation does SA 540 require?",
+    "options": [
+     "That management guarantees the outcome of every estimate",
+     "That the auditor prepared the estimates",
+     "That no estimates were used in the financial statements",
+     "Whether management believes the significant assumptions used in estimates are reasonable"
+    ],
+    "correct": 3,
+    "explanation": "Written representation: whether management (and TCWG where appropriate) believe significant assumptions in estimates are reasonable.\n📖 ICAI SM Ch 3, Para 4.5.4"
+   },
+   {
+    "type": "quiz",
+    "question": "Q4. Item (d): The final analytical procedures reveal a new risk. Meenal should:",
+    "options": [
+     "Ignore it, as risk assessment was done at planning",
+     "Note it only in the next year's file",
+     "Revise the risk assessment and modify further planned procedures",
+     "Ask management to remove the inventory"
+    ],
+    "correct": 2,
+    "explanation": "Analytical procedures near the end help form an overall conclusion; a new risk → revise the RoMM assessment and modify procedures (SA 315).\n📖 ICAI SM Ch 3, Para 4.5.6"
+   },
+   {
+    "type": "quiz",
+    "question": "Q5. Item (e): Management's explanation for the margin jump is vague. Meenal should:",
+    "options": [
+     "Inquire and get evidence on the response, and perform other procedures as needed",
+     "Accept the explanation, as management knows best",
+     "Issue a disclaimer at once",
+     "Ignore it if the margin is better than last year"
+    ],
+    "correct": 0,
+    "explanation": "Significant unexpected differences → inquire of management, get evidence on the reply, and perform other procedures if needed.\n📖 ICAI SM Ch 3, Para 4.5.6"
+   }
+  ],
+  "evening": "✅ <b>CA FINAL AUDIT – Day 23 Answers</b>\n\n📚 <b>Ch 3 Audit Planning, Strategy &amp; Execution – SA 540 – Responses, disclosure &amp; representations; SA 520 analytical procedures</b>\n\n━━━━━━━━━━━━━━\n\n<b>Q1  ➜  Answer (B)</b>\n✔️ <b>As evidence on the estimate – events up to the date of the report can be used</b>\n\nIn responding to assessed risks, the auditor does one or more of: determine whether events up to the date of the auditor's report give evidence on the estimate; test how management made it (data, method, assumptions); test controls with substantive procedures; or develop a point estimate or range.\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 4.5.4</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q2  ➜  Answer (A)</b>\n✔️ <b>The disclosure of estimation uncertainty may still be inadequate in the circumstances</b>\n\nThe auditor obtains evidence that disclosures meet the framework. For estimates giving rise to significant risks, she also evaluates the adequacy of disclosure of estimation uncertainty – and may conclude it is inadequate in the circumstances even though it complies with the framework.\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 4.5.4</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q3  ➜  Answer (D)</b>\n✔️ <b>Whether management believes the significant assumptions used in estimates are reasonable</b>\n\nThe auditor obtains written representations from management and, where appropriate, TCWG on whether they believe significant assumptions used in making accounting estimates are reasonable. Documentation includes the basis for conclusions on significant-risk estimates and indicators of possible management bias.\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 4.5.4</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q4  ➜  Answer (C)</b>\n✔️ <b>Revise the risk assessment and modify further planned procedures</b>\n\nThe auditor performs analytical procedures near the end of the audit to form an overall conclusion on whether the financial statements are consistent with her understanding of the entity. If they reveal a previously unrecognised risk, she revises the risk assessment and modifies further planned procedures.\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 4.5.6</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q5  ➜  Answer (A)</b>\n✔️ <b>Inquire and get evidence on the response, and perform other procedures as needed</b>\n\nIf analytical procedures show fluctuations inconsistent with other information or far from expected values, SA 520 requires the auditor to inquire of management and obtain evidence relevant to the responses, and to perform other procedures if management cannot explain or the explanation is not adequate.\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 4.5.6</i>",
+  "traps": [
+   "Events up to the report date can give evidence on an estimate (e.g. a later settlement).",
+   "Framework-compliant disclosure of uncertainty can still be inadequate for significant risks.",
+   "Written representation: significant assumptions are reasonable.",
+   "Final analytical procedures → overall conclusion; a new risk means revising the assessment.",
+   "Unexplained fluctuation → inquire + corroborate + other procedures."
+  ],
+  "remember": "SA 540 responses → Later events · Test method · Test controls · Own range | Reps → Assumptions reasonable | SA 520 end → Overall conclusion · Investigate"
+ },
+ {
+  "day": 24,
+  "date": "2026-12-28",
+  "subject": "Audit",
+  "morning": [
+   {
+    "type": "text",
+    "text": "🟩 <b>CA FINAL AUDIT – Daily MCQ | Day 24</b>\n\n📚 <b>Ch 3 Audit Planning, Strategy &amp; Execution – SA 450 – Evaluation of misstatements identified during the audit</b>\n\n👇 Read the case below, then answer the 5 quiz polls.\n\n🎯 Vote once and see instantly if you are right – only you can see your answer. Tap 💡 for why.\n\n⏰ Full answers at <b>4:00 PM</b>"
+   },
+   {
+    "type": "text",
+    "text": "📝 <b>Case Scenario</b>\n\nCA Leena audits Kappa Retail Ltd. Materiality is ₹50 lakh. She treats misstatements below ₹50,000 as clearly trivial.\n\n<b>(a)</b>  A trainee says \"clearly trivial\" just means \"not material\", so items up to ₹50 lakh can be ignored.\n\n<b>(b)</b>  Leena finds an unrecorded purchase invoice of ₹8 lakh and considers the obsolescence provision unreasonable by ₹12 lakh.\n\n<b>(c)</b>  Misstatements found so far add up to ₹46 lakh, close to materiality.\n\n<b>(d)</b>  Management refuses to correct some misstatements that Leena communicated.\n\n<b>(e)</b>  Before finishing, Leena lists what she must do about uncorrected misstatements.\n\n👇 <i>Answer the 5 polls below</i>"
+   },
+   {
+    "type": "quiz",
+    "question": "Q1. Item (a): Which statement on \"clearly trivial\" is correct?",
+    "options": [
+     "Clearly trivial means the same as not material",
+     "All items below materiality are clearly trivial",
+     "Clearly trivial items must always be accumulated",
+     "Clearly trivial is much smaller than materiality; if in doubt, the item is not clearly trivial"
+    ],
+    "correct": 3,
+    "explanation": "Clearly trivial ≠ not material. It is of a much smaller order; if uncertain, treat as not clearly trivial.\n📖 ICAI SM Ch 3, Para 4.5.7.1"
+   },
+   {
+    "type": "quiz",
+    "question": "Q2. Item (b): The ₹12 lakh difference on the obsolescence provision is a:",
+    "options": [
+     "Factual misstatement",
+     "Projected misstatement",
+     "Judgmental misstatement",
+     "Clearly trivial misstatement"
+    ],
+    "correct": 2,
+    "explanation": "Factual = no doubt (e.g. unrecorded invoice). Judgmental = estimates the auditor finds unreasonable. Projected = extrapolated from samples.\n📖 ICAI SM Ch 3, Para 4.5.7.1"
+   },
+   {
+    "type": "quiz",
+    "question": "Q3. Item (c): Accumulated misstatements approach materiality. Leena should:",
+    "options": [
+     "Stop accumulating any more misstatements",
+     "Determine whether the overall audit strategy and audit plan need revision",
+     "Raise materiality to ₹1 crore",
+     "Give a qualified opinion straight away"
+    ],
+    "correct": 1,
+    "explanation": "Revise strategy/plan if the aggregate approaches materiality or the nature suggests more misstatements may exist.\n📖 ICAI SM Ch 3, Para 4.5.7.2"
+   },
+   {
+    "type": "quiz",
+    "question": "Q4. Item (d): Management refuses to correct some misstatements. What should Leena do?",
+    "options": [
+     "Understand the reasons and consider them in evaluating whether the FS are materially misstated",
+     "Correct the books herself",
+     "Ignore the refusal, as correction is optional",
+     "Withdraw from the engagement immediately"
+    ],
+    "correct": 0,
+    "explanation": "Communicate all accumulated misstatements on time and ask for correction; if refused, understand the reasons and consider them in evaluating the FS.\n📖 ICAI SM Ch 3, Para 4.5.7.3"
+   },
+   {
+    "type": "quiz",
+    "question": "Q5. Item (e): Which is NOT required by SA 450 for uncorrected misstatements?",
+    "options": [
+     "Reassessing materiality before evaluating their effect",
+     "Communicating them to TCWG, naming material ones individually",
+     "A written representation that their effects are immaterial, with a summary attached",
+     "Listing all uncorrected misstatements in the auditor's report"
+    ],
+    "correct": 3,
+    "explanation": "Reassess materiality, evaluate size and nature, communicate to TCWG, get written representation with summary, document. No listing in the report.\n📖 ICAI SM Ch 3, Para 4.5.7.4 – 4.5.7.7"
+   }
+  ],
+  "evening": "✅ <b>CA FINAL AUDIT – Day 24 Answers</b>\n\n📚 <b>Ch 3 Audit Planning, Strategy &amp; Execution – SA 450 – Evaluation of misstatements identified during the audit</b>\n\n━━━━━━━━━━━━━━\n\n<b>Q1  ➜  Answer (D)</b>\n✔️ <b>Clearly trivial is much smaller than materiality; if in doubt, the item is not clearly trivial</b>\n\nThe auditor accumulates all misstatements except those that are clearly trivial. Clearly trivial is not another expression for not material – it is of a wholly different, smaller order of magnitude and clearly inconsequential. When in doubt, the item is not clearly trivial.\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 4.5.7.1</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q2  ➜  Answer (C)</b>\n✔️ <b>Judgmental misstatement</b>\n\nSA 450 distinguishes factual misstatements (no doubt about them – like the unrecorded invoice), judgmental misstatements (management estimates the auditor considers unreasonable, or inappropriate policies – like the obsolescence provision), and projected misstatements (best estimate for a population from sample errors).\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 4.5.7.1</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q3  ➜  Answer (B)</b>\n✔️ <b>Determine whether the overall audit strategy and audit plan need revision</b>\n\nThe auditor determines whether the overall audit strategy and plan need revision if the nature of identified misstatements suggests others may exist that could be material in aggregate, or if the aggregate approaches materiality. If management corrects a class at the auditor's request, she does more procedures to see whether misstatements remain.\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 4.5.7.2</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q4  ➜  Answer (A)</b>\n✔️ <b>Understand the reasons and consider them in evaluating whether the FS are materially misstated</b>\n\nThe auditor communicates all accumulated misstatements on a timely basis to the appropriate level of management and requests correction. If management refuses, she obtains an understanding of its reasons and takes that into account when evaluating whether the financial statements as a whole are free from material misstatement.\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 4.5.7.3</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q5  ➜  Answer (D)</b>\n✔️ <b>Listing all uncorrected misstatements in the auditor's report</b>\n\nBefore evaluating uncorrected misstatements, the auditor reassesses materiality, then considers size, nature and prior-period effects. She communicates them to TCWG (material ones individually) and asks for correction, obtains a written representation that their effects are immaterial with a summary attached, and documents the trivial threshold, all misstatements and her conclusion.\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 4.5.7.4 – 4.5.7.7</i>",
+  "traps": [
+   "Clearly trivial is far below materiality; when in doubt, accumulate it.",
+   "Factual (no doubt) · Judgmental (unreasonable estimates/policies) · Projected (from samples).",
+   "Aggregate near materiality → revisit strategy & plan.",
+   "Refusal to correct → understand the reasons and factor them in.",
+   "Uncorrected: reassess materiality, tell TCWG, written representation + summary, document."
+  ],
+  "remember": "Accumulate → All except clearly trivial | Types → Factual · Judgmental · Projected | Uncorrected → Reassess · TCWG · Representation · Document"
  }
 ]
