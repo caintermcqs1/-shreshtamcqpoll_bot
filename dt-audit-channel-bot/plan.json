@@ -838,5 +838,593 @@
    "Document the non-compliance and the discussions – the auditor never signs a 'legal opinion on guilt'."
   ],
   "remember": "NOCLAR → Understand · More info · Discuss · Legal advice | Misstatement → Qualified/Adverse | Scope limitation → Qualified/Disclaimer"
+ },
+ {
+  "day": 11,
+  "date": "2026-12-15",
+  "subject": "Audit",
+  "morning": [
+   {
+    "type": "text",
+    "text": "🟩 <b>CA FINAL AUDIT – Daily MCQ | Day 11</b>\n\n📚 <b>Ch 2 General Auditing Principles – SA 260 – Communication with TCWG: objectives &amp; matters to communicate</b>\n\n👇 Read the case below, then answer the 5 quiz polls.\n\n🎯 Vote once and see instantly if you are right – only you can see your answer. Tap 💡 for why.\n\n⏰ Full answers at <b>4:00 PM</b>"
+   },
+   {
+    "type": "text",
+    "text": "📝 <b>Case Scenario</b>\n\nZenith Pharma Ltd. (unlisted) has an audit committee. CA Kavya is its statutory auditor for FY 2025-26.\n\n<b>(a)</b>  At the first meeting, Kavya wants to explain her role. The audit committee asks whether the audit means management need not worry about the accounts.\n\n<b>(b)</b>  The audit committee asks for the exact dates of the surprise inventory counts at the depots, so that \"depots can be ready\".\n\n<b>(c)</b>  Zenith changed its revenue recognition practice. It is acceptable under Ind AS, but Kavya feels it is not the most appropriate for Zenith.\n\n<b>(d)</b>  Management took 3 weeks to give basic data and later gave the team only 2 days to finish fieldwork.\n\n<b>(e)</b>  The CFO consulted another CA firm on the accounting of a merger. Kavya has concerns about this consultation. Not all audit committee members manage the company.\n\n👇 <i>Answer the 5 polls below</i>"
+   },
+   {
+    "type": "quiz",
+    "question": "Q1. Item (a): What must the auditor communicate about her responsibilities under SA 260?",
+    "options": [
+     "The audit relieves management of responsibility for the FS",
+     "She forms an opinion on FS prepared by management; the audit does not relieve management or TCWG",
+     "She is responsible for preparing the FS with the oversight of TCWG",
+     "Nothing – responsibilities need not be communicated if there is an engagement letter"
+    ],
+    "correct": 1,
+    "explanation": "Auditor forms the opinion on FS prepared by management with TCWG oversight; the audit does not relieve management or TCWG of their responsibilities.\n📖 ICAI SM Ch 2, Para 4.2"
+   },
+   {
+    "type": "quiz",
+    "question": "Q2. Item (b): How should the auditor respond to the request for exact surprise count dates?",
+    "options": [
+     "Share all detailed procedures and dates, as TCWG must approve them",
+     "Refuse to discuss scope and timing at all",
+     "Let the audit committee decide the count dates",
+     "Give an overview of scope, timing and significant risks – not dates that make tests predictable"
+    ],
+    "correct": 3,
+    "explanation": "Communicate an overview of planned scope and timing incl. significant risks. Detailed timing can make procedures too predictable.\n📖 ICAI SM Ch 2, Para 4.2"
+   },
+   {
+    "type": "quiz",
+    "question": "Q3. Item (c): The practice is acceptable under the framework but not the most appropriate. What should the auditor do?",
+    "options": [
+     "Communicate her views on the qualitative aspects and explain why it is not the most appropriate",
+     "Ignore it, as the practice is acceptable under Ind AS",
+     "Issue an adverse opinion",
+     "Report it only to the shareholders at the AGM"
+    ],
+    "correct": 0,
+    "explanation": "Communicate views on significant qualitative aspects of accounting practices and explain why an acceptable practice is not the most appropriate.\n📖 ICAI SM Ch 2, Para 4.2"
+   },
+   {
+    "type": "quiz",
+    "question": "Q4. Item (d): Delays by management and an unreasonably brief time to complete the audit. Which statement is correct?",
+    "options": [
+     "These are routine matters and need not be communicated",
+     "They must be reported to the shareholders, not to TCWG",
+     "These are significant difficulties to be communicated; they may even be a scope limitation",
+     "They automatically require a disclaimer of opinion"
+    ],
+    "correct": 2,
+    "explanation": "Significant delays and an unreasonably brief time are significant difficulties to communicate to TCWG; they may be a scope limitation.\n📖 ICAI SM Ch 2, Para 4.2"
+   },
+   {
+    "type": "quiz",
+    "question": "Q5. Item (e): Should Kavya communicate her concern about the CFO consulting another CA firm?",
+    "options": [
+     "Yes – a significant matter discussed with management (not all TCWG manage the entity)",
+     "No – consultation with other accountants is a private matter",
+     "Only if the other firm gave a written opinion",
+     "No – only matters affecting the audit report are communicated"
+    ],
+    "correct": 0,
+    "explanation": "Concerns about management's consultations with other accountants are significant matters to communicate, unless all TCWG manage the entity.\n📖 ICAI SM Ch 2, Para 4.2"
+   }
+  ],
+  "evening": "✅ <b>CA FINAL AUDIT – Day 11 Answers</b>\n\n📚 <b>Ch 2 General Auditing Principles – SA 260 – Communication with TCWG: objectives &amp; matters to communicate</b>\n\n━━━━━━━━━━━━━━\n\n<b>Q1  ➜  Answer (B)</b>\n✔️ <b>She forms an opinion on FS prepared by management; the audit does not relieve management or TCWG</b>\n\nSA 260 requires the auditor to communicate that (a) the auditor is responsible for forming and expressing an opinion on the financial statements prepared by management with the oversight of TCWG, and (b) the audit does not relieve management or TCWG of their responsibilities. Giving TCWG a copy of the engagement letter may be an appropriate way to communicate this.\n\n📖 <i>ICAI SM (May 27), Ch 2, Para 4.2</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q2  ➜  Answer (D)</b>\n✔️ <b>Give an overview of scope, timing and significant risks – not dates that make tests predictable</b>\n\nThe auditor communicates an overview of the planned scope and timing of the audit, including the significant risks identified. Care is needed so as not to compromise the audit – communicating the nature and timing of detailed procedures may make them too predictable. Such communication does not change the auditor's sole responsibility for the overall audit strategy and audit plan.\n\n📖 <i>ICAI SM (May 27), Ch 2, Para 4.2</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q3  ➜  Answer (A)</b>\n✔️ <b>Communicate her views on the qualitative aspects and explain why it is not the most appropriate</b>\n\nOne of the significant findings to be communicated is the auditor's views about significant qualitative aspects of the entity's accounting practices – accounting policies, estimates and disclosures. When applicable, the auditor explains to TCWG why she considers a significant accounting practice, acceptable under the framework, not to be the most appropriate in the entity's circumstances. It is not a misstatement, so no adverse opinion.\n\n📖 <i>ICAI SM (May 27), Ch 2, Para 4.2</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q4  ➜  Answer (C)</b>\n✔️ <b>These are significant difficulties to be communicated; they may even be a scope limitation</b>\n\nSignificant difficulties include significant delays by management or unavailability of personnel, an unreasonably brief time to complete the audit, extensive unexpected effort to obtain evidence, unavailability of expected information, restrictions imposed by management, and management's unwillingness to make or extend its going concern assessment. In some circumstances these may constitute a scope limitation leading to a modified opinion – but not automatically a disclaimer.\n\n📖 <i>ICAI SM (May 27), Ch 2, Para 4.2</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q5  ➜  Answer (A)</b>\n✔️ <b>Yes – a significant matter discussed with management (not all TCWG manage the entity)</b>\n\nUnless all of TCWG are involved in managing the entity, the auditor communicates significant matters discussed or corresponded with management, and the written representations requested. Such matters include significant events or transactions, business conditions, concerns about management's consultations with other accountants on accounting or auditing matters, discussions on appointment/fees, and significant disagreements with management.\n\n📖 <i>ICAI SM (May 27), Ch 2, Para 4.2</i>",
+  "traps": [
+   "The audit does NOT relieve management or TCWG – say this clearly to TCWG.",
+   "Share an overview of scope & timing (incl. significant risks), not detailed procedures – avoid predictability.",
+   "Acceptable but not most appropriate practice → explain why to TCWG. It is not an adverse opinion case.",
+   "Delays, brief time, restrictions = significant difficulties; they may become a scope limitation.",
+   "Management's consultation with other accountants = significant matter to communicate (unless all TCWG manage)."
+  ],
+  "remember": "SA 260 objectives → Responsibilities · Scope & timing · Timely observations · Two-way | Findings → Practices · Difficulties · Matters discussed · Report form · Other"
+ },
+ {
+  "day": 12,
+  "date": "2026-12-16",
+  "subject": "Audit",
+  "morning": [
+   {
+    "type": "text",
+    "text": "🟩 <b>CA FINAL AUDIT – Daily MCQ | Day 12</b>\n\n📚 <b>Ch 2 General Auditing Principles – SA 260 – Report-form matters, independence (listed), process &amp; documentation</b>\n\n👇 Read the case below, then answer the 5 quiz polls.\n\n🎯 Vote once and see instantly if you are right – only you can see your answer. Tap 💡 for why.\n\n⏰ Full answers at <b>4:00 PM</b>"
+   },
+   {
+    "type": "text",
+    "text": "📝 <b>Case Scenario</b>\n\nOrion Retail Ltd. is listed. CA Farhan's firm is its statutory auditor; a network firm also gives it tax and IT consulting services.\n\n<b>(a)</b>  Farhan expects to report a material uncertainty related to going concern and to include Key Audit Matters.\n\n<b>(b)</b>  The audit committee asks what Farhan must tell them about independence.\n\n<b>(c)</b>  Farhan discussed a serious finding orally at a meeting, but feels oral communication is not adequate for it.\n\n<b>(d)</b>  The audit committee has ignored Farhan's requests for information on two related party deals for months.\n\n<b>(e)</b>  Some matters were communicated orally to the audit committee chairman. The team asks what to document.\n\n👇 <i>Answer the 5 polls below</i>"
+   },
+   {
+    "type": "quiz",
+    "question": "Q1. Item (a): Which of these is NOT a report-form circumstance requiring communication with TCWG under SA 260?",
+    "options": [
+     "Expected modified opinion under SA 705",
+     "Material uncertainty related to going concern under SA 570",
+     "A change in the auditor's audit fee for next year",
+     "Key Audit Matters under SA 701"
+    ],
+    "correct": 2,
+    "explanation": "Report-form matters: modification (SA 705), MUGC (SA 570), KAMs (SA 701), EOM/OM (SA 706), uncorrected misstatement of other info (SA 720).\n📖 ICAI SM Ch 2, Para 4.2"
+   },
+   {
+    "type": "quiz",
+    "question": "Q2. Item (b): For a listed entity, which communication on independence is required?",
+    "options": [
+     "Compliance statement, all relationships incl. total audit & non-audit fees, and safeguards",
+     "Only a statement that the audit partner is independent",
+     "Only the audit fee, as non-audit fees are confidential",
+     "Nothing, as independence is covered by the audit report"
+    ],
+    "correct": 0,
+    "explanation": "Listed entity: statement of compliance with independence, all relationships incl. total fees by category (firm + network firms), and safeguards.\n📖 ICAI SM Ch 2, Para 4.3"
+   },
+   {
+    "type": "quiz",
+    "question": "Q3. Item (c): When must significant findings be communicated in writing?",
+    "options": [
+     "Always – all matters arising in the audit must be in writing",
+     "Never – oral communication is always enough",
+     "Only if TCWG ask for it in writing",
+     "When, in the auditor's judgment, oral communication would not be adequate"
+    ],
+    "correct": 3,
+    "explanation": "Significant findings go in writing if oral communication would not be adequate. Written communication need not include all matters.\n📖 ICAI SM Ch 2, Para 4.3"
+   },
+   {
+    "type": "quiz",
+    "question": "Q4. Item (d): Two-way communication with the audit committee is not working. What should the auditor do?",
+    "options": [
+     "Nothing – TCWG are not obliged to respond to the auditor",
+     "Evaluate its effect on risk assessment and ability to obtain evidence, and take appropriate action",
+     "Withdraw immediately without any evaluation",
+     "Report the audit committee to SEBI at once"
+    ],
+    "correct": 1,
+    "explanation": "If two-way communication is not adequate, evaluate the effect on RoMM assessment and on obtaining evidence, and take appropriate action.\n📖 ICAI SM Ch 2, Para 4.3"
+   },
+   {
+    "type": "quiz",
+    "question": "Q5. Item (e): Matters were communicated orally. What does SA 260 require the auditor to document?",
+    "options": [
+     "Nothing – oral matters need no documentation",
+     "Only a note that a meeting took place",
+     "A video recording of the meeting",
+     "The matters, and when and to whom they were communicated"
+    ],
+    "correct": 3,
+    "explanation": "Oral communication → document the matters and when and to whom communicated. Written communication → retain a copy.\n📖 ICAI SM Ch 2, Para 4.4"
+   }
+  ],
+  "evening": "✅ <b>CA FINAL AUDIT – Day 12 Answers</b>\n\n📚 <b>Ch 2 General Auditing Principles – SA 260 – Report-form matters, independence (listed), process &amp; documentation</b>\n\n━━━━━━━━━━━━━━\n\n<b>Q1  ➜  Answer (C)</b>\n✔️ <b>A change in the auditor's audit fee for next year</b>\n\nSA 260 requires communication with TCWG when the auditor expects to modify the opinion (SA 705), reports a material uncertainty related to going concern (SA 570), communicates Key Audit Matters (SA 701), includes an EOM or Other Matter paragraph (SA 706), or concludes there is an uncorrected material misstatement of the other information (SA 720). The auditor may give TCWG a draft report to discuss how these will be addressed.\n\n📖 <i>ICAI SM (May 27), Ch 2, Para 4.2</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q2  ➜  Answer (A)</b>\n✔️ <b>Compliance statement, all relationships incl. total audit &amp; non-audit fees, and safeguards</b>\n\nFor listed entities, the auditor communicates: (a) a statement that the engagement team, the firm and network firms have complied with independence requirements; and (b) all relationships and other matters that may reasonably be thought to bear on independence – including total fees for audit and non-audit services by the firm and network firms to the entity and its controlled components, allocated to suitable categories – and the related safeguards applied.\n\n📖 <i>ICAI SM (May 27), Ch 2, Para 4.3</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q3  ➜  Answer (D)</b>\n✔️ <b>When, in the auditor's judgment, oral communication would not be adequate</b>\n\nThe auditor communicates in writing with TCWG regarding significant findings if, in the auditor's professional judgment, oral communication would not be adequate. Written communications need not include all matters that arose during the audit. For listed entities, communication regarding auditor independence must be in writing. Communication must also be on a timely basis.\n\n📖 <i>ICAI SM (May 27), Ch 2, Para 4.3</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q4  ➜  Answer (B)</b>\n✔️ <b>Evaluate its effect on risk assessment and ability to obtain evidence, and take appropriate action</b>\n\nThe auditor shall evaluate whether the two-way communication with TCWG has been adequate for the purpose of the audit. If it has not, the auditor evaluates the effect, if any, on the assessment of the risks of material misstatement and on the ability to obtain sufficient appropriate audit evidence, and takes appropriate action.\n\n📖 <i>ICAI SM (May 27), Ch 2, Para 4.3</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q5  ➜  Answer (D)</b>\n✔️ <b>The matters, and when and to whom they were communicated</b>\n\nWhere matters required by SA 260 are communicated orally, the auditor includes them in the audit documentation, together with when and to whom they were communicated. Where matters are communicated in writing, the auditor retains a copy of the communication as part of the audit documentation.\n\n📖 <i>ICAI SM (May 27), Ch 2, Para 4.4</i>",
+  "traps": [
+   "SA 705, 570, 701, 706, 720 matters → communicate to TCWG; a draft report may be shared.",
+   "Listed entity: independence statement + all relationships + total audit & non-audit fees (firm and network) + safeguards.",
+   "Written communication only when oral is not adequate – it need not cover every matter. Independence (listed) is always in writing.",
+   "Weak two-way communication → evaluate effect on RoMM and evidence, take action.",
+   "Oral → document what, when and to whom. Written → keep a copy."
+  ],
+  "remember": "Report form → 705 · 570 · 701 · 706 · 720 | Listed → Independence + Fees + Safeguards (writing) | Oral → What · When · Whom"
+ },
+ {
+  "day": 13,
+  "date": "2026-12-17",
+  "subject": "Audit",
+  "morning": [
+   {
+    "type": "text",
+    "text": "🟩 <b>CA FINAL AUDIT – Daily MCQ | Day 13</b>\n\n📚 <b>Ch 2 General Auditing Principles – SA 299 – Joint audit of financial statements</b>\n\n👇 Read the case below, then answer the 5 quiz polls.\n\n🎯 Vote once and see instantly if you are right – only you can see your answer. Tap 💡 for why.\n\n⏰ Full answers at <b>4:00 PM</b>"
+   },
+   {
+    "type": "text",
+    "text": "📝 <b>Case Scenario</b>\n\nMembers of Delta Infra Ltd. appointed three firms – P &amp; Co., Q &amp; Co. and R &amp; Co. – as joint auditors under section 139(3).\n\n<b>(a)</b>  The engagement partners of the three firms plan to prepare their own strategies separately.\n\n<b>(b)</b>  Work is divided zone-wise. The firms ask what documents are needed for this.\n\n<b>(c)</b>  Revenue cut-off at the North zone, allotted only to P &amp; Co., was not checked properly.\n\n<b>(d)</b>  Testing of IT controls was not divided. The joint plan for it was agreed by all, but R &amp; Co. performed the batch-processing tests carelessly.\n\n<b>(e)</b>  Q &amp; Co. wants a qualified opinion; P &amp; Co. and R &amp; Co. want an unmodified opinion.\n\n👇 <i>Answer the 5 polls below</i>"
+   },
+   {
+    "type": "quiz",
+    "question": "Q1. Item (a): How should audit planning be done by joint auditors?",
+    "options": [
+     "Engagement partners and key members of each firm plan together; overall strategy is set jointly",
+     "Each firm sets its own overall audit strategy separately",
+     "Only the senior-most firm plans the audit",
+     "Management prepares the audit plan for all joint auditors"
+    ],
+    "correct": 0,
+    "explanation": "EP and key members of each joint auditor are involved in planning; the overall audit strategy is established jointly.\n📖 ICAI SM Ch 2, Para 5.2"
+   },
+   {
+    "type": "quiz",
+    "question": "Q2. Item (b): Which is required by SA 299 after work is allocated?",
+    "options": [
+     "A separate engagement letter from each joint auditor",
+     "Allocation agreed orally, with no document",
+     "Work allocation document signed by all joint auditors and communicated to TCWG",
+     "Allocation approved by the Registrar of Companies"
+    ],
+    "correct": 2,
+    "explanation": "Work allocation document is signed by all joint auditors and communicated to TCWG. Common engagement letter and common MRL are obtained.\n📖 ICAI SM Ch 2, Para 5.2"
+   },
+   {
+    "type": "quiz",
+    "question": "Q3. Item (c): Who is responsible for the lapse in the North zone allotted to P & Co.?",
+    "options": [
+     "All three joint auditors jointly and severally",
+     "P & Co. alone – each joint auditor is responsible for the work allocated to it",
+     "The management of the North zone only",
+     "Q & Co. and R & Co., as they should have reviewed P's work"
+    ],
+    "correct": 1,
+    "explanation": "For divided work, each joint auditor is responsible only for its allocated work, incl. proper execution of procedures.\n📖 ICAI SM Ch 2, Para 5.3"
+   },
+   {
+    "type": "quiz",
+    "question": "Q4. Item (d): Who is responsible for the careless batch-processing tests by R & Co. in the common area?",
+    "options": [
+     "All three jointly and severally for everything",
+     "Nobody, as the area was not allocated",
+     "Only the firm that proposed the joint plan",
+     "All for the agreed NTE decision; R & Co. alone for proper execution of the tests"
+    ],
+    "correct": 3,
+    "explanation": "Common area: all are responsible for appropriateness of agreed NTE; proper execution is the individual responsibility of the firm concerned.\n📖 ICAI SM Ch 2, Para 5.3"
+   },
+   {
+    "type": "quiz",
+    "question": "Q5. Item (e): The joint auditors disagree on the opinion. What should happen?",
+    "options": [
+     "Q & Co. must follow the majority view",
+     "Q & Co. issues a separate report; each report refers to the other under an Other Matter paragraph",
+     "The matter is decided by the audit committee",
+     "All three issue a disclaimer of opinion"
+    ],
+    "correct": 1,
+    "explanation": "On disagreement, the dissenting joint auditor gives a separate report; reports cross-refer under an Other Matter paragraph (SA 706).\n📖 ICAI SM Ch 2, Para 5.4"
+   }
+  ],
+  "evening": "✅ <b>CA FINAL AUDIT – Day 13 Answers</b>\n\n📚 <b>Ch 2 General Auditing Principles – SA 299 – Joint audit of financial statements</b>\n\n━━━━━━━━━━━━━━\n\n<b>Q1  ➜  Answer (A)</b>\n✔️ <b>Engagement partners and key members of each firm plan together; overall strategy is set jointly</b>\n\nUnder SA 299, the engagement partner and other key members of the engagement team from each joint auditor are involved in planning. The overall audit strategy is established jointly, and before the audit starts the joint auditors discuss and develop a joint audit plan – identifying division and common areas, reporting objectives, significant factors, results of preliminary activities and resources.\n\n📖 <i>ICAI SM (May 27), Ch 2, Para 5.2</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q2  ➜  Answer (C)</b>\n✔️ <b>Work allocation document signed by all joint auditors and communicated to TCWG</b>\n\nAfter identifying and allocating work, the work allocation document is signed by all the joint auditors and communicated to TCWG. The joint auditors obtain a common engagement letter and a common management representation letter. This avoids disputes among the joint auditors and between the entity and the joint auditors.\n\n📖 <i>ICAI SM (May 27), Ch 2, Para 5.2</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q3  ➜  Answer (B)</b>\n✔️ <b>P &amp; Co. alone – each joint auditor is responsible for the work allocated to it</b>\n\nIn respect of audit work divided among the joint auditors, each joint auditor is responsible only for the work allocated to it, including proper execution of the audit procedures. Others are entitled to assume that the work was done as per SAs – they need not review it.\n\n📖 <i>ICAI SM (May 27), Ch 2, Para 5.3</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q4  ➜  Answer (D)</b>\n✔️ <b>All for the agreed NTE decision; R &amp; Co. alone for proper execution of the tests</b>\n\nAll joint auditors are jointly and severally responsible for decisions taken in planning on common areas about the nature, timing and extent of procedures. But this joint responsibility covers only the appropriateness of the decisions; proper execution of the procedures is the individual responsibility of the joint auditor concerned – here R &amp; Co.\n\n📖 <i>ICAI SM (May 27), Ch 2, Para 5.3</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q5  ➜  Answer (B)</b>\n✔️ <b>Q &amp; Co. issues a separate report; each report refers to the other under an Other Matter paragraph</b>\n\nJoint auditors normally issue a common report. Where they disagree on the opinion or matters in the report, a joint auditor is not bound by the majority and expresses its own opinion in a separate report. The reports refer to each other under the heading 'Other Matter Paragraph' as per SA 706.\n\n📖 <i>ICAI SM (May 27), Ch 2, Para 5.4</i>",
+  "traps": [
+   "Overall audit strategy is set jointly – not separately by each firm.",
+   "Common engagement letter + common MRL; work allocation document signed by all and sent to TCWG.",
+   "Divided work → only that joint auditor is responsible. Others may assume it was done properly.",
+   "Common area → joint for the NTE decision, individual for execution.",
+   "Disagreement → separate report, cross-referred under Other Matter (SA 706). No majority rule."
+  ],
+  "remember": "Joint → Strategy · Common letters · Signed allocation | Divided → Individual | Common NTE → Joint; Execution → Individual | Disagree → Separate report + OM"
+ },
+ {
+  "day": 14,
+  "date": "2026-12-18",
+  "subject": "Audit",
+  "morning": [
+   {
+    "type": "text",
+    "text": "🟩 <b>CA FINAL AUDIT – Daily MCQ | Day 14</b>\n\n📚 <b>Ch 2 General Auditing Principles – SA 402 – Audit of an entity using a service organisation</b>\n\n👇 Read the case below, then answer the 5 quiz polls.\n\n🎯 Vote once and see instantly if you are right – only you can see your answer. Tap 💡 for why.\n\n⏰ Full answers at <b>4:00 PM</b>"
+   },
+   {
+    "type": "text",
+    "text": "📝 <b>Case Scenario</b>\n\nSunrise Textiles Ltd. outsources its entire payroll processing and salary accounting to PayEase Pvt. Ltd. CA Neha audits Sunrise.\n\n<b>(a)</b>  PayEase has appointed CA Arun to give an assurance report on its controls.\n\n<b>(b)</b>  Payroll is a significant expense in Sunrise's financial statements, and PayEase posts the salary entries.\n\n<b>(c)</b>  Neha cannot get a sufficient understanding of PayEase's controls from Sunrise's own records.\n\n<b>(d)</b>  A Type 2 report is available, issued by a foreign firm that is not a member of ICAI.\n\n<b>(e)</b>  Neha will give an unmodified opinion. The CFO wants her report to mention that PayEase's controls were audited by CA Arun.\n\n👇 <i>Answer the 5 polls below</i>"
+   },
+   {
+    "type": "quiz",
+    "question": "Q1. Item (a): In SA 402 terms, CA Arun is the:",
+    "options": [
+     "User auditor",
+     "Other auditor",
+     "Internal auditor",
+     "Service auditor"
+    ],
+    "correct": 3,
+    "explanation": "Service auditor reports on the service organisation's controls at its request; user auditor audits the user entity.\n📖 ICAI SM Ch 2, Para 6"
+   },
+   {
+    "type": "quiz",
+    "question": "Q2. Item (b): Why are PayEase's services relevant to Neha's audit?",
+    "options": [
+     "Every outsourced service is always relevant to the audit",
+     "They affect a significant class of transactions and its recording in Sunrise's information system",
+     "Because PayEase is a private company",
+     "They are not relevant, as PayEase is a separate entity"
+    ],
+    "correct": 1,
+    "explanation": "Services are relevant when they are part of the user entity's information system relevant to financial reporting, e.g. significant transactions.\n📖 ICAI SM Ch 2, Para 6"
+   },
+   {
+    "type": "quiz",
+    "question": "Q3. Item (c): Which is NOT a procedure in SA 402 to obtain the understanding when the user entity's records are not enough?",
+    "options": [
+     "Obtaining a Type 1 or Type 2 report, if available",
+     "Contacting the service organisation through the user entity",
+     "Relying only on written representations from Sunrise's management",
+     "Using another auditor to perform procedures at the service organisation"
+    ],
+    "correct": 2,
+    "explanation": "Options: Type 1/2 report, contact service org via user entity, visit service org, or use another auditor. Not representations alone.\n📖 ICAI SM Ch 2, Para 6.3"
+   },
+   {
+    "type": "quiz",
+    "question": "Q4. Item (d): Before using the Type 2 report, Neha must be satisfied about:",
+    "options": [
+     "The service auditor's competence and independence, and the adequacy of the standards used",
+     "Nothing, as any Type 2 report is conclusive",
+     "Only the fee paid to the service auditor",
+     "Only that management agrees with the report"
+    ],
+    "correct": 0,
+    "explanation": "Be satisfied about the service auditor's competence (unless ICAI member) and independence, and adequacy of standards used.\n📖 ICAI SM Ch 2, Para 6.4"
+   },
+   {
+    "type": "quiz",
+    "question": "Q5. Item (e): Can Neha refer to CA Arun's work in her unmodified report?",
+    "options": [
+     "Yes – it shares responsibility with the service auditor",
+     "Yes – reference is mandatory in all cases",
+     "No – not unless required by law; if required, state that it does not reduce her responsibility",
+     "Only in an Emphasis of Matter paragraph"
+    ],
+    "correct": 2,
+    "explanation": "No reference to the service auditor in an unmodified report unless law requires; then state it does not diminish the user auditor's responsibility.\n📖 ICAI SM Ch 2, Para 6.8"
+   }
+  ],
+  "evening": "✅ <b>CA FINAL AUDIT – Day 14 Answers</b>\n\n📚 <b>Ch 2 General Auditing Principles – SA 402 – Audit of an entity using a service organisation</b>\n\n━━━━━━━━━━━━━━\n\n<b>Q1  ➜  Answer (D)</b>\n✔️ <b>Service auditor</b>\n\nService organisation (PayEase) gives services that are part of the user entity's information system. User entity (Sunrise) uses those services. Service auditor (Arun) is engaged by the service organisation to give an assurance report on its controls. User auditor (Neha) audits and reports on the user entity's financial statements.\n\n📖 <i>ICAI SM (May 27), Ch 2, Para 6</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q2  ➜  Answer (B)</b>\n✔️ <b>They affect a significant class of transactions and its recording in Sunrise's information system</b>\n\nServices are relevant when they and the controls over them are part of the user entity's information system relevant to financial reporting – e.g. they affect significant classes of transactions, procedures to initiate/record/process them, related accounting records, the financial reporting process, or controls over journal entries. Not every outsourced service is relevant.\n\n📖 <i>ICAI SM (May 27), Ch 2, Para 6</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q3  ➜  Answer (C)</b>\n✔️ <b>Relying only on written representations from Sunrise's management</b>\n\nIf the user auditor cannot obtain a sufficient understanding from the user entity, SA 402 requires one or more of: (a) obtaining a Type 1 or Type 2 report, if available; (b) contacting the service organisation, through the user entity, for specific information; (c) visiting the service organisation and performing procedures; or (d) using another auditor to perform procedures there.\n\n📖 <i>ICAI SM (May 27), Ch 2, Para 6.3</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q4  ➜  Answer (A)</b>\n✔️ <b>The service auditor's competence and independence, and the adequacy of the standards used</b>\n\nThe user auditor shall be satisfied as to the service auditor's professional competence (except where the service auditor is an ICAI member) and independence from the service organisation, and the adequacy of the standards under which the report was issued. She also checks the period covered and whether complementary user entity controls are relevant and in place.\n\n📖 <i>ICAI SM (May 27), Ch 2, Para 6.4</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q5  ➜  Answer (C)</b>\n✔️ <b>No – not unless required by law; if required, state that it does not reduce her responsibility</b>\n\nThe user auditor shall not refer to the work of a service auditor in a report containing an unmodified opinion unless required by law or regulation. If required, the report states that the reference does not diminish the user auditor's responsibility. If she cannot obtain sufficient appropriate evidence about the services, she modifies the opinion under SA 705.\n\n📖 <i>ICAI SM (May 27), Ch 2, Para 6.8</i>",
+  "traps": [
+   "Service auditor reports on the service organisation's controls; user auditor audits the user entity.",
+   "Not every outsourced service is relevant – only those in the information system relevant to financial reporting.",
+   "Can't understand from user records? → Type 1/2 report, contact, visit, or another auditor.",
+   "Type 1/2 report → check competence (unless ICAI member), independence, standards, period, CUECs.",
+   "No reference to service auditor in an unmodified report unless law requires it."
+  ],
+  "remember": "Understand → Type 1/2 · Contact · Visit · Another auditor | Report → Competence · Independence · Standards | Unmodified → No reference"
+ },
+ {
+  "day": 15,
+  "date": "2026-12-19",
+  "subject": "Audit",
+  "morning": [
+   {
+    "type": "text",
+    "text": "🟩 <b>CA FINAL AUDIT – Daily MCQ | Day 15</b>\n\n📚 <b>Ch 3 Audit Planning, Strategy &amp; Execution – SA 300 – Planning, overall audit strategy &amp; audit plan</b>\n\n👇 Read the case below, then answer the 5 quiz polls.\n\n🎯 Vote once and see instantly if you are right – only you can see your answer. Tap 💡 for why.\n\n⏰ Full answers at <b>4:00 PM</b>"
+   },
+   {
+    "type": "text",
+    "text": "📝 <b>Case Scenario</b>\n\nCA Meera is appointed auditor of Vega Foods Ltd., a large multi-location company, for the first time.\n\n<b>(a)</b>  Before starting, Meera lists her preliminary engagement activities.\n\n<b>(b)</b>  The CFO asks Meera to share her strategy and the dates of surprise checks, saying management will finalise the plan with her.\n\n<b>(c)</b>  Meera's manager prepares the audit plan.\n\n<b>(d)</b>  Midway, substantive tests contradict the evidence from tests of controls, and Meera lowers materiality.\n\n<b>(e)</b>  A trainee asks how the overall audit strategy and the audit plan are related.\n\n👇 <i>Answer the 5 polls below</i>"
+   },
+   {
+    "type": "quiz",
+    "question": "Q1. Item (a): Which is NOT a preliminary engagement activity at the beginning of the audit under SA 300?",
+    "options": [
+     "Performing SA 220 procedures on continuance of the client relationship",
+     "Issuing a draft audit report to management",
+     "Evaluating compliance with ethical requirements, including independence",
+     "Establishing an understanding of the terms of engagement under SA 210"
+    ],
+    "correct": 1,
+    "explanation": "Preliminary activities: SA 220 continuance procedures, ethics/independence evaluation, terms of engagement (SA 210).\n📖 ICAI SM Ch 3, Para 1.4"
+   },
+   {
+    "type": "quiz",
+    "question": "Q2. Item (b): How should Meera respond to the CFO?",
+    "options": [
+     "She may discuss planning, but strategy and plan stay her responsibility; avoid predictability",
+     "Management finalises the audit plan, as it knows the business",
+     "Share all detailed procedures and dates of surprise checks",
+     "Planning must never be discussed with management"
+    ],
+    "correct": 0,
+    "explanation": "Elements of planning may be discussed with management, but strategy and plan remain the auditor's responsibility; avoid predictability.\n📖 ICAI SM Ch 3, Para 1.3"
+   },
+   {
+    "type": "quiz",
+    "question": "Q3. Item (c): Which is NOT a required content of the audit plan?",
+    "options": [
+     "Nature, timing and extent of planned risk assessment procedures (SA 315)",
+     "Nature, timing and extent of planned further audit procedures at assertion level (SA 330)",
+     "Other planned procedures required to comply with SAs",
+     "The audit fee and billing schedule"
+    ],
+    "correct": 3,
+    "explanation": "Audit plan: NTE of risk assessment procedures (SA 315), further audit procedures (SA 330) and other procedures required by SAs.\n📖 ICAI SM Ch 3, Para 1.5"
+   },
+   {
+    "type": "quiz",
+    "question": "Q4. Item (d): Evidence now differs from what was planned. What should Meera do?",
+    "options": [
+     "Continue with the original plan, as it was approved",
+     "Change the plan but not document the change",
+     "Update strategy and plan, modify procedures, and document significant changes with reasons",
+     "Issue a disclaimer, as the plan has failed"
+    ],
+    "correct": 2,
+    "explanation": "Update strategy and plan during the audit, modify NTE of further procedures, and document significant changes with reasons.\n📖 ICAI SM Ch 3, Para 1.6 & 2.3"
+   },
+   {
+    "type": "quiz",
+    "question": "Q5. Item (e): Which statement on strategy and plan is correct?",
+    "options": [
+     "Strategy comes first and guides the more detailed plan; a change in one changes the other",
+     "The audit plan is prepared first and is less detailed",
+     "They are independent; a change in one does not affect the other",
+     "Only the audit plan needs to be documented"
+    ],
+    "correct": 0,
+    "explanation": "Strategy is prepared before the plan; the plan is more detailed; both are interrelated.\n📖 ICAI SM Ch 3, Para 2.4"
+   }
+  ],
+  "evening": "✅ <b>CA FINAL AUDIT – Day 15 Answers</b>\n\n📚 <b>Ch 3 Audit Planning, Strategy &amp; Execution – SA 300 – Planning, overall audit strategy &amp; audit plan</b>\n\n━━━━━━━━━━━━━━\n\n<b>Q1  ➜  Answer (B)</b>\n✔️ <b>Issuing a draft audit report to management</b>\n\nAt the beginning of the current engagement the auditor (i) performs SA 220 procedures on continuance of the client relationship and engagement, (ii) evaluates compliance with ethical requirements including independence, and (iii) establishes an understanding of the terms of engagement under SA 210. A draft report comes at the end, not at the start.\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 1.4</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q2  ➜  Answer (A)</b>\n✔️ <b>She may discuss planning, but strategy and plan stay her responsibility; avoid predictability</b>\n\nThe auditor may discuss elements of planning with management to coordinate the audit, but the overall audit strategy and audit plan remain the auditor's responsibility. Care is needed – discussing the nature and timing of detailed procedures may make them too predictable and compromise the audit.\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 1.3</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q3  ➜  Answer (D)</b>\n✔️ <b>The audit fee and billing schedule</b>\n\nThe audit plan describes (i) the nature, timing and extent of planned risk assessment procedures under SA 315, (ii) the nature, timing and extent of planned further audit procedures at the assertion level under SA 330, and (iii) other planned procedures required to comply with SAs. It is more detailed than the overall strategy.\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 1.5</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q4  ➜  Answer (C)</b>\n✔️ <b>Update strategy and plan, modify procedures, and document significant changes with reasons</b>\n\nPlanning is continuous. The auditor updates the overall strategy and plan due to unexpected events, changed conditions or evidence obtained – e.g. substantive evidence contradicting tests of controls – and modifies further procedures. SA 300 requires documenting the strategy, the plan and any significant changes with the reasons.\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 1.6 &amp; 2.3</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q5  ➜  Answer (A)</b>\n✔️ <b>Strategy comes first and guides the more detailed plan; a change in one changes the other</b>\n\nThe overall audit strategy sets the scope, timing and direction of the audit and guides the audit plan. It is prepared before the plan; the plan is more detailed (nature, timing and extent of procedures). They are interrelated – a change in one results in a change in the other. Both, and significant changes, are documented.\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 2.4</i>",
+  "traps": [
+   "Preliminary activities: SA 220 continuance, ethics/independence, terms (SA 210).",
+   "Discuss planning with management if useful – but strategy and plan stay with the auditor. Avoid predictability.",
+   "Audit plan = NTE of risk assessment (SA 315) + further procedures (SA 330) + other SA procedures.",
+   "Planning is continuous – update and document significant changes with reasons.",
+   "Strategy first, plan more detailed; change in one changes the other."
+  ],
+  "remember": "Preliminary → SA 220 · Ethics · SA 210 | Plan → SA 315 + SA 330 + Other | Document → Strategy · Plan · Changes + Reasons"
+ },
+ {
+  "day": 16,
+  "date": "2026-12-20",
+  "subject": "Audit",
+  "morning": [
+   {
+    "type": "text",
+    "text": "🟩 <b>CA FINAL AUDIT – Daily MCQ | Day 16</b>\n\n📚 <b>Ch 3 Audit Planning, Strategy &amp; Execution – Audit programme &amp; audit execution</b>\n\n👇 Read the case below, then answer the 5 quiz polls.\n\n🎯 Vote once and see instantly if you are right – only you can see your answer. Tap 💡 for why.\n\n⏰ Full answers at <b>4:00 PM</b>"
+   },
+   {
+    "type": "text",
+    "text": "📝 <b>Case Scenario</b>\n\nCA Rohan is the first-time auditor of Kiran Steel Ltd., which has a factory and three branches.\n\n<b>(a)</b>  Before drafting the audit programme, Rohan lists the matters he will consider.\n\n<b>(b)</b>  While drafting, Rohan finds that one area needs an approach different from the overall plan.\n\n<b>(c)</b>  As this is a first audit, Rohan asks in what stages the programme should be developed.\n\n<b>(d)</b>  During the audit, debtors rise unusually compared to last year, and a tip-off says some assets were misappropriated.\n\n<b>(e)</b>  A new assistant asks about the key phases of audit execution.\n\n👇 <i>Answer the 5 polls below</i>"
+   },
+   {
+    "type": "quiz",
+    "question": "Q1. Item (a): Which is NOT a matter to consider while formulating an audit programme?",
+    "options": [
+     "Nature of business of the organisation",
+     "System of internal control and accounting procedures",
+     "The market price of the company's shares",
+     "Accounting and management policies followed"
+    ],
+    "correct": 2,
+    "explanation": "Matters: nature of business, overall plan, internal control, size and management structure, information on the business, policies.\n📖 ICAI SM Ch 3, Para 3.1"
+   },
+   {
+    "type": "quiz",
+    "question": "Q2. Item (b): A divergence from the overall plan is needed. What should Rohan do?",
+    "options": [
+     "Change only the programme and ignore the overall plan",
+     "Drop the area from the audit",
+     "Ask management to approve the divergence",
+     "First modify the overall plan, then take the matter into the audit programme"
+    ],
+    "correct": 3,
+    "explanation": "If divergence from the overall plan is needed, first modify the overall plan, then reflect it in the programme.\n📖 ICAI SM Ch 3, Para 3.1"
+   },
+   {
+    "type": "quiz",
+    "question": "Q3. Item (c): For a first audit, the audit programme is developed in which order?",
+    "options": [
+     "Special procedures → broad outline → details",
+     "Broad outline → details after reviewing internal control → special procedures",
+     "Details first → broad outline → internal control review",
+     "Only one stage – a standard checklist"
+    ],
+    "correct": 1,
+    "explanation": "First audit: broad outline, then details after review of internal control and its weaknesses, then special (opening balance) procedures.\n📖 ICAI SM Ch 3, Para 3.2"
+   },
+   {
+    "type": "quiz",
+    "question": "Q4. Item (d): Which is NOT a circumstance for altering the audit programme?",
+    "options": [
+     "A team member goes on planned leave",
+     "Extraordinary increase in book debts or stock compared to last year",
+     "Suspicion or information that assets were misappropriated",
+     "Internal controls found less effective than assumed"
+    ],
+    "correct": 0,
+    "explanation": "Alter the programme for: big volume increase, weaker controls than assumed, unusual rise in debtors/stock, suspected misappropriation.\n📖 ICAI SM Ch 3, Para 3.2"
+   },
+   {
+    "type": "quiz",
+    "question": "Q5. Item (e): What are the key phases of audit execution?",
+    "options": [
+     "Engagement letter, fees, billing and collection",
+     "Vouching, posting, casting and balancing",
+     "Sampling, confirmation, inspection and enquiry only",
+     "Execution planning, risk and control evaluation, testing and reporting"
+    ],
+    "correct": 3,
+    "explanation": "Audit execution phases: Execution Planning → Risk and Control Evaluation → Testing → Reporting.\n📖 ICAI SM Ch 3, Para 4"
+   }
+  ],
+  "evening": "✅ <b>CA FINAL AUDIT – Day 16 Answers</b>\n\n📚 <b>Ch 3 Audit Planning, Strategy &amp; Execution – Audit programme &amp; audit execution</b>\n\n━━━━━━━━━━━━━━\n\n<b>Q1  ➜  Answer (C)</b>\n✔️ <b>The market price of the company's shares</b>\n\nWhile formulating the audit programme, the auditor considers (a) nature of business, (b) the overall plan, (c) system of internal control and accounting procedures, (d) size of the organisation and structure of its management, (e) information about the organisation of the business, and (f) accounting and management policies. Share price is not one of them.\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 3.1</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q2  ➜  Answer (D)</b>\n✔️ <b>First modify the overall plan, then take the matter into the audit programme</b>\n\nThe audit programme should ensure a systematic approach. If any divergence from the overall plan becomes necessary, the overall plan should first be modified after due consideration, and only then the specific matter taken into the audit programme. The framework of the overall plan should be strictly followed.\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 3.1</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q3  ➜  Answer (B)</b>\n✔️ <b>Broad outline → details after reviewing internal control → special procedures</b>\n\nOn a first audit, the programme is built in three stages: (i) a broad outline; (ii) details filled in after reviewing internal and accounting procedures, considering deficiencies in internal control; and (iii) after detailed checking, the extent of special procedures – e.g. independent confirmation of debtors and creditors and physical inspection of assets and stock.\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 3.2</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q4  ➜  Answer (A)</b>\n✔️ <b>A team member goes on planned leave</b>\n\nThe audit programme should be altered when volume rises substantially or the accounting set-up changes, when internal controls are found less effective than assumed, when book debts or stock rise extraordinarily, or when suspicion arises or information is received that assets were misappropriated. The plan and programme are reconsidered as the audit progresses.\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 3.2</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q5  ➜  Answer (D)</b>\n✔️ <b>Execution planning, risk and control evaluation, testing and reporting</b>\n\nThe key phases in audit execution are Execution Planning (roadmap, programme, team and time), Risk and Control Evaluation (risks, controls and work steps per segment, keeping materiality in mind), Testing (operating effectiveness of controls) and Reporting (opinion under SA 700).\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 4</i>",
+  "traps": [
+   "Six matters: business, overall plan, internal control, size & management, organisation info, policies.",
+   "Divergence needed → modify the overall plan first, then the programme.",
+   "First audit: outline → details (after IC review) → special procedures.",
+   "Unusual rise in debtors/stock, weak controls or suspected misappropriation → alter the programme.",
+   "Execution: Planning → Risk & Control Evaluation → Testing → Reporting."
+  ],
+  "remember": "Programme → Business · Plan · IC · Size · Info · Policies | First audit → Outline · Details · Special | Execution → Plan · Evaluate · Test · Report"
+ },
+ {
+  "day": 17,
+  "date": "2026-12-21",
+  "subject": "Audit",
+  "morning": [
+   {
+    "type": "text",
+    "text": "🟩 <b>CA FINAL AUDIT – Daily MCQ | Day 17</b>\n\n📚 <b>Ch 3 Audit Planning, Strategy &amp; Execution – SA 600 – Using the work of another auditor</b>\n\n👇 Read the case below, then answer the 5 quiz polls.\n\n🎯 Vote once and see instantly if you are right – only you can see your answer. Tap 💡 for why.\n\n⏰ Full answers at <b>4:00 PM</b>"
+   },
+   {
+    "type": "text",
+    "text": "📝 <b>Case Scenario</b>\n\nCA Anil is the statutory auditor (principal auditor) of Mega Traders Ltd. Its India branch is audited by a branch auditor appointed under the Companies Act. Its Dubai branch is audited by a local person allowed by local law, who is not a professionally qualified auditor.\n\n<b>(a)</b>  Anil's articled assistant asks whether SA 600 also applies to joint audits.\n\n<b>(b)</b>  Anil plans to use the work of the Dubai branch auditor.\n\n<b>(c)</b>  Anil wants to know what he should ordinarily do when using the other auditors' work.\n\n<b>(d)</b>  Anil concludes the Dubai auditor's work cannot be used, and he cannot do enough additional procedures.\n\n<b>(e)</b>  Anil relies on the India branch auditor's report in forming his opinion.\n\n👇 <i>Answer the 5 polls below</i>"
+   },
+   {
+    "type": "quiz",
+    "question": "Q1. Item (a): SA 600 does NOT deal with:",
+    "options": [
+     "Joint auditors and the relationship with a predecessor auditor",
+     "A principal auditor using a branch auditor's work",
+     "Components such as branches, divisions and subsidiaries",
+     "The principal auditor's procedures on the other auditor's work"
+    ],
+    "correct": 0,
+    "explanation": "SA 600 does not cover joint audits (SA 299) or the relationship with a predecessor auditor.\n📖 ICAI SM Ch 3, Para 4.5.1"
+   },
+   {
+    "type": "quiz",
+    "question": "Q2. Item (b): Before using the Dubai auditor's work, Anil should:",
+    "options": [
+     "Refuse to use the work, as the person is not a CA",
+     "Consider the professional competence of the other auditor in the context of the specific assignment",
+     "Accept the work without any consideration",
+     "Ask management to certify the person's competence"
+    ],
+    "correct": 1,
+    "explanation": "Consider professional competence of the other auditor in the context of the assignment where he is not an ICAI member.\n📖 ICAI SM Ch 3, Para 4.5.1"
+   },
+   {
+    "type": "quiz",
+    "question": "Q3. Item (c): Which procedure should the principal auditor ordinarily perform?",
+    "options": [
+     "Re-audit all components himself",
+     "Rely on the other auditor without any communication",
+     "Advise him of the use of his work and key requirements; obtain a compliance representation",
+     "Ask management to review the other auditor's work"
+    ],
+    "correct": 2,
+    "explanation": "Advise the other auditor of the use of his work, coordinate at planning, inform key requirements and obtain a representation on compliance.\n📖 ICAI SM Ch 3, Para 4.5.1"
+   },
+   {
+    "type": "quiz",
+    "question": "Q4. Item (d): The other auditor's work cannot be used and additional procedures are not possible. Anil should:",
+    "options": [
+     "Express an unmodified opinion with an EOM",
+     "Express an adverse opinion only",
+     "Ignore the component in his report",
+     "Express a qualified opinion or a disclaimer of opinion due to scope limitation"
+    ],
+    "correct": 3,
+    "explanation": "Work can't be used and no sufficient additional procedures → qualified opinion or disclaimer (scope limitation).\n📖 ICAI SM Ch 3, Para 4.5.1"
+   },
+   {
+    "type": "quiz",
+    "question": "Q5. Item (e): How should Anil's report deal with reliance on the branch auditor?",
+    "options": [
+     "No mention is needed, as the principal auditor is fully responsible",
+     "State the division of responsibility, showing the extent of components audited by others included",
+     "Transfer all responsibility for the FS to the branch auditor",
+     "Mention it only in the management representation letter"
+    ],
+    "correct": 1,
+    "explanation": "Report states the division of responsibility and extent of components audited by others; statutory reliance is stated expressly.\n📖 ICAI SM Ch 3, Para 4.5.1"
+   }
+  ],
+  "evening": "✅ <b>CA FINAL AUDIT – Day 17 Answers</b>\n\n📚 <b>Ch 3 Audit Planning, Strategy &amp; Execution – SA 600 – Using the work of another auditor</b>\n\n━━━━━━━━━━━━━━\n\n<b>Q1  ➜  Answer (A)</b>\n✔️ <b>Joint auditors and the relationship with a predecessor auditor</b>\n\nSA 600 sets standards where a principal auditor uses the work of another auditor on the financial information of components – divisions, branches, subsidiaries, joint ventures, associates. It does not deal with two or more auditors appointed as joint auditors (SA 299), nor with the auditor's relationship with a predecessor auditor.\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 4.5.1</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q2  ➜  Answer (B)</b>\n✔️ <b>Consider the professional competence of the other auditor in the context of the specific assignment</b>\n\nWhen planning to use another auditor's work, the principal auditor considers the professional competence of the other auditor in the context of the specific assignment if the other auditor is not an ICAI member. SA 600 recognises that, e.g. for a foreign component, local law may allow a person who is not a professionally qualified auditor to audit it.\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 4.5.1</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q3  ➜  Answer (C)</b>\n✔️ <b>Advise him of the use of his work and key requirements; obtain a compliance representation</b>\n\nThe principal auditor ordinarily (a) advises the other auditor of the use of his work and report and arranges coordination at planning, and (b) informs him of significant accounting, auditing and reporting requirements and obtains a representation on compliance. He may discuss procedures or review a written summary or questionnaire, and considers significant findings.\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 4.5.1</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q4  ➜  Answer (D)</b>\n✔️ <b>Express a qualified opinion or a disclaimer of opinion due to scope limitation</b>\n\nWhen the principal auditor concludes that the other auditor's work cannot be used and he has not been able to perform sufficient additional procedures on that component, he expresses a qualified opinion or disclaimer of opinion, as there is a limitation on the scope of the audit. If the other auditor's report is modified, he considers whether his own report needs modification.\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 4.5.1</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q5  ➜  Answer (B)</b>\n✔️ <b>State the division of responsibility, showing the extent of components audited by others included</b>\n\nThe principal auditor is not responsible for work entrusted to other auditors, unless circumstances should have aroused suspicion. When he relies on their reports, his report clearly states the division of responsibility by indicating the extent of components audited by others. For statutory appointments such as branch auditors, the reliance is stated expressly.\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 4.5.1</i>",
+  "traps": [
+   "SA 600 ≠ joint audit (SA 299) and ≠ predecessor auditor.",
+   "Other auditor not an ICAI member → consider competence for the specific assignment.",
+   "Advise the other auditor of use of his work + key requirements; get compliance representation.",
+   "Work unusable and no additional procedures → qualified or disclaimer (scope limitation).",
+   "Report states division of responsibility; statutory branch auditor reliance is stated expressly."
+  ],
+  "remember": "Principal auditor → Competence · Advise · Review · Findings · Document | Can't use work → Qualified/Disclaimer | Report → Division of responsibility"
  }
 ]
