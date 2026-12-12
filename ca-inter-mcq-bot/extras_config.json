@@ -1,6 +1,8 @@
 {
   "youtube_channel_url": "https://www.youtube.com/@caramharsha",
-  "youtube_keywords": "\\bCA\\s*Inter(mediate)?\\b",
+  "youtube_keywords": "\\bCA\\s*Inter(mediate)?\\b|\\bCA\\s*(and|&)\\s*CMA\\s*Inter",
+  "youtube_common_keywords": "\\bGST\\b|\\bIDT\\b|Indirect\\s*Tax",
+  "youtube_common_exclude": "\\bFinal\\b|\\bFoundation\\b|\\bCS\\b",
   "icai_keywords": "\\binter(mediate)?\\b",
   "topics": {
     "-1002303769901": {

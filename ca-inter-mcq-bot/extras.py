@@ -487,6 +487,10 @@ def check_youtube(state, cfg):
           "media": "http://search.yahoo.com/mrss/"}
     root = ET.fromstring(feed)
     kw = re.compile(cfg.get("youtube_keywords", r"\binter(mediate)?\b"), re.I)
+    # subject videos useful for both CA Inter and CMA Inter (e.g. "GST May 27 F2F batch") – user, 12 Dec
+    common = re.compile(cfg["youtube_common_keywords"], re.I) if cfg.get("youtube_common_keywords") else None
+    common_ex = re.compile(cfg.get("youtube_common_exclude", r"\bFinal\b|\bFoundation\b"), re.I)
+    match = lambda t: bool(kw.search(t) or (common and common.search(t) and not common_ex.search(t)))
     motiv = re.compile(cfg["youtube_motivation_keywords"], re.I) if cfg.get("youtube_motivation_keywords") else None
     excl = re.compile(cfg["youtube_exclude_keywords"], re.I) if cfg.get("youtube_exclude_keywords") else None
     seen = state.setdefault("yt_seen", [])
@@ -510,7 +514,7 @@ def check_youtube(state, cfg):
         if vid not in seen:
             seen.append(vid)
         # title only: every description mentions CA Inter
-        if kw.search(title):
+        if match(title):
             is_motiv = False
         elif motiv and motiv.search(title) and not (excl and excl.search(title)):
             is_motiv = True
@@ -543,7 +547,7 @@ def check_youtube(state, cfg):
             print("YouTube title failed:", vid, e)
             continue
         seen.append(vid)
-        if kw.search(title):
+        if match(title):
             is_motiv = False
         elif motiv and motiv.search(title) and not (excl and excl.search(title)):
             is_motiv = True
