@@ -14,6 +14,8 @@ import urllib.request
 import xml.etree.ElementTree as ET
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.join(HERE, "..", "common"))
+import yt  # noqa: E402  shared YouTube helpers (video → group rules, community posts)
 STATE_FILE = os.path.join(HERE, "cma_extras_state.json")
 CFG_FILE = os.path.join(HERE, "cma_extras_config.json")
 UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36"
@@ -151,24 +153,31 @@ def check_youtube(state, cfg):
     except Exception as e:
         print("YouTube fetch failed:", e)
         return
-    ns = {"a": "http://www.w3.org/2005/Atom", "yt": "http://www.youtube.com/xml/schemas/2015"}
+    ns = {"a": "http://www.w3.org/2005/Atom", "yt": "http://www.youtube.com/xml/schemas/2015",
+          "media": "http://search.yahoo.com/mrss/"}
     root = ET.fromstring(feed)
-    kw = re.compile(cfg["youtube_keywords"], re.I)
-    # subject videos useful for both CA Inter and CMA Inter (e.g. "GST May 27 F2F batch") – user, 12 Dec
-    common = re.compile(cfg["youtube_common_keywords"], re.I) if cfg.get("youtube_common_keywords") else None
-    common_ex = re.compile(cfg.get("youtube_common_exclude", r"\bFinal\b|\bFoundation\b"), re.I)
     seen = state.setdefault("yt_seen", [])
     first_run = not seen
+    if "yt_shared" not in state:
+        state["yt_shared"] = list(seen)   # everything seen so far counts as handled
+    shared = state["yt_shared"]
     now = dt.datetime.now(dt.timezone.utc)
     new = []
     for e in root.findall("a:entry", ns):
         vid = e.findtext("yt:videoId", "", ns)
         title = e.findtext("a:title", "", ns)
+        desc = e.findtext("media:group/media:description", "", ns)
         published = dt.datetime.fromisoformat(e.findtext("a:published", "", ns))
-        if vid in seen:
+        recent = (now - published).total_seconds() <= 24 * 3600
+        if vid in shared:
             continue
-        seen.append(vid)
-        if not (kw.search(title) or (common and common.search(title) and not common_ex.search(title))):
+        # safety net: a video from the last 24 h that was never sent is looked at again
+        if vid in seen and not recent:
+            continue
+        if vid not in seen:
+            seen.append(vid)
+        # title, or Sir's own description lines when the title names no level (common/yt.py) – user, 12 Dec
+        if "cma" not in yt.groups_for(title, desc):
             print("YouTube skip:", title)
             continue
         if first_run and (now - published).days > 7:
@@ -183,7 +192,15 @@ def check_youtube(state, cfg):
                 f"{html.escape(title)}\n\n"
                 f"▶️ Watch now: https://www.youtube.com/watch?v={vid}\n"
                 "👍 Like, share with your friends & subscribe for more!")
+        if vid in shared:
+            continue
         send_video(cfg, vid, text, cfg["topics"]["updates"])
+        shared.append(vid)
+    state["yt_shared"] = shared[-300:]
+    # Sir's community posts (Posts tab) about CMA Inter / GST
+    yt.check_posts(state, fetch, "https://www.youtube.com/@caramharsha", lambda t: "cma" in yt.groups_for(t),
+                   lambda cap, photo: yt.tg_post(TOKEN, cfg["chat_id"], cfg["topics"]["updates"], cap, photo),
+                   "📢 <b>New post from CA Ram Harsha YouTube Channel!</b>")
 
 
 def post_notice(cfg):
