@@ -89,6 +89,8 @@
     "2026-12-10:examday:g1": true,
     "2026-12-10:examday:g2": true,
     "2026-12-11:examday:g1": true,
-    "2026-12-11:examday:g2": true
+    "2026-12-11:examday:g2": true,
+    "2026-12-12:examday:g1": true,
+    "2026-12-12:examday:g2": true
   }
 }
