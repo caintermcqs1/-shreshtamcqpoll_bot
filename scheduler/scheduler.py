@@ -78,6 +78,14 @@ def due_today(now):
     for t in sorted({a + LEAD for a, _, _ in out}):
         for m in (7, 13):
             out.append((t + dt.timedelta(minutes=m), "13-health-check.yml", None))
+    # Sir's new YouTube videos: GitHub's own cron for these ran only ~2 times a day (12 Dec, a GST
+    # video waited hours), so check every 30 min, 7:20 AM - 11:20 PM, for all three groups.
+    t = now.replace(hour=7, minute=20, second=0, microsecond=0)
+    while t.hour < 23 or (t.hour == 23 and t.minute <= 20):
+        out.append((t, "12-fraternity-feed.yml", {"mode": "youtube"}))
+        out.append((t, "3-post-extras.yml", {"mode": "youtube"}))
+        out.append((t, "10-cma-updates.yml", {"mode": "youtube"}))
+        t += dt.timedelta(minutes=30)
     return out
 
 
