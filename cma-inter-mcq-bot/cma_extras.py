@@ -154,6 +154,9 @@ def check_youtube(state, cfg):
     ns = {"a": "http://www.w3.org/2005/Atom", "yt": "http://www.youtube.com/xml/schemas/2015"}
     root = ET.fromstring(feed)
     kw = re.compile(cfg["youtube_keywords"], re.I)
+    # subject videos useful for both CA Inter and CMA Inter (e.g. "GST May 27 F2F batch") – user, 12 Dec
+    common = re.compile(cfg["youtube_common_keywords"], re.I) if cfg.get("youtube_common_keywords") else None
+    common_ex = re.compile(cfg.get("youtube_common_exclude", r"\bFinal\b|\bFoundation\b"), re.I)
     seen = state.setdefault("yt_seen", [])
     first_run = not seen
     now = dt.datetime.now(dt.timezone.utc)
@@ -165,7 +168,7 @@ def check_youtube(state, cfg):
         if vid in seen:
             continue
         seen.append(vid)
-        if not kw.search(title):
+        if not (kw.search(title) or (common and common.search(title) and not common_ex.search(title))):
             print("YouTube skip:", title)
             continue
         if first_run and (now - published).days > 7:
