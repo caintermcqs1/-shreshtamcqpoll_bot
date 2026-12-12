@@ -15,6 +15,8 @@ import urllib.request
 import xml.etree.ElementTree as ET
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.join(HERE, "..", "common"))
+import yt  # noqa: E402  shared YouTube helpers (video → group rules, community posts)
 STATE_FILE = os.path.join(HERE, "extras_state.json")
 CFG_FILE = os.path.join(HERE, "extras_config.json")
 IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
@@ -487,10 +489,8 @@ def check_youtube(state, cfg):
           "media": "http://search.yahoo.com/mrss/"}
     root = ET.fromstring(feed)
     kw = re.compile(cfg.get("youtube_keywords", r"\binter(mediate)?\b"), re.I)
-    # subject videos useful for both CA Inter and CMA Inter (e.g. "GST May 27 F2F batch") – user, 12 Dec
-    common = re.compile(cfg["youtube_common_keywords"], re.I) if cfg.get("youtube_common_keywords") else None
-    common_ex = re.compile(cfg.get("youtube_common_exclude", r"\bFinal\b|\bFoundation\b"), re.I)
-    match = lambda t: bool(kw.search(t) or (common and common.search(t) and not common_ex.search(t)))
+    # title, or Sir's own description lines when the title names no level (see common/yt.py) – user, 12 Dec
+    match = lambda t, d="": "ca" in yt.groups_for(t, d)
     motiv = re.compile(cfg["youtube_motivation_keywords"], re.I) if cfg.get("youtube_motivation_keywords") else None
     excl = re.compile(cfg["youtube_exclude_keywords"], re.I) if cfg.get("youtube_exclude_keywords") else None
     seen = state.setdefault("yt_seen", [])
@@ -513,8 +513,8 @@ def check_youtube(state, cfg):
             continue
         if vid not in seen:
             seen.append(vid)
-        # title only: every description mentions CA Inter
-        if match(title):
+        # title first; the description intro only when the title names no level
+        if match(title, desc):
             is_motiv = False
         elif motiv and motiv.search(title) and not (excl and excl.search(title)):
             is_motiv = True
@@ -578,6 +578,12 @@ def check_youtube(state, cfg):
             continue
         shared.append(vid)
     state["yt_shared"] = shared[-300:]
+    # Sir's community posts (Posts tab) about CA Inter / GST
+    def _send_post(caption, photo):
+        thread = (cfg.get("topics", {}).get(CHAT_ID, {}) or {}).get("updates") or TOPIC_ID or None
+        yt.tg_post(TOKEN, CHAT_ID, thread, caption, photo)
+    yt.check_posts(state, fetch, cfg["youtube_channel_url"], lambda t: "ca" in yt.groups_for(t),
+                   _send_post, "📢 <b>New post from CA Ram Harsha YouTube Channel!</b>")
 
 
 STUDY_EMOJI = {"1-Minute Revision": "⏱️", "Formula Card": "🧮", "Memory Trick": "🧠",
