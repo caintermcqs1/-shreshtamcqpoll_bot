@@ -15,6 +15,8 @@ import urllib.request
 import xml.etree.ElementTree as ET
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.join(HERE, "..", "common"))
+import yt  # noqa: E402  shared YouTube helpers (video → group rules, community posts)
 STATE_FILE = os.path.join(HERE, "feed_state.json")
 CFG_FILE = os.path.join(HERE, "feed_config.json")
 UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36"
@@ -145,6 +147,10 @@ def check_youtube(state):
         post_video(vid, title)
         state["shared"].append(vid)
         save_state(state)
+    # Sir's community posts (Posts tab) – all of them go to FRATERNITY
+    yt.check_posts(state, fetch, CFG["youtube_channel_url"], lambda t: True,
+                   lambda cap, photo: yt.tg_post(TOKEN, CFG["chat_id"], CFG.get("topic_id"), cap, photo),
+                   "📢 <b>New post from CA Ram Harsha YouTube Channel!</b>")
 
 
 def post_video(vid, title):
