@@ -266,6 +266,34 @@
       "head": 701,
       "answered": true,
       "feedback": 709
+    },
+    "2026-12-14": {
+      "day": 10,
+      "sent": 7,
+      "polls": [
+        {
+          "id": 712,
+          "correct": 1
+        },
+        {
+          "id": 713,
+          "correct": 3
+        },
+        {
+          "id": 714,
+          "correct": 1
+        },
+        {
+          "id": 715,
+          "correct": 0
+        },
+        {
+          "id": 716,
+          "correct": 2
+        }
+      ],
+      "banner": 710,
+      "head": 710
     }
   },
   "announced": [
