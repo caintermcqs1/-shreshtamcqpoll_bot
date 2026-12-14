@@ -326,6 +326,7 @@ def post_review(state):
         print("Review post already sent today")
         return
     targets = load(os.path.join(HERE, "promos_v2.json"), {}).get("targets", [])
+    targets = [t for t in targets if t["id"] not in rv.get("exclude_targets", [])]   # e.g. FRATERNITY is excluded (user, 14 Dec)
     done = [k for k in state.get("review_done", []) if k.startswith(today())]
     for t in targets:
         key = f"{today()}:{t['id']}"
