@@ -216,7 +216,8 @@ def build(start, end, path):
             story.append(P("CMA INTER", "course"))
             merged = ds >= getattr(cma_daily, "NIGHT_MERGED_FROM", "9999")
             labels = {"examday": "9:00 AM – Exam-day post (All the best + last-minute points)",
-                      "countdown": "9:00 AM – Countdown + Concept / Formula / Section of the Day" if merged else "9:00 AM – Countdown",
+                      "countdown": ("9:00 AM – Concept / Formula / Section of the Day" if ds >= getattr(cma_daily, "POST_EXAM_FROM", "9999")
+                                    else "9:00 AM – Countdown + Concept / Formula / Section of the Day" if merged else "9:00 AM – Countdown"),
                       "study": "4:00 PM – Study content", "fact": "6:00 PM – Fun Fact / Study Tip",
                       "night": "9:00 PM – Concept + Formula / Section of the Day", "recap": "9:30 PM – Weekly recap"}
 
