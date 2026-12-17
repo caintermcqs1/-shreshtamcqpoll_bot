@@ -190,6 +190,8 @@ def cma_has(mode):
     if mode == "night" and today >= "2026-12-07":
         return False  # merged into the 9 AM countdown post (NIGHT_MERGED_FROM in cma_daily.py)
     if mode == "countdown":
+        if today >= "2026-12-18":  # 9 AM = Concept of the Day only (POST_EXAM_FROM in cma_daily.py)
+            return bool(cd_content.get("night", {}).get(today))
         return today in cd_content.get("countdown", {})
     return bool(cd_content.get(mode, {}).get(today))
 
@@ -198,7 +200,7 @@ def cma_has(mode):
 CHECKS = [
     ("ca_concept", "CA Inter 9 AM Concept of the Day", (9, 0), lambda: today in concepts and today >= "2026-11-18",
      lambda: all(f"{today}:{g}" in concept_done for g in ("g1", "g2")), "19-ca-concept.yml", {"date": today}),
-    ("cma_countdown", "CMA 9 AM countdown", (9, 0), lambda: cma_has("countdown"), lambda: cma_daily("countdown"),
+    ("cma_countdown", "CMA 9 AM countdown / concept", (9, 0), lambda: cma_has("countdown"), lambda: cma_daily("countdown"),
      "11-cma-daily.yml", {"mode": "countdown"}),
     ("ca_mcq", "CA Inter 10:30 AM MCQs", (10, 30), lambda: mcq_applies(ca, ca_plan),
      lambda: ca.get("last_post_date") == today, "1-post-mcqs.yml", None),
