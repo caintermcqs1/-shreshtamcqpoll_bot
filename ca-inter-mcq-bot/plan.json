@@ -5634,5 +5634,869 @@
    }
   ],
   "remember": "Costing: Machine hour rate = Machine overheads ÷ Machine hours | Audit: SA 450 – accumulate all misstatements except clearly trivial ones | FM: MM without taxes – Vl = Vu | SM: Multidomestic = high local responsiveness, low cost pressure"
+ },
+ {
+  "day": 36,
+  "group": "Group 1",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Advanced Accounting",
+    "topic": "AS 26 – Internally generated brands",
+    "q": "Internally generated brands, mastheads, publishing titles and customer lists are:",
+    "o": [
+     "Recognised at fair value",
+     "Recognised at cost",
+     "Not recognised as intangible assets",
+     "Recognised only if material"
+    ],
+    "ans": 2,
+    "why": "AS 26 prohibits recognising internally generated brands, mastheads, titles and customer lists – their cost cannot be separated from developing the business as a whole.",
+    "trap": "A PURCHASED brand can be recognised – the bar is only on internally generated ones.",
+    "source": "AS 26 – Intangible Assets",
+    "exp": "AS 26 prohibits recognising internally generated brands, mastheads, titles and customer lists – their cost cannot be separated from developing the business as a whole."
+   },
+   {
+    "subject": "Corporate & Other Laws",
+    "topic": "Sec 54 – Sweat equity",
+    "q": "Sweat equity shares can be issued only if at least ___ has elapsed since the company commenced business:",
+    "o": [
+     "1 year",
+     "6 months",
+     "2 years",
+     "3 years"
+    ],
+    "ans": 0,
+    "why": "Sec 54(1)(c): not less than one year must have elapsed since the date on which the company commenced business.",
+    "trap": "The issue also needs a special resolution specifying the details.",
+    "source": "Companies Act, 2013 – Sec 54",
+    "exp": "Sec 54(1)(c): not less than one year must have elapsed since the date on which the company commenced business."
+   },
+   {
+    "subject": "Taxation – Income Tax",
+    "topic": "Sec 44AD – Digital receipts",
+    "q": "Under Sec 44AD, income on turnover received by account payee cheque, bank or digital modes is presumed at:",
+    "o": [
+     "8%",
+     "50%",
+     "5%",
+     "6%"
+    ],
+    "ans": 3,
+    "why": "Sec 44AD: 8% of total turnover, reduced to 6% for turnover received through banking or digital modes (by the due date).",
+    "trap": "50% applies to professionals under Sec 44ADA.",
+    "source": "Income-tax Act – Sec 44AD, A.Y. 2026-27",
+    "exp": "Sec 44AD: 8% of total turnover, reduced to 6% for turnover received through banking or digital modes (by the due date)."
+   },
+   {
+    "subject": "Taxation – GST",
+    "topic": "Rule 28 – Related persons",
+    "q": "Supply between related persons, where the recipient is eligible for full ITC: the value of supply is:",
+    "o": [
+     "Always the open market value",
+     "The invoice value (deemed to be open market value)",
+     "Cost + 10%",
+     "Nil"
+    ],
+    "ans": 1,
+    "why": "Rule 28 second proviso: where the recipient is eligible for full ITC, the value declared in the invoice is deemed to be the open market value.",
+    "trap": "Cost + 10% is a fallback method, not the first choice.",
+    "source": "CGST Rules – Rule 28",
+    "exp": "Rule 28 second proviso: where the recipient is eligible for full ITC, the value declared in the invoice is deemed to be the open market value."
+   }
+  ],
+  "remember": "Accounts: AS 26 – internally generated brands and customer lists are never recognised | Law: Sweat equity – only after 1 year from commencement of business | Income Tax: 44AD – 6% on digital receipts, 8% on others | GST: Related person with full ITC → invoice value = open market value"
+ },
+ {
+  "day": 36,
+  "group": "Group 2",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Cost & Management Accounting",
+    "topic": "Under-absorption – supplementary rate",
+    "q": "Large under-absorption of overheads caused by wrong estimates should be:",
+    "o": [
+     "Written off to Costing P&L",
+     "Adjusted through a supplementary rate",
+     "Carried forward to next year",
+     "Ignored"
+    ],
+    "ans": 1,
+    "why": "If under/over-absorption is large and due to wrong estimates, a supplementary rate adjusts cost of sales, finished goods and WIP.",
+    "trap": "Under-absorption due to abnormal reasons (e.g. strike) goes to Costing P&L.",
+    "source": "Overheads – Under and over absorption",
+    "exp": "If under/over-absorption is large and due to wrong estimates, a supplementary rate adjusts cost of sales, finished goods and WIP."
+   },
+   {
+    "subject": "Auditing & Ethics",
+    "topic": "SA 510 – Opening balances",
+    "q": "SA 510 deals with:",
+    "o": [
+     "Subsequent events",
+     "Written representations",
+     "Going concern",
+     "Opening balances in initial audit engagements"
+    ],
+    "ans": 3,
+    "why": "SA 510: the auditor's responsibilities regarding opening balances when conducting an initial audit engagement.",
+    "trap": "Subsequent events are covered by SA 560.",
+    "source": "SA 510",
+    "exp": "SA 510: the auditor's responsibilities regarding opening balances when conducting an initial audit engagement."
+   },
+   {
+    "subject": "Financial Management",
+    "topic": "Trading on equity",
+    "q": "Trading on equity benefits equity shareholders when:",
+    "o": [
+     "Return on investment is higher than the cost of debt",
+     "Cost of debt is higher than ROI",
+     "The firm has no debt",
+     "Tax rate is zero"
+    ],
+    "ans": 0,
+    "why": "When ROI exceeds the interest rate, borrowed funds earn more than they cost, so EPS rises (favourable financial leverage).",
+    "trap": "If ROI falls below the cost of debt, leverage hurts EPS.",
+    "source": "Financing decisions – Leverage",
+    "exp": "When ROI exceeds the interest rate, borrowed funds earn more than they cost, so EPS rises (favourable financial leverage)."
+   },
+   {
+    "subject": "Strategic Management",
+    "topic": "Matrix structure",
+    "q": "A structure in which employees report to both a functional manager and a project/product manager is a:",
+    "o": [
+     "Functional structure",
+     "Divisional structure",
+     "Matrix structure",
+     "Network structure"
+    ],
+    "ans": 2,
+    "why": "The matrix structure has dual reporting lines, combining functional and project/product authority.",
+    "trap": "The risk is conflict between the two bosses.",
+    "source": "Strategy implementation – Organisation structure",
+    "exp": "The matrix structure has dual reporting lines, combining functional and project/product authority."
+   }
+  ],
+  "remember": "Costing: Large under-absorption from wrong estimates → supplementary rate | Audit: SA 510 – opening balances in initial audits | FM: Trading on equity helps only when ROI > cost of debt | SM: Matrix = dual reporting (function + project)"
+ },
+ {
+  "day": 37,
+  "group": "Group 1",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Advanced Accounting",
+    "topic": "AS 28 – Impairment loss",
+    "q": "Carrying amount ₹10 lakh; net selling price ₹7 lakh; value in use ₹8 lakh. Impairment loss:",
+    "o": [
+     "₹1 lakh",
+     "₹3 lakh",
+     "₹2 lakh",
+     "Nil"
+    ],
+    "ans": 2,
+    "why": "Recoverable amount = higher of NSP (7) and value in use (8) = ₹8 lakh. Impairment = 10 − 8 = ₹2 lakh.",
+    "trap": "₹3 lakh uses the LOWER of the two – recoverable amount is the higher.",
+    "source": "AS 28 – Impairment of Assets",
+    "exp": "Recoverable amount = higher of NSP (7) and value in use (8) = ₹8 lakh. Impairment = 10 − 8 = ₹2 lakh."
+   },
+   {
+    "subject": "Corporate & Other Laws",
+    "topic": "Sec 71 – Debentures",
+    "q": "Debentures carrying voting rights:",
+    "o": [
+     "Cannot be issued",
+     "May be issued with a special resolution",
+     "May be issued by private companies only",
+     "May be issued with NCLT approval"
+    ],
+    "ans": 0,
+    "why": "Sec 71(2): no company shall issue any debentures carrying voting rights.",
+    "trap": "Convertible debentures are allowed – voting rights on debentures are not.",
+    "source": "Companies Act, 2013 – Sec 71",
+    "exp": "Sec 71(2): no company shall issue any debentures carrying voting rights."
+   },
+   {
+    "subject": "Taxation – Income Tax",
+    "topic": "Sec 44ADA – Professionals",
+    "q": "Under Sec 44ADA, presumptive income of an eligible professional is:",
+    "o": [
+     "8% of gross receipts",
+     "6% of gross receipts",
+     "25% of gross receipts",
+     "50% of gross receipts"
+    ],
+    "ans": 3,
+    "why": "Sec 44ADA: 50% of gross receipts (or more, if declared). Receipt limit ₹75 lakh where cash receipts do not exceed 5%, otherwise ₹50 lakh.",
+    "trap": "8% and 6% are business (44AD) rates.",
+    "source": "Income-tax Act – Sec 44ADA, A.Y. 2026-27",
+    "exp": "Sec 44ADA: 50% of gross receipts (or more, if declared). Receipt limit ₹75 lakh where cash receipts do not exceed 5%, otherwise ₹50 lakh."
+   },
+   {
+    "subject": "Taxation – GST",
+    "topic": "Exemption – Health care",
+    "q": "Health care services by a clinical establishment are:",
+    "o": [
+     "Taxable at 18%",
+     "Exempt",
+     "Taxable at 5%",
+     "Zero rated"
+    ],
+    "ans": 1,
+    "why": "Health care services by a clinical establishment, an authorised medical practitioner or para-medics are exempt (Notification 12/2017-CT(R)).",
+    "trap": "Cosmetic and plastic surgery (other than to restore anatomy/functions) is not 'health care'.",
+    "source": "GST Exemptions – Health care",
+    "exp": "Health care services by a clinical establishment, an authorised medical practitioner or para-medics are exempt (Notification 12/2017-CT(R))."
+   }
+  ],
+  "remember": "Accounts: Recoverable amount = HIGHER of NSP and value in use | Law: Sec 71(2) – no debentures with voting rights | Income Tax: 44ADA – 50% of gross receipts | GST: Health care by clinical establishments is exempt"
+ },
+ {
+  "day": 37,
+  "group": "Group 2",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Cost & Management Accounting",
+    "topic": "Reconciliation – income only in financial books",
+    "q": "Interest received on investments appears only in the financial accounts. As a result, cost profit is:",
+    "o": [
+     "Higher than financial profit",
+     "Lower than financial profit",
+     "Equal to financial profit",
+     "Unaffected"
+    ],
+    "ans": 1,
+    "why": "Income shown only in financial accounts raises financial profit, so cost profit is lower. In reconciliation starting from cost profit, add it.",
+    "trap": "Expenses only in financial books do the opposite.",
+    "source": "Reconciliation of cost and financial accounts",
+    "exp": "Income shown only in financial accounts raises financial profit, so cost profit is lower. In reconciliation starting from cost profit, add it."
+   },
+   {
+    "subject": "Auditing & Ethics",
+    "topic": "SA 550 – Related parties",
+    "q": "The SA dealing with the auditor's responsibilities for related party relationships and transactions is:",
+    "o": [
+     "SA 540",
+     "SA 580",
+     "SA 560",
+     "SA 550"
+    ],
+    "ans": 3,
+    "why": "SA 550 – Related Parties.",
+    "trap": "SA 540 is accounting estimates; SA 560 subsequent events; SA 580 written representations.",
+    "source": "SA 550",
+    "exp": "SA 550 – Related Parties."
+   },
+   {
+    "subject": "Financial Management",
+    "topic": "NPV – calculation",
+    "q": "Investment ₹1,00,000; cash inflows ₹60,000 at the end of years 1 and 2; discount rate 10%. NPV (approx.):",
+    "o": [
+     "₹4,132",
+     "₹20,000",
+     "−₹4,132",
+     "₹14,132"
+    ],
+    "ans": 0,
+    "why": "PV = 60,000 × 0.9091 + 60,000 × 0.8264 = 54,545 + 49,587 = 1,04,132. NPV = 1,04,132 − 1,00,000 = ₹4,132.",
+    "trap": "₹20,000 ignores discounting.",
+    "source": "Capital budgeting – NPV",
+    "exp": "PV = 60,000 × 0.9091 + 60,000 × 0.8264 = 54,545 + 49,587 = 1,04,132. NPV = 1,04,132 − 1,00,000 = ₹4,132."
+   },
+   {
+    "subject": "Strategic Management",
+    "topic": "Network structure",
+    "q": "A firm that outsources most functions and coordinates a set of independent partners has a:",
+    "o": [
+     "Simple structure",
+     "Matrix structure",
+     "Network (virtual) structure",
+     "Functional structure"
+    ],
+    "ans": 2,
+    "why": "A network structure is a lean core that coordinates external partners for manufacturing, logistics, marketing, etc.",
+    "trap": "It gives flexibility but less control over partners.",
+    "source": "Strategy implementation – Organisation structure",
+    "exp": "A network structure is a lean core that coordinates external partners for manufacturing, logistics, marketing, etc."
+   }
+  ],
+  "remember": "Costing: Income only in financial books → cost profit is lower | Audit: SA 550 – Related parties | FM: NPV = PV of inflows − PV of outflows | SM: Network structure = lean core + external partners"
+ },
+ {
+  "day": 38,
+  "group": "Group 1",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Advanced Accounting",
+    "topic": "AS 21 – Minority interest",
+    "q": "A holds 80% of S. S's net assets on the consolidation date are ₹50 lakh. Minority interest:",
+    "o": [
+     "₹50 lakh",
+     "₹40 lakh",
+     "₹10 lakh",
+     "₹8 lakh"
+    ],
+    "ans": 2,
+    "why": "Minority interest = 20% × ₹50 lakh = ₹10 lakh (share of net assets of the subsidiary not owned by the parent).",
+    "trap": "₹40 lakh is the parent's share, not the minority's.",
+    "source": "AS 21 – Consolidated Financial Statements",
+    "exp": "Minority interest = 20% × ₹50 lakh = ₹10 lakh (share of net assets of the subsidiary not owned by the parent)."
+   },
+   {
+    "subject": "Corporate & Other Laws",
+    "topic": "Sec 92 – Annual return",
+    "q": "The annual return must be filed with the Registrar within:",
+    "o": [
+     "60 days of the AGM",
+     "30 days of the AGM",
+     "90 days of the end of the financial year",
+     "180 days of the AGM"
+    ],
+    "ans": 0,
+    "why": "Sec 92(4): file a copy of the annual return within 60 days from the date of the AGM (or from the last date on which it should have been held).",
+    "trap": "Financial statements are filed within 30 days of the AGM (Sec 137) – do not mix the two.",
+    "source": "Companies Act, 2013 – Sec 92",
+    "exp": "Sec 92(4): file a copy of the annual return within 60 days from the date of the AGM (or from the last date on which it should have been held)."
+   },
+   {
+    "subject": "Taxation – Income Tax",
+    "topic": "Sec 54 – Cap on exemption",
+    "q": "The maximum exemption u/s 54 for investment in a new residential house is:",
+    "o": [
+     "₹2 crore",
+     "₹5 crore",
+     "No limit",
+     "₹10 crore"
+    ],
+    "ans": 3,
+    "why": "From A.Y. 2024-25, the cost of the new house considered for Sec 54 (and 54F) is capped at ₹10 crore.",
+    "trap": "₹2 crore is the limit for the one-time option to buy TWO houses.",
+    "source": "Income-tax Act – Sec 54, A.Y. 2026-27",
+    "exp": "From A.Y. 2024-25, the cost of the new house considered for Sec 54 (and 54F) is capped at ₹10 crore."
+   },
+   {
+    "subject": "Taxation – GST",
+    "topic": "Exemption – Education",
+    "q": "Services by an educational institution to its students up to higher secondary are:",
+    "o": [
+     "Taxable",
+     "Exempt",
+     "Taxable under reverse charge",
+     "Zero rated"
+    ],
+    "ans": 1,
+    "why": "Services by an educational institution to its students, faculty and staff are exempt; 'educational institution' covers pre-school to higher secondary or equivalent, and recognised degree courses.",
+    "trap": "Private coaching centres are not 'educational institutions'.",
+    "source": "GST Exemptions – Education",
+    "exp": "Services by an educational institution to its students, faculty and staff are exempt; 'educational institution' covers pre-school to higher secondary or equivalent, and recognised degree courses."
+   }
+  ],
+  "remember": "Accounts: Minority interest = minority % × subsidiary's net assets | Law: Annual return – within 60 days of the AGM | Income Tax: Sec 54/54F – new house cost capped at ₹10 crore | GST: School education up to higher secondary is exempt"
+ },
+ {
+  "day": 38,
+  "group": "Group 2",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Cost & Management Accounting",
+    "topic": "Batch costing",
+    "q": "Batch costing is most suitable for:",
+    "o": [
+     "Shipbuilding",
+     "Identical units produced in lots, e.g. medicines or toys",
+     "Transport services",
+     "Continuous chemical processing"
+    ],
+    "ans": 1,
+    "why": "Batch costing treats a batch of identical units as the cost unit; cost per unit = batch cost ÷ units in the batch.",
+    "trap": "Shipbuilding uses contract costing; chemicals use process costing.",
+    "source": "Methods of costing – Batch costing",
+    "exp": "Batch costing treats a batch of identical units as the cost unit; cost per unit = batch cost ÷ units in the batch."
+   },
+   {
+    "subject": "Auditing & Ethics",
+    "topic": "SA 600 – Other auditor",
+    "q": "When the principal auditor uses the work of another auditor (e.g. of a branch), the principal auditor:",
+    "o": [
+     "Is relieved of responsibility for the branch",
+     "Must qualify the report",
+     "Must re-audit the branch fully",
+     "Remains responsible for his opinion on the financial statements"
+    ],
+    "ans": 3,
+    "why": "SA 600: the principal auditor is responsible for expressing an opinion on the financial statements and must decide how the other auditor's work affects the audit.",
+    "trap": "Using another auditor's work is not a reason to qualify the report.",
+    "source": "SA 600",
+    "exp": "SA 600: the principal auditor is responsible for expressing an opinion on the financial statements and must decide how the other auditor's work affects the audit."
+   },
+   {
+    "subject": "Financial Management",
+    "topic": "Capital rationing",
+    "q": "Under capital rationing with divisible projects, projects are ranked by:",
+    "o": [
+     "Profitability Index",
+     "Payback period",
+     "IRR",
+     "ARR"
+    ],
+    "ans": 0,
+    "why": "With limited funds and divisible projects, rank by PI (NPV per rupee invested) to maximise total NPV.",
+    "trap": "For indivisible projects, test feasible combinations for the highest total NPV.",
+    "source": "Capital budgeting – Capital rationing",
+    "exp": "With limited funds and divisible projects, rank by PI (NPV per rupee invested) to maximise total NPV."
+   },
+   {
+    "subject": "Strategic Management",
+    "topic": "Strong culture",
+    "q": "A strong organisational culture can become a weakness when:",
+    "o": [
+     "Employees share values",
+     "The firm is small",
+     "The environment changes and the culture resists change",
+     "Leaders communicate clearly"
+    ],
+    "ans": 2,
+    "why": "Strong cultures support implementation, but can block change when strategy must shift.",
+    "trap": "Culture should fit the strategy – a mismatch slows implementation.",
+    "source": "Strategy implementation – Culture",
+    "exp": "Strong cultures support implementation, but can block change when strategy must shift."
+   }
+  ],
+  "remember": "Costing: Batch costing – identical units made in lots | Audit: SA 600 – principal auditor stays responsible for the opinion | FM: Capital rationing (divisible projects) – rank by PI | SM: A strong culture can block needed change"
+ },
+ {
+  "day": 39,
+  "group": "Group 1",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Advanced Accounting",
+    "topic": "AS 14 – Consideration",
+    "q": "Under AS 14, which of these forms part of 'consideration' for amalgamation?",
+    "o": [
+     "Payment to the transferor's creditors",
+     "Settlement of the transferor's debentures",
+     "Payment to equity shareholders of the transferor company",
+     "Liquidation expenses of the transferor paid by the transferee"
+    ],
+    "ans": 2,
+    "why": "AS 14: consideration is the shares, securities and cash or other assets paid to the SHAREHOLDERS of the transferor company.",
+    "trap": "Settling debentures or creditors is taking over liabilities – not consideration.",
+    "source": "AS 14 – Accounting for Amalgamations",
+    "exp": "AS 14: consideration is the shares, securities and cash or other assets paid to the SHAREHOLDERS of the transferor company."
+   },
+   {
+    "subject": "Corporate & Other Laws",
+    "topic": "Sec 101 – Shorter notice for AGM",
+    "q": "An AGM may be called at shorter notice if consent is given by not less than ___ of the members entitled to vote:",
+    "o": [
+     "95%",
+     "75%",
+     "90%",
+     "Majority"
+    ],
+    "ans": 0,
+    "why": "Sec 101(1) proviso: shorter notice for an AGM needs consent in writing or electronically from at least 95% of the members entitled to vote.",
+    "trap": "The normal notice period is 21 clear days.",
+    "source": "Companies Act, 2013 – Sec 101",
+    "exp": "Sec 101(1) proviso: shorter notice for an AGM needs consent in writing or electronically from at least 95% of the members entitled to vote."
+   },
+   {
+    "subject": "Taxation – Income Tax",
+    "topic": "Sec 54EC – Eligible asset",
+    "q": "Exemption u/s 54EC is available on long-term capital gains from the transfer of:",
+    "o": [
+     "Any capital asset",
+     "Jewellery",
+     "Listed equity shares only",
+     "Land or building or both"
+    ],
+    "ans": 3,
+    "why": "Sec 54EC: LTCG on land or building (or both) invested within 6 months in specified bonds, up to ₹50 lakh in a year.",
+    "trap": "Gains on shares do not qualify for 54EC.",
+    "source": "Income-tax Act – Sec 54EC, A.Y. 2026-27",
+    "exp": "Sec 54EC: LTCG on land or building (or both) invested within 6 months in specified bonds, up to ₹50 lakh in a year."
+   },
+   {
+    "subject": "Taxation – GST",
+    "topic": "Reverse charge – Advocate",
+    "q": "Legal services by an individual advocate to a business entity with aggregate turnover above the registration threshold: GST is paid by:",
+    "o": [
+     "The advocate",
+     "The business entity under reverse charge",
+     "Nobody – it is exempt",
+     "The Bar Council"
+    ],
+    "ans": 1,
+    "why": "Legal services by an advocate (individual or firm) to a business entity are under reverse charge (Notification 13/2017-CT(R)), unless the entity's turnover is up to the exemption limit.",
+    "trap": "Legal services to an individual (not a business) are exempt.",
+    "source": "GST – Reverse charge on services",
+    "exp": "Legal services by an advocate (individual or firm) to a business entity are under reverse charge (Notification 13/2017-CT(R)), unless the entity's turnover is up to the exemption limit."
+   }
+  ],
+  "remember": "Accounts: AS 14 consideration = what is paid to the transferor's SHAREHOLDERS | Law: AGM at shorter notice – 95% consent | Income Tax: 54EC – LTCG on land/building only, max ₹50 lakh | GST: Advocate → business entity = reverse charge"
+ },
+ {
+  "day": 39,
+  "group": "Group 2",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Cost & Management Accounting",
+    "topic": "Retention money",
+    "q": "The amount withheld by the contractee from the value of work certified is called:",
+    "o": [
+     "Notional profit",
+     "Retention money",
+     "Escalation",
+     "Work uncertified"
+    ],
+    "ans": 1,
+    "why": "Retention money is held back as security against defects; cash received = work certified − retention money.",
+    "trap": "Notional profit is work certified minus cost of work certified.",
+    "source": "Contract costing",
+    "exp": "Retention money is held back as security against defects; cash received = work certified − retention money."
+   },
+   {
+    "subject": "Auditing & Ethics",
+    "topic": "SA 610 – Internal auditors",
+    "q": "When the external auditor uses the work of internal auditors, responsibility for the audit opinion:",
+    "o": [
+     "Is shared equally",
+     "Moves to the audit committee",
+     "Moves to the internal auditor",
+     "Remains solely with the external auditor"
+    ],
+    "ans": 3,
+    "why": "SA 610: the external auditor has sole responsibility for the opinion; it is not reduced by using internal auditors' work.",
+    "trap": "Internal auditors cannot provide direct assistance on significant judgements.",
+    "source": "SA 610",
+    "exp": "SA 610: the external auditor has sole responsibility for the opinion; it is not reduced by using internal auditors' work."
+   },
+   {
+    "subject": "Financial Management",
+    "topic": "Gordon – Share price",
+    "q": "EPS ₹10; retention ratio 60%; return on investment 15%; cost of equity 12%. Price as per Gordon's model:",
+    "o": [
+     "₹133.33",
+     "₹83.33",
+     "₹66.67",
+     "₹100"
+    ],
+    "ans": 0,
+    "why": "g = b × r = 0.6 × 15% = 9%. P0 = E(1 − b) ÷ (Ke − g) = 4 ÷ (0.12 − 0.09) = ₹133.33.",
+    "trap": "₹83.33 uses D ÷ Ke without growth.",
+    "source": "Dividend decisions – Gordon",
+    "exp": "g = b × r = 0.6 × 15% = 9%. P0 = E(1 − b) ÷ (Ke − g) = 4 ÷ (0.12 − 0.09) = ₹133.33."
+   },
+   {
+    "subject": "Strategic Management",
+    "topic": "Formulation vs implementation",
+    "q": "Strategy formulation is about 'doing the right things'; strategy implementation is about:",
+    "o": [
+     "Environmental scanning",
+     "Setting the vision",
+     "Doing things right",
+     "Choosing the industry"
+    ],
+    "ans": 2,
+    "why": "Formulation decides WHAT to do; implementation is the efficient execution – doing things right.",
+    "trap": "Vision and scanning are part of formulation.",
+    "source": "Strategy implementation",
+    "exp": "Formulation decides WHAT to do; implementation is the efficient execution – doing things right."
+   }
+  ],
+  "remember": "Costing: Retention money = work certified − cash received | Audit: SA 610 – external auditor alone is responsible for the opinion | FM: Gordon – P0 = E(1 − b) ÷ (Ke − br) | SM: Implementation = doing things right"
+ },
+ {
+  "day": 40,
+  "group": "Group 1",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Advanced Accounting",
+    "topic": "Internal reconstruction",
+    "q": "After writing off losses and fictitious assets, the credit balance left in the Capital Reduction Account is transferred to:",
+    "o": [
+     "General reserve",
+     "Securities premium",
+     "Capital reserve",
+     "Profit and loss account"
+    ],
+    "ans": 2,
+    "why": "The balance in Capital Reduction Account is a capital profit, so it is transferred to Capital Reserve.",
+    "trap": "It is not a revenue profit, so it never goes to general reserve or P&L.",
+    "source": "Internal Reconstruction",
+    "exp": "The balance in Capital Reduction Account is a capital profit, so it is transferred to Capital Reserve."
+   },
+   {
+    "subject": "Corporate & Other Laws",
+    "topic": "Sec 114 – Special resolution",
+    "q": "A resolution is a special resolution when votes cast in favour are:",
+    "o": [
+     "At least three times the votes against",
+     "More than votes against",
+     "At least 75% of total members",
+     "Unanimous"
+    ],
+    "ans": 0,
+    "why": "Sec 114(2): votes in favour must be not less than three times the votes cast against, and the notice must state the intention to propose it as a special resolution.",
+    "trap": "It is measured on votes CAST, not on total membership.",
+    "source": "Companies Act, 2013 – Sec 114",
+    "exp": "Sec 114(2): votes in favour must be not less than three times the votes cast against, and the notice must state the intention to propose it as a special resolution."
+   },
+   {
+    "subject": "Taxation – Income Tax",
+    "topic": "Family pension – deduction",
+    "q": "Under the default tax regime, deduction from family pension u/s 57(iia) is:",
+    "o": [
+     "1/3rd or ₹15,000, whichever is less",
+     "Nil",
+     "₹50,000 flat",
+     "1/3rd or ₹25,000, whichever is less"
+    ],
+    "ans": 3,
+    "why": "Default regime (from A.Y. 2025-26): lower of 1/3rd of family pension or ₹25,000. Old regime: lower of 1/3rd or ₹15,000.",
+    "trap": "Family pension is taxed under 'Other sources', not 'Salaries'.",
+    "source": "Income-tax Act – Sec 57(iia), A.Y. 2026-27",
+    "exp": "Default regime (from A.Y. 2025-26): lower of 1/3rd of family pension or ₹25,000. Old regime: lower of 1/3rd or ₹15,000."
+   },
+   {
+    "subject": "Taxation – GST",
+    "topic": "Sec 49(5) – Order of ITC use",
+    "q": "ITC of IGST must first be used to pay:",
+    "o": [
+     "CGST",
+     "IGST",
+     "SGST",
+     "Interest and penalty"
+    ],
+    "ans": 1,
+    "why": "Sec 49(5): IGST credit is first used for IGST; the balance can then pay CGST and SGST/UTGST in any order (Rule 88A).",
+    "trap": "ITC can never be used for interest, penalty or fees.",
+    "source": "CGST Act, 2017 – Sec 49",
+    "exp": "Sec 49(5): IGST credit is first used for IGST; the balance can then pay CGST and SGST/UTGST in any order (Rule 88A)."
+   }
+  ],
+  "remember": "Accounts: Capital Reduction balance → Capital Reserve | Law: Special resolution – votes for ≥ 3 × votes against | Income Tax: Family pension (default regime) – lower of 1/3rd or ₹25,000 | GST: IGST credit is used first against IGST"
+ },
+ {
+  "day": 40,
+  "group": "Group 2",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Cost & Management Accounting",
+    "topic": "Notional profit",
+    "q": "Value of work certified ₹10 lakh; cost of work certified ₹8 lakh; cost of work uncertified ₹0.5 lakh. Notional profit:",
+    "o": [
+     "₹2.5 lakh",
+     "₹2 lakh",
+     "₹1.5 lakh",
+     "₹10 lakh"
+    ],
+    "ans": 1,
+    "why": "Notional profit = Work certified − Cost of work certified = 10 − 8 = ₹2 lakh. Uncertified work is carried at cost, so it does not affect profit.",
+    "trap": "Do not deduct uncertified work cost from certified value.",
+    "source": "Contract costing",
+    "exp": "Notional profit = Work certified − Cost of work certified = 10 − 8 = ₹2 lakh. Uncertified work is carried at cost, so it does not affect profit."
+   },
+   {
+    "subject": "Auditing & Ethics",
+    "topic": "SA 620 – Auditor's expert",
+    "q": "An auditor engages a valuer to value the client's land. This valuer is an:",
+    "o": [
+     "Management's expert",
+     "Component auditor",
+     "Internal auditor",
+     "Auditor's expert"
+    ],
+    "ans": 3,
+    "why": "SA 620: an expert in a field other than accounting/auditing, whose work the auditor uses to obtain evidence, is an auditor's expert.",
+    "trap": "If the entity engaged the valuer, he would be management's expert (SA 500).",
+    "source": "SA 620",
+    "exp": "SA 620: an expert in a field other than accounting/auditing, whose work the auditor uses to obtain evidence, is an auditor's expert."
+   },
+   {
+    "subject": "Financial Management",
+    "topic": "Debtors collection period",
+    "q": "Annual credit sales ₹7,30,000; average debtors ₹1,00,000 (365 days). Average collection period:",
+    "o": [
+     "50 days",
+     "73 days",
+     "36.5 days",
+     "7.3 days"
+    ],
+    "ans": 0,
+    "why": "Debtors turnover = 7,30,000 ÷ 1,00,000 = 7.3 times. Collection period = 365 ÷ 7.3 = 50 days.",
+    "trap": "7.3 is the turnover ratio, not the period.",
+    "source": "Ratio analysis – Activity ratios",
+    "exp": "Debtors turnover = 7,30,000 ÷ 1,00,000 = 7.3 times. Collection period = 365 ÷ 7.3 = 50 days."
+   },
+   {
+    "subject": "Strategic Management",
+    "topic": "Business Process Reengineering",
+    "q": "Business Process Reengineering (BPR) means:",
+    "o": [
+     "Small continuous improvements",
+     "Outsourcing all processes",
+     "Fundamental rethinking and radical redesign of business processes",
+     "Cutting staff only"
+    ],
+    "ans": 2,
+    "why": "BPR (Hammer & Champy): radical redesign of processes for dramatic improvements in cost, quality, service and speed.",
+    "trap": "Small continuous improvement is Kaizen, not BPR.",
+    "source": "Strategy implementation – BPR",
+    "exp": "BPR (Hammer & Champy): radical redesign of processes for dramatic improvements in cost, quality, service and speed."
+   }
+  ],
+  "remember": "Costing: Notional profit = work certified − cost of work certified | Audit: Valuer engaged by the auditor = auditor's expert (SA 620) | FM: Collection period = 365 ÷ debtors turnover | SM: BPR = radical redesign, Kaizen = small steps"
+ },
+ {
+  "day": 41,
+  "group": "Group 1",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Advanced Accounting",
+    "topic": "Buy-back – CRR transfer",
+    "q": "A company buys back 10,000 equity shares of ₹10 each at ₹15, wholly out of free reserves. Amount transferred to Capital Redemption Reserve:",
+    "o": [
+     "₹50,000",
+     "₹1,50,000",
+     "₹1,00,000",
+     "Nil"
+    ],
+    "ans": 2,
+    "why": "Sec 69: transfer the NOMINAL value of shares bought back out of free reserves/securities premium = 10,000 × ₹10 = ₹1,00,000.",
+    "trap": "The premium paid (₹5 per share) is not transferred to CRR.",
+    "source": "Buy-back of Securities – Sec 69",
+    "exp": "Sec 69: transfer the NOMINAL value of shares bought back out of free reserves/securities premium = 10,000 × ₹10 = ₹1,00,000."
+   },
+   {
+    "subject": "Corporate & Other Laws",
+    "topic": "Sec 165 – Number of directorships",
+    "q": "A person can hold office as director in at most ___ companies, including not more than 10 public companies:",
+    "o": [
+     "20",
+     "15",
+     "10",
+     "25"
+    ],
+    "ans": 0,
+    "why": "Sec 165(1): maximum 20 companies, of which not more than 10 can be public companies (alternate directorships count).",
+    "trap": "The public company cap (10) includes private companies that are holding/subsidiary of public companies.",
+    "source": "Companies Act, 2013 – Sec 165",
+    "exp": "Sec 165(1): maximum 20 companies, of which not more than 10 can be public companies (alternate directorships count)."
+   },
+   {
+    "subject": "Taxation – Income Tax",
+    "topic": "Clubbing – minor child",
+    "q": "When a minor child's income is clubbed with the parent's income, the parent can claim an exemption u/s 10(32) of up to:",
+    "o": [
+     "₹1,000 per child",
+     "No exemption",
+     "₹3,000 per child",
+     "₹1,500 per child"
+    ],
+    "ans": 3,
+    "why": "Sec 10(32): up to ₹1,500 per minor child whose income is clubbed u/s 64(1A).",
+    "trap": "Income from the minor's own skill, or of a minor with a specified disability, is not clubbed.",
+    "source": "Income-tax Act – Sec 64(1A), A.Y. 2026-27",
+    "exp": "Sec 10(32): up to ₹1,500 per minor child whose income is clubbed u/s 64(1A)."
+   },
+   {
+    "subject": "Taxation – GST",
+    "topic": "Sec 17(2) – Common credit",
+    "q": "ITC on inputs used for both taxable and exempt supplies is allowed:",
+    "o": [
+     "In full",
+     "Only to the extent attributable to taxable supplies",
+     "Not at all",
+     "Only 50%"
+    ],
+    "ans": 1,
+    "why": "Sec 17(2): where goods/services are used partly for exempt supplies, ITC is restricted to the part attributable to taxable (including zero-rated) supplies.",
+    "trap": "Zero-rated supplies count as taxable for this purpose.",
+    "source": "CGST Act, 2017 – Sec 17(2)",
+    "exp": "Sec 17(2): where goods/services are used partly for exempt supplies, ITC is restricted to the part attributable to taxable (including zero-rated) supplies."
+   }
+  ],
+  "remember": "Accounts: Buy-back – CRR = NOMINAL value of shares bought back | Law: Max 20 directorships, of which 10 public | Income Tax: Minor's clubbed income – ₹1,500 per child exempt | GST: Common credit – ITC only for the taxable (incl. zero-rated) part"
+ },
+ {
+  "day": 41,
+  "group": "Group 2",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Cost & Management Accounting",
+    "topic": "Process – FIFO equivalent units",
+    "q": "Opening WIP 1,000 units (60% converted); introduced 9,000; completed 8,000; closing WIP 2,000 (40% converted). FIFO equivalent units for conversion:",
+    "o": [
+     "8,800",
+     "8,200",
+     "9,000",
+     "8,400"
+    ],
+    "ans": 1,
+    "why": "FIFO: complete opening WIP 1,000 × 40% = 400; started and finished 7,000; closing WIP 2,000 × 40% = 800. Total = 8,200.",
+    "trap": "8,800 is the weighted average answer (8,000 + 800).",
+    "source": "Process costing – Equivalent production",
+    "exp": "FIFO: complete opening WIP 1,000 × 40% = 400; started and finished 7,000; closing WIP 2,000 × 40% = 800. Total = 8,200."
+   },
+   {
+    "subject": "Auditing & Ethics",
+    "topic": "SA 700 – Date of report",
+    "q": "The auditor's report is dated:",
+    "o": [
+     "On the last day of the financial year",
+     "On the date the client requests",
+     "On the date of the AGM",
+     "No earlier than the date on which sufficient appropriate evidence is obtained"
+    ],
+    "ans": 3,
+    "why": "SA 700: not earlier than the date the auditor obtained sufficient appropriate evidence, including that all statements are prepared and approved.",
+    "trap": "Signing before the evidence is complete is a breach – even under deadline pressure.",
+    "source": "SA 700",
+    "exp": "SA 700: not earlier than the date the auditor obtained sufficient appropriate evidence, including that all statements are prepared and approved."
+   },
+   {
+    "subject": "Financial Management",
+    "topic": "Quick ratio",
+    "q": "Current assets ₹2,00,000 (including inventory ₹80,000); current liabilities ₹1,00,000. Quick ratio:",
+    "o": [
+     "1.2",
+     "2",
+     "0.8",
+     "1.8"
+    ],
+    "ans": 0,
+    "why": "Quick ratio = (2,00,000 − 80,000) ÷ 1,00,000 = 1.2.",
+    "trap": "2 is the current ratio.",
+    "source": "Ratio analysis – Liquidity",
+    "exp": "Quick ratio = (2,00,000 − 80,000) ÷ 1,00,000 = 1.2."
+   },
+   {
+    "subject": "Strategic Management",
+    "topic": "Benchmarking",
+    "q": "Comparing a firm's processes and performance with the best practices of leading firms is called:",
+    "o": [
+     "Downsizing",
+     "Budgeting",
+     "Benchmarking",
+     "Diversification"
+    ],
+    "ans": 2,
+    "why": "Benchmarking identifies best practices (inside or outside the industry) and sets targets to match or beat them.",
+    "trap": "Benchmarks can come from other industries too.",
+    "source": "Strategy implementation – Benchmarking",
+    "exp": "Benchmarking identifies best practices (inside or outside the industry) and sets targets to match or beat them."
+   }
+  ],
+  "remember": "Costing: FIFO EU = finish opening WIP + started and finished + closing WIP | Audit: SA 700 – date the report only after evidence is complete | FM: Quick ratio = (CA − inventory) ÷ CL | SM: Benchmarking = compare with best practices"
  }
 ]
