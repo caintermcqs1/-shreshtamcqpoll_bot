@@ -4350,5 +4350,293 @@
    }
   ],
   "remember": "Mgmt. Acc.: Idle time variance = Idle hours × SR – always adverse | Mgmt. Acc.: Angle of incidence = sales line vs total cost line at BEP | Mgmt. Acc.: Penetration pricing = low price to win market share fast | Mgmt. Acc.: Investment centre = revenue + cost + capital employed"
+ },
+ {
+  "day": 32,
+  "group": "Group 1",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Business Laws & Ethics (P5)",
+    "topic": "Sec 73 – remote damages",
+    "q": "A carrier delays delivering a broken mill shaft for repair; the mill stays shut and loses profit. The carrier was never told the mill would stop. The mill can claim the lost profit?",
+    "o": [
+     "Yes – all losses from a breach are recoverable",
+     "No – the loss is remote; special circumstances were not made known",
+     "Yes – carriers are always strictly liable",
+     "Only if the delay is more than 30 days"
+    ],
+    "ans": 1,
+    "why": "Sec 73: compensation covers loss arising naturally from the breach, or loss both parties knew was likely when contracting. Remote and indirect loss is not paid (Hadley v Baxendale).",
+    "trap": "Special damages need notice of the special circumstances at the time of the contract.",
+    "source": "Indian Contract Act, 1872 – Sec 73",
+    "exp": "Sec 73: compensation covers loss arising naturally from the breach, or loss both parties knew was likely when contracting. Remote and indirect loss is not paid (Hadley v Baxendale)."
+   },
+   {
+    "subject": "Business Laws & Ethics (P5)",
+    "topic": "Agreement with a minor",
+    "q": "Under the Indian Contract Act, an agreement with a minor is:",
+    "o": [
+     "Voidable at the option of the minor",
+     "Valid if it benefits the minor",
+     "Void ab initio",
+     "Valid once the minor turns 18"
+    ],
+    "ans": 2,
+    "why": "A minor is not competent to contract (Sec 11), so the agreement is void from the beginning (Mohori Bibee v Dharmodas Ghose). It cannot be ratified on attaining majority.",
+    "trap": "Voidable is the wrong word – voidable contracts can be ratified; a minor's agreement cannot.",
+    "source": "Indian Contract Act, 1872 – Sec 11",
+    "exp": "A minor is not competent to contract (Sec 11), so the agreement is void from the beginning (Mohori Bibee v Dharmodas Ghose). It cannot be ratified on attaining majority."
+   },
+   {
+    "subject": "Business Laws & Ethics (P5)",
+    "topic": "Sale vs agreement to sell",
+    "q": "In an agreement to sell, the property (ownership) in the goods passes to the buyer:",
+    "o": [
+     "Immediately when the contract is made",
+     "At a future time or when conditions are fulfilled",
+     "Never – only possession passes",
+     "Only on full payment, in every case"
+    ],
+    "ans": 1,
+    "why": "Sec 4: in a sale, property passes at once; in an agreement to sell, it passes at a future time or on fulfilment of conditions. An agreement to sell becomes a sale when that happens.",
+    "trap": "Payment is not the test – the parties' intention and the conditions decide when property passes.",
+    "source": "Sale of Goods Act, 1930 – Sec 4",
+    "exp": "Sec 4: in a sale, property passes at once; in an agreement to sell, it passes at a future time or on fulfilment of conditions. An agreement to sell becomes a sale when that happens."
+   },
+   {
+    "subject": "Business Laws & Ethics (P5)",
+    "topic": "Cheque – definition",
+    "q": "A cheque is a bill of exchange drawn on a specified banker and payable:",
+    "o": [
+     "On demand",
+     "After 3 days of grace",
+     "After 30 days",
+     "Only to the bearer"
+    ],
+    "ans": 0,
+    "why": "Sec 6: a cheque is a bill of exchange drawn on a specified banker and not expressed to be payable otherwise than on demand (it includes electronic cheques and truncated cheques).",
+    "trap": "Days of grace apply to time bills, never to cheques.",
+    "source": "Negotiable Instruments Act, 1881 – Sec 6",
+    "exp": "Sec 6: a cheque is a bill of exchange drawn on a specified banker and not expressed to be payable otherwise than on demand (it includes electronic cheques and truncated cheques)."
+   }
+  ],
+  "remember": "Laws: Sec 73 – no damages for remote loss | Laws: Minor's agreement is void ab initio | Laws: Agreement to sell – property passes later (Sec 4) | Laws: Cheque = bill on a banker, payable on demand (Sec 6)"
+ },
+ {
+  "day": 32,
+  "group": "Group 2",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Strategic Management (P9B)",
+    "topic": "SWOT – external factor",
+    "q": "Which of these is an EXTERNAL factor in a company's SWOT analysis?",
+    "o": [
+     "Skilled workforce",
+     "Strong brand name",
+     "New government incentive for the industry",
+     "Outdated machinery"
+    ],
+    "ans": 2,
+    "why": "Opportunities and threats come from the external environment (government policy, competitors, technology). Strengths and weaknesses are internal.",
+    "trap": "A strong brand feels 'outside-facing', but it is a resource the firm owns – an internal strength.",
+    "source": "CMA Inter P9B – Strategic analysis (SWOT)",
+    "exp": "Opportunities and threats come from the external environment (government policy, competitors, technology). Strengths and weaknesses are internal."
+   },
+   {
+    "subject": "Strategic Management (P9B)",
+    "topic": "BCG matrix – cash cow",
+    "q": "In the BCG matrix, a business with a HIGH market share in a LOW-growth market is a:",
+    "o": [
+     "Star",
+     "Cash cow",
+     "Question mark",
+     "Dog"
+    ],
+    "ans": 1,
+    "why": "Cash cows have high relative market share in a slow-growing market. They generate more cash than they need, which funds stars and question marks.",
+    "trap": "Star = high share + high growth. Don't mix up the growth axis.",
+    "source": "CMA Inter P9B – Portfolio analysis (BCG matrix)",
+    "exp": "Cash cows have high relative market share in a slow-growing market. They generate more cash than they need, which funds stars and question marks."
+   },
+   {
+    "subject": "Operations Management (P9A)",
+    "topic": "Labour productivity",
+    "q": "A unit produces 500 units using 250 labour hours. Labour productivity is:",
+    "o": [
+     "0.5 units per hour",
+     "2 units per hour",
+     "250 units",
+     "125 units per hour"
+    ],
+    "ans": 1,
+    "why": "Productivity = Output ÷ Input = 500 units ÷ 250 hours = 2 units per labour hour.",
+    "trap": "0.5 is Input ÷ Output – the ratio turned upside down.",
+    "source": "CMA Inter P9A – Productivity",
+    "exp": "Productivity = Output ÷ Input = 500 units ÷ 250 hours = 2 units per labour hour."
+   },
+   {
+    "subject": "Operations Management (P9A)",
+    "topic": "Gantt chart",
+    "q": "A Gantt chart is mainly used for:",
+    "o": [
+     "Scheduling jobs and tracking their progress over time",
+     "Forecasting demand",
+     "Inspecting quality",
+     "Valuing inventory"
+    ],
+    "ans": 0,
+    "why": "A Gantt chart shows activities against a time scale, so planned and actual progress of each job can be compared.",
+    "trap": "It is a scheduling and control tool, not a forecasting method.",
+    "source": "CMA Inter P9A – Production planning and control",
+    "exp": "A Gantt chart shows activities against a time scale, so planned and actual progress of each job can be compared."
+   }
+  ],
+  "remember": "SM: SWOT – Opportunities and Threats are external | SM: BCG – high share + low growth = Cash cow | OM: Productivity = Output ÷ Input | OM: Gantt chart = scheduling and progress control"
+ },
+ {
+  "day": 33,
+  "group": "Group 1",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Financial Accounting (P6)",
+    "topic": "Depreciation – SLM",
+    "q": "Machine cost ₹1,10,000; residual value ₹10,000; useful life 5 years. Annual depreciation under SLM is:",
+    "o": [
+     "₹22,000",
+     "₹20,000",
+     "₹18,000",
+     "₹25,000"
+    ],
+    "ans": 1,
+    "why": "SLM depreciation = (Cost − Residual value) ÷ Useful life = (1,10,000 − 10,000) ÷ 5 = ₹20,000.",
+    "trap": "₹22,000 ignores the residual value.",
+    "source": "CMA Inter P6 – Depreciation (AS 10)",
+    "exp": "SLM depreciation = (Cost − Residual value) ÷ Useful life = (1,10,000 − 10,000) ÷ 5 = ₹20,000."
+   },
+   {
+    "subject": "Financial Accounting (P6)",
+    "topic": "BRS – unpresented cheques",
+    "q": "Preparing a BRS starting from the debit balance as per cash book, cheques issued but NOT yet presented for payment are:",
+    "o": [
+     "Added",
+     "Deducted",
+     "Ignored",
+     "Shown only in the pass book"
+    ],
+    "ans": 0,
+    "why": "They are already deducted in the cash book but not yet by the bank, so the bank balance is higher. Starting from the cash book, add them.",
+    "trap": "Cheques deposited but not yet cleared are deducted – don't swap the two.",
+    "source": "CMA Inter P6 – Bank reconciliation statement",
+    "exp": "They are already deducted in the cash book but not yet by the bank, so the bank balance is higher. Starting from the cash book, add them."
+   },
+   {
+    "subject": "Financial Accounting (P6)",
+    "topic": "Days of grace",
+    "q": "The days of grace allowed on a time bill of exchange are:",
+    "o": [
+     "1 day",
+     "2 days",
+     "3 days",
+     "7 days"
+    ],
+    "ans": 2,
+    "why": "Under Sec 22 of the NI Act, 3 days of grace are added to the maturity of a bill payable otherwise than on demand.",
+    "trap": "No days of grace for bills payable on demand or cheques.",
+    "source": "CMA Inter P6 – Bills of exchange",
+    "exp": "Under Sec 22 of the NI Act, 3 days of grace are added to the maturity of a bill payable otherwise than on demand."
+   },
+   {
+    "subject": "Financial Accounting (P6)",
+    "topic": "Del credere commission",
+    "q": "Del credere commission is paid to a consignee for:",
+    "o": [
+     "Selling above the invoice price",
+     "Bearing the risk of bad debts on credit sales",
+     "Paying the freight",
+     "Storing the goods"
+    ],
+    "ans": 1,
+    "why": "With del credere commission, the consignee guarantees collection from credit customers, so bad debts are borne by the consignee, not the consignor.",
+    "trap": "Ordinary commission is for selling; del credere is the EXTRA commission for taking the credit risk.",
+    "source": "CMA Inter P6 – Consignment accounts",
+    "exp": "With del credere commission, the consignee guarantees collection from credit customers, so bad debts are borne by the consignee, not the consignor."
+   }
+  ],
+  "remember": "Fin. Accounting: SLM = (Cost − Residual) ÷ Life | Fin. Accounting: From cash book Dr balance – add unpresented cheques | Fin. Accounting: 3 days of grace on time bills | Fin. Accounting: Del credere – consignee bears bad debts"
+ },
+ {
+  "day": 33,
+  "group": "Group 2",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Auditing (P10B)",
+    "topic": "Disclaimer of opinion",
+    "q": "The auditor cannot obtain sufficient appropriate evidence, and the possible effects are material AND pervasive. The opinion is:",
+    "o": [
+     "Qualified opinion",
+     "Adverse opinion",
+     "Disclaimer of opinion",
+     "Unmodified opinion"
+    ],
+    "ans": 2,
+    "why": "SA 705: lack of evidence with possible effects material and pervasive → disclaimer. Material misstatement that is pervasive → adverse; material but not pervasive → qualified.",
+    "trap": "Adverse is for misstatements the auditor HAS found, not for missing evidence.",
+    "source": "SA 705 – Modifications to the Opinion",
+    "exp": "SA 705: lack of evidence with possible effects material and pervasive → disclaimer. Material misstatement that is pervasive → adverse; material but not pervasive → qualified."
+   },
+   {
+    "subject": "Auditing (P10B)",
+    "topic": "Audit documentation",
+    "q": "Which Standard on Auditing deals with audit documentation?",
+    "o": [
+     "SA 200",
+     "SA 230",
+     "SA 500",
+     "SA 700"
+    ],
+    "ans": 1,
+    "why": "SA 230 covers audit documentation (working papers). SA 200 = overall objectives, SA 500 = audit evidence, SA 700 = forming an opinion.",
+    "trap": "SA 500 is about evidence itself, not how it is documented.",
+    "source": "SA 230 – Audit Documentation",
+    "exp": "SA 230 covers audit documentation (working papers). SA 200 = overall objectives, SA 500 = audit evidence, SA 700 = forming an opinion."
+   },
+   {
+    "subject": "Corporate Accounting (P10A)",
+    "topic": "Bonus issue – sources",
+    "q": "Bonus shares can NOT be issued out of:",
+    "o": [
+     "Securities premium account",
+     "Capital redemption reserve",
+     "Free reserves",
+     "Revaluation reserve"
+    ],
+    "ans": 3,
+    "why": "Sec 63: bonus shares may be issued out of free reserves, securities premium or capital redemption reserve. Reserves created by revaluation of assets cannot be used.",
+    "trap": "Securities premium is not a free reserve, but Sec 63 still allows it for bonus shares.",
+    "source": "Companies Act, 2013 – Sec 63",
+    "exp": "Sec 63: bonus shares may be issued out of free reserves, securities premium or capital redemption reserve. Reserves created by revaluation of assets cannot be used."
+   },
+   {
+    "subject": "Corporate Accounting (P10A)",
+    "topic": "Redemption of preference shares",
+    "q": "When preference shares are redeemed out of profits, an amount equal to their nominal value is transferred to:",
+    "o": [
+     "General reserve",
+     "Capital redemption reserve",
+     "Securities premium account",
+     "Capital reserve"
+    ],
+    "ans": 1,
+    "why": "Sec 55: on redemption out of profits, a sum equal to the nominal value of the shares redeemed is transferred to the capital redemption reserve (CRR).",
+    "trap": "Premium on redemption is a separate issue – the CRR transfer is the nominal value.",
+    "source": "Companies Act, 2013 – Sec 55",
+    "exp": "Sec 55: on redemption out of profits, a sum equal to the nominal value of the shares redeemed is transferred to the capital redemption reserve (CRR)."
+   }
+  ],
+  "remember": "Audit: No evidence + material and pervasive = Disclaimer | Audit: SA 230 = Audit documentation | Corp. Accounting: No bonus shares from revaluation reserve | Corp. Accounting: Redemption out of profits – nominal value to CRR"
  }
 ]

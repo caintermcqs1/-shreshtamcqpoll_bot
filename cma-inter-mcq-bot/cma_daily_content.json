@@ -208,6 +208,14 @@
   "2026-12-09": {
    "g1": "📚 <b>Quick Notes – P7B Indirect Taxation</b>\n\n<b>GST – reverse charge on services</b>\n• Services by an advocate/firm of advocates to a business entity are notified under reverse charge (Sec 9(3)).\n• ⚠️ Watch out: Advocates' services to individuals (non-business) are exempt.\n• 📖 Notification 13/2017-CT(R)\n\n🔗 Linked to today's MCQ: <i>GST – reverse charge on services</i>\n💪 <i>Every concept you learn adds value – just like a CMA adds value to every business.</i>",
    "g2": "📚 <b>Quick Notes – P11B Business Data Analytics</b>\n\n<b>Dashboard / KPI</b>\n• Dashboards summarise KPIs visually for quick decisions.\n• ⚠️ Watch out: They display data; they do not store the raw data.\n• 📖 CMA Inter P11 – Data visualisation\n\n🔗 Linked to today's MCQ: <i>Dashboard / KPI</i>\n💪 <i>Every concept you learn adds value – just like a CMA adds value to every business.</i>"
+  },
+  "2026-12-18": {
+   "g1": "📚 <b>Quick Notes – P5 Business Laws</b>\n\n<b>Damages for breach – Sec 73</b>\n• Ordinary damages: natural, usual-course loss.\n• Special damages: only when the special circumstances were made known at the time of the contract.\n• Remote / indirect loss: not recoverable.\n• Duty to mitigate: the injured party must try to reduce the loss.\n• ⚠️ Watch out: notice given AFTER the contract does not create liability for special damages.\n• 📖 Indian Contract Act, 1872 – Sec 73\n\n🔗 Linked to today's MCQ: <i>Sec 73 – remote damages</i>\n💪 <i>Small daily practice = big result in the exam!</i>",
+   "g2": "📚 <b>Quick Notes – P9B Strategic Management</b>\n\n<b>BCG growth-share matrix</b>\n• ⭐ Star – high share, high growth: invest to keep the lead.\n• 🐄 Cash cow – high share, low growth: milk the cash.\n• ❓ Question mark – low share, high growth: invest selectively or drop.\n• 🐕 Dog – low share, low growth: harvest or divest.\n• ⚠️ Watch out: the axes are market GROWTH rate and RELATIVE market share.\n• 📖 CMA Inter P9B – Portfolio analysis\n\n🔗 Linked to today's MCQ: <i>BCG matrix – cash cow</i>\n💪 <i>Small daily practice = big result in the exam!</i>"
+  },
+  "2026-12-19": {
+   "g1": "📚 <b>Quick Notes – P6 Financial Accounting</b>\n\n<b>BRS – starting from the cash book (Dr) balance</b>\n• ADD: cheques issued but not presented; amounts credited by the bank directly (interest, collections).\n• LESS: cheques deposited but not cleared; bank charges and direct debits not in the cash book.\n• Result = balance as per pass book.\n• ⚠️ Watch out: for an overdraft (Cr balance), reverse the signs.\n• 📖 CMA Inter P6 – Bank reconciliation statement\n\n🔗 Linked to today's MCQ: <i>BRS – unpresented cheques</i>\n💪 <i>Every concept you learn adds value – just like a CMA adds value to every business.</i>",
+   "g2": "📚 <b>Quick Notes – P10A Corporate Accounting</b>\n\n<b>Bonus issue – Sec 63</b>\n• Allowed sources: free reserves, securities premium account, capital redemption reserve.\n• Not allowed: reserves created by revaluation of assets.\n• Must be authorised by the articles and approved in general meeting (on Board recommendation).\n• Bonus shares cannot be issued in lieu of dividend; partly paid shares must be made fully paid first.\n• ⚠️ Watch out: once announced by the Board, a bonus issue cannot be withdrawn.\n• 📖 Companies Act, 2013 – Sec 63\n\n🔗 Linked to today's MCQ: <i>Bonus issue – sources</i>\n💪 <i>Every concept you learn adds value – just like a CMA adds value to every business.</i>"
   }
  },
  "fact": {
@@ -302,6 +310,14 @@
   "2026-12-09": {
    "g1": "💡 <b>Fun Fact – A new Income-tax Act from 2026</b>\n\nThe Income-tax Act, 2025 replaces the Income-tax Act, 1961 with effect from 1 April 2026, with simpler language and the term 'tax year' in place of 'previous year' and 'assessment year'.\n📌 <b>Link to your syllabus:</b> Check which law your exam attempt follows – ICMAI's study material and applicability notice decide it (P7A).\n\n<i>Source: Income-tax Act, 2025</i>\n💪 <i>Revise like an auditor – check, recheck, and leave no doubt behind.</i>",
    "g2": "💡 <b>Fun Fact – JIT was born at Toyota</b>\n\nJust-in-Time production was developed at Toyota, led by Taiichi Ohno, as part of the Toyota Production System.\n📌 <b>Link to your syllabus:</b> JIT = produce only what is needed, when needed – minimal inventory (P12).\n\n<i>Source: Toyota Production System</i>\n💪 <i>Revise like an auditor – check, recheck, and leave no doubt behind.</i>"
+  },
+  "2026-12-18": {
+   "g1": "📝 <b>Study Tip – One chapter, three passes</b>\n\nPass 1: read the concept once. Pass 2: solve the ICMAI study material MCQs on it the same day. Pass 3: revise it again within 7 days. Three short passes beat one long read.\n\n💪 <i>Every concept you learn adds value – just like a CMA adds value to every business.</i>",
+   "g2": "📝 <b>Study Tip – Keep a mistakes notebook</b>\n\nEvery time you get an MCQ wrong here, write the topic and the correct rule in one line. Read only this notebook before every test – your weak areas fix themselves.\n\n💪 <i>Every concept you learn adds value – just like a CMA adds value to every business.</i>"
+  },
+  "2026-12-19": {
+   "g1": "💡 <b>Fun Fact – ICMAI is a statutory body</b>\n\nThe Institute of Cost Accountants of India (earlier ICWAI) is a statutory body set up under the Cost and Works Accountants Act, 1959. It regulates the profession of cost and management accountancy in India.\n📌 <b>Link to your syllabus:</b> Professional ethics for CMAs (P5 – Ethics).\n\n<i>Source: Cost and Works Accountants Act, 1959</i>\n💪 <i>Small daily practice = big result in the exam!</i>",
+   "g2": "💡 <b>Fun Fact – The Gantt chart is over 100 years old</b>\n\nHenry L. Gantt developed his bar chart for scheduling work in the 1910s. It is still one of the most used project-planning tools today.\n📌 <b>Link to your syllabus:</b> Production planning and scheduling (P9A).\n\n<i>Source: CMA Inter P9A – Production planning and control</i>\n💪 <i>Small daily practice = big result in the exam!</i>"
   }
  },
  "night": {
@@ -396,6 +412,14 @@
   "2026-12-09": {
    "g1": "🧮 <b>Formula of the Day – P8 Cost Accounting</b>\n<b>Process costing – normal loss</b>\n• Cost per unit = (Total cost − Scrap value of normal loss) ÷ (Input − Normal loss units)\n• Abnormal loss/gain is valued at this cost per unit.\n• Abnormal loss → Costing P&amp;L; normal loss → absorbed by good units.\n\n💪 <i>Revise like an auditor – check, recheck, and leave no doubt behind.</i>",
    "g2": "🧠 <b>Concept of the Day – P11A Financial Management</b>\n<b>Capital budgeting rules</b>\n• Accept if NPV &gt; 0, IRR &gt; cost of capital, PI &gt; 1.\n• Payback ignores time value and cash flows after payback.\n• For mutually exclusive projects with a conflict, prefer NPV.\n\n💪 <i>Revise like an auditor – check, recheck, and leave no doubt behind.</i>"
+  },
+  "2026-12-18": {
+   "g1": "⚖️ <b>Section of the Day – P5 Business Laws</b>\n<b>Sec 73 – Compensation for breach of contract</b>\n• Ordinary damages: loss that arises naturally in the usual course of things from the breach.\n• Special damages: only if both parties knew of the special circumstances when they made the contract.\n• No compensation for remote and indirect loss (Hadley v Baxendale).\n• The injured party must take reasonable steps to reduce (mitigate) the loss.\n\n💪 <i>Every concept you learn adds value – just like a CMA adds value to every business.</i>",
+   "g2": "🧠 <b>Concept of the Day – P9B Strategic Management</b>\n<b>SWOT analysis</b>\n• Strengths and Weaknesses – internal (resources, skills, systems).\n• Opportunities and Threats – external (policy, competition, technology, economy).\n• Match strengths with opportunities (SO strategies) and use strengths to counter threats (ST).\n• The TOWS matrix turns a SWOT list into strategy choices.\n\n💪 <i>Every concept you learn adds value – just like a CMA adds value to every business.</i>"
+  },
+  "2026-12-19": {
+   "g1": "🧮 <b>Formula of the Day – P6 Financial Accounting</b>\n<b>Depreciation – SLM and WDV</b>\n• SLM depreciation = (Cost − Residual value) ÷ Useful life\n• WDV rate = 1 − (Residual value ÷ Cost)^(1/n)\n• WDV depreciation = Opening WDV × Rate\n• AS 10: a change in depreciation method is a change in accounting estimate – applied prospectively.\n\n💪 <i>Small daily practice = big result in the exam!</i>",
+   "g2": "🧠 <b>Concept of the Day – P10B Auditing</b>\n<b>Types of audit opinion (SA 700 / SA 705)</b>\n• Unmodified – financial statements are true and fair in all material respects.\n• Qualified – material misstatement (or lack of evidence) that is NOT pervasive.\n• Adverse – material misstatement that IS pervasive.\n• Disclaimer – unable to get sufficient evidence, possible effects material and pervasive.\n\n💪 <i>Small daily practice = big result in the exam!</i>"
   }
  }
 }

@@ -131,12 +131,18 @@ EXTRAS_STOP_FROM = "2026-12-10"
 # User (5 Dec): the 9 PM Concept/Formula/Section post is merged into the 9 AM countdown post; no separate 9 PM
 # post from this date (the Saturday 9:30 PM recap still runs until EXTRAS_STOP_FROM).
 NIGHT_MERGED_FROM = "2026-12-07"
+# User (10 & 17 Dec): no post-exam break – students of every attempt are in the group. From the day after the last
+# CMA Inter paper, the 9 AM slot posts only the Concept / Formula / Section of the Day (content["night"][date]),
+# with no countdown. MCQs, 4 PM study, 5:30 PM answers and 6 PM tip/fact continue as before.
+POST_EXAM_FROM = "2026-12-18"
 
 
 def countdown_post(g, content, today):
     """The 9 AM post. From NIGHT_MERGED_FROM: a shorter countdown + today's Concept/Formula/Section of the Day
     (user, 5 Dec – the separate 9 PM post is gone). Used by main() and by backup/make_backup.py."""
     key = today.isoformat()
+    if key >= POST_EXAM_FROM:
+        return (content.get("night", {}).get(key, {}) or {}).get(g)
     c = content.get("countdown", {}).get(key)
     if not c:
         return None
@@ -233,7 +239,7 @@ def main():
         return
     # User (16 Nov): from the first exam day (10 Dec 2026) the 9 AM countdown and the Saturday recap stop;
     # MCQs, 4 PM study, 6 PM fact/tip and 9 PM concept continue (they post whenever content exists).
-    if key >= EXTRAS_STOP_FROM and mode in ("countdown", "recap"):
+    if key >= EXTRAS_STOP_FROM and (mode == "recap" or (mode == "countdown" and key < POST_EXAM_FROM)):
         print(f"{mode} stopped from {EXTRAS_STOP_FROM}.")
         return
     content = load("cma_daily_content.json", {})
