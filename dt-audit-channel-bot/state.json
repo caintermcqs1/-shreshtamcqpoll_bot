@@ -413,7 +413,9 @@
         }
       ],
       "banner": 750,
-      "head": 750
+      "head": 750,
+      "answered": true,
+      "feedback": 758
     }
   },
   "announced": [
