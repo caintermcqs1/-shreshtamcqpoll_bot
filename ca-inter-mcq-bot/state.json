@@ -1,6 +1,56 @@
 {
   "next_index": 66,
-  "pending": null,
+  "pending": {
+    "date": "2026-12-19",
+    "sets": [
+      {
+        "index": 66,
+        "case_message_id": 6842,
+        "poll_message_ids": [
+          6843,
+          6844,
+          6845,
+          6846
+        ],
+        "mirrors": [
+          {
+            "chat_id": -1001311488542,
+            "thread": 166242,
+            "case_message_id": 169168,
+            "poll_message_ids": [
+              169170,
+              169172,
+              169174,
+              169175
+            ]
+          }
+        ]
+      },
+      {
+        "index": 67,
+        "case_message_id": 6848,
+        "poll_message_ids": [
+          6849,
+          6850,
+          6851,
+          6852
+        ],
+        "mirrors": [
+          {
+            "chat_id": -1001311488542,
+            "thread": 166242,
+            "case_message_id": 169180,
+            "poll_message_ids": [
+              169182,
+              169185,
+              169189,
+              169190
+            ]
+          }
+        ]
+      }
+    ]
+  },
   "history": [
     {
       "date": "2026-11-10",
@@ -1586,5 +1636,5 @@
       ]
     }
   ],
-  "last_post_date": "2026-12-18"
+  "last_post_date": "2026-12-19"
 }
