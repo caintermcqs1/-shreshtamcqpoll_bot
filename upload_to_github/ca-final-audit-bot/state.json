@@ -605,7 +605,8 @@
           "correct": 1
         }
       ],
-      "head": 169176
+      "head": 169176,
+      "answered": true
     }
   }
 }
