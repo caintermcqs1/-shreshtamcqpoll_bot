@@ -1,13 +1,5 @@
 {
   "done": {
-    "2026-12-04:countdown:g1": true,
-    "2026-12-04:countdown:g2": true,
-    "2026-12-04:study:g1": true,
-    "2026-12-04:study:g2": true,
-    "2026-12-04:fact:g1": true,
-    "2026-12-04:fact:g2": true,
-    "2026-12-04:night:g1": true,
-    "2026-12-04:night:g2": true,
     "2026-12-05:countdown:g1": true,
     "2026-12-05:countdown:g2": true,
     "2026-12-05:study:g1": true,
@@ -57,6 +49,8 @@
     "2026-12-18:study:g1": true,
     "2026-12-18:study:g2": true,
     "2026-12-18:fact:g1": true,
-    "2026-12-18:fact:g2": true
+    "2026-12-18:fact:g2": true,
+    "2026-12-19:countdown:g1": true,
+    "2026-12-19:countdown:g2": true
   }
 }
