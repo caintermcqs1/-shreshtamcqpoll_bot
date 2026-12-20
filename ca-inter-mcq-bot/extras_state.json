@@ -183,11 +183,10 @@
   "promo2_index": 3,
   "promo2_last_date": "2026-12-19",
   "review_done": [
-    "2026-12-13:ca",
-    "2026-12-13:cma",
-    "2026-12-13:frat"
+    "2026-12-20:ca",
+    "2026-12-20:cma"
   ],
-  "review_last_date": "2026-12-13",
+  "review_last_date": "2026-12-20",
   "broadcast_done": [
     "econ-marathon-2026-12-09:ca",
     "econ-marathon-2026-12-09:cma",
