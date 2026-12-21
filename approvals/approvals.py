@@ -466,7 +466,7 @@ def do_weekly(d, force=False):
     head = f"📊 <b>Weekly join report</b> – {esc(period)}\n{esc(counts)}\n" + (
         f"⚠️ Added by a student: {len(flagged)} – listed first in the PDF" if flagged else "✅ No one was added by a student.")
     if not week:
-        api("sendMessage", chat_id=CHAT, parse_mode="HTML", text=head + "\n\nNo new members joined in this period.")
+        sent = api("sendMessage", chat_id=CHAT, parse_mode="HTML", text=head + "\n\nNo new members joined in this period.")
     else:
         path = f"/tmp/Weekly_join_report_{start:%d%b}-{end:%d%b%Y}.pdf"
         build_pdf(path, "Weekly join report – CA Inter & CMA Inter ENROLLED groups", period, rows_by_group, flagged)
@@ -480,7 +480,19 @@ def do_weekly(d, force=False):
         parts.append(f"--{boundary}--\r\n".encode())
         req = urllib.request.Request(f"https://api.telegram.org/bot{TOKEN}/sendDocument", data=b"".join(parts),
                                      headers={"Content-Type": f"multipart/form-data; boundary={boundary}"})
-        urllib.request.urlopen(req, timeout=120).read()
+        sent = json.loads(urllib.request.urlopen(req, timeout=120).read()).get("result", {})
+    # pin it (with a notification) so everyone in the group sees it; unpin last week's report
+    if not force and sent.get("message_id"):
+        try:
+            if d.get("join_report_pin", 393):  # 393 = 20 Dec report, pinned by hand on 21 Dec
+                try:
+                    api("unpinChatMessage", chat_id=CHAT, message_id=d.get("join_report_pin", 393))
+                except Exception as e:
+                    print("unpin old join report failed:", e)
+            api("pinChatMessage", chat_id=CHAT, message_id=sent["message_id"], disable_notification=False)
+            d["join_report_pin"] = sent["message_id"]
+        except Exception as e:
+            print("pin join report failed (is the bot admin with 'Pin messages'?):", e)
     if not force:
         d["join_report_sent"] = today
         d["join_report_upto"] = int(end.timestamp())
