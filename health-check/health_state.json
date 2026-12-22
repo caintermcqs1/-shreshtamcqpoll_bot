@@ -13,7 +13,10 @@
     "dta_answers"
   ],
   "fixed": [
-    "cma_countdown"
+    "cma_countdown",
+    "ca_study",
+    "cma_study",
+    "dta_answers"
   ],
   "runs_reported": [
     43815006665,
