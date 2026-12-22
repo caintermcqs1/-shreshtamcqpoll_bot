@@ -83,8 +83,8 @@ def due_today(now):
     t = now.replace(hour=7, minute=20, second=0, microsecond=0)
     while t.hour < 23 or (t.hour == 23 and t.minute <= 20):
         out.append((t, "12-fraternity-feed.yml", {"mode": "youtube"}))
-        out.append((t, "3-post-extras.yml", {"mode": "youtube"}))
-        out.append((t, "10-cma-updates.yml", {"mode": "youtube"}))
+        out.append((t, "3-post-extras.yml", {"mode": "check"}))    # YouTube + ICAI notices
+        out.append((t, "10-cma-updates.yml", {"mode": "check"}))   # YouTube + ICMAI notices
         t += dt.timedelta(minutes=30)
     return out
 
