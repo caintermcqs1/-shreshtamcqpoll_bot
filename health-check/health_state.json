@@ -1,10 +1,16 @@
 {
   "date": "2026-12-22",
   "tries": {
-    "cma_countdown": 1
+    "cma_countdown": 1,
+    "ca_study": 1,
+    "cma_study": 1,
+    "dta_answers": 1
   },
   "alerted": [
-    "cma_countdown"
+    "cma_countdown",
+    "ca_study",
+    "cma_study",
+    "dta_answers"
   ],
   "fixed": [
     "cma_countdown"
