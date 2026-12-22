@@ -5,6 +5,7 @@ and tell the admins in the MCQ test group. Also reports failed workflow runs and
 Bot guards in each script prevent double posts, so a re-run is always safe.
 """
 import datetime as dt
+import html
 import json
 import os
 import re
@@ -102,7 +103,7 @@ CMA_RECAP_STOP = "2026-12-10"  # same date as EXTRAS_STOP_FROM in cma_daily.py
 concepts = load("ca-inter-mcq-bot/concepts.json", {})
 concept_done = load("ca-inter-mcq-bot/concept_state.json", {}).get("posted", [])
 # Content runway (user, 17 Nov: posts must never stop). Last date covered by the content loaded in the repo.
-RUNWAY_TARGET = {"ca_mcq": "2027-01-01", "cma_mcq": "2026-12-17", "ca_concept": "2027-01-01"}
+RUNWAY_TARGET = {"ca_mcq": "2027-01-01", "cma_mcq": "2099-12-31", "ca_concept": "2027-01-01"}
 
 
 def plan_last_date(plan, st):
@@ -234,6 +235,62 @@ CHECKS = [
      lambda: bool(dta_day and dta_day.get("answered")), "22-dt-audit-post-answers.yml", None),
 ]
 
+# 22 Dec 2026: CMA Inter got no posts on 21 Dec and CA Inter had no 4 PM study from 14 Dec, because the content had run
+# out and an empty day was treated as "nothing scheduled". Mon-Sat content is now always expected.
+CMAX = load("cma-inter-mcq-bot/cma_extras_state.json", {})
+
+
+def content_gaps(day):
+    """Labels of posts that have no content loaded for this date (Mon-Sat)."""
+    if day.weekday() == 6:
+        return []
+    k = day.isoformat()
+    two = lambda src: all((src.get(k) or {}).get(g) for g in ("g1", "g2"))
+    out = []
+    if not two(concepts):
+        out.append("CA Inter 9 AM concept")
+    if not (k == today and ca.get("last_post_date") == today) and plan_last_date(ca_plan, ca) < day:
+        out.append("CA Inter 10:30 AM MCQs")
+    if not two(study):
+        out.append("CA Inter 4 PM study")
+    if not two(cd_content.get("night", {})):
+        out.append("CMA Inter 9 AM concept")
+    if not (k == today and cma.get("last_post_date") == today) and plan_last_date(cma_plan, cma) < day:
+        out.append("CMA Inter 10:30 AM MCQs")
+    if not two(cd_content.get("study", {})):
+        out.append("CMA Inter 4 PM study")
+    if not two(cd_content.get("fact", {})):
+        out.append("CMA Inter 6 PM tip/fact")
+    return out
+
+
+def gap_lines(days=3):
+    """Missing content for the next working days (after today)."""
+    out, d = [], now.date()
+    while days:
+        d += dt.timedelta(days=1)
+        if d.weekday() == 6:
+            continue
+        days -= 1
+        gaps = content_gaps(d)
+        if gaps:
+            out.append(f"• {d:%a %d %b}: " + ", ".join(gaps))
+    return out
+
+
+def notice_lines():
+    """Today's new ICAI / ICMAI notices: sent to the group or not."""
+    out = []
+    for name, st in (("ICAI", ex), ("ICMAI", CMAX)):
+        for x in st.get("notice_log", []):
+            if x.get("date") != today:
+                continue
+            icon = {"sent": "✅ Sent", "failed": "❌ Failed"}.get(x["status"], "➖ Not sent (not for Inter)")
+            t = html.escape(x["title"][:150])
+            out.append(f'{icon} – {name}: <a href="{html.escape(x["url"])}">{t}</a>')
+    return out
+
+
 SECTIONS = [("CA Inter", "ca_"), ("CMA Inter", "cma_"), ("CA Final Audit (FRATERNITY)", "caf_"), ("DT & Audit channel", "dta_")]
 
 
@@ -291,6 +348,21 @@ def main():
                     tg(f"⚠️ <b>{label} MCQs</b> were posted in the group but one set is missing in the FRATERNITY topic today."
                        + ("\n🔁 Copying it there now automatically." if fixable and started else "\nPlease tell Claude."))
 
+    # content missing: tell the admins early (today's gaps in the morning, the next 3 working days from 5 PM, after the weekly run)
+    if now.hour >= 7 and "gap_today" not in alerted:
+        gaps = content_gaps(now.date())
+        if gaps:
+            alerted.append("gap_today")
+            tg("🚨 <b>No content loaded for today:</b>\n" + "\n".join("• " + g for g in gaps) + "\nPlease tell Claude now.")
+    if now.hour >= 17 and "gap_next" not in alerted:
+        gl = gap_lines()
+        if gl:
+            alerted.append("gap_next")
+            tg("⚠️ <b>Content not loaded yet for the coming days:</b>\n" + "\n".join(gl) + "\nPlease tell Claude.")
+    if CMAX.get("icmai_fail_count", 0) >= 4 and "icmai_fail" not in alerted:
+        alerted.append("icmai_fail")
+        tg("⚠️ The ICMAI update check has failed 4 times in a row (icmai.in not reachable). Please tell Claude.")
+
     # ICAI site unreachable for a long time
     if ex.get("icai_fail_count", 0) >= 4 and "icai_fail" not in alerted:
         alerted.append("icai_fail")
@@ -337,13 +409,22 @@ def main():
                 missing += not ok
                 short = re.sub(r"^(CA Final Audit|CMA Inter|CA Inter|CMA) ", "", labels[n])
                 txt += f"\n{'✅' if ok else '❌'} {short}"
+        gaps = content_gaps(now.date())
+        if gaps:
+            missing += len(gaps)
+            txt += "\n\n❌ <b>No content was loaded today for:</b> " + ", ".join(gaps)
+        nl = notice_lines()
+        txt += "\n\n<b>New ICAI / ICMAI notices today</b>\n" + ("\n".join(nl[:8]) if nl else "➖ None")
         if fixed:
             txt += "\n\n🔁 Auto-fixed today: " + ", ".join(labels.get(x, x) for x in fixed)
-        txt += ("\n\n😴 No posts were scheduled today." if not status
+        txt += ("\n\n😴 No posts were scheduled today." if not status and not missing
                 else "\n\n🎉 <b>All posts went out today.</b>" if not missing
                 else f"\n\n⚠️ <b>{missing} post(s) missing</b> – auto re-run was tried. Please tell Claude.")
         rl, _ = runway_lines()
         txt += "\n\n<b>Content loaded ahead</b>\n" + "\n".join(rl)
+        gl = gap_lines()
+        if gl:
+            txt += "\n🚨 <b>Still missing:</b>\n" + "\n".join(gl)
         tg(txt)
 
     if FORCE:  # answer the admin's "send"
