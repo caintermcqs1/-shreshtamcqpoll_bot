@@ -27,7 +27,13 @@
       ],
       "head": 627,
       "answered": true,
-      "feedback": 635
+      "feedback": 635,
+      "fb": [
+        16,
+        16,
+        3
+      ],
+      "fb_reported": true
     },
     "2026-12-06": {
       "day": 2,
@@ -56,7 +62,13 @@
       ],
       "head": 636,
       "answered": true,
-      "feedback": 644
+      "feedback": 644,
+      "fb": [
+        11,
+        11,
+        2
+      ],
+      "fb_reported": true
     },
     "2026-12-07": {
       "day": 3,
@@ -85,7 +97,13 @@
       ],
       "head": 645,
       "answered": true,
-      "feedback": 653
+      "feedback": 653,
+      "fb": [
+        8,
+        13,
+        1
+      ],
+      "fb_reported": true
     },
     "2026-12-08": {
       "day": 4,
@@ -115,7 +133,13 @@
       "banner": 654,
       "head": 655,
       "answered": true,
-      "feedback": 663
+      "feedback": 663,
+      "fb": [
+        13,
+        7,
+        2
+      ],
+      "fb_reported": true
     },
     "2026-12-09": {
       "day": 5,
@@ -145,7 +169,13 @@
       "banner": 664,
       "head": 665,
       "answered": true,
-      "feedback": 673
+      "feedback": 673,
+      "fb": [
+        12,
+        7,
+        0
+      ],
+      "fb_reported": true
     },
     "2026-12-10": {
       "day": 6,
@@ -175,7 +205,13 @@
       "banner": 674,
       "head": 674,
       "answered": true,
-      "feedback": 682
+      "feedback": 682,
+      "fb": [
+        9,
+        6,
+        0
+      ],
+      "fb_reported": true
     },
     "2026-12-11": {
       "day": 7,
@@ -205,7 +241,13 @@
       "banner": 683,
       "head": 683,
       "answered": true,
-      "feedback": 691
+      "feedback": 691,
+      "fb": [
+        5,
+        7,
+        0
+      ],
+      "fb_reported": true
     },
     "2026-12-12": {
       "day": 8,
@@ -235,7 +277,13 @@
       "banner": 692,
       "head": 692,
       "answered": true,
-      "feedback": 700
+      "feedback": 700,
+      "fb": [
+        10,
+        5,
+        1
+      ],
+      "fb_reported": true
     },
     "2026-12-13": {
       "day": 9,
@@ -265,7 +313,13 @@
       "banner": 701,
       "head": 701,
       "answered": true,
-      "feedback": 709
+      "feedback": 709,
+      "fb": [
+        5,
+        7,
+        0
+      ],
+      "fb_reported": true
     },
     "2026-12-14": {
       "day": 10,
@@ -295,7 +349,13 @@
       "banner": 710,
       "head": 710,
       "answered": true,
-      "feedback": 718
+      "feedback": 718,
+      "fb": [
+        12,
+        4,
+        1
+      ],
+      "fb_reported": true
     },
     "2026-12-15": {
       "day": 11,
@@ -325,7 +385,13 @@
       "banner": 719,
       "head": 719,
       "answered": true,
-      "feedback": 727
+      "feedback": 727,
+      "fb": [
+        11,
+        3,
+        1
+      ],
+      "fb_reported": true
     },
     "2026-12-16": {
       "day": 12,
@@ -355,7 +421,13 @@
       "banner": 729,
       "head": 729,
       "answered": true,
-      "feedback": 738
+      "feedback": 738,
+      "fb": [
+        13,
+        3,
+        1
+      ],
+      "fb_reported": true
     },
     "2026-12-17": {
       "day": 13,
@@ -385,7 +457,13 @@
       "banner": 739,
       "head": 739,
       "answered": true,
-      "feedback": 749
+      "feedback": 749,
+      "fb": [
+        16,
+        6,
+        1
+      ],
+      "fb_reported": true
     },
     "2026-12-18": {
       "day": 14,
@@ -415,7 +493,13 @@
       "banner": 750,
       "head": 750,
       "answered": true,
-      "feedback": 758
+      "feedback": 758,
+      "fb": [
+        8,
+        5,
+        0
+      ],
+      "fb_reported": true
     },
     "2026-12-19": {
       "day": 15,
@@ -445,7 +529,13 @@
       "banner": 760,
       "head": 760,
       "answered": true,
-      "feedback": 768
+      "feedback": 768,
+      "fb": [
+        11,
+        2,
+        0
+      ],
+      "fb_reported": true
     },
     "2026-12-20": {
       "day": 16,
@@ -475,7 +565,13 @@
       "banner": 769,
       "head": 769,
       "answered": true,
-      "feedback": 777
+      "feedback": 777,
+      "fb": [
+        12,
+        3,
+        0
+      ],
+      "fb_reported": true
     },
     "2026-12-21": {
       "day": 17,
@@ -505,7 +601,13 @@
       "banner": 778,
       "head": 778,
       "answered": true,
-      "feedback": 788
+      "feedback": 788,
+      "fb": [
+        16,
+        6,
+        0
+      ],
+      "fb_reported": true
     },
     "2026-12-22": {
       "day": 18,
