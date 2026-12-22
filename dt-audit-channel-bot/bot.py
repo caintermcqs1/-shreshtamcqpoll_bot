@@ -346,6 +346,10 @@ def do_post():
     t = target(cfg)
     if st["sent"] >= len(day["morning"]):
         print(f"{date}: Day {day['day']} already posted.")
+        try:
+            feedback_report(cfg, plan, state)
+        except Exception as err:
+            print("Feedback report failed:", err)
         return
     total = sum(1 for x in day["morning"] if x["type"] == "quiz")
     if st["sent"] == 0 and "banner" not in st and style_v3(cfg):
@@ -369,6 +373,80 @@ def do_post():
         save(STATE, state)  # progress after every message: a re-run resumes here, no duplicates
         time.sleep(1)
     print(f"{date}: posted Day {day['day']} ({len(day['morning'])} messages).")
+    try:
+        feedback_report(cfg, plan, state)
+    except Exception as err:  # the report must never break posting
+        print("Feedback report failed:", err)
+
+
+REPORT_CHAT = "-1004340727881"  # MCQ'S AND TELEGRAM POSTING REPORTS (admins)
+
+
+def feedback_report(cfg, plan=None, state=None):
+    """Close each past day's Easy/Medium/Tough poll and send the result (plus that day's MCQ accuracy)
+    to the reports group. Runs after the 10 AM post, so students get ~18 h to vote (user, 22 Dec)."""
+    cfg = cfg or load(CONFIG)
+    plan = plan if plan is not None else get_plan(cfg)
+    state = state if state is not None else load(STATE, {"days": {}})
+    t = target(cfg)
+    labels = cfg.get("feedback_options", ["😊 Easy", "🤔 Medium", "😰 Tough"])
+    blocks, short, allc = [], [], []
+    for date in sorted(state.get("days", {})):
+        st = state["days"][date]
+        if date >= today() or not st.get("feedback") or st.get("fb_reported"):
+            continue
+        try:
+            poll = api("stopPoll", chat_id=t["chat_id"], message_id=st["feedback"])
+            counts = [o.get("voter_count", 0) for o in poll.get("options", [])]
+        except RuntimeError as err:
+            print(f"{date}: could not close the feedback poll: {err}")
+            continue
+        st["fb"] = counts
+        tot = sum(counts)
+        day = day_for(plan, date) or {}
+        m = re.search(r"📚 <b>(.*?)</b>", (day.get("morning") or [{}])[0].get("text", ""))
+        topic = html.unescape(re.sub(r"<[^>]+>", "", m.group(1))) if m else ""
+        d = datetime.fromisoformat(date)
+        lvl = " · 🔥 TOUGH" if "Level: TOUGH" in (day.get("morning") or [{}])[0].get("text", "") else (
+            " · 💀 SUPER TOUGH" if "SUPER TOUGH" in (day.get("morning") or [{}])[0].get("text", "") else "")
+        top, avg = 0, None
+        lines = [f"<b>Day {st.get('day')} · {d.strftime('%a %d %b')}{lvl}</b>"]
+        if topic:
+            lines.append(html.escape(topic, quote=False))
+        if tot:
+            parts = [f"{labels[k] if k < len(labels) else k} {c} ({round(100 * c / tot)}%)" for k, c in enumerate(counts)]
+            top = max(range(len(counts)), key=lambda k: counts[k])
+            lines.append("Students said: " + " · ".join(parts) + f" – {tot} votes")
+            lines.append("➡️ Mostly <b>" + html.escape(labels[top].split(" ", 1)[-1] if top < len(labels) else str(top)) + "</b>")
+        else:
+            lines.append("Students said: no votes")
+        acc = [a for a in st.get("acc", []) if a[1] is not None]
+        if acc:
+            avg = round(sum(a[1] for a in acc) / len(acc))
+            lines.append("MCQ accuracy: " + " · ".join(f"Q{a[0]} {a[1]}%" for a in acc) + f" (avg {avg}%)")
+        blocks.append("\n".join(lines))
+        allc.append(counts)
+        sc = " ".join(f"{(labels[k] if k < len(labels) else '').split(' ')[0]}{c}" for k, c in enumerate(counts))
+        short.append(f"Day {st.get('day')} · {d.strftime('%d %b')}{lvl}: {sc} ({tot})"
+                     + (f" → <b>{html.escape(labels[top].split(' ', 1)[-1])}</b>" if tot else "")
+                     + (f" · MCQ avg {avg}%" if acc else ""))
+        st["fb_reported"] = True
+    if not blocks:
+        print("Feedback report: nothing new to report.")
+        return
+    if len(blocks) <= 3:
+        text = "📊 <b>DT &amp; Audit channel – student feedback</b>\n\n" + "\n\n".join(blocks)
+    else:  # catch-up of many days: one compact line each + overall total
+        n = max(len(c) for c in allc)
+        tot_c = [sum(c[k] for c in allc if k < len(c)) for k in range(n)]
+        T = sum(tot_c) or 1
+        text = ("📊 <b>DT &amp; Audit channel – student feedback</b> (😊 Easy · 🤔 Medium · 😰 Tough)\n\n"
+                + "\n".join(short) + "\n\n<b>Overall:</b> "
+                + " · ".join(f"{labels[k] if k < len(labels) else k} {c} ({round(100 * c / T)}%)" for k, c in enumerate(tot_c)))
+    for part in split(text, 3900):
+        api("sendMessage", chat_id=REPORT_CHAT, text=part, parse_mode="HTML", disable_web_page_preview=True)
+    save(STATE, state)
+    print(f"Feedback report sent for {len(blocks)} day(s).")
 
 
 def exam_trap(day, results):
@@ -440,6 +518,7 @@ def do_answers():
             ok = poll["options"][p["correct"]]["voter_count"]
             stats.append(f"Q{n}: {round(100 * ok / tot)}% correct ({tot} votes)" if tot else f"Q{n}: no votes")
             results.append((n, (100 * ok / tot) if tot else None, tot, poll, p["correct"]))
+            st.setdefault("acc", []).append([n, round(100 * ok / tot) if tot else None, tot])
         except RuntimeError as err:
             print(f"Could not close poll {p['id']}: {err}")
     text, is_html = build_answers(cfg, day, stats, results)
@@ -538,4 +617,5 @@ def do_announce():
 
 if __name__ == "__main__":
     mode = sys.argv[1] if len(sys.argv) > 1 else "preview"
-    {"post": do_post, "answers": do_answers, "preview": do_preview, "test": do_test, "announce": do_announce}[mode]()
+    {"post": do_post, "answers": do_answers, "preview": do_preview, "test": do_test, "announce": do_announce,
+     "fbreport": lambda: feedback_report(None)}[mode]()
