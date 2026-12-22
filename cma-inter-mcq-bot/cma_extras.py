@@ -114,9 +114,18 @@ def wanted(title, needs_student):
     return True
 
 
+def log_notice(state, title, url, status):
+    """Every new notice is logged (sent / skipped / failed); the daily report in the admin group lists them."""
+    ist = dt.timezone(dt.timedelta(hours=5, minutes=30))
+    log = [x for x in state.get("notice_log", []) if x["title"] != title]
+    log.append({"date": dt.datetime.now(ist).date().isoformat(), "title": title, "url": url, "status": status})
+    state["notice_log"] = log[-60:]
+
+
 def check_icmai(state, cfg):
     seen = state.setdefault("icmai_seen", [])
     first_run = not seen
+    fails = 0
     first_post = re.compile(cfg.get("icmai_first_run_post", r"$^"), re.I)
     new = []
     for url, needs_student in ICMAI_SOURCES:
@@ -124,6 +133,7 @@ def check_icmai(state, cfg):
             items = icmai_items(url)
         except Exception as e:
             print("ICMAI fetch failed:", url, e)
+            fails += 1
             continue
         print(f"ICMAI: {len(items)} items on {url}")
         for title, link in items:
@@ -132,17 +142,27 @@ def check_icmai(state, cfg):
             seen.append(title)
             if not wanted(title, needs_student):
                 print("ICMAI skip:", title)
+                if not first_run:
+                    log_notice(state, title, link, "skipped")
                 continue
             if first_run and not first_post.search(title):
                 continue  # first run: don't post the old backlog
             new.append((title, link))
     state["icmai_seen"] = seen[-400:]
+    state["icmai_fail_count"] = state.get("icmai_fail_count", 0) + 1 if fails else 0
     for title, link in new:
         text = ("📢 <b>ICMAI Official Update – CMA Intermediate</b>\n\n"
                 f"{html.escape(title)}\n\n"
                 f'🔗 Official link: <a href="{html.escape(link)}">Open on icmai.in</a>\n'
                 "<i>Source: icmai.in</i>")
-        send(cfg, text, cfg["topics"]["icmai"])
+        try:
+            send(cfg, text, cfg["topics"]["icmai"])
+            log_notice(state, title, link, "sent")
+        except Exception as e:  # not marked as seen, so the next check tries again
+            print("ICMAI send failed:", title, e)
+            seen.remove(title)
+            state["icmai_seen"] = seen[-400:]
+            log_notice(state, title, link, "failed")
 
 
 # ---------------- YouTube (CMA Inter videos) ----------------
