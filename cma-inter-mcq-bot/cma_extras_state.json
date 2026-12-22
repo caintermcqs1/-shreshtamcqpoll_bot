@@ -29,7 +29,8 @@
     "Admit Card for CAT Course (Part I) - December 2026 Examination",
     "The Management Accountant - December 2026",
     "Cooperative and NPO Development Board releases Volume IX of its Quarterly Journal CMAs Cooperative Digest.",
-    "RISE India Leadership Summit 2027"
+    "RISE India Leadership Summit 2027",
+    "Clarification on Applicability of Maintenance of Cost Records and Cost Audit under the Companies (Cost Records and Audit) Rules, 2014, upon Upward Graduation of a MicroSmall Enterprise to a Medium Enterprise."
   ],
   "yt_seen": [
     "3vNSSvtOBfE",
@@ -158,5 +159,14 @@
     "UgkxpzXwdfKbz8sdb33yBA3x0v4nhb5EtayU",
     "Ugkx6QrWlNLrRqlfJTmC35xFGgwsvPTHEk_t"
   ],
-  "yt_posts_seeded": true
+  "yt_posts_seeded": true,
+  "notice_log": [
+    {
+      "date": "2026-12-22",
+      "title": "Clarification on Applicability of Maintenance of Cost Records and Cost Audit under the Companies (Cost Records and Audit) Rules, 2014, upon Upward Graduation of a MicroSmall Enterprise to a Medium Enterprise.",
+      "url": "https://cdn.icmai.in/upload/members/pd/Advisory%20for%20PCMAs%20Dec%202026_20261222093843.pdf",
+      "status": "skipped"
+    }
+  ],
+  "icmai_fail_count": 0
 }
