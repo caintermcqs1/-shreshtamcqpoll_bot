@@ -1518,82 +1518,82 @@
   "morning": [
    {
     "type": "text",
-    "text": "🟩 <b>CA FINAL AUDIT – Daily MCQ | Day 19</b>\n\n📚 <b>Ch 3 Audit Planning, Strategy &amp; Execution – SA 610 – Internal audit: objectivity, adequacy, direct assistance &amp; involvement</b>\n\n👇 Read the case below, then answer the 5 quiz polls.\n\n🎯 Vote once and see instantly if you are right – only you can see your answer. Tap 💡 for why.\n\n⏰ Full answers at <b>4:00 PM</b>"
+    "text": "🟩 <b>CA FINAL AUDIT – Daily MCQ | Day 19</b>\n\n📚 <b>Ch 3 Audit Planning, Strategy &amp; Execution – SA 610 – Using internal auditors: judgment, direct assistance &amp; group issues</b>\n\n👇 Read the case below, then answer the 5 quiz polls.\n\n🎯 Vote once and see instantly if you are right – only you can see your answer. Tap 💡 for why.\n\n⏰ Full answers at <b>4:00 PM</b>"
    },
    {
     "type": "text",
-    "text": "📝 <b>Case Scenario</b>\n\nVardhan Steel Ltd. (listed) has an internal audit (IA) department that reports administratively to the CFO and functionally to the audit committee. CA Kiran is the statutory (principal) auditor; Vardhan has 3 subsidiaries.\n\n<b>(a)</b>  The IA head's annual bonus is linked to the number of \"clean\" IA reports. Kiran wants to use IA's tests of payroll controls.\nA: Kiran may still use IA's payroll work, but he must plan to use less of it.\nR: SA 610 prohibits using IA work whenever any threat to objectivity exists.\n\n<b>(b)</b>  Kiran's manager lists:\n(i) IA's audit of a subsidiary that is not a significant component may be used, if it does not conflict with SA 600.\n(ii) Internal auditors may, under supervision, evaluate whether the tests performed were sufficient.\n(iii) A competent internal auditor may evaluate the adequacy of disclosures as direct assistance.\n(iv) For direct assistance work, Kiran must check back to the underlying evidence for some of it.\n\n<b>(c)</b>  IA observed inventory counts at 12 warehouses. In IA's file, the sample selection is not documented and there is no evidence of supervisory review.\n\n<b>(d)</b>  Before using IA work, Kiran prepares his to-do list for SA 610 and SA 260.\n\n<b>(e)</b>  IA's work is used in 7 of 9 audit areas; each piece looks adequate.\nA: Kiran may still need to cut down the planned use of IA work.\nR: He must evaluate whether, in aggregate, he is still sufficiently involved in the audit.\n\n👇 <i>Answer the 5 polls below</i>"
+    "text": "📝 <b>Case Scenario</b>\n\nRudra Polymers Ltd. (listed) has an internal audit (IA) department headed by a Chief Internal Auditor who reports to the audit committee. CA Neeraj is the statutory auditor for FY 2025-26.\n\n<b>(a)</b>  IA observed the year-end inventory count at all 6 depots and also computed the year-end inventory valuation. Neeraj notices that many products stayed unsold for over 9 months – a point the IA reports do not discuss. He plans to rely on IA's valuation and only re-check its arithmetic.\n\n<b>(b)</b>  Neeraj wants internal auditors to give direct assistance on:\n(i) assessing the risk of material misstatement in revenue;\n(ii) sending and following up debtor confirmations he has selected;\n(iii) evaluating management's going concern assessment;\n(iv) tracing sales transactions through the ERP system.\n\n<b>(c)</b>  Mr. Bose, proposed for direct assistance on purchase testing, headed the purchase department until 4 months ago. He gives Neeraj a written undertaking that he will be fair.\n\n<b>(d)</b>  Rudra's foreign subsidiary is audited by a component auditor. The law of that country prohibits external auditors from taking direct assistance from internal auditors.\n\n<b>(e)</b>  Neeraj has used IA work in 7 areas. His own team has done procedures only on cash and share capital. The audit committee says this is fine because IA staff are well qualified.\n\n👇 <i>Answer the 5 polls below</i>"
    },
    {
     "type": "quiz",
-    "question": "Q1. Item (a): Evaluate Assertion (A) and Reason (R) in the case. Which is correct?",
+    "question": "Q1. Item (a): Is Neeraj's plan for inventory valuation appropriate under SA 610?",
     "options": [
-     "Both A and R are true, and R explains A",
-     "Both A and R are true, but R does not explain A",
-     "A is true, but R is false",
-     "A is false, but R is true"
-    ],
-    "correct": 2,
-    "explanation": "A is true: weaker support for objectivity → use less IA work. R is false: only if status/policies do NOT adequately support objectivity is use barred.\n📖 ICAI SM Ch 3, Para 4.5.2"
-   },
-   {
-    "type": "quiz",
-    "question": "Q2. Item (b): Which of the manager's statements (i)–(iv) are correct?",
-    "options": [
-     "(i) and (iv) only",
-     "(i), (ii) and (iv) only",
-     "(i), (iii) and (iv) only",
-     "(iv) only"
-    ],
-    "correct": 0,
-    "explanation": "(ii) sufficiency of tests and (iii) adequacy of disclosures are significant judgments – never delegated. (i) and (iv) are SA 610 rules.\n📖 ICAI SM Ch 3, Para 4.5.2"
-   },
-   {
-    "type": "quiz",
-    "question": "Q3. Item (c): Can Kiran rely on IA's inventory work as it stands? Pick the right reason.",
-    "options": [
-     "No – inventory observation is not work SA 610 allows IA to do",
-     "No – the IA function as a whole lacks objectivity",
-     "No – SA 610 requires re-performing all IA work first",
-     "No – it fails the 'planned, performed, supervised, reviewed, documented' test"
-    ],
-    "correct": 3,
-    "explanation": "Adequacy test failed (no documented sampling, no supervisory review). Inventory observation is allowed; no blanket re-performance rule.\n📖 ICAI SM Ch 3, Para 4.5.2"
-   },
-   {
-    "type": "quiz",
-    "question": "Q4. Item (d): Which is NOT a requirement for Kiran under SA 610 / SA 260?",
-    "options": [
-     "Discuss the planned use of IA work with the IA function to coordinate",
-     "Obtain the audit committee's approval of the extent of IA work he uses",
-     "Read IA's reports on the work he plans to use",
-     "Tell TCWG how he plans to use IA work, with the overview of scope and timing"
+     "Yes – IA's count and valuation were planned and documented, so reuse is allowed",
+     "No – slow-moving stock raises the risk and the judgment, so he must do valuation work directly",
+     "Yes – re-checking IA's arithmetic gives enough evidence of its competence",
+     "No – he must reject all IA work for the year, as one report missed an issue"
     ],
     "correct": 1,
-    "explanation": "Discuss with IA, read IA reports, tell TCWG the planned use – all required. TCWG approval of the extent of use is not.\n📖 ICAI SM Ch 3, Para 4.5.2"
+    "explanation": "Higher RoMM + more judgment (obsolescence of slow-moving stock) → use less IA work, do more directly (NRV vs cost, provision recompute).\n📖 ICAI SM Ch 3, Para 4.5.2"
    },
    {
     "type": "quiz",
-    "question": "Q5. Item (e): Evaluate Assertion (A) and Reason (R) in the case. Which is correct?",
+    "question": "Q2. Item (b): For which of (i)–(iv) can Neeraj use internal auditors for direct assistance?",
     "options": [
-     "Both A and R are true, and R explains A",
-     "Both A and R are true, but R does not explain A",
-     "A is true, but R is false",
-     "A is false, but R is true"
+     "(ii) only",
+     "(i), (ii) and (iv)",
+     "(ii), (iii) and (iv)",
+     "(ii) and (iv) only"
+    ],
+    "correct": 3,
+    "explanation": "(i) RoMM assessment and (iii) going concern evaluation are significant judgments – the external auditor makes them himself.\n📖 ICAI SM Ch 3, Para 4.5.2"
+   },
+   {
+    "type": "quiz",
+    "question": "Q3. Item (c): Can Neeraj use Mr. Bose for direct assistance on purchase testing?",
+    "options": [
+     "No – recent association with the purchase department is a significant threat to objectivity",
+     "Yes – his written undertaking removes the threat",
+     "Yes – if Neeraj reviews all of Bose's work in detail",
+     "Yes – a threat arises only if he holds significant shares in Rudra"
     ],
     "correct": 0,
-    "explanation": "Both true; the aggregate 'sufficiently involved' test (R) is exactly why adequate pieces may still need cutting (A).\n📖 ICAI SM Ch 3, Para 4.5.2"
+    "explanation": "Association with the department to which the work relates is a threat factor. Significant threat → shall not use him; undertakings or review don't cure it.\n📖 ICAI SM Ch 3, Para 4.5.2"
+   },
+   {
+    "type": "quiz",
+    "question": "Q4. Item (d): The foreign law prohibits direct assistance. What is relevant for Neeraj as principal auditor?",
+    "options": [
+     "Nothing – a foreign law never affects an Indian principal auditor",
+     "Stop using internal auditors for direct assistance across the whole group",
+     "Consider whether the prohibition also covers component auditors and address it in his communication",
+     "Ask the component auditor to take direct assistance anyway, as Indian SAs prevail"
+    ],
+    "correct": 2,
+    "explanation": "Where law prohibits direct assistance, the principal auditor considers whether it extends to component auditors and addresses this in his communication to them.\n📖 ICAI SM Ch 3, Para 4.5.2"
+   },
+   {
+    "type": "quiz",
+    "question": "Q5. Item (e): Is the audit committee right that the extent of IA use is fine?",
+    "options": [
+     "Yes – IA's qualifications justify any extent of use",
+     "Yes – responsibility for those 7 areas now rests partly with IA",
+     "No – SA 610 caps the use of IA work at half of the audit areas",
+     "Not necessarily – he must evaluate whether, in aggregate, he is still sufficiently involved"
+    ],
+    "correct": 3,
+    "explanation": "SA 610 requires evaluating whether, in aggregate, the planned use still leaves the external auditor sufficiently involved, given his sole responsibility.\n📖 ICAI SM Ch 3, Para 4.5.2"
    }
   ],
-  "evening": "✅ <b>CA FINAL AUDIT – Day 19 Answers</b>\n\n📚 <b>Ch 3 Audit Planning, Strategy &amp; Execution – SA 610 – Internal audit: objectivity, adequacy, direct assistance &amp; involvement</b>\n\n━━━━━━━━━━━━━━\n\n<b>Q1  ➜  Answer (C)</b>\n✔️ <b>A is true, but R is false</b>\n\nSA 610 says the less the IA function's organisational status and policies support objectivity, the less of its work the auditor uses (A true). It bars using the work only if status and policies do not adequately support objectivity, the function lacks competence, or lacks a systematic, disciplined approach incl. QC – not 'whenever any threat exists' (R false).\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 4.5.2</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q2  ➜  Answer (A)</b>\n✔️ <b>(i) and (iv) only</b>\n\nUsable IA work includes, in some circumstances, audits of subsidiaries that are not significant components (if not in conflict with SA 600). Significant judgments – assessing RoMM, evaluating sufficiency of tests, going concern, significant estimates, adequacy of disclosures – stay with the external auditor. For direct assistance, review includes checking back to underlying evidence for some work.\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 4.5.2</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q3  ➜  Answer (D)</b>\n✔️ <b>No – it fails the 'planned, performed, supervised, reviewed, documented' test</b>\n\nBefore using IA work, the auditor evaluates whether it was properly planned, performed, supervised, reviewed and documented; whether sufficient evidence supports reasonable conclusions; and whether conclusions and reports are consistent. Missing sampling records and review fail this test. Observing inventory counts is expressly usable IA work, and nothing in the case points to objectivity.\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 4.5.2</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q4  ➜  Answer (B)</b>\n✔️ <b>Obtain the audit committee's approval of the extent of IA work he uses</b>\n\nSA 610 requires the external auditor to discuss the planned use with the IA function, read its relevant reports, evaluate adequacy, and – while giving TCWG the SA 260 overview of planned scope and timing – communicate how he plans to use IA work. The extent of use is his own judgment; it is never subject to TCWG approval.\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 4.5.2</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q5  ➜  Answer (A)</b>\n✔️ <b>Both A and R are true, and R explains A</b>\n\nEven if each piece of IA work is adequate, SA 610 requires the external auditor to evaluate whether, in aggregate, using IA work to the extent planned still leaves him sufficiently involved, given his sole responsibility. If not, he reduces the planned use – so R explains A.\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 4.5.2</i>",
+  "evening": "✅ <b>CA FINAL AUDIT – Day 19 Answers</b>\n\n📚 <b>Ch 3 Audit Planning, Strategy &amp; Execution – SA 610 – Using internal auditors: judgment, direct assistance &amp; group issues</b>\n\n━━━━━━━━━━━━━━\n\n<b>Q1  ➜  Answer (B)</b>\n✔️ <b>No – slow-moving stock raises the risk and the judgment, so he must do valuation work directly</b>\n\nSA 610: the more judgment involved and the higher the assessed risk (especially significant risks), the less the external auditor uses IA work and the more he does directly. Stock unsold for 9+ months signals obsolescence – a significant risk needing judgment. Neeraj should himself compare NRV with cost and recompute the provision. Arithmetic checks don't address judgment, and one gap doesn't make all IA work unusable.\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 4.5.2</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q2  ➜  Answer (D)</b>\n✔️ <b>(ii) and (iv) only</b>\n\nThe external auditor shall not use internal auditors for direct assistance on procedures that involve significant judgments. SA 610 lists significant judgments as: assessing RoMM, evaluating sufficiency of tests, evaluating management's use of the going concern assumption, evaluating significant estimates, and evaluating disclosures and report matters. So (i) and (iii) are out; confirmations he selected (ii) and tracing transactions (iv) are limited-judgment work.\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 4.5.2</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q3  ➜  Answer (A)</b>\n✔️ <b>No – recent association with the purchase department is a significant threat to objectivity</b>\n\nFactors for threats to an internal auditor's objectivity include family/personal relationships, association with the division or department to which the work relates, and significant financial interests. If threats are significant, the external auditor shall not use that internal auditor for direct assistance – review or a written undertaking cannot fix a significant threat. Shares are only one of several factors.\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 4.5.2</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q4  ➜  Answer (C)</b>\n✔️ <b>Consider whether the prohibition also covers component auditors and address it in his communication</b>\n\nSA 610 notes that where the external auditor is prohibited by law or regulation from using internal auditors for direct assistance, it is relevant for the principal (group) auditor to consider whether the prohibition also extends to component auditors and, if so, to address this in the communication to them. It does not ban direct assistance group-wide, and Indian SAs cannot override that country's law.\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 4.5.2</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q5  ➜  Answer (D)</b>\n✔️ <b>Not necessarily – he must evaluate whether, in aggregate, he is still sufficiently involved</b>\n\nThe external auditor shall evaluate whether, in aggregate, using IA work to the extent planned still results in his being sufficiently involved in the audit, given his sole responsibility for the opinion. There is no numerical cap in SA 610, and responsibility never shifts to the internal auditors, however qualified they are.\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 4.5.2</i>",
   "traps": [
-   "'Any threat' ≠ prohibition. Bar only when status/policies do NOT ADEQUATELY support objectivity.",
-   "Sufficiency of tests and adequacy of disclosures are significant judgments – never delegated.",
-   "Inventory observation is allowed IA work; the adequacy test is what failed.",
-   "TCWG are told how IA work is used – they do not approve it.",
-   "Adequate pieces can still mean too much reliance – the aggregate test."
+   "High risk + high judgment area → use LESS IA work; checking IA arithmetic is not evidence on judgment.",
+   "Direct assistance is barred for significant judgments: RoMM, going concern, significant estimates, disclosures, sufficiency of tests.",
+   "Significant threat to objectivity → no direct assistance. Undertakings or extra review don't cure it.",
+   "Law prohibits direct assistance? → check whether it extends to component auditors; tell them.",
+   "No % cap in SA 610 – the test is 'sufficiently involved, in aggregate'."
   ],
-  "remember": "Bar → Objectivity not adequately supported · No competence · No systematic approach | Adequacy → Planned · Performed · Supervised · Reviewed · Documented | Aggregate → Sufficiently involved"
+  "remember": "Use less IA work → More judgment · Higher risk · Weak objectivity · Low competence | Never delegate → Significant judgments | Aggregate test → Sufficiently involved"
  },
  {
   "day": 20,
@@ -1602,82 +1602,82 @@
   "morning": [
    {
     "type": "text",
-    "text": "🟩 <b>CA FINAL AUDIT – Daily MCQ | Day 20</b>\n\n📚 <b>Ch 3 Audit Planning, Strategy &amp; Execution – SA 620 – Auditor's expert with joint audit, misstatements &amp; reporting</b>\n\n👇 Read the case below, then answer the 5 quiz polls.\n\n🎯 Vote once and see instantly if you are right – only you can see your answer. Tap 💡 for why.\n\n⏰ Full answers at <b>4:00 PM</b>"
+    "text": "🟩 <b>CA FINAL AUDIT – Daily MCQ | Day 20</b>\n\n📚 <b>Ch 3 Audit Planning, Strategy &amp; Execution – SA 620 – Auditor's expert: who is one, agreement, objectivity &amp; extent of work</b>\n\n👇 Read the case below, then answer the 5 quiz polls.\n\n🎯 Vote once and see instantly if you are right – only you can see your answer. Tap 💡 for why.\n\n⏰ Full answers at <b>4:00 PM</b>"
    },
    {
     "type": "text",
-    "text": "📝 <b>Case Scenario</b>\n\nKaveri Pharma Ltd. carries acquired brands at ₹480 crore. X &amp; Co. and Y &amp; Co. are joint auditors; overall materiality is ₹25 crore. Brand valuation was agreed as a COMMON area. X engages valuer V (external, first time working together); V will see confidential deal files.\n\n<b>(a)</b>  A: X needs a detailed written agreement with V, including confidentiality.\nR: SA 620 requires every agreement with an auditor's expert to be in writing.\n\n<b>(b)</b>  V values the brands at ₹410 crore using management's 5-year projections and a 12% discount rate. X lists what he must evaluate:\n(i) relevance, completeness and accuracy of the projections, as significant source data;\n(ii) relevance and reasonableness of the 12% discount rate;\n(iii) consistency of V's findings with other audit evidence;\n(iv) whether V's fee is reasonable compared to market rates.\n\n<b>(c)</b>  X and Y conclude V's work is adequate. Management refuses to record any impairment.\n\n<b>(d)</b>  Later it turns out V's projections were never tested by X or Y, and both signed a common report.\n\n<b>(e)</b>  X and Y decide to refer to V in the Basis for Qualified Opinion paragraph.\nA: They may refer to V's work in that paragraph.\nR: If they do, the report must say the reference does not reduce their responsibility.\n\n👇 <i>Answer the 5 polls below</i>"
+    "text": "📝 <b>Case Scenario</b>\n\nMohan Energy Ltd. (net worth ₹1,750 crore, follows Ind AS) has complex derivatives – options, forwards and interest rate swaps – fair valued by an external valuer appointed by management. CA Paras, the statutory auditor, engages Mr. Sohan, a registered valuer, as his expert. They are working together for the first time.\n\n<b>(a)</b>  Paras and Sohan get along well, so no formal agreement is signed; the scope is settled over a phone call. Sohan will see the company's confidential deal files.\n\n<b>(b)</b>  Sohan's report relies on significant assumptions (volatility, discount curves) and a valuation model.\n\n<b>(c)</b>  When Paras asks, Sohan says his spouse holds a stake in the valuer firm that management used.\n\n<b>(d)</b>  Paras's articled assistant writes:\n(i) Management's valuer is an auditor's expert, because his report is used as audit evidence.\n(ii) SA 620 applies to Sohan.\n(iii) A partner of Paras's own firm with valuation expertise, if used, would also be an auditor's expert.\n(iv) A team member expert in Ind AS 109 accounting is an auditor's expert.\n\n<b>(e)</b>  Paras is deciding how much work to do on Sohan's report.\n\n👇 <i>Answer the 5 polls below</i>"
    },
    {
     "type": "quiz",
-    "question": "Q1. Item (a): Evaluate Assertion (A) and Reason (R) in the case. Which is correct?",
+    "question": "Q1. Item (a): Is the oral, informal understanding with Sohan appropriate?",
     "options": [
-     "Both A and R are true, and R explains A",
-     "Both A and R are true, but R does not explain A",
-     "A is true, but R is false",
-     "A is false, but R is true"
+     "No – a written agreement suits here: complex matter, first-time expert, confidential data",
+     "Yes – SA 620 requires a written agreement only with internal experts",
+     "Yes – the matters must be agreed, but an oral agreement always suffices",
+     "No – SA 620 requires TCWG to approve every agreement with an expert"
+    ],
+    "correct": 0,
+    "explanation": "Matters must be agreed; detailed written agreement is needed esp. for confidential data, highly complex matters, first-time experts, extensive work.\n📖 ICAI SM Ch 3, Para 4.5.3"
+   },
+   {
+    "type": "quiz",
+    "question": "Q2. Item (b): In evaluating Sohan's significant assumptions and model, Paras must evaluate:",
+    "options": [
+     "Only whether they match management's valuer's assumptions",
+     "Whether Sohan certifies them as reasonable",
+     "Their relevance and reasonableness in the circumstances",
+     "Only their arithmetic accuracy; judgment is the expert's domain"
     ],
     "correct": 2,
-    "explanation": "A true: complex matter, first-time expert, confidential data → detailed written agreement. R false: SA 620 says 'in writing when appropriate'.\n📖 ICAI SM Ch 3, Para 4.5.3"
+    "explanation": "Where the expert uses significant assumptions and methods, the auditor evaluates their relevance and reasonableness in the circumstances.\n📖 ICAI SM Ch 3, Para 4.5.3"
    },
    {
     "type": "quiz",
-    "question": "Q2. Item (b): Which of X's items (i)–(iv) must be evaluated under SA 620?",
+    "question": "Q3. Item (c): What should Paras do about the spouse's stake?",
     "options": [
-     "(ii) and (iii) only",
-     "(i), (ii) and (iii) only",
-     "(i) and (ii) only",
-     "All of (i) to (iv)"
+     "Ignore it, as the stake is held by the spouse and not by Sohan",
+     "Evaluate whether it threatens Sohan's objectivity, as interests and relationships are relevant",
+     "Replace Sohan at once, as any interest automatically disqualifies an expert",
+     "Report the matter to ICAI as a breach by Sohan"
     ],
     "correct": 1,
-    "explanation": "Source data → relevance, completeness, accuracy; assumptions → relevance, reasonableness; findings → consistency with other evidence. Fee isn't an SA 620 test.\n📖 ICAI SM Ch 3, Para 4.5.3"
+    "explanation": "Evaluating an external expert's objectivity includes inquiry about interests and relationships that may threaten it – including through family.\n📖 ICAI SM Ch 3, Para 4.5.3"
    },
    {
     "type": "quiz",
-    "question": "Q3. Item (c): Which conclusion is correct?",
+    "question": "Q4. Item (d): Which of the assistant's statements (i)–(iv) are correct?",
     "options": [
-     "A ₹70 cr factual misstatement; material and pervasive → adverse opinion",
-     "A ₹70 cr judgmental misstatement; estimates are uncertain → disclaimer",
-     "A ₹70 cr judgmental misstatement; material, not pervasive → qualified opinion",
-     "No misstatement – a valuation gap is only a difference of expert opinion"
-    ],
-    "correct": 2,
-    "explanation": "480 − 410 = ₹70 cr (> ₹25 cr materiality). An unreasonable estimate = judgmental. Confined to brands → material but not pervasive → qualified.\n📖 ICAI SM Ch 3, Para 4.5.7.1 & 4.5.3"
-   },
-   {
-    "type": "quiz",
-    "question": "Q4. Item (d): Who is responsible for the untested projections?",
-    "options": [
-     "Only X – he engaged V, so Y could rely on X's expert",
-     "Only V – an expert's error shifts responsibility to the expert",
-     "Neither – joint auditors may assume each other's experts are adequate",
-     "Both X and Y – it was a common area and both used V's work without evaluating it"
+     "(ii) only",
+     "(ii), (iii) and (iv) only",
+     "(i), (ii) and (iii) only",
+     "(ii) and (iii) only"
     ],
     "correct": 3,
-    "explanation": "Common area decisions = joint responsibility; using an expert never reduces the auditor's responsibility. Both had to test source data.\n📖 ICAI SM Ch 3, Para 4.5.3"
+    "explanation": "(i) is management's expert (SA 500). (iv) is accounting expertise – outside SA 620. An auditor's expert can be internal (firm partner/staff) or external.\n📖 ICAI SM Ch 3, Para 4.5.3"
    },
    {
     "type": "quiz",
-    "question": "Q5. Item (e): Evaluate Assertion (A) and Reason (R) in the case. Which is correct?",
+    "question": "Q5. Item (e): Which fact here calls for MORE extensive procedures on Sohan's work?",
     "options": [
-     "Both A and R are true, and R explains A",
-     "Both A and R are true, but R does not explain A",
-     "A is true, but R is false",
-     "A is false, but R is true"
+     "Paras has not used Sohan before, and Sohan is external – outside the firm's quality control",
+     "Derivatives are routine and need little judgment",
+     "Sohan is a registered valuer, so the firm's QC policies cover him",
+     "Management's valuer has already valued the same derivatives"
     ],
-    "correct": 1,
-    "explanation": "Both true. Reference is allowed to explain a modification; the 'no reduction' statement is a condition of making it, not the reason it is allowed.\n📖 ICAI SM Ch 3, Para 4.5.3"
+    "correct": 0,
+    "explanation": "More extensive work: significant subjective matter, no prior use of the expert, integral procedures, external expert not under firm QC.\n📖 ICAI SM Ch 3, Para 4.5.3"
    }
   ],
-  "evening": "✅ <b>CA FINAL AUDIT – Day 20 Answers</b>\n\n📚 <b>Ch 3 Audit Planning, Strategy &amp; Execution – SA 620 – Auditor's expert with joint audit, misstatements &amp; reporting</b>\n\n━━━━━━━━━━━━━━\n\n<b>Q1  ➜  Answer (C)</b>\n✔️ <b>A is true, but R is false</b>\n\nSA 620 requires agreement on scope, roles, communication and confidentiality – in writing when appropriate. A detailed written agreement is needed especially when the expert accesses sensitive information, the matter is highly complex, the auditor has not used the expert before, or the work is extensive. So A is true; R overstates the rule.\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 4.5.3</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q2  ➜  Answer (B)</b>\n✔️ <b>(i), (ii) and (iii) only</b>\n\nIn evaluating the adequacy of the expert's work, the auditor evaluates the relevance and reasonableness of findings and their consistency with other evidence; for significant assumptions and methods, their relevance and reasonableness; and for significant source data, its relevance, completeness and accuracy. The expert's fee is not part of this evaluation.\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 4.5.3</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q3  ➜  Answer (C)</b>\n✔️ <b>A ₹70 cr judgmental misstatement; material, not pervasive → qualified opinion</b>\n\nHaving found V's work adequate, the auditors consider management's ₹480 cr unreasonable – a judgmental misstatement of ₹70 cr, well above ₹25 cr materiality. Management refuses to correct it. The effect is confined to one balance, so it is material but not pervasive – a qualified opinion under SA 705. A disclaimer is for inability to obtain evidence, not a disagreement.\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 4.5.7.1 &amp; 4.5.3</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q4  ➜  Answer (D)</b>\n✔️ <b>Both X and Y – it was a common area and both used V's work without evaluating it</b>\n\nUnder SA 299, joint auditors are jointly responsible for work in common areas and decisions taken jointly; under SA 620, using an expert does not reduce the auditor's responsibility, and the auditors must evaluate significant source data. Neither tested the projections, and both signed a common report – so both are responsible (compare ICAI's MNO joint auditors case).\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 4.5.3</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q5  ➜  Answer (B)</b>\n✔️ <b>Both A and R are true, but R does not explain A</b>\n\nSA 620 allows reference to an auditor's expert where it is relevant to understanding a modification of the opinion, and then requires the report to indicate that the reference does not reduce the auditor's responsibility (the expert's permission may be needed). R is a condition attached to A, not its explanation – so both are true but R does not explain A.\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 4.5.3</i>",
+  "evening": "✅ <b>CA FINAL AUDIT – Day 20 Answers</b>\n\n📚 <b>Ch 3 Audit Planning, Strategy &amp; Execution – SA 620 – Auditor's expert: who is one, agreement, objectivity &amp; extent of work</b>\n\n━━━━━━━━━━━━━━\n\n<b>Q1  ➜  Answer (A)</b>\n✔️ <b>No – a written agreement suits here: complex matter, first-time expert, confidential data</b>\n\nSA 620 requires the auditor to agree, in writing when appropriate, on the nature, scope and objectives of the expert's work, roles and responsibilities, communication, and confidentiality. A detailed written agreement is needed when the expert sees sensitive information, the matter is highly complex, the auditor has not used the expert before, or the work is extensive and significant. All apply here (ICAI's Mohan Ltd. case).\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 4.5.3</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q2  ➜  Answer (C)</b>\n✔️ <b>Their relevance and reasonableness in the circumstances</b>\n\nIn evaluating the adequacy of the expert's work, SA 620 requires the auditor to evaluate the relevance and reasonableness of the findings and their consistency with other evidence; where significant assumptions and methods are used, their relevance and reasonableness in the circumstances; and where significant source data is used, its relevance, completeness and accuracy. Matching management's valuer is not the test.\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 4.5.3</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q3  ➜  Answer (B)</b>\n✔️ <b>Evaluate whether it threatens Sohan's objectivity, as interests and relationships are relevant</b>\n\nThe auditor evaluates the expert's competence, capabilities and objectivity. For an external expert, this includes inquiry about interests and relationships that may threaten objectivity. A spouse's stake in the very firm whose valuation is being checked is such a relationship – Paras evaluates its significance and safeguards. It is not automatically disqualifying, nor irrelevant.\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 4.5.3</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q4  ➜  Answer (D)</b>\n✔️ <b>(ii) and (iii) only</b>\n\nAn auditor's expert has expertise in a field other than accounting or auditing and is used by the AUDITOR; it may be internal (a partner or staff of the firm or network firm) or external. So (ii) and (iii) are correct. Management's valuer is a management's expert dealt with in SA 500, and a team member with specialised accounting expertise is outside SA 620.\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 4.5.3</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q5  ➜  Answer (A)</b>\n✔️ <b>Paras has not used Sohan before, and Sohan is external – outside the firm's quality control</b>\n\nFactors indicating more extensive procedures on the expert's work include a significant matter with subjective, complex judgments; no previous use of that expert; procedures integral to the audit; and an external expert who is not subject to the firm's quality control. Registration as a valuer does not bring him under the firm's QC.\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 4.5.3</i>",
   "traps": [
-   "'In writing when appropriate' – not always. Complex + first time + confidential = written.",
-   "Source data: relevance, completeness, accuracy. Assumptions: relevance, reasonableness.",
-   "Disagreement on an estimate, material not pervasive → qualified (not disclaimer).",
-   "Common area + untested expert work = both joint auditors responsible.",
-   "Reference to explain a modification is allowed – with the 'no reduction' statement."
+   "Written agreement needed for: confidential data, highly complex matter, first-time expert, extensive/significant work.",
+   "Significant assumptions & methods → relevance and reasonableness. Significant source data → relevance, completeness, accuracy.",
+   "Spouse's or family interests count in the objectivity inquiry.",
+   "Management's valuer = management's expert (SA 500). Firm partner valuer = auditor's expert (internal).",
+   "New + external expert on a complex area = more work, not less."
   ],
-  "remember": "Agreement → Written when appropriate | Evaluate → Findings · Assumptions · Source data | Using an expert → Responsibility never reduced | Modified report → Reference allowed + no-reduction line"
+  "remember": "Auditor's expert → Internal or External · Non-accounting field | Agree → Scope · Roles · Communication · Confidentiality | Evaluate → Findings · Assumptions · Source data"
  },
  {
   "day": 21,
@@ -1686,82 +1686,82 @@
   "morning": [
    {
     "type": "text",
-    "text": "🟩 <b>CA FINAL AUDIT – Daily MCQ | Day 21</b>\n\n📚 <b>Ch 3 Audit Planning, Strategy &amp; Execution – SA 540 with SA 450 &amp; SA 520 – ECL, auditor's range, bias &amp; final review</b>\n\n👇 Read the case below, then answer the 5 quiz polls.\n\n🎯 Vote once and see instantly if you are right – only you can see your answer. Tap 💡 for why.\n\n⏰ Full answers at <b>4:00 PM</b>"
+    "text": "🟩 <b>CA FINAL AUDIT – Daily MCQ | Day 21</b>\n\n📚 <b>Ch 3 Audit Planning, Strategy &amp; Execution – SA 620 – Inadequate expert work, source data, joint auditors &amp; reporting</b>\n\n👇 Read the case below, then answer the 5 quiz polls.\n\n🎯 Vote once and see instantly if you are right – only you can see your answer. Tap 💡 for why.\n\n⏰ Full answers at <b>4:00 PM</b>"
    },
    {
     "type": "text",
-    "text": "📝 <b>Case Scenario</b>\n\nOrbit Realty Ltd. has trade receivables of ₹600 crore. Management's expected credit loss (ECL) provision is ₹30 crore, based on forward-looking macro scenarios with unobservable inputs. CA Rhea audits FY 2025-26; overall materiality is ₹10 crore.\n\n<b>(a)</b>  Last year's ECL was ₹20 crore; actual write-offs this year on those balances were ₹34 crore. Management says hindsight cannot be used.\nA: Rhea should review last year's ECL outcome as part of this year's risk assessment.\nR: The review is meant to question last year's judgments, made on information then available.\n\n<b>(b)</b>  Rhea treats the ECL as a significant risk and lists:\n(i) evaluate how management considered alternative scenarios and why it rejected them;\n(ii) get evidence that recognition and the measurement basis follow Ind AS;\n(iii) evaluate the adequacy of disclosure of estimation uncertainty;\n(iv) get a written representation that the ₹30 crore will not change later.\n\n<b>(c)</b>  Rhea develops her own range for ECL: ₹42 crore to ₹50 crore.\n\n<b>(d)</b>  ECL, warranty and inventory NRV are each within Rhea's range, but every one is at the end that increases profit. Uncorrected misstatements total ₹8 crore.\n\n<b>(e)</b>  Final analytical review: ECL coverage fell from 5% to 3% while overdue receivables rose 40%. Management says \"collections will improve\".\nA: Rhea must obtain evidence to corroborate management's explanation.\nR: SA 520 requires inquiry of management and evidence relevant to the response for significant unexpected relationships.\n\n👇 <i>Answer the 5 polls below</i>"
+    "text": "📝 <b>Case Scenario</b>\n\nMNO Ltd. appointed Mr. M, Mr. N and Mr. O as joint auditors for FY 2025-26. To value a newly built infrastructure project, each joint auditor consulted an engineer he knew. The three valuation reports differ widely.\n\n<b>(a)</b>  M agrees with N's engineer; O does not, and issues a separate report on this matter. N's engineer's valuation is used in the M–N report. It is later found faulty – nobody had tested his assumptions, methods or source data.\n\n<b>(b)</b>  N's engineer had used project cost data from MNO's ERP system as source data, and it was significant to his valuation.\n\n<b>(c)</b>  In another audit, of HAM Ltd., the auditor's expert's inventory work was not adequate. Further work by the expert and the auditor did not resolve it. The auditor still gave an unmodified opinion and named the expert in the report \"to share responsibility\".\n\n<b>(d)</b>  A trainee notes:\n(i) In an unmodified report, an auditor's expert may be referred to only if law or regulation requires it.\n(ii) If the expert is referred to while explaining a modification, the report must say this does not reduce the auditor's responsibility.\n(iii) The expert's permission may be needed before such a reference.\n(iv) Once referred to, the expert shares responsibility for that part of the opinion.\n\n<b>(e)</b>  N's engineer specialises in highways; the MNO project is a power plant.\n\n👇 <i>Answer the 5 polls below</i>"
    },
    {
     "type": "quiz",
-    "question": "Q1. Item (a): Evaluate Assertion (A) and Reason (R) in the case. Which is correct?",
+    "question": "Q1. Item (a): Who is responsible for using the faulty valuation?",
     "options": [
-     "Both A and R are true, and R explains A",
-     "Both A and R are true, but R does not explain A",
-     "A is true, but R is false",
-     "A is false, but R is true"
-    ],
-    "correct": 2,
-    "explanation": "A true: the retrospective review is required for current risk assessment. R false: it is NOT meant to question prior judgments.\n📖 ICAI SM Ch 3, Para 4.5.4"
-   },
-   {
-    "type": "quiz",
-    "question": "Q2. Item (b): Which of (i)–(iv) does SA 540 require for this significant-risk estimate?",
-    "options": [
-     "(i) and (ii) only",
-     "(ii) and (iii) only",
-     "All of (i) to (iv)",
-     "(i), (ii) and (iii) only"
+     "All three, as joint auditors are always jointly and severally liable",
+     "Only N, as he brought in the engineer",
+     "No one – the engineer alone answers for his own report",
+     "M and N – they used it without testing it; O's separate report protects him"
     ],
     "correct": 3,
-    "explanation": "Significant risk: alternatives considered; recognition & measurement basis; uncertainty disclosure. The rep is on assumptions being reasonable, not a fixed amount.\n📖 ICAI SM Ch 3, Para 4.5.4"
+    "explanation": "Before using an expert's report, auditors must test assumptions, methods and source data. M and N didn't; O's separate opinion shields him (ICAI's MNO case).\n📖 ICAI SM Ch 3, Para 4.5.3"
    },
    {
     "type": "quiz",
-    "question": "Q3. Item (c): Management's ₹30 crore vs Rhea's range of ₹42–50 crore. Which conclusion is correct?",
+    "question": "Q2. Item (b): As the ERP cost data was significant to the engineer's work, the auditors had to evaluate its:",
     "options": [
-     "Not misstated – any figure is acceptable when a range exists",
-     "The ECL is misstated by at least ₹12 crore – above the ₹10 crore materiality",
-     "Misstated by ₹16 crore – the gap to the mid-point of the range",
-     "Misstated by ₹20 crore – the gap to the top of the range"
+     "Relevance and reasonableness only",
+     "Relevance, completeness and accuracy in the circumstances",
+     "Consistency with management's budget only",
+     "Nothing further, once the engineer certified the data"
     ],
     "correct": 1,
-    "explanation": "Outside the auditor's range → misstated by at least the gap to its nearest point: 42 − 30 = ₹12 cr, above ₹10 cr.\n📖 ICAI SM Ch 3, Para 4.5.4"
+    "explanation": "Significant source data → relevance, completeness and accuracy. (Relevance and reasonableness is the test for assumptions and methods.)\n📖 ICAI SM Ch 3, Para 4.5.3"
    },
    {
     "type": "quiz",
-    "question": "Q4. Item (d): What is the most appropriate approach?",
+    "question": "Q3. Item (c): Was the HAM auditor's action correct?",
     "options": [
-     "Weigh the one-sided estimates as bias indicators, with the ₹8 crore, for the FS as a whole",
-     "Ignore it – each estimate is in range and ₹8 crore is below materiality",
-     "Add the distance of each estimate from its range mid-point as a misstatement",
-     "Conclude fraud and withdraw, since all estimates favour profit"
+     "Yes – naming the expert shares the responsibility",
+     "Yes – it is allowed if the expert agrees in writing",
+     "No – he should modify under SA 705; naming the expert never reduces his responsibility",
+     "No – he must withdraw from the engagement immediately"
     ],
-    "correct": 0,
-    "explanation": "Estimates all leaning one way are bias indicators; weigh them with uncorrected misstatements for the FS as a whole. Not automatically misstatement or fraud.\n📖 ICAI SM Ch 3, Para 4.5.4"
+    "correct": 2,
+    "explanation": "Unresolved inadequate expert work → evidence not sufficient → modified opinion (SA 705). Reference to the expert doesn't reduce responsibility.\n📖 ICAI SM Ch 3, Para 4.5.3"
    },
    {
     "type": "quiz",
-    "question": "Q5. Item (e): Evaluate Assertion (A) and Reason (R) in the case. Which is correct?",
+    "question": "Q4. Item (d): Which of the trainee's statements (i)–(iv) are correct?",
     "options": [
-     "Both A and R are true, and R explains A",
-     "Both A and R are true, but R does not explain A",
-     "A is true, but R is false",
-     "A is false, but R is true"
+     "(i), (ii) and (iii) only",
+     "(i) and (ii) only",
+     "(ii), (iii) and (iv) only",
+     "All of (i) to (iv)"
     ],
     "correct": 0,
-    "explanation": "Both true; SA 520's requirement (R) is exactly why she must corroborate (A).\n📖 ICAI SM Ch 3, Para 4.5.6"
+    "explanation": "(i), (ii), (iii) are SA 620 rules. (iv) is wrong – the auditor has sole responsibility; reference never shares it.\n📖 ICAI SM Ch 3, Para 4.5.3"
+   },
+   {
+    "type": "quiz",
+    "question": "Q5. Item (e): The highways specialist valuing a power plant mainly affects:",
+    "options": [
+     "His objectivity, since N knows him personally",
+     "Relevance of his competence – his specialty must fit the matter",
+     "Only his capabilities, i.e. access to resources",
+     "Nothing, as competence depends on qualification alone"
+    ],
+    "correct": 1,
+    "explanation": "Competence includes the relevance of the expert's specialty to the matter, like an actuary in P&C insurance asked about pensions.\n📖 ICAI SM Ch 3, Para 4.5.3"
    }
   ],
-  "evening": "✅ <b>CA FINAL AUDIT – Day 21 Answers</b>\n\n📚 <b>Ch 3 Audit Planning, Strategy &amp; Execution – SA 540 with SA 450 &amp; SA 520 – ECL, auditor's range, bias &amp; final review</b>\n\n━━━━━━━━━━━━━━\n\n<b>Q1  ➜  Answer (C)</b>\n✔️ <b>A is true, but R is false</b>\n\nSA 540 requires the auditor to review the outcome of prior period estimates to help identify and assess current risks, including possible bias. The review is expressly not intended to call into question judgments made in prior periods on information then available. Management's 'no hindsight' objection is therefore misplaced (ICAI's Gamma case).\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 4.5.4</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q2  ➜  Answer (D)</b>\n✔️ <b>(i), (ii) and (iii) only</b>\n\nFor significant-risk estimates SA 540 requires evaluation of how management considered alternative assumptions/outcomes, reasonableness of significant assumptions and intent/ability; evidence on recognition and measurement basis; and evaluation of the adequacy of disclosure of estimation uncertainty. The written representation is whether significant assumptions are reasonable – not a promise the amount won't change.\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 4.5.4</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q3  ➜  Answer (B)</b>\n✔️ <b>The ECL is misstated by at least ₹12 crore – above the ₹10 crore materiality</b>\n\nWhen management's point estimate lies outside the auditor's reasonable range, the estimate is not reasonable; the misstatement is at least the difference to the nearest point of the auditor's range – here ₹42 cr − ₹30 cr = ₹12 cr, which exceeds ₹10 cr materiality. Using the mid-point or the far end overstates the minimum misstatement.\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 4.5.4</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q4  ➜  Answer (A)</b>\n✔️ <b>Weigh the one-sided estimates as bias indicators, with the ₹8 crore, for the FS as a whole</b>\n\nManagement bias may be visible only in aggregate. Indicators of possible bias are documented and considered, together with uncorrected misstatements, when evaluating whether the financial statements as a whole are free from material misstatement. They are not themselves misstatements, and they are not proof of fraud – but ₹8 crore close to ₹10 crore makes the combined effect critical.\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 4.5.4</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q5  ➜  Answer (A)</b>\n✔️ <b>Both A and R are true, and R explains A</b>\n\nWhere analytical procedures identify fluctuations or relationships inconsistent with other information or differing significantly from expected values, SA 520 requires the auditor to inquire of management, obtain audit evidence relevant to the responses, and perform other procedures if needed. Falling coverage with rising overdues is such a relationship – so R explains A.\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 4.5.6</i>",
+  "evening": "✅ <b>CA FINAL AUDIT – Day 21 Answers</b>\n\n📚 <b>Ch 3 Audit Planning, Strategy &amp; Execution – SA 620 – Inadequate expert work, source data, joint auditors &amp; reporting</b>\n\n━━━━━━━━━━━━━━\n\n<b>Q1  ➜  Answer (D)</b>\n✔️ <b>M and N – they used it without testing it; O's separate report protects him</b>\n\nEngineers here are auditor's experts; using them does not reduce the auditors' responsibility. M and N had to evaluate relevance and reasonableness of assumptions and methods and the relevance, completeness and accuracy of source data before relying on the report. ICAI's answer: M and N are responsible for using the faulty report without examining it; O is not, because he expressed a separate opinion. Joint auditors are not bound by majority.\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 4.5.3</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q2  ➜  Answer (B)</b>\n✔️ <b>Relevance, completeness and accuracy in the circumstances</b>\n\nSA 620 sets different tests: for significant assumptions and methods – relevance and reasonableness; for significant source data – relevance, completeness and accuracy; for findings – relevance, reasonableness and consistency with other evidence. Mixing up these tests is a classic exam trap.\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 4.5.3</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q3  ➜  Answer (C)</b>\n✔️ <b>No – he should modify under SA 705; naming the expert never reduces his responsibility</b>\n\nIf the expert's work is not adequate and the matter cannot be resolved through further work by the expert and the auditor (or another expert), it may be necessary to modify the opinion under SA 705. The auditor shall not refer to the expert in an unmodified report unless law requires it, and any reference never reduces his responsibility (ICAI's HAM Ltd. case). Withdrawal is not the stated response.\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 4.5.3</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q4  ➜  Answer (A)</b>\n✔️ <b>(i), (ii) and (iii) only</b>\n\nNo reference to an auditor's expert in an unmodified report unless law or regulation requires it, and then the report says it does not reduce the auditor's responsibility. If reference helps explain a modification, the same statement is needed, and the expert's permission may be required. The auditor keeps sole responsibility – (iv) is false.\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 4.5.3</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q5  ➜  Answer (B)</b>\n✔️ <b>Relevance of his competence – his specialty must fit the matter</b>\n\nIn evaluating competence, relevant matters include the relevance of the expert's competence to the matter, including specialties within the field. A highways engineer valuing a power plant raises a competence-relevance issue. Objectivity concerns interests and relationships; capabilities concern ability to exercise competence (e.g. time, resources).\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 4.5.3</i>",
   "traps": [
-   "Retrospective review: for current risk, never to question past judgments.",
-   "Significant risk: alternatives · recognition/measurement · disclosure of uncertainty.",
-   "Outside the auditor's range → misstated by at least the gap to the NEAREST point.",
-   "One-sided estimates = bias indicators → weigh with uncorrected misstatements.",
-   "Unexpected relationships → inquire + corroborate (SA 520)."
+   "Joint auditors aren't bound by majority; the one who reports separately is not liable for the others' use.",
+   "Assumptions & methods → relevance + reasonableness. Source data → relevance + completeness + accuracy.",
+   "Unresolved inadequate expert work → SA 705 modification, never 'unmodified + name the expert'.",
+   "Reference to an expert never reduces or shares the auditor's responsibility.",
+   "Competence ≠ objectivity ≠ capabilities – know which one the facts hit."
   ],
-  "remember": "Prior outcomes → Risk, not hindsight | Range → Nearest point | Bias → Aggregate + uncorrected | SA 520 → Inquire · Corroborate · More procedures"
+  "remember": "Inadequate work → Further work · Another expert · SA 705 | Tests → Assumptions (R+R) · Source data (R+C+A) · Findings (R+R+Consistency) | Reference → Law only · No reduction"
  },
  {
   "day": 22,
@@ -1770,82 +1770,82 @@
   "morning": [
    {
     "type": "text",
-    "text": "🟩 <b>CA FINAL AUDIT – Daily MCQ | Day 22</b>\n\n📚 <b>Ch 3 Audit Planning, Strategy &amp; Execution – SA 450 – Projection, reassessed materiality &amp; nature of misstatements</b>\n\n👇 Read the case below, then answer the 5 quiz polls.\n\n🎯 Vote once and see instantly if you are right – only you can see your answer. Tap 💡 for why.\n\n⏰ Full answers at <b>4:00 PM</b>"
+    "text": "🟩 <b>CA FINAL AUDIT – Daily MCQ | Day 22</b>\n\n📚 <b>Ch 3 Audit Planning, Strategy &amp; Execution – SA 540 – Estimates: retrospective review, significant risk, bias &amp; recognition</b>\n\n👇 Read the case below, then answer the 5 quiz polls.\n\n🎯 Vote once and see instantly if you are right – only you can see your answer. Tap 💡 for why.\n\n⏰ Full answers at <b>4:00 PM</b>"
    },
    {
     "type": "text",
-    "text": "📝 <b>Case Scenario</b>\n\nNexa Electricals Ltd.: planned overall materiality ₹2 crore (5% of expected PBT ₹40 crore); clearly-trivial threshold ₹5 lakh. Reported PBT is ₹28 crore. A loan covenant requires PBT of at least ₹27 crore. CA Joy found (all overstate profit):\n1. Sales cut-off error: ₹60 lakh.\n2. Repairs capitalised: ₹8 lakh found in a sample of ₹40 lakh from a population of ₹2 crore.\n3. Warranty provision Joy considers unreasonable: ₹50 lakh.\n4. Arithmetic slip: ₹4 lakh.\n\n<b>(a)</b>  Joy projects item 2 to the population.\n\n<b>(b)</b>  A: Item 3 must be accumulated even though Joy's own estimate is also uncertain.\nR: A judgmental misstatement arises when the auditor considers management's estimate unreasonable.\n\n<b>(c)</b>  Joy reassesses materiality on the same 5% basis and compares it with items 1–3.\n\n<b>(d)</b>  Management corrects item 1 only and refuses items 2 and 3 (₹90 lakh in total).\n\n<b>(e)</b>  Joy lists his closing steps.\n\n👇 <i>Answer the 5 polls below</i>"
+    "text": "📝 <b>Case Scenario</b>\n\nGamma Infra Ltd. has been in construction since 2014. CA Rhea audits it for FY 2025-26. Key estimates: cost-to-complete on contracts, a warranty provision (significant risk), fair value of unlisted investments, and a ₹30 crore arbitration claim against the company.\n\n<b>(a)</b>  Management refuses to give last year's estimated and actual contract costs. It says past estimates were made on the information then available and should not be reviewed now.\n\n<b>(b)</b>  For the warranty provision, Rhea lists what she must evaluate:\n(i) how management considered alternative assumptions or outcomes, and why it rejected them;\n(ii) whether significant assumptions are reasonable;\n(iii) where relevant, management's intent and ability to carry out specific courses of action;\n(iv) the actual warranty claims that will arise next year.\n\n<b>(c)</b>  Cost-to-complete estimates on 5 contracts are each within a reasonable range, but all at the low-cost end – exactly as last year.\n\n<b>(d)</b>  Management recognises no provision for the arbitration claim (a significant risk) and only discloses a contingent liability.\n\n<b>(e)</b>  The unlisted investments are valued with management's own model using unobservable inputs.\n\n👇 <i>Answer the 5 polls below</i>"
    },
    {
     "type": "quiz",
-    "question": "Q1. Item (a): What is the projected misstatement for the repairs population?",
+    "question": "Q1. Item (a): Is management's refusal justified?",
     "options": [
-     "₹8 lakh",
-     "₹32 lakh",
-     "₹40 lakh",
-     "₹48 lakh"
+     "Yes – SA 540 bars reviewing judgments made on past information",
+     "Yes – but only for estimates that were not significant risks",
+     "No – the review informs current risk assessment; it is not meant to question past judgments",
+     "No – the auditor must restate last year's estimates where they differ"
     ],
     "correct": 2,
-    "explanation": "Error rate 8/40 = 20% of the ₹2 cr population = ₹40 lakh (this includes the ₹8 lakh found).\n📖 ICAI SM Ch 3, Para 4.5.7.1"
+    "explanation": "Auditor shall review prior period estimates' outcomes to identify and assess current risks – not to question judgments made on information then available.\n📖 ICAI SM Ch 3, Para 4.5.4"
    },
    {
     "type": "quiz",
-    "question": "Q2. Item (b): Evaluate Assertion (A) and Reason (R) in the case. Which is correct?",
+    "question": "Q2. Item (b): Which of (i)–(iv) must Rhea evaluate for the significant-risk warranty provision?",
     "options": [
-     "Both A and R are true, and R explains A",
-     "Both A and R are true, but R does not explain A",
-     "A is true, but R is false",
-     "A is false, but R is true"
-    ],
-    "correct": 0,
-    "explanation": "Both true: judgmental misstatements are accumulated (A) precisely because they are defined as unreasonable management estimates (R).\n📖 ICAI SM Ch 3, Para 4.5.7.1"
-   },
-   {
-    "type": "quiz",
-    "question": "Q3. Item (c): Which conclusion is correct?",
-    "options": [
-     "Materiality stays ₹2 cr; ₹1.5 cr is immaterial",
-     "Materiality ₹1.4 cr; ₹1.54 cr including item 4 – material",
-     "Materiality ₹1.4 cr; only factual item 1 counts – immaterial",
-     "Materiality ₹1.4 cr; items 1–3 total ₹1.5 cr – material if uncorrected"
+     "(i) and (ii) only",
+     "(ii) and (iii) only",
+     "All of (i) to (iv)",
+     "(i), (ii) and (iii) only"
     ],
     "correct": 3,
-    "explanation": "Reassess: 5% × ₹28 cr = ₹1.4 cr. 60 + 40 + 50 = ₹150 lakh > ₹140 lakh. Item 4 is clearly trivial; projected and judgmental items count.\n📖 ICAI SM Ch 3, Para 4.5.7.4"
+    "explanation": "Significant risk estimates: alternatives considered/rejected, reasonableness of significant assumptions, intent and ability. Predicting the future is not the auditor's job.\n📖 ICAI SM Ch 3, Para 4.5.4"
    },
    {
     "type": "quiz",
-    "question": "Q4. Item (d): Are the uncorrected ₹90 lakh (items 2 and 3) material?",
+    "question": "Q3. Item (c): Each cost-to-complete estimate is individually reasonable. Rhea should:",
     "options": [
-     "No – ₹90 lakh is below ₹1.4 cr materiality, so it is immaterial",
-     "No – projected and judgmental items are ignored for covenant purposes",
-     "Yes – though below ₹1.4 cr, correcting them pushes PBT below the ₹27 cr covenant",
-     "Yes – any uncorrected item above the trivial threshold is material"
+     "Consider whether, taken together and over periods, they indicate possible management bias",
+     "Accept them – individually reasonable estimates cannot show bias",
+     "Treat the gap to the mid-point of each range as a misstatement",
+     "Conclude fraud, since all lie at the same end of the range"
     ],
-    "correct": 2,
-    "explanation": "After item 1: PBT ₹27.4 cr; less ₹0.9 cr = ₹26.5 cr, below the ₹27 cr covenant. Nature and circumstances can make a smaller amount material.\n📖 ICAI SM Ch 3, Para 4.5.7.4"
+    "correct": 0,
+    "explanation": "Bias may be visible only in aggregate or over periods. Indicators of possible bias must be documented; not automatically fraud or misstatement.\n📖 ICAI SM Ch 3, Para 4.5.4"
    },
    {
     "type": "quiz",
-    "question": "Q5. Item (e): Which is NOT required by SA 450?",
+    "question": "Q4. Item (d): For the arbitration claim (significant risk), Rhea must get evidence on whether:",
     "options": [
-     "Tell TCWG of the uncorrected items, naming material ones individually",
-     "Obtain TCWG's written approval of the ₹5 lakh clearly-trivial threshold",
-     "Obtain a written representation on their immateriality, with a summary attached",
-     "Document the threshold, all misstatements and whether corrected, and his conclusion"
+     "A contingent liability note exists – recognition is management's choice",
+     "The decision not to recognise, and the measurement basis, comply with the framework",
+     "The arbitrator agrees with management's view",
+     "The audit committee has approved the non-recognition"
     ],
     "correct": 1,
-    "explanation": "TCWG communication, written representation with summary, and documentation are required. The trivial threshold is the auditor's call – no TCWG approval.\n📖 ICAI SM Ch 3, Para 4.5.7.5 – 4.5.7.7"
+    "explanation": "For significant-risk estimates: evidence that the decision to recognise/not recognise and the measurement basis follow the framework.\n📖 ICAI SM Ch 3, Para 4.5.4"
+   },
+   {
+    "type": "quiz",
+    "question": "Q5. Item (e): Most appropriate response for the model-based fair value with unobservable inputs:",
+    "options": [
+     "Rely on the model if the same one was used last year",
+     "Accept the value if management's expert signs it",
+     "Test data, method and assumptions, and consider if specialised skills or an expert are needed",
+     "Replace fair value with cost, as fair value is uncertain"
+    ],
+    "correct": 2,
+    "explanation": "High estimation uncertainty: test data, method, assumptions; consider specialised skills/knowledge. Consistency alone or a signature isn't evidence.\n📖 ICAI SM Ch 3, Para 4.5.4"
    }
   ],
-  "evening": "✅ <b>CA FINAL AUDIT – Day 22 Answers</b>\n\n📚 <b>Ch 3 Audit Planning, Strategy &amp; Execution – SA 450 – Projection, reassessed materiality &amp; nature of misstatements</b>\n\n━━━━━━━━━━━━━━\n\n<b>Q1  ➜  Answer (C)</b>\n✔️ <b>₹40 lakh</b>\n\nA projected misstatement is the auditor's best estimate of misstatement in a population, projected from the sample: ₹8 lakh ÷ ₹40 lakh = 20%, × ₹2 crore = ₹40 lakh. This total already contains the ₹8 lakh identified – adding it again (₹48 lakh) double counts; deducting it (₹32 lakh) gives only the untested part.\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 4.5.7.1</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q2  ➜  Answer (A)</b>\n✔️ <b>Both A and R are true, and R explains A</b>\n\nSA 450 requires all misstatements other than clearly trivial ones to be accumulated, and distinguishes factual, judgmental and projected misstatements. A judgmental misstatement is the difference from management judgments on estimates the auditor considers unreasonable – so item 3 is accumulated despite uncertainty, and R explains A.\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 4.5.7.1</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q3  ➜  Answer (D)</b>\n✔️ <b>Materiality ₹1.4 cr; items 1–3 total ₹1.5 cr – material if uncorrected</b>\n\nBefore evaluating uncorrected misstatements, SA 450 requires reassessing materiality against actual results: 5% of ₹28 crore = ₹1.4 crore. Accumulated items 1–3 = ₹1.5 crore (projected and judgmental included; the ₹4 lakh slip is below the clearly-trivial threshold). Keeping the old ₹2 crore would wrongly treat them as immaterial.\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 4.5.7.4</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q4  ➜  Answer (C)</b>\n✔️ <b>Yes – though below ₹1.4 cr, correcting them pushes PBT below the ₹27 cr covenant</b>\n\nSA 450 requires considering size AND nature of misstatements and the particular circumstances of their occurrence. Correcting item 1 gives PBT ₹27.4 crore; the uncorrected ₹0.9 crore would bring it to ₹26.5 crore – a covenant breach. A misstatement that hides a covenant breach can be material even below the quantitative materiality.\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 4.5.7.4</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q5  ➜  Answer (B)</b>\n✔️ <b>Obtain TCWG's written approval of the ₹5 lakh clearly-trivial threshold</b>\n\nSA 450 requires communicating uncorrected misstatements to TCWG (material ones individually) and requesting correction; a written representation from management (and TCWG where appropriate) that their effects are immaterial, with a summary attached; and documentation of the clearly-trivial amount, all misstatements and whether corrected, and the conclusion with its basis. The threshold is the auditor's own judgment.\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 4.5.7.5 – 4.5.7.7</i>",
+  "evening": "✅ <b>CA FINAL AUDIT – Day 22 Answers</b>\n\n📚 <b>Ch 3 Audit Planning, Strategy &amp; Execution – SA 540 – Estimates: retrospective review, significant risk, bias &amp; recognition</b>\n\n━━━━━━━━━━━━━━\n\n<b>Q1  ➜  Answer (C)</b>\n✔️ <b>No – the review informs current risk assessment; it is not meant to question past judgments</b>\n\nSA 540 requires the auditor to review the outcome of prior period accounting estimates (or their re-estimation) to help identify and assess current-period risks, including possible bias. The review is not intended to question prior judgments made on information available then. So management's refusal is wrong (ICAI's Gamma Ltd. case), but nor does the auditor restate prior estimates.\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 4.5.4</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q2  ➜  Answer (D)</b>\n✔️ <b>(i), (ii) and (iii) only</b>\n\nFor estimates giving rise to significant risks, SA 540 requires evaluation of (a) how management considered alternative assumptions or outcomes and why it rejected them, (b) whether significant assumptions are reasonable, and (c) where relevant, management's intent and ability to carry out specific courses of action. If uncertainty isn't adequately addressed, she may develop a range. The auditor is not responsible for predicting future outcomes.\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 4.5.4</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q3  ➜  Answer (A)</b>\n✔️ <b>Consider whether, taken together and over periods, they indicate possible management bias</b>\n\nManagement bias can be hard to see in one estimate and may appear only in aggregate or across periods. The auditor reviews judgments for indicators of possible bias and documents them. Indicators alone do not make estimates misstated or fraudulent – but they affect her overall evaluation and risk assessment.\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 4.5.4</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q4  ➜  Answer (B)</b>\n✔️ <b>The decision not to recognise, and the measurement basis, comply with the framework</b>\n\nSA 540 requires, for estimates giving rise to significant risks, sufficient appropriate evidence on whether management's decision to recognise or not recognise the estimate, and the selected measurement basis, are in accordance with the applicable framework. Disclosure alone, or approval by others, is not that evidence.\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 4.5.4</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q5  ➜  Answer (C)</b>\n✔️ <b>Test data, method and assumptions, and consider if specialised skills or an expert are needed</b>\n\nFair values from entity-developed models with unobservable inputs carry high estimation uncertainty. The auditor tests whether the data is accurate, complete and relevant, whether the method is appropriate and assumptions reasonable, and considers whether specialised skills or knowledge are required. The auditor does not substitute a different accounting basis.\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 4.5.4</i>",
   "traps": [
-   "Projection includes the error found – don't add it again or subtract it.",
-   "Judgmental misstatements are accumulated even though estimates are uncertain.",
-   "Reassess materiality on ACTUAL results before evaluating – ₹2 cr → ₹1.4 cr.",
-   "Nature beats size: a covenant breach makes ₹90 lakh material.",
-   "The trivial threshold is the auditor's call – no TCWG approval."
+   "Retrospective review = for current risk assessment, never to question past judgments.",
+   "Significant risk: alternatives · assumptions · intent & ability → range if needed. Not prediction.",
+   "Individually reasonable estimates can still show bias in aggregate or over periods.",
+   "Significant risk: evidence on recognise / not recognise and measurement basis.",
+   "Unobservable inputs = high uncertainty → test data, method, assumptions; consider experts."
   ],
-  "remember": "Projected → Rate × Population | Before evaluating → Reassess materiality | Material → Size + Nature + Circumstances | Close → TCWG · Rep + Summary · Document"
+  "remember": "Retrospective → Risk, not hindsight | Significant risk → Alternatives · Assumptions · Intent/Ability · Range · Recognition · Measurement | Bias → Aggregate · Periods · Document"
  },
  {
   "day": 23,
@@ -1854,82 +1854,82 @@
   "morning": [
    {
     "type": "text",
-    "text": "🟩 <b>CA FINAL AUDIT – Daily MCQ | Day 23</b>\n\n📚 <b>Ch 2 General Auditing Principles – Integrated case – SA 240, SA 250, SA 299, SA 402 &amp; SA 260</b>\n\n👇 Read the case below, then answer the 5 quiz polls.\n\n🎯 Vote once and see instantly if you are right – only you can see your answer. Tap 💡 for why.\n\n⏰ Full answers at <b>4:00 PM</b>"
+    "text": "🟩 <b>CA FINAL AUDIT – Daily MCQ | Day 23</b>\n\n📚 <b>Ch 3 Audit Planning, Strategy &amp; Execution – SA 540 – Subsequent events, disclosure &amp; reps; SA 520 final analytical review</b>\n\n👇 Read the case below, then answer the 5 quiz polls.\n\n🎯 Vote once and see instantly if you are right – only you can see your answer. Tap 💡 for why.\n\n⏰ Full answers at <b>4:00 PM</b>"
    },
    {
     "type": "text",
-    "text": "📝 <b>Case Scenario</b>\n\nSunrise Hospitals Ltd. (listed) has joint auditors P &amp; Co. and Q &amp; Co.; work is divided by hospital unit. Payroll for all units is outsourced to MedPay Pvt. Ltd.\n\n<b>(a)</b>  Near year-end the CFO passed large manual journal entries reducing expenses, bypassing the approval workflow.\nA: The auditors must test the appropriateness of journal entries even if they had not assessed a specific risk.\nR: The risk of management override is present in all entities and is a significant risk.\n\n<b>(b)</b>  One unit runs a blood bank without the licence required by law; the licence affects whether the unit can operate.\n\n<b>(c)</b>  Q finds a payroll fraud in its own unit, and it also involves staff of a unit allocated to P.\n\n<b>(d)</b>  MedPay gives only a Type 1 report. The auditors want to rely on MedPay's payroll controls to cut substantive testing.\nA: The Type 1 report alone is evidence that MedPay's controls operated effectively during the year.\nR: A Type 1 report covers the description and design of controls at a specified date.\n\n<b>(e)</b>  The auditors list their communications with the audit committee.\n\n👇 <i>Answer the 5 polls below</i>"
+    "text": "📝 <b>Case Scenario</b>\n\nLotus Retail Ltd. runs 450 stores. CA Meenal audits FY 2025-26; her report is due on 25 May 2026.\n\n<b>(a)</b>  The inventory shrinkage provision at 31 March is ₹8 crore. Store counts in April–May (before the report date) show shrinkage of ₹11 crore on items that were held at year-end.\n\n<b>(b)</b>  On the store-lease impairment estimate (significant risk), the team writes:\n(i) Meenal must check that disclosures comply with Ind AS.\n(ii) Even if they comply, she may conclude the disclosure of estimation uncertainty is inadequate.\n(iii) Such disclosures may include assumptions, method and sources of uncertainty.\n(iv) Once disclosure complies with Ind AS, she cannot question its adequacy.\n\n<b>(c)</b>  Management signs a representation that \"all estimates are correct\" but refuses to state that the significant assumptions are reasonable.\n\n<b>(d)</b>  Overall analytical review shows same-store sales up 22% while footfall fell 8% and the industry was flat. Management says: \"better conversion\".\n\n<b>(e)</b>  The same final review reveals a previously unrecognised risk of fictitious sales in 12 stores.\n\n👇 <i>Answer the 5 polls below</i>"
    },
    {
     "type": "quiz",
-    "question": "Q1. Item (a): Evaluate Assertion (A) and Reason (R) in the case. Which is correct?",
+    "question": "Q1. Item (a): How should Meenal treat the April–May store counts?",
     "options": [
-     "Both A and R are true, and R explains A",
-     "Both A and R are true, but R does not explain A",
-     "A is true, but R is false",
-     "A is false, but R is true"
-    ],
-    "correct": 0,
-    "explanation": "Both true: override is a significant risk in every entity (R), so JE testing is required irrespective of assessment (A).\n📖 ICAI SM Ch 2, Para 2.11"
-   },
-   {
-    "type": "quiz",
-    "question": "Q2. Item (b): How should the auditors treat the blood bank licence under SA 250?",
-    "options": [
-     "A direct-effect law: obtain sufficient appropriate evidence of compliance",
-     "An 'other' law: no procedures unless management reports non-compliance",
-     "Not relevant: licensing is outside a financial statement audit",
-     "An 'other' law: inquire of management/TCWG and inspect correspondence with licensing authorities"
-    ],
-    "correct": 3,
-    "explanation": "Licensing = other laws (may be fundamental to operations). Required: inquiry of management/TCWG and inspection of correspondence with licensing/regulatory authorities.\n📖 ICAI SM Ch 2, Para 3.4"
-   },
-   {
-    "type": "quiz",
-    "question": "Q3. Item (c): What must Q do about the fraud that also involves P's unit?",
-    "options": [
-     "Tell P in writing before the audit is completed; Q stays responsible for its own unit",
-     "Keep it within Q's team, as the unit is allocated to Q",
-     "Leave it to P, as the senior joint auditor",
-     "Report it only in Q's separate audit report"
-    ],
-    "correct": 0,
-    "explanation": "SA 299: matters relevant to other joint auditors' areas are communicated to them in writing before completion. Each joint auditor remains responsible for its allocated work.\n📖 ICAI SM Ch 2, Para 5.3"
-   },
-   {
-    "type": "quiz",
-    "question": "Q4. Item (d): Evaluate Assertion (A) and Reason (R) in the case. Which is correct?",
-    "options": [
-     "Both A and R are true, and R explains A",
-     "Both A and R are true, but R does not explain A",
-     "A is true, but R is false",
-     "A is false, but R is true"
-    ],
-    "correct": 3,
-    "explanation": "A false: a Type 1 report gives no evidence of operating effectiveness. R true: it covers description and design at a date. Reliance needs Type 2 or own tests.\n📖 ICAI SM Ch 2, Para 6.2 & 6.6"
-   },
-   {
-    "type": "quiz",
-    "question": "Q5. Item (e): Which of these may be communicated orally under SA 260?",
-    "options": [
-     "The statement that independence requirements have been complied with",
-     "An overview of the planned scope and timing of the audit",
-     "All relationships and fees that may bear on independence",
-     "Significant findings where oral communication would not be adequate"
+     "Ignore them – events after 31 March are outside the audit period",
+     "Use them as evidence on the estimate – the ₹8 crore provision appears understated",
+     "Treat them as non-adjusting and require only a disclosure",
+     "Use them only if management agrees to revise the provision"
     ],
     "correct": 1,
-    "explanation": "Writing is required for listed-entity independence matters and for significant findings where oral is not adequate. Scope and timing may be oral.\n📖 ICAI SM Ch 2, Para 4.3"
+    "explanation": "One SA 540 response: whether events up to the date of the auditor's report give evidence on the estimate. Year-end items → evidence the provision is low.\n📖 ICAI SM Ch 3, Para 4.5.4"
+   },
+   {
+    "type": "quiz",
+    "question": "Q2. Item (b): Which of (i)–(iv) are correct?",
+    "options": [
+     "(i), (ii) and (iii) only",
+     "(i) and (iii) only",
+     "(ii) and (iii) only",
+     "(i), (iii) and (iv) only"
+    ],
+    "correct": 0,
+    "explanation": "Disclosures must comply; for significant risks, even compliant disclosure of estimation uncertainty may be inadequate. (iv) is false.\n📖 ICAI SM Ch 3, Para 4.5.4"
+   },
+   {
+    "type": "quiz",
+    "question": "Q3. Item (c): Management gave a general representation but refused the specific one. Meenal should conclude:",
+    "options": [
+     "The general representation \"all estimates are correct\" is enough",
+     "Representations are optional for accounting estimates",
+     "She may draft the representation and sign it for management",
+     "The SA 540 representation is not obtained; she must assess the effect on evidence and her opinion"
+    ],
+    "correct": 3,
+    "explanation": "SA 540 requires a written representation on whether significant assumptions used in estimates are reasonable. A general statement doesn't replace it.\n📖 ICAI SM Ch 3, Para 4.5.4"
+   },
+   {
+    "type": "quiz",
+    "question": "Q4. Item (d): Most appropriate response to the \"better conversion\" explanation:",
+    "options": [
+     "Inquire and accept the reply if it matches the budget",
+     "Investigate only if the difference exceeds overall materiality",
+     "Inquire, corroborate the reply with evidence, and do other procedures if it is not adequate",
+     "Perform further work only if TCWG ask for it"
+    ],
+    "correct": 2,
+    "explanation": "SA 520: inconsistent fluctuations → inquire of management, obtain evidence on the responses, and perform other procedures if needed.\n📖 ICAI SM Ch 3, Para 4.5.6"
+   },
+   {
+    "type": "quiz",
+    "question": "Q5. Item (e): The final review reveals a new risk of fictitious sales. Meenal should:",
+    "options": [
+     "Revise her risk assessment and modify the further planned audit procedures",
+     "Note it for next year's audit plan",
+     "Rely on the work done, since planning is over",
+     "Treat it only as a matter for the internal auditor"
+    ],
+    "correct": 0,
+    "explanation": "If final analytical procedures identify a previously unrecognised RoMM, the auditor revises the assessment and modifies further procedures.\n📖 ICAI SM Ch 3, Para 4.5.6"
    }
   ],
-  "evening": "✅ <b>CA FINAL AUDIT – Day 23 Answers</b>\n\n📚 <b>Ch 2 General Auditing Principles – Integrated case – SA 240, SA 250, SA 299, SA 402 &amp; SA 260</b>\n\n━━━━━━━━━━━━━━\n\n<b>Q1  ➜  Answer (A)</b>\n✔️ <b>Both A and R are true, and R explains A</b>\n\nSA 240: management override is present in all entities and, owing to its unpredictability, is a risk of material misstatement due to fraud and thus a significant risk. Irrespective of the risk assessment, the auditor tests journal entries and adjustments, reviews estimates for bias, and evaluates the business rationale of significant unusual transactions. R explains A.\n\n📖 <i>ICAI SM (May 27), Ch 2, Para 2.11</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q2  ➜  Answer (D)</b>\n✔️ <b>An 'other' law: inquire of management/TCWG and inspect correspondence with licensing authorities</b>\n\nSA 250 splits laws into those with a direct effect on material amounts/disclosures (sufficient appropriate evidence of compliance) and other laws, some fundamental to operations, e.g. operating licences. For other laws the auditor inquires of management and TCWG about compliance and inspects correspondence with the relevant licensing or regulatory authorities. Non-compliance may even threaten operations.\n\n📖 <i>ICAI SM (May 27), Ch 2, Para 3.4</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q3  ➜  Answer (A)</b>\n✔️ <b>Tell P in writing before the audit is completed; Q stays responsible for its own unit</b>\n\nWhere a joint auditor comes across matters relevant to other joint auditors' areas, or needing their attention, discussion or judgment, SA 299 requires communicating them to all other joint auditors in writing before completion of the audit. Each joint auditor stays responsible for the nature, timing and extent of procedures in its own allocated area. A separate report is only for disagreement on the opinion.\n\n📖 <i>ICAI SM (May 27), Ch 2, Para 5.3</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q4  ➜  Answer (D)</b>\n✔️ <b>A is false, but R is true</b>\n\nA Type 1 report covers the description and design of controls at a specified date; a Type 2 report also covers operating effectiveness over a period. To rely on MedPay's controls operating effectively, the user auditor needs a Type 2 report, tests of controls at the service organisation, or another auditor performing them. So A is false and R is true.\n\n📖 <i>ICAI SM (May 27), Ch 2, Para 6.2 &amp; 6.6</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q5  ➜  Answer (B)</b>\n✔️ <b>An overview of the planned scope and timing of the audit</b>\n\nSA 260 requires written communication of significant findings when, in the auditor's judgment, oral communication would not be adequate, and – for listed entities – written communication on independence: the compliance statement and all relationships including total fees. Other matters, such as the overview of planned scope and timing, may be oral (and documented).\n\n📖 <i>ICAI SM (May 27), Ch 2, Para 4.3</i>",
+  "evening": "✅ <b>CA FINAL AUDIT – Day 23 Answers</b>\n\n📚 <b>Ch 3 Audit Planning, Strategy &amp; Execution – SA 540 – Subsequent events, disclosure &amp; reps; SA 520 final analytical review</b>\n\n━━━━━━━━━━━━━━\n\n<b>Q1  ➜  Answer (B)</b>\n✔️ <b>Use them as evidence on the estimate – the ₹8 crore provision appears understated</b>\n\nIn responding to assessed risks for estimates, the auditor may determine whether events occurring up to the date of the auditor's report provide audit evidence about the estimate. Shrinkage found on items held at year-end gives evidence about the year-end condition – indicating the ₹8 crore provision is understated. Management's agreement is not a condition for using evidence.\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 4.5.4</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q2  ➜  Answer (A)</b>\n✔️ <b>(i), (ii) and (iii) only</b>\n\nThe auditor gets evidence that estimate disclosures follow the framework. For significant-risk estimates she also evaluates the adequacy of disclosure of estimation uncertainty – and may find it inadequate in the circumstances even though it complies. Such disclosures may cover assumptions, methods, the basis of selection, changes in method, and sources and implications of uncertainty.\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 4.5.4</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q3  ➜  Answer (D)</b>\n✔️ <b>The SA 540 representation is not obtained; she must assess the effect on evidence and her opinion</b>\n\nThe auditor shall obtain written representations from management (and TCWG where appropriate) on whether they believe significant assumptions used in making accounting estimates are reasonable. A vague 'all estimates are correct' does not meet this. A refusal is an evidence issue she must evaluate for its effect on the audit and the opinion; she can never sign on management's behalf.\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 4.5.4</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q4  ➜  Answer (C)</b>\n✔️ <b>Inquire, corroborate the reply with evidence, and do other procedures if it is not adequate</b>\n\nWhere analytical procedures identify fluctuations or relationships inconsistent with other information or differing significantly from expected values, the auditor inquires of management, obtains appropriate audit evidence relevant to the responses, and performs other audit procedures as necessary. A budget match is not corroboration, and there is no 'exceeds materiality' trigger.\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 4.5.6</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q5  ➜  Answer (A)</b>\n✔️ <b>Revise her risk assessment and modify the further planned audit procedures</b>\n\nAnalytical procedures near the end of the audit help form an overall conclusion on whether the financial statements are consistent with the auditor's understanding. If they reveal a previously unrecognised risk of material misstatement, the auditor revises her assessment and modifies further planned procedures in the current audit – planning is a continuous process.\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 4.5.6</i>",
   "traps": [
-   "Override: JE testing, estimate bias review, unusual transactions – irrespective of assessment.",
-   "Licences = 'other' laws: inquiry + inspect correspondence with authorities.",
-   "Joint auditors: relevant matters to others in writing, before completion.",
-   "Type 1 = design at a date. Type 2 = operating effectiveness over a period.",
-   "Written: listed-entity independence + significant findings (when oral is inadequate)."
+   "Events up to the report date can be evidence on a year-end estimate.",
+   "Significant risk: compliant disclosure of uncertainty can still be inadequate.",
+   "Required rep: significant assumptions are reasonable. 'All estimates correct' is not it.",
+   "Analytical differences: inquire + corroborate + other procedures. No materiality trigger.",
+   "New risk at final review → revise assessment now, not next year."
   ],
-  "remember": "SA 240 → Override always | SA 250 → Direct-effect vs Other laws | SA 299 → Tell in writing | SA 402 → Type 1 vs Type 2 | SA 260 → What must be written"
+  "remember": "SA 540 → Later events · Disclosure adequacy · Reps on assumptions | SA 520 end → Overall conclusion · Inquire + Corroborate · Revise risk"
  },
  {
   "day": 24,
@@ -1938,81 +1938,81 @@
   "morning": [
    {
     "type": "text",
-    "text": "🟩 <b>CA FINAL AUDIT – Daily MCQ | Day 24</b>\n\n📚 <b>Ch 3 Audit Planning, Strategy &amp; Execution – Integrated case – SA 300, SA 600, SA 610, SA 620 &amp; responsibility</b>\n\n👇 Read the case below, then answer the 5 quiz polls.\n\n🎯 Vote once and see instantly if you are right – only you can see your answer. Tap 💡 for why.\n\n⏰ Full answers at <b>4:00 PM</b>"
+    "text": "🟩 <b>CA FINAL AUDIT – Daily MCQ | Day 24</b>\n\n📚 <b>Ch 3 Audit Planning, Strategy &amp; Execution – SA 450 – Evaluating misstatements (with numbers)</b>\n\n👇 Read the case below, then answer the 5 quiz polls.\n\n🎯 Vote once and see instantly if you are right – only you can see your answer. Tap 💡 for why.\n\n⏰ Full answers at <b>4:00 PM</b>"
    },
    {
     "type": "text",
-    "text": "📝 <b>Case Scenario</b>\n\nZenith Ltd. has domestic branches audited by branch auditors appointed under the Companies Act, and a Singapore branch (8% of revenue; material but not pervasive) audited by a local person allowed by local law who is not an ICAI member. CA Ravi is the principal auditor.\n\n<b>(a)</b>  A: Ravi must consider the Singapore auditor's professional competence for this specific assignment.\nR: SA 600 requires this where the other auditor is not a member of ICAI.\n\n<b>(b)</b>  Ravi finds the Singapore auditor's work cannot be used, and he cannot perform sufficient additional procedures on that branch.\n\n<b>(c)</b>  In November Zenith acquired a new business line. Ravi's team proposes:\n(i) update the overall audit strategy and the audit plan;\n(ii) document the significant changes and the reasons for them;\n(iii) remove the original plan from the file to avoid confusion;\n(iv) obtain management's approval of the revised plan.\n\n<b>(d)</b>  Ravi wants Zenith's internal auditor, a qualified civil engineer, to evaluate the valuation of capital work-in-progress (a significant estimate) and act as his \"expert\".\n\n<b>(e)</b>  Ravi's trainee writes four statements on responsibility (see the poll).\n\n👇 <i>Answer the 5 polls below</i>"
+    "text": "📝 <b>Case Scenario</b>\n\nAXO Automobiles Ltd. (EVs): turnover ₹250 crore. When planning, CA W set overall materiality at ₹60 lakh (based on expected PBT of ₹12 crore) and the clearly-trivial threshold at ₹2 lakh. He found:\n1. Rent income of ₹4 lakh not recorded (oversight).\n2. A ₹6 lakh expense of FY 2024-25 charged in FY 2025-26.\n3. Warranty provisions sample: projected misstatement ₹10 lakh.\n4. Obsolescence provision W considers unreasonable – difference ₹15 lakh.\n5. A ₹1.5 lakh arithmetic error in petty cash.\n\n<b>(a)</b>  W must classify items 1 to 4.\n\n<b>(b)</b>  Management refuses all corrections, saying the amounts are tiny compared with turnover of ₹250 crore.\n\n<b>(c)</b>  W totals the misstatements he has to evaluate.\n\n<b>(d)</b>  Actual PBT has come in at ₹7 crore, not ₹12 crore.\n\n<b>(e)</b>  W lists his remaining duties:\n(i) communicate uncorrected misstatements to TCWG, naming material ones individually;\n(ii) communicate the effect of the prior-period item (item 2);\n(iii) obtain a written representation that their effects are immaterial, with a summary attached;\n(iv) document the ₹2 lakh threshold, all misstatements and his conclusion.\n\n👇 <i>Answer the 5 polls below</i>"
    },
    {
     "type": "quiz",
-    "question": "Q1. Item (a): Evaluate Assertion (A) and Reason (R) in the case. Which is correct?",
+    "question": "Q1. Item (a): Which classification of items 1–4 is correct?",
     "options": [
-     "Both A and R are true, and R explains A",
-     "Both A and R are true, but R does not explain A",
-     "A is true, but R is false",
-     "A is false, but R is true"
+     "1 factual · 2 judgmental · 3 projected · 4 judgmental",
+     "1 & 2 factual · 3 judgmental · 4 projected",
+     "1 factual · 2 not a misstatement · 3 projected · 4 judgmental",
+     "1 & 2 factual · 3 projected · 4 judgmental"
     ],
-    "correct": 0,
-    "explanation": "Both true; SA 600's rule for non-ICAI other auditors (R) is why Ravi must consider competence for the assignment (A).\n📖 ICAI SM Ch 3, Para 4.5.1"
+    "correct": 3,
+    "explanation": "Factual = no doubt (1, 2). Judgmental = unreasonable estimate (4). Projected = extrapolated from a sample (3).\n📖 ICAI SM Ch 3, Para 4.5.7.1"
    },
    {
     "type": "quiz",
-    "question": "Q2. Item (b): What opinion follows for the Singapore branch?",
+    "question": "Q2. Item (b): Management's \"tiny vs turnover\" argument is:",
     "options": [
-     "Disclaimer of opinion – any scope limitation requires it",
-     "Adverse opinion – the branch accounts must be misstated",
-     "Qualified opinion – scope limitation, material but not pervasive",
-     "Unmodified opinion with an Emphasis of Matter paragraph"
+     "Valid – anything below 1% of turnover is immaterial",
+     "Valid – once management refuses, W has to accept it",
+     "Not decisive – W must understand the reasons and judge size and nature against materiality",
+     "Wrong – W must qualify the opinion for any uncorrected misstatement"
     ],
     "correct": 2,
-    "explanation": "SA 600: work unusable + no sufficient additional procedures → qualified or disclaimer (scope limitation). 8% of revenue, not pervasive → qualified.\n📖 ICAI SM Ch 3, Para 4.5.1"
+    "explanation": "On refusal, understand management's reasons and consider them; evaluate size AND nature against materiality – not against turnover.\n📖 ICAI SM Ch 3, Para 4.5.7.3 & 4.5.7.4"
    },
    {
     "type": "quiz",
-    "question": "Q3. Item (c): Which of the team's proposals (i)–(iv) are correct?",
+    "question": "Q3. Item (c): What total of accumulated misstatements should W evaluate?",
     "options": [
-     "(i), (ii) and (iv) only",
-     "(i) and (ii) only",
-     "(i) and (iii) only",
-     "(i), (ii) and (iii) only"
+     "₹36.5 lakh",
+     "₹35 lakh",
+     "₹25 lakh",
+     "₹20 lakh"
     ],
     "correct": 1,
-    "explanation": "SA 300: update strategy and plan as needed, and document significant changes with reasons. The original plan stays; management does not approve the plan.\n📖 ICAI SM Ch 3, Para 1.6 & 2.3"
+    "explanation": "4 + 6 + 10 + 15 = ₹35 lakh. Projected and judgmental count. ₹1.5 lakh is below the ₹2 lakh clearly-trivial threshold.\n📖 ICAI SM Ch 3, Para 4.5.7.1"
    },
    {
     "type": "quiz",
-    "question": "Q4. Item (d): Is Ravi's plan for the CWIP valuation appropriate?",
+    "question": "Q4. Item (d): Actual PBT is ₹7 crore. Before evaluating uncorrected misstatements, W shall:",
     "options": [
-     "Yes – any qualified engineer is an auditor's expert, whoever employs him",
-     "Yes – if Ravi directs, supervises and reviews his work under SA 220",
-     "No – SA 620 never allows the use of an engineer as an expert",
-     "No – it is a significant judgment, and an entity employee's objectivity is threatened"
+     "Reassess materiality against actual results – a lower materiality may now be needed",
+     "Keep ₹60 lakh, as materiality is fixed at planning",
+     "Reassess materiality only if TCWG ask for it",
+     "Skip the evaluation, as ₹35 lakh is below ₹60 lakh"
     ],
-    "correct": 3,
-    "explanation": "Evaluating a significant estimate is a significant judgment – not for internal auditors. An entity employee is not an objective auditor's expert.\n📖 ICAI SM Ch 3, Para 4.5.2 & 4.5.3"
+    "correct": 0,
+    "explanation": "Before evaluating uncorrected misstatements, reassess SA 320 materiality against actual results. PBT ₹12 cr → ₹7 cr may lower it below ₹35 lakh.\n📖 ICAI SM Ch 3, Para 4.5.7.4"
    },
    {
     "type": "quiz",
-    "question": "Q5. Item (e): Which statement is NOT correct?",
+    "question": "Q5. Item (e): Which of W's duties (i)–(iv) are required by SA 450?",
     "options": [
-     "Using internal audit work does not reduce the external auditor's responsibility",
-     "An expert may be named in an unmodified report only if law or regulation requires it",
-     "A principal auditor isn't liable for other auditors' work unless suspicion should have arisen",
-     "A joint auditor is responsible for work allocated to the other if both sign a common report"
+     "(i) and (iii) only",
+     "(i), (ii) and (iii) only",
+     "(i), (iii) and (iv) only",
+     "All of (i) to (iv)"
     ],
     "correct": 3,
-    "explanation": "SA 299: for divided work each joint auditor is responsible only for its own allocation, even with a common report. The other three are correct.\n📖 ICAI SM Ch 3, Para 4.5.1–4.5.3; Ch 2 Para 5.3"
+    "explanation": "SA 450: tell TCWG (material ones individually) incl. prior-period effects; written rep with summary; document threshold, misstatements and conclusion.\n📖 ICAI SM Ch 3, Para 4.5.7.5 – 4.5.7.7"
    }
   ],
-  "evening": "✅ <b>CA FINAL AUDIT – Day 24 Answers</b>\n\n📚 <b>Ch 3 Audit Planning, Strategy &amp; Execution – Integrated case – SA 300, SA 600, SA 610, SA 620 &amp; responsibility</b>\n\n━━━━━━━━━━━━━━\n\n<b>Q1  ➜  Answer (A)</b>\n✔️ <b>Both A and R are true, and R explains A</b>\n\nWhen planning to use another auditor's work, the principal auditor considers the professional competence of the other auditor in the context of the specific assignment if the other auditor is not a member of ICAI. The Singapore auditor is such a person, so R explains A.\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 4.5.1</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q2  ➜  Answer (C)</b>\n✔️ <b>Qualified opinion – scope limitation, material but not pervasive</b>\n\nIf the principal auditor concludes the other auditor's work cannot be used and he cannot perform sufficient additional procedures, he expresses a qualified opinion or disclaimer because of the scope limitation. Since the branch is material but not pervasive, a qualified opinion fits. An adverse opinion needs evidence of misstatement; an EOM cannot replace a modification.\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 4.5.1</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q3  ➜  Answer (B)</b>\n✔️ <b>(i) and (ii) only</b>\n\nPlanning is continuous: the auditor updates and changes the overall strategy and audit plan as necessary, and documents the strategy, the plan and any significant changes with the reasons. The original plan is part of that record, so it is not removed. The strategy and plan remain the auditor's responsibility – management does not approve them.\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 1.6 &amp; 2.3</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q4  ➜  Answer (D)</b>\n✔️ <b>No – it is a significant judgment, and an entity employee's objectivity is threatened</b>\n\nSA 610 prohibits using internal auditors for direct assistance on significant judgments such as evaluating significant estimates, whatever the supervision. And an auditor's expert must be competent, capable and objective – an employee of the audited entity faces a clear objectivity threat. Engineers can be auditor's experts, but this one, in this role, cannot.\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 4.5.2 &amp; 4.5.3</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q5  ➜  Answer (D)</b>\n✔️ <b>A joint auditor is responsible for work allocated to the other if both sign a common report</b>\n\nUnder SA 299, in respect of work divided among joint auditors, each is responsible only for the work allocated to it, even though a common report is signed. The others are true: SA 610 – sole responsibility not reduced; SA 620 – no reference in an unmodified report unless law requires; SA 600 – not responsible for other auditors' work unless circumstances should have aroused suspicion.\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 4.5.1–4.5.3; Ch 2 Para 5.3</i>",
+  "evening": "✅ <b>CA FINAL AUDIT – Day 24 Answers</b>\n\n📚 <b>Ch 3 Audit Planning, Strategy &amp; Execution – SA 450 – Evaluating misstatements (with numbers)</b>\n\n━━━━━━━━━━━━━━\n\n<b>Q1  ➜  Answer (D)</b>\n✔️ <b>1 &amp; 2 factual · 3 projected · 4 judgmental</b>\n\nFactual misstatements are those about which there is no doubt – the unrecorded rent and the wrong-year expense. Judgmental misstatements arise from management judgments on estimates the auditor finds unreasonable, or inappropriate policies – the obsolescence provision. Projected misstatements are the auditor's best estimate for a population from sample errors – the warranty sample.\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 4.5.7.1</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q2  ➜  Answer (C)</b>\n✔️ <b>Not decisive – W must understand the reasons and judge size and nature against materiality</b>\n\nIf management refuses to correct, the auditor obtains an understanding of its reasons and takes it into account when evaluating whether the financial statements as a whole are free from material misstatement. He determines materiality of uncorrected misstatements individually and in aggregate, considering size and nature and the circumstances – using materiality under SA 320, not a turnover rule. Uncorrected does not automatically mean qualified.\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 4.5.7.3 &amp; 4.5.7.4</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q3  ➜  Answer (B)</b>\n✔️ <b>₹35 lakh</b>\n\nThe auditor accumulates all misstatements except clearly trivial ones. Factual (4 + 6), projected (10) and judgmental (15) all count = ₹35 lakh. The ₹1.5 lakh arithmetic slip is below the designated ₹2 lakh clearly-trivial amount. (If there were any doubt whether an item is clearly trivial, it would be treated as not clearly trivial.)\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 4.5.7.1</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q4  ➜  Answer (A)</b>\n✔️ <b>Reassess materiality against actual results – a lower materiality may now be needed</b>\n\nSA 450 requires the auditor, before evaluating uncorrected misstatements, to reassess materiality to confirm it remains appropriate in the context of actual results. If materiality was ~5% of expected PBT (₹60 lakh on ₹12 crore), the same basis on ₹7 crore gives ~₹35 lakh – so the ₹35 lakh aggregate may now be material. This is why comparing to the old ₹60 lakh is a trap.\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 4.5.7.4</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q5  ➜  Answer (D)</b>\n✔️ <b>All of (i) to (iv)</b>\n\nW communicates uncorrected misstatements and their effect to TCWG, identifying material ones individually, and requests correction; he also communicates the effect of uncorrected misstatements related to prior periods. He requests a written representation that their effects are immaterial, with a summary included or attached. Documentation covers the clearly-trivial amount, all accumulated misstatements and whether corrected, and his conclusion with its basis.\n\n📖 <i>ICAI SM (May 27), Ch 3, Para 4.5.7.5 – 4.5.7.7</i>",
   "traps": [
-   "Non-ICAI other auditor → consider competence for the specific assignment.",
-   "Other auditor's work unusable + no extra procedures → qualified/disclaimer; not pervasive → qualified.",
-   "Update strategy & plan, document changes with reasons; keep the original; no management approval.",
-   "Entity employee as your 'expert' on a significant estimate = two violations.",
-   "Common report ≠ responsibility for the other joint auditor's allocated work."
+   "Factual (no doubt) · Judgmental (unreasonable estimates/policies) · Projected (from samples).",
+   "Turnover is not the yardstick – evaluate size and nature against SA 320 materiality.",
+   "Accumulate factual + judgmental + projected; leave out only clearly trivial items.",
+   "Results lower than planned? Reassess materiality BEFORE evaluating – the old figure is a trap.",
+   "TCWG (material ones individually + prior-period effects), written rep with summary, documentation."
   ],
-  "remember": "SA 600 → Competence · Scope limitation | SA 300 → Update · Document · Reasons | SA 610/620 → No delegation of significant judgments · Objective expert | SA 299 → Own allocation"
+  "remember": "Accumulate → All but clearly trivial | Before evaluating → Reassess materiality | Then → Size · Nature · Prior-period effects | Close → TCWG · Rep + Summary · Document"
  }
 ]
