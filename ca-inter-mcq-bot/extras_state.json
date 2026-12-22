@@ -137,7 +137,8 @@
   "icai_manual_done": [
     "Mock Test Papers Series - I & Series II for students appearing in CA Intermediate for January 2027 Examinations. - (14-10-2026)",
     "Schedule of Intermediate & Foundation Examinations, January 2027. - (23-09-2026)",
-    "Commencement of Live Virtual Revisionary Classes (LVRC) for the students of CA Intermediate course appearing in January 2027 Examinations. - (24-09-2026)"
+    "Commencement of Live Virtual Revisionary Classes (LVRC) for the students of CA Intermediate course appearing in January 2027 Examinations. - (24-09-2026)",
+    "Schedule of Examinations, May 2027 - (21-12-2026)"
   ],
   "yt_shared": [
     "5s8kirlXceY",
@@ -216,5 +217,13 @@
     "UgkxpzXwdfKbz8sdb33yBA3x0v4nhb5EtayU",
     "Ugkx6QrWlNLrRqlfJTmC35xFGgwsvPTHEk_t"
   ],
-  "yt_posts_seeded": true
+  "yt_posts_seeded": true,
+  "notice_log": [
+    {
+      "date": "2026-12-22",
+      "title": "Schedule of Examinations, May 2027 - (21-12-2026)",
+      "url": "https://resource.cdn.icai.org/95537exam-may27announ.pdf",
+      "status": "sent"
+    }
+  ]
 }
