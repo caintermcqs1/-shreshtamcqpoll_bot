@@ -397,9 +397,29 @@ def post_icai_manual(state):
         try:
             send(icai_message(it["title"], it["url"]), where="icai")
             done.append(it["title"])
+            log_notice(state, it["title"], it["url"], "sent")
             print("ICAI manual item posted:", it["title"])
         except Exception as e:
             print("ICAI manual item failed:", e)
+
+
+# Notices for all levels often do not say "Inter" (21 Dec 2026: "Schedule of Examinations, May 2027" was
+# skipped for that reason). Post student/exam notices too, unless they are only for another level or course.
+ICAI_STUDENT_RE = re.compile(r"\b(exam(ination)?s?|students?|results?|admit\s*cards?|time\s*table|registration|articleship|"
+                             r"practical\s*training|study\s*material|syllabus|mock\s*test|RTPs?|MTPs?|ICITSS)\b", re.I)
+ICAI_OTHER_RE = re.compile(r"\b(foundation|final|post\s*qualification|DMBF|ISA|AICITSS|advanced|observers?|tenders?|members?|"
+                           r"empanel\w*|recruitment|examiners?|question\s*bank|valuation|insolvency)\b", re.I)
+
+
+def icai_wanted(title, kw):
+    return bool(kw.search(title) or (ICAI_STUDENT_RE.search(title) and not ICAI_OTHER_RE.search(title)))
+
+
+def log_notice(state, title, url, status):
+    """Every new notice is logged (sent / skipped / failed); the daily report in the admin group lists them."""
+    log = [x for x in state.get("notice_log", []) if x["title"] != title]
+    log.append({"date": today(), "title": title, "url": url, "status": status})
+    state["notice_log"] = log[-60:]
 
 
 def check_icai(state, cfg):
@@ -428,15 +448,26 @@ def check_icai(state, cfg):
             if key in seen:
                 continue
             seen.append(key)
-            if not first_run and kw.search(title):
+            if first_run:
+                continue
+            if icai_wanted(title, kw):
                 new.append((title, url))
+            else:
+                log_notice(state, title, url, "skipped")
         if first_run:
             seeded.append(src)
             print(f"ICAI: first run for {src}, marked {len(items)} existing items as seen")
     state["icai_fail_count"] = 0 if ok else state.get("icai_fail_count", 0) + 1
     state["icai_seen"] = seen[-400:]
     for title, url in reversed(new):  # oldest first
-        send(icai_message(title, url), where="icai")
+        try:
+            send(icai_message(title, url), where="icai")
+            log_notice(state, title, url, "sent")
+        except Exception as e:  # not marked as seen, so the next check tries again
+            print("ICAI send failed:", title, e)
+            seen.remove(title)
+            state["icai_seen"] = seen[-400:]
+            log_notice(state, title, url, "failed")
     post_icai_manual(state)
 
 

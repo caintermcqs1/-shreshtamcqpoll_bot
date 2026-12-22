@@ -446,5 +446,85 @@
    "body": "• CARO 2020 excludes banking/insurance companies, Sec 8 companies, OPCs, small companies and specified private companies.\n• ⚠️ Watch out: Private companies above thresholds are covered.\n• 📖 CARO 2020 – Para 1(2)",
    "link": "Linked to today's MCQ: CARO 2020"
   }
+ },
+ "2026-12-22": {
+  "g1": {
+   "format": "Quick Notes",
+   "subject": "Advanced Accounting",
+   "title": "AS 28 – Impairment loss",
+   "body": "• Recoverable amount = higher of net selling price and value in use.\n• Impairment loss = Carrying amount − Recoverable amount = 10 − 8 = ₹2 lakh.\n• The loss goes to P&L (for a revalued asset, first against its revaluation surplus).\n• ⚠️ Watch out: take the HIGHER of the two amounts, not the lower.\n• 📖 AS 28 – Impairment of Assets",
+   "link": "Linked to today's MCQ: AS 28 – Impairment loss"
+  },
+  "g2": {
+   "format": "Quick Notes",
+   "subject": "Financial Management",
+   "title": "NPV – calculation",
+   "body": "• NPV = PV of cash inflows − Initial investment = 1,04,132 − 1,00,000 = ₹4,132.\n• NPV above zero → accept, as the return is more than the discount rate.\n• ⚠️ Watch out: use cash flows after tax and add back depreciation.\n• 📖 ICAI Study Material – Investment Decisions",
+   "link": "Linked to today's MCQ: NPV – calculation"
+  }
+ },
+ "2026-12-23": {
+  "g1": {
+   "format": "Quick Notes",
+   "subject": "Corporate & Other Laws",
+   "title": "Sec 92 – Annual return",
+   "body": "• Annual return: Form MGT-7 (MGT-7A for OPC and small company) – within 60 days of the AGM.\n• If no AGM is held, 60 days count from the last date on which it should have been held.\n• ⚠️ Watch out: financial statements (AOC-4) are due within 30 days of the AGM – Sec 137.\n• 📖 Companies Act, 2013 – Sec 92",
+   "link": "Linked to today's MCQ: Sec 92 – Annual return"
+  },
+  "g2": {
+   "format": "Quick Notes",
+   "subject": "Auditing & Ethics",
+   "title": "SA 600 – Other auditor",
+   "body": "• The principal auditor remains responsible for his opinion on the financial statements.\n• He is entitled to rely on the other auditor's work, provided he exercises adequate skill and care.\n• His report should state clearly the division of responsibility.\n• ⚠️ Watch out: he should consider the professional competence of the other auditor, unless that auditor is a member of ICAI.\n• 📖 SA 600 – Using the Work of Another Auditor",
+   "link": "Linked to today's MCQ: SA 600 – Other auditor"
+  }
+ },
+ "2026-12-24": {
+  "g1": {
+   "format": "Quick Notes",
+   "subject": "Taxation – GST",
+   "title": "Reverse charge – Advocate",
+   "body": "• Under reverse charge, the recipient pays the GST instead of the supplier.\n• Legal services by an advocate or firm of advocates to a business entity → the business entity pays.\n• The recipient can take ITC of the tax paid, if he is otherwise eligible.\n• ⚠️ Watch out: tax under reverse charge is paid in cash, not from ITC.\n• 📖 CGST Act – Sec 9(3), Notification 13/2017-CT(R)",
+   "link": "Linked to today's MCQ: Reverse charge – Advocate"
+  },
+  "g2": {
+   "format": "Quick Notes",
+   "subject": "Strategic Management",
+   "title": "Formulation vs implementation",
+   "body": "• Formulation – before action; focuses on effectiveness; mainly an intellectual process.\n• Implementation – during action; focuses on efficiency; mainly an operational process.\n• Formulation needs coordination among a few people; implementation among many.\n• ⚠️ Watch out: a good strategy with poor implementation still fails.\n• 📖 ICAI Study Material – Strategy Implementation",
+   "link": "Linked to today's MCQ: Formulation vs implementation"
+  }
+ },
+ "2026-12-25": {
+  "g1": {
+   "format": "Quick Notes",
+   "subject": "Taxation – GST",
+   "title": "Sec 49(5) – Order of ITC use",
+   "body": "• IGST credit: first IGST, then CGST and SGST/UTGST in any order and proportion.\n• CGST credit: first CGST, then IGST.\n• SGST credit: first SGST, then IGST.\n• IGST credit must be fully used before CGST or SGST credit is used.\n• ⚠️ Watch out: CGST credit can never pay SGST, and SGST credit can never pay CGST.\n• 📖 CGST Act – Sec 49(5), 49A and Rule 88A",
+   "link": "Linked to today's MCQ: Sec 49(5) – Order of ITC use"
+  },
+  "g2": {
+   "format": "Quick Notes",
+   "subject": "Cost & Management Accounting",
+   "title": "Notional profit",
+   "body": "• Notional profit = Value of work certified − (Cost of work to date − Cost of work uncertified).\n• Here: 10 − 8 = ₹2 lakh.\n• Uncertified work is carried at cost, so it gives no profit.\n• ⚠️ Watch out: 'Cost to date' includes uncertified work – deduct it before comparing with work certified.\n• 📖 ICAI Study Material – Contract Costing",
+   "link": "Linked to today's MCQ: Notional profit"
+  }
+ },
+ "2026-12-26": {
+  "g1": {
+   "format": "Quick Notes",
+   "subject": "Advanced Accounting",
+   "title": "Buy-back – CRR transfer",
+   "body": "• CRR = nominal value of shares bought back out of free reserves or securities premium = 10,000 × ₹10 = ₹1,00,000.\n• The premium of ₹50,000 is adjusted against securities premium or free reserves.\n• CRR can be used only to issue fully paid bonus shares.\n• ⚠️ Watch out: use the nominal value, not the buy-back price.\n• 📖 Companies Act, 2013 – Sec 68 and 69",
+   "link": "Linked to today's MCQ: Buy-back – CRR transfer"
+  },
+  "g2": {
+   "format": "Quick Notes",
+   "subject": "Cost & Management Accounting",
+   "title": "Process – FIFO equivalent units",
+   "body": "• Step 1: finish opening WIP – 1,000 × 40% = 400.\n• Step 2: units started and finished – 8,000 − 1,000 = 7,000.\n• Step 3: closing WIP – 2,000 × 40% = 800.\n• Equivalent units = 8,200.\n• ⚠️ Watch out: under the average method, take the completed units in full (8,000) + closing WIP.\n• 📖 ICAI Study Material – Process Costing",
+   "link": "Linked to today's MCQ: Process – FIFO equivalent units"
+  }
  }
 }
