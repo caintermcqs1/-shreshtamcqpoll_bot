@@ -6,7 +6,9 @@
   "alerted": [
     "cma_countdown"
   ],
-  "fixed": [],
+  "fixed": [
+    "cma_countdown"
+  ],
   "runs_reported": [
     43815006665,
     46665468790,
