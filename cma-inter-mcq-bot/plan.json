@@ -4638,5 +4638,725 @@
    }
   ],
   "remember": "Audit: No evidence + material and pervasive = Disclaimer | Audit: SA 230 = Audit documentation | Corp. Accounting: No bonus shares from revaluation reserve | Corp. Accounting: Redemption out of profits – nominal value to CRR"
+ },
+ {
+  "day": 34,
+  "group": "Group 1",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Direct Taxation (P7A)",
+    "topic": "House property – standard deduction",
+    "q": "Net annual value of a let-out house is ₹2,00,000. There is no interest on loan. Income from house property is:",
+    "o": [
+     "₹2,00,000",
+     "₹1,40,000",
+     "₹1,60,000",
+     "₹1,80,000"
+    ],
+    "ans": 1,
+    "why": "Standard deduction = 30% of NAV = ₹60,000. Income = 2,00,000 − 60,000 = ₹1,40,000.",
+    "trap": "The 30% deduction is allowed whatever the actual repair cost is.",
+    "source": "CMA Inter P7A – Income from house property",
+    "exp": "Standard deduction = 30% of NAV = ₹60,000. Income = 2,00,000 − 60,000 = ₹1,40,000."
+   },
+   {
+    "subject": "Direct Taxation (P7A)",
+    "topic": "Rent from vacant land",
+    "q": "₹50,000 rent is received from letting out a vacant plot (not a business activity). It is taxable under the head:",
+    "o": [
+     "Income from house property",
+     "Profits and gains of business or profession",
+     "Capital gains",
+     "Income from other sources"
+    ],
+    "ans": 3,
+    "why": "The house property head covers buildings and land appurtenant to them. Rent from a bare plot is taxed under Income from other sources.",
+    "trap": "Rent does not always mean house property – check whether there is a building.",
+    "source": "CMA Inter P7A – Income from other sources",
+    "exp": "The house property head covers buildings and land appurtenant to them. Rent from a bare plot is taxed under Income from other sources."
+   },
+   {
+    "subject": "Indirect Taxation (P7B)",
+    "topic": "GST – time limit for ITC",
+    "q": "ITC on an invoice of a financial year can be taken up to the earlier of the date of filing the annual return and:",
+    "o": [
+     "30th September after the year end",
+     "31st December after the year end",
+     "30th November after the year end",
+     "31st March of the next year"
+    ],
+    "ans": 2,
+    "why": "Sec 16(4) CGST: up to 30th November following the end of that financial year, or the date of filing the annual return, whichever is earlier.",
+    "trap": "30th September is the old limit.",
+    "source": "CGST Act, 2017 – Sec 16(4)",
+    "exp": "Sec 16(4) CGST: up to 30th November following the end of that financial year, or the date of filing the annual return, whichever is earlier."
+   },
+   {
+    "subject": "Indirect Taxation (P7B)",
+    "topic": "GST – mixed supply",
+    "q": "A mixed supply of two or more goods is taxed at:",
+    "o": [
+     "The highest rate among the supplies in it",
+     "The rate of the principal supply",
+     "The lowest rate among the supplies in it",
+     "The average of all the rates"
+    ],
+    "ans": 0,
+    "why": "Sec 8(b) CGST: a mixed supply is treated as a supply of the item that attracts the highest rate of tax.",
+    "trap": "The principal supply rule is for a composite supply – Sec 8(a).",
+    "source": "CGST Act, 2017 – Sec 8",
+    "exp": "Sec 8(b) CGST: a mixed supply is treated as a supply of the item that attracts the highest rate of tax."
+   }
+  ],
+  "remember": "DT: Income from house property = NAV − 30% − interest | DT: Rent from bare land = Other sources | IDT: ITC time limit – 30th November or annual return, whichever is earlier | IDT: Mixed supply = highest rate"
+ },
+ {
+  "day": 34,
+  "group": "Group 2",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Financial Management (P11A)",
+    "topic": "Operating leverage",
+    "q": "Contribution is ₹6,00,000 and EBIT is ₹2,00,000. The degree of operating leverage is:",
+    "o": [
+     "0.33 times",
+     "2 times",
+     "3 times",
+     "4 times"
+    ],
+    "ans": 2,
+    "why": "DOL = Contribution ÷ EBIT = 6,00,000 ÷ 2,00,000 = 3 times.",
+    "trap": "0.33 is the inverse (EBIT ÷ Contribution).",
+    "source": "CMA Inter P11A – Leverages",
+    "exp": "DOL = Contribution ÷ EBIT = 6,00,000 ÷ 2,00,000 = 3 times."
+   },
+   {
+    "subject": "Financial Management (P11A)",
+    "topic": "Profitability index",
+    "q": "Present value of cash inflows is ₹1,50,000 and the initial outlay is ₹1,20,000. The profitability index is:",
+    "o": [
+     "1.25",
+     "0.80",
+     "0.25",
+     "1.50"
+    ],
+    "ans": 0,
+    "why": "PI = PV of cash inflows ÷ Initial outlay = 1,50,000 ÷ 1,20,000 = 1.25. PI above 1 → accept.",
+    "trap": "0.25 is NPV ÷ outlay, not the PI.",
+    "source": "CMA Inter P11A – Capital budgeting",
+    "exp": "PI = PV of cash inflows ÷ Initial outlay = 1,50,000 ÷ 1,20,000 = 1.25. PI above 1 → accept."
+   },
+   {
+    "subject": "Business Data Analytics (P11B)",
+    "topic": "Primary data",
+    "q": "Data collected first-hand by a researcher through his own survey is called:",
+    "o": [
+     "Secondary data",
+     "Primary data",
+     "Published data",
+     "Metadata"
+    ],
+    "ans": 1,
+    "why": "Primary data is collected for the first time by the user for the purpose in hand. Secondary data was already collected by someone else.",
+    "trap": "The same data becomes secondary data when another person uses it later.",
+    "source": "CMA Inter P11B – Data collection",
+    "exp": "Primary data is collected for the first time by the user for the purpose in hand. Secondary data was already collected by someone else."
+   },
+   {
+    "subject": "Business Data Analytics (P11B)",
+    "topic": "Standard deviation from variance",
+    "q": "The variance of a data set is 64. Its standard deviation is:",
+    "o": [
+     "32",
+     "16",
+     "4,096",
+     "8"
+    ],
+    "ans": 3,
+    "why": "Standard deviation = √Variance = √64 = 8.",
+    "trap": "4,096 is the square of 64 – the wrong direction.",
+    "source": "CMA Inter P11B – Measures of dispersion",
+    "exp": "Standard deviation = √Variance = √64 = 8."
+   }
+  ],
+  "remember": "FM: DOL = Contribution ÷ EBIT | FM: PI = PV of inflows ÷ Outlay; accept if above 1 | BDA: Primary = first-hand, Secondary = already collected | BDA: SD = √Variance"
+ },
+ {
+  "day": 35,
+  "group": "Group 1",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Cost Accounting (P8)",
+    "topic": "Prime cost",
+    "q": "Direct material ₹80,000; direct wages ₹50,000; direct expenses ₹10,000; factory overheads ₹30,000. Prime cost is:",
+    "o": [
+     "₹1,30,000",
+     "₹1,70,000",
+     "₹1,40,000",
+     "₹1,60,000"
+    ],
+    "ans": 2,
+    "why": "Prime cost = Direct material + Direct wages + Direct expenses = 80,000 + 50,000 + 10,000 = ₹1,40,000.",
+    "trap": "Adding factory overheads gives works cost (₹1,70,000), not prime cost.",
+    "source": "CMA Inter P8 – Cost sheet",
+    "exp": "Prime cost = Direct material + Direct wages + Direct expenses = 80,000 + 50,000 + 10,000 = ₹1,40,000."
+   },
+   {
+    "subject": "Cost Accounting (P8)",
+    "topic": "Minimum stock level",
+    "q": "Re-order level 6,000 units; normal usage 400 units a day; average lead time 10 days. The minimum stock level is:",
+    "o": [
+     "2,000 units",
+     "4,000 units",
+     "10,000 units",
+     "5,600 units"
+    ],
+    "ans": 0,
+    "why": "Minimum level = Re-order level − (Normal usage × Average lead time) = 6,000 − (400 × 10) = 2,000 units.",
+    "trap": "4,000 is only the usage during the lead time.",
+    "source": "CMA Inter P8 – Material control",
+    "exp": "Minimum level = Re-order level − (Normal usage × Average lead time) = 6,000 − (400 × 10) = 2,000 units."
+   },
+   {
+    "subject": "Cost Accounting (P8)",
+    "topic": "Under-absorption – abnormal reasons",
+    "q": "Under-absorption of overheads caused by an abnormal factor such as a strike is:",
+    "o": [
+     "Recovered by a supplementary rate",
+     "Carried forward to the next year",
+     "Added to the prime cost",
+     "Transferred to the Costing Profit & Loss Account"
+    ],
+    "ans": 3,
+    "why": "Abnormal costs should not enter the cost of production, so they are written off to the Costing P&L Account.",
+    "trap": "A supplementary rate is used for normal reasons, e.g. a wrong estimate.",
+    "source": "CMA Inter P8 – Overheads",
+    "exp": "Abnormal costs should not enter the cost of production, so they are written off to the Costing P&L Account."
+   },
+   {
+    "subject": "Cost Accounting (P8)",
+    "topic": "VED analysis",
+    "q": "VED analysis is mainly used to control:",
+    "o": [
+     "Raw materials, based on their value",
+     "Spare parts, based on how critical they are",
+     "Finished goods, based on their demand",
+     "Work-in-progress, based on its stage"
+    ],
+    "ans": 1,
+    "why": "VED = Vital, Essential, Desirable. It classifies spare parts by their criticality to production.",
+    "trap": "Classification by value is ABC analysis.",
+    "source": "CMA Inter P8 – Inventory control techniques",
+    "exp": "VED = Vital, Essential, Desirable. It classifies spare parts by their criticality to production."
+   }
+  ],
+  "remember": "Costing: Prime cost = DM + DL + Direct expenses | Costing: Minimum level = ROL − (Normal usage × Average lead time) | Costing: Abnormal under-absorption → Costing P&L | Costing: VED = criticality, ABC = value"
+ },
+ {
+  "day": 35,
+  "group": "Group 2",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Management Accounting (P12)",
+    "topic": "Cost indifference point",
+    "q": "Method A: fixed cost ₹1,00,000, variable cost ₹20 per unit. Method B: fixed cost ₹1,60,000, variable cost ₹15 per unit. The indifference point is:",
+    "o": [
+     "8,000 units",
+     "12,000 units",
+     "10,667 units",
+     "5,000 units"
+    ],
+    "ans": 1,
+    "why": "Indifference point = Difference in fixed cost ÷ Difference in variable cost per unit = 60,000 ÷ 5 = 12,000 units.",
+    "trap": "Above 12,000 units, the method with the lower variable cost (B) is cheaper.",
+    "source": "CMA Inter P12 – Marginal costing decisions",
+    "exp": "Indifference point = Difference in fixed cost ÷ Difference in variable cost per unit = 60,000 ÷ 5 = 12,000 units."
+   },
+   {
+    "subject": "Management Accounting (P12)",
+    "topic": "Labour efficiency variance",
+    "q": "Standard hours for actual output 500; actual hours worked 540; standard rate ₹50 per hour. Labour efficiency variance is:",
+    "o": [
+     "₹2,000 Favourable",
+     "₹27,000 Adverse",
+     "₹25,000 Favourable",
+     "₹2,000 Adverse"
+    ],
+    "ans": 3,
+    "why": "Efficiency variance = (Standard hours − Actual hours) × Standard rate = (500 − 540) × 50 = ₹2,000 Adverse.",
+    "trap": "More hours than the standard is always adverse.",
+    "source": "CMA Inter P12 – Standard costing",
+    "exp": "Efficiency variance = (Standard hours − Actual hours) × Standard rate = (500 − 540) × 50 = ₹2,000 Adverse."
+   },
+   {
+    "subject": "Management Accounting (P12)",
+    "topic": "Master budget",
+    "q": "The summary budget that brings together all the functional budgets is the:",
+    "o": [
+     "Master budget",
+     "Flexible budget",
+     "Cash budget",
+     "Production budget"
+    ],
+    "ans": 0,
+    "why": "The master budget consolidates all functional budgets and ends with the budgeted income statement and balance sheet.",
+    "trap": "The cash budget is only one part of the master budget.",
+    "source": "CMA Inter P12 – Budgetary control",
+    "exp": "The master budget consolidates all functional budgets and ends with the budgeted income statement and balance sheet."
+   },
+   {
+    "subject": "Management Accounting (P12)",
+    "topic": "Absorption vs marginal costing profit",
+    "q": "Production is more than sales, so closing stock is higher than opening stock. Compared with marginal costing, profit under absorption costing will be:",
+    "o": [
+     "Lower",
+     "The same",
+     "Higher",
+     "Always zero"
+    ],
+    "ans": 2,
+    "why": "Absorption costing carries part of the fixed overheads forward in closing stock, so its profit is higher when stock increases.",
+    "trap": "When stock falls, the result reverses – absorption profit is lower.",
+    "source": "CMA Inter P12 – Absorption and marginal costing",
+    "exp": "Absorption costing carries part of the fixed overheads forward in closing stock, so its profit is higher when stock increases."
+   }
+  ],
+  "remember": "Mgmt. Accounting: Indifference point = Difference in FC ÷ Difference in VC per unit | Mgmt. Accounting: Labour efficiency variance = (SH − AH) × SR | Mgmt. Accounting: Master budget = all functional budgets together | Mgmt. Accounting: Stock up → absorption profit is higher"
+ },
+ {
+  "day": 36,
+  "group": "Group 1",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Business Laws & Ethics (P5)",
+    "topic": "Counter offer",
+    "q": "A offers to sell his car for ₹3,00,000. B replies that he will pay ₹2,75,000. The effect of B's reply is that:",
+    "o": [
+     "A valid contract is formed at ₹2,75,000",
+     "A's original offer comes to an end",
+     "A must sell at ₹3,00,000",
+     "A's offer stays open for B"
+    ],
+    "ans": 1,
+    "why": "B's reply is a counter offer. It rejects the original offer, which lapses and cannot be accepted later unless A renews it.",
+    "trap": "Acceptance must be absolute and unqualified (Sec 7).",
+    "source": "Indian Contract Act, 1872 – Sec 7",
+    "exp": "B's reply is a counter offer. It rejects the original offer, which lapses and cannot be accepted later unless A renews it."
+   },
+   {
+    "subject": "Business Laws & Ethics (P5)",
+    "topic": "Pledge",
+    "q": "The bailment of goods as security for payment of a debt is called:",
+    "o": [
+     "Hypothecation",
+     "Mortgage",
+     "Lien",
+     "Pledge"
+    ],
+    "ans": 3,
+    "why": "Sec 172: bailment of goods as security for payment of a debt or performance of a promise is a pledge (pawn).",
+    "trap": "In hypothecation, possession stays with the borrower.",
+    "source": "Indian Contract Act, 1872 – Sec 172",
+    "exp": "Sec 172: bailment of goods as security for payment of a debt or performance of a promise is a pledge (pawn)."
+   },
+   {
+    "subject": "Business Laws & Ethics (P5)",
+    "topic": "LLP – minimum partners",
+    "q": "The minimum number of partners needed to incorporate an LLP is:",
+    "o": [
+     "1",
+     "3",
+     "2",
+     "7"
+    ],
+    "ans": 2,
+    "why": "Sec 6 of the LLP Act: every LLP must have at least two partners. There is no maximum limit.",
+    "trap": "Two designated partners are also needed, and at least one must be resident in India.",
+    "source": "LLP Act, 2008 – Sec 6",
+    "exp": "Sec 6 of the LLP Act: every LLP must have at least two partners. There is no maximum limit."
+   },
+   {
+    "subject": "Business Laws & Ethics (P5)",
+    "topic": "Ethics – confidentiality",
+    "q": "A CMA shares a client's cost data with a competitor without the client's permission. The principle broken is:",
+    "o": [
+     "Confidentiality",
+     "Professional competence",
+     "Independence",
+     "Punctuality"
+    ],
+    "ans": 0,
+    "why": "Client information must not be disclosed without proper authority, unless there is a legal or professional duty to disclose it.",
+    "trap": "The duty continues even after the engagement ends.",
+    "source": "CMA Inter P5 – Business ethics",
+    "exp": "Client information must not be disclosed without proper authority, unless there is a legal or professional duty to disclose it."
+   }
+  ],
+  "remember": "Laws: Counter offer ends the original offer | Laws: Pledge = bailment of goods as security (Sec 172) | Laws: LLP – minimum 2 partners, no maximum | Laws: Confidentiality continues after the work ends"
+ },
+ {
+  "day": 36,
+  "group": "Group 2",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Operations Management (P9A)",
+    "topic": "Critical path",
+    "q": "Network paths: A-B-D takes 15 days and A-C-D takes 17 days. The minimum time to complete the project is:",
+    "o": [
+     "15 days",
+     "16 days",
+     "17 days",
+     "32 days"
+    ],
+    "ans": 2,
+    "why": "The critical path is the longest path (A-C-D). It decides the shortest time in which the project can finish – 17 days.",
+    "trap": "Do not add the two paths – they run at the same time.",
+    "source": "CMA Inter P9A – CPM",
+    "exp": "The critical path is the longest path (A-C-D). It decides the shortest time in which the project can finish – 17 days."
+   },
+   {
+    "subject": "Operations Management (P9A)",
+    "topic": "Line balancing efficiency",
+    "q": "Total task time is 36 minutes. There are 4 workstations and the cycle time is 10 minutes. Line efficiency is:",
+    "o": [
+     "90%",
+     "36%",
+     "40%",
+     "111%"
+    ],
+    "ans": 0,
+    "why": "Line efficiency = Total task time ÷ (Number of stations × Cycle time) = 36 ÷ (4 × 10) = 90%.",
+    "trap": "Balance delay = 100% − 90% = 10%.",
+    "source": "CMA Inter P9A – Line balancing",
+    "exp": "Line efficiency = Total task time ÷ (Number of stations × Cycle time) = 36 ÷ (4 × 10) = 90%."
+   },
+   {
+    "subject": "Strategic Management (P9B)",
+    "topic": "Forward integration",
+    "q": "A car manufacturer takes over the dealers who sell its cars. This is an example of:",
+    "o": [
+     "Backward integration",
+     "Horizontal integration",
+     "Conglomerate diversification",
+     "Forward integration"
+    ],
+    "ans": 3,
+    "why": "Moving closer to the customer by taking over distribution is forward (vertical) integration.",
+    "trap": "Taking over a parts supplier would be backward integration.",
+    "source": "CMA Inter P9B – Growth strategies",
+    "exp": "Moving closer to the customer by taking over distribution is forward (vertical) integration."
+   },
+   {
+    "subject": "Strategic Management (P9B)",
+    "topic": "Porter's five forces",
+    "q": "Which of these is NOT one of Porter's five forces?",
+    "o": [
+     "Bargaining power of buyers",
+     "Government policy",
+     "Threat of substitutes",
+     "Rivalry among existing firms"
+    ],
+    "ans": 1,
+    "why": "The five forces are rivalry, new entrants, substitutes, buyer power and supplier power. Government policy influences them but is not a separate force.",
+    "trap": "Government policy is studied under the Political factor of PESTEL.",
+    "source": "CMA Inter P9B – Industry analysis",
+    "exp": "The five forces are rivalry, new entrants, substitutes, buyer power and supplier power. Government policy influences them but is not a separate force."
+   }
+  ],
+  "remember": "OM: Critical path = longest path = shortest project time | OM: Line efficiency = Task time ÷ (Stations × Cycle time) | SM: Towards the customer = forward integration | SM: Five forces – rivalry, entrants, substitutes, buyers, suppliers"
+ },
+ {
+  "day": 37,
+  "group": "Group 1",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Financial Accounting (P6)",
+    "topic": "Accounting equation",
+    "q": "Total assets are ₹5,00,000 and outside liabilities are ₹1,80,000. Capital is:",
+    "o": [
+     "₹6,80,000",
+     "₹5,00,000",
+     "₹1,80,000",
+     "₹3,20,000"
+    ],
+    "ans": 3,
+    "why": "Assets = Liabilities + Capital. Capital = 5,00,000 − 1,80,000 = ₹3,20,000.",
+    "trap": "Adding liabilities to assets is the common slip.",
+    "source": "CMA Inter P6 – Accounting equation",
+    "exp": "Assets = Liabilities + Capital. Capital = 5,00,000 − 1,80,000 = ₹3,20,000."
+   },
+   {
+    "subject": "Financial Accounting (P6)",
+    "topic": "Admission – revaluation profit",
+    "q": "On admission of a partner, profit on revaluation of assets and liabilities is credited to:",
+    "o": [
+     "All partners in the new ratio",
+     "Old partners in the old ratio",
+     "The new partner only",
+     "Old partners in the sacrificing ratio"
+    ],
+    "ans": 1,
+    "why": "The gain arose before the new partner joined, so it belongs to the old partners in their old profit-sharing ratio.",
+    "trap": "The sacrificing ratio is used for the premium for goodwill.",
+    "source": "CMA Inter P6 – Partnership accounts",
+    "exp": "The gain arose before the new partner joined, so it belongs to the old partners in their old profit-sharing ratio."
+   },
+   {
+    "subject": "Financial Accounting (P6)",
+    "topic": "Prudence",
+    "q": "Creating a provision for doubtful debts is an application of the:",
+    "o": [
+     "Prudence concept",
+     "Money measurement concept",
+     "Dual aspect concept",
+     "Business entity concept"
+    ],
+    "ans": 0,
+    "why": "Prudence (conservatism): provide for expected losses, but do not anticipate profits.",
+    "trap": "Dual aspect explains the double entry, not why the provision is made.",
+    "source": "CMA Inter P6 – Accounting concepts",
+    "exp": "Prudence (conservatism): provide for expected losses, but do not anticipate profits."
+   },
+   {
+    "subject": "Financial Accounting (P6)",
+    "topic": "Outstanding rent adjustment",
+    "q": "Rent paid during the year ₹24,000; rent outstanding at the start ₹2,000 and at the end ₹4,000. Rent charged to the P&L Account is:",
+    "o": [
+     "₹22,000",
+     "₹24,000",
+     "₹26,000",
+     "₹30,000"
+    ],
+    "ans": 2,
+    "why": "Rent for the year = Paid − Opening outstanding + Closing outstanding = 24,000 − 2,000 + 4,000 = ₹26,000.",
+    "trap": "The opening outstanding belongs to last year, so deduct it.",
+    "source": "CMA Inter P6 – Final accounts adjustments",
+    "exp": "Rent for the year = Paid − Opening outstanding + Closing outstanding = 24,000 − 2,000 + 4,000 = ₹26,000."
+   }
+  ],
+  "remember": "Fin. Accounting: Capital = Assets − Liabilities | Fin. Accounting: Revaluation profit → old partners, old ratio | Fin. Accounting: Provision for doubtful debts = prudence | Fin. Accounting: Expense = Paid − Opening o/s + Closing o/s"
+ },
+ {
+  "day": 37,
+  "group": "Group 2",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Corporate Accounting (P10A)",
+    "topic": "Consolidation – goodwill",
+    "q": "Cost of investment in a subsidiary is ₹6,00,000. The parent's share in its net assets on the acquisition date is ₹5,20,000. The result is:",
+    "o": [
+     "Goodwill ₹80,000",
+     "Capital reserve ₹80,000",
+     "Goodwill ₹6,00,000",
+     "Minority interest ₹80,000"
+    ],
+    "ans": 0,
+    "why": "AS 21: cost of investment above the parent's share in equity = goodwill. 6,00,000 − 5,20,000 = ₹80,000.",
+    "trap": "If the cost were lower than the share in equity, it would be a capital reserve.",
+    "source": "AS 21 – Consolidated Financial Statements",
+    "exp": "AS 21: cost of investment above the parent's share in equity = goodwill. 6,00,000 − 5,20,000 = ₹80,000."
+   },
+   {
+    "subject": "Corporate Accounting (P10A)",
+    "topic": "Reissue of forfeited shares",
+    "q": "100 shares of ₹10 are forfeited; ₹6 per share had been received. All are reissued as fully paid at ₹8 per share. Amount transferred to Capital Reserve is:",
+    "o": [
+     "₹600",
+     "₹200",
+     "₹400",
+     "₹800"
+    ],
+    "ans": 2,
+    "why": "Forfeited amount 100 × 6 = ₹600. Loss on reissue 100 × 2 = ₹200. Capital Reserve = 600 − 200 = ₹400.",
+    "trap": "₹600 ignores the discount allowed on reissue.",
+    "source": "CMA Inter P10A – Accounting for shares",
+    "exp": "Forfeited amount 100 × 6 = ₹600. Loss on reissue 100 × 2 = ₹200. Capital Reserve = 600 − 200 = ₹400."
+   },
+   {
+    "subject": "Auditing (P10B)",
+    "topic": "Casual vacancy by resignation",
+    "q": "In a non-government company, the Board fills a casual vacancy caused by the auditor's resignation. Members must approve it in a general meeting within:",
+    "o": [
+     "30 days",
+     "3 months",
+     "6 months",
+     "60 days"
+    ],
+    "ans": 1,
+    "why": "Sec 139(8): the Board fills it within 30 days. If it is due to resignation, the company must approve it in general meeting within 3 months of the Board's recommendation.",
+    "trap": "30 days is the limit for the Board, not for the members.",
+    "source": "Companies Act, 2013 – Sec 139(8)",
+    "exp": "Sec 139(8): the Board fills it within 30 days. If it is due to resignation, the company must approve it in general meeting within 3 months of the Board's recommendation."
+   },
+   {
+    "subject": "Auditing (P10B)",
+    "topic": "Detection risk",
+    "q": "Which component of audit risk can the auditor directly control through his procedures?",
+    "o": [
+     "Inherent risk",
+     "Control risk",
+     "Business risk",
+     "Detection risk"
+    ],
+    "ans": 3,
+    "why": "Inherent and control risks belong to the entity. The auditor changes detection risk through the nature, timing and extent of his procedures.",
+    "trap": "When inherent and control risks are high, detection risk must be kept low.",
+    "source": "SA 200 – Overall Objectives of the Independent Auditor",
+    "exp": "Inherent and control risks belong to the entity. The auditor changes detection risk through the nature, timing and extent of his procedures."
+   }
+  ],
+  "remember": "Corp. Accounting: Cost above share in net assets = goodwill | Corp. Accounting: Capital Reserve = Forfeited amount − Loss on reissue | Audit: Resignation – Board 30 days, members 3 months | Audit: Auditor controls only detection risk"
+ },
+ {
+  "day": 38,
+  "group": "Group 1",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Direct Taxation (P7A)",
+    "topic": "Minor child – own skill",
+    "q": "A 15-year-old earns ₹2,00,000 from her own singing performances. This income is:",
+    "o": [
+     "Clubbed with the parent having higher income",
+     "Taxed in the minor's own hands",
+     "Fully exempt from tax",
+     "Divided equally between the parents"
+    ],
+    "ans": 1,
+    "why": "Income a minor earns by manual work or from own skill, talent or specialised knowledge is not clubbed.",
+    "trap": "Interest earned by investing that money is clubbed with the parent's income.",
+    "source": "CMA Inter P7A – Clubbing of income",
+    "exp": "Income a minor earns by manual work or from own skill, talent or specialised knowledge is not clubbed."
+   },
+   {
+    "subject": "Direct Taxation (P7A)",
+    "topic": "Commuted pension – government employee",
+    "q": "Commuted pension received by a government employee is:",
+    "o": [
+     "Fully taxable",
+     "Exempt up to one-third",
+     "Fully exempt",
+     "Exempt up to one-half"
+    ],
+    "ans": 2,
+    "why": "Commuted pension of a government employee is fully exempt from tax. Uncommuted (monthly) pension is taxable as salary.",
+    "trap": "One-third and one-half limits apply to non-government employees.",
+    "source": "CMA Inter P7A – Income from salaries",
+    "exp": "Commuted pension of a government employee is fully exempt from tax. Uncommuted (monthly) pension is taxable as salary."
+   },
+   {
+    "subject": "Indirect Taxation (P7B)",
+    "topic": "GST – zero-rated supply",
+    "q": "Which of these is a zero-rated supply under GST?",
+    "o": [
+     "Export of goods or services",
+     "Sale of fresh milk",
+     "Supply within the same State",
+     "Supply by a composition dealer"
+    ],
+    "ans": 0,
+    "why": "Sec 16 of the IGST Act: exports, and supplies to an SEZ unit or developer for authorised operations, are zero-rated.",
+    "trap": "Fresh milk is exempt. Exempt and zero-rated are not the same – ITC is available only for zero-rated supply.",
+    "source": "IGST Act, 2017 – Sec 16",
+    "exp": "Sec 16 of the IGST Act: exports, and supplies to an SEZ unit or developer for authorised operations, are zero-rated."
+   },
+   {
+    "subject": "Indirect Taxation (P7B)",
+    "topic": "GST – credit note",
+    "q": "The taxable value shown in a tax invoice is found to be more than the actual value. The supplier should issue a:",
+    "o": [
+     "Debit note",
+     "Delivery challan",
+     "Bill of supply",
+     "Credit note"
+    ],
+    "ans": 3,
+    "why": "Sec 34(1) CGST: when the value or tax charged is more than it should be, or goods are returned, the supplier may issue a credit note.",
+    "trap": "A debit note is issued when the value or tax was undercharged.",
+    "source": "CGST Act, 2017 – Sec 34",
+    "exp": "Sec 34(1) CGST: when the value or tax charged is more than it should be, or goods are returned, the supplier may issue a credit note."
+   }
+  ],
+  "remember": "DT: Minor's own skill income is not clubbed | DT: Government employee – commuted pension fully exempt | IDT: Zero-rated = exports + SEZ supplies | IDT: Overcharged → credit note; undercharged → debit note"
+ },
+ {
+  "day": 38,
+  "group": "Group 2",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Financial Management (P11A)",
+    "topic": "Combined leverage",
+    "q": "Degree of operating leverage is 2 and degree of financial leverage is 1.5. The degree of combined leverage is:",
+    "o": [
+     "3.5",
+     "0.5",
+     "1.33",
+     "3"
+    ],
+    "ans": 3,
+    "why": "DCL = DOL × DFL = 2 × 1.5 = 3. A 10% rise in sales raises EPS by 30%.",
+    "trap": "3.5 comes from adding – leverages are multiplied.",
+    "source": "CMA Inter P11A – Leverages",
+    "exp": "DCL = DOL × DFL = 2 × 1.5 = 3. A 10% rise in sales raises EPS by 30%."
+   },
+   {
+    "subject": "Financial Management (P11A)",
+    "topic": "Walter model",
+    "q": "Under Walter's model, if the return on investment (r) is more than the cost of equity (Ke), the optimum dividend payout ratio is:",
+    "o": [
+     "0%",
+     "50%",
+     "100%",
+     "Any ratio – price does not change"
+    ],
+    "ans": 0,
+    "why": "When r > Ke, the firm earns more than shareholders can earn elsewhere, so retaining all profits gives the highest share price.",
+    "trap": "When r < Ke, the optimum payout is 100%.",
+    "source": "CMA Inter P11A – Dividend decisions",
+    "exp": "When r > Ke, the firm earns more than shareholders can earn elsewhere, so retaining all profits gives the highest share price."
+   },
+   {
+    "subject": "Business Data Analytics (P11B)",
+    "topic": "Data mining",
+    "q": "The process of finding hidden patterns and relationships in large data sets is called:",
+    "o": [
+     "Data entry",
+     "Data backup",
+     "Data mining",
+     "Data encryption"
+    ],
+    "ans": 2,
+    "why": "Data mining uses statistics and machine learning to find useful patterns, trends and relationships in large data sets.",
+    "trap": "Data cleaning comes before it – it only corrects errors and gaps.",
+    "source": "CMA Inter P11B – Data mining",
+    "exp": "Data mining uses statistics and machine learning to find useful patterns, trends and relationships in large data sets."
+   },
+   {
+    "subject": "Business Data Analytics (P11B)",
+    "topic": "Coefficient of variation",
+    "q": "Mean is 60 and standard deviation is 12. The coefficient of variation is:",
+    "o": [
+     "5%",
+     "20%",
+     "72%",
+     "48%"
+    ],
+    "ans": 1,
+    "why": "Coefficient of variation = (SD ÷ Mean) × 100 = (12 ÷ 60) × 100 = 20%.",
+    "trap": "A lower coefficient of variation means more consistent data.",
+    "source": "CMA Inter P11B – Measures of dispersion",
+    "exp": "Coefficient of variation = (SD ÷ Mean) × 100 = (12 ÷ 60) × 100 = 20%."
+   }
+  ],
+  "remember": "FM: DCL = DOL × DFL | FM: Walter – r > Ke → payout 0% | BDA: Data mining = finding hidden patterns | BDA: CV = SD ÷ Mean × 100; lower = more consistent"
  }
 ]
