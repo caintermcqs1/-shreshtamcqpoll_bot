@@ -2014,5 +2014,509 @@
    "TCWG (material ones individually + prior-period effects), written rep with summary, documentation."
   ],
   "remember": "Accumulate → All but clearly trivial | Before evaluating → Reassess materiality | Then → Size · Nature · Prior-period effects | Close → TCWG · Rep + Summary · Document"
+ },
+ {
+  "day": 25,
+  "date": "2026-12-29",
+  "subject": "Audit",
+  "morning": [
+   {
+    "type": "text",
+    "text": "🟩 <b>CA FINAL AUDIT – Daily MCQ | Day 25</b>\n\n📚 <b>Ch 4 Materiality, Risk Assessment &amp; Internal Control – Materiality benchmarks, audit risk computation &amp; levels of risk</b>\n\n👇 Read the case below, then answer the 5 quiz polls.\n\n🎯 Vote once and see instantly if you are right – only you can see your answer. Tap 💡 for why.\n\n⏰ Full answers at <b>4:00 PM</b>"
+   },
+   {
+    "type": "text",
+    "text": "📝 <b>Case Scenario</b>\n\nCA Arjun is the statutory auditor of two group companies for FY 2025-26: Neon Coolers Ltd. (makes and sells air conditioners, profitable every year) and Pillar Infra Ltd. (builds large infrastructure projects, losses in the last two years due to the pandemic).\n\n<b>(a)</b>  Arjun must choose a benchmark for materiality for the financial statements as a whole of Neon Coolers.\n\n<b>(b)</b>  He must also choose a benchmark for Pillar Infra.\n\n<b>(c)</b>  At Pillar Infra, there is a 40% chance that service bills could be defalcated. Management's controls can prevent 75% of such defalcation. Arjun's remaining procedures give him 60% satisfaction of detecting fraud and error.\n\n<b>(d)</b>  Pillar's materiality was set on revenue estimated by extrapolating 11 months' sales. Actual sales of the last month were only 30% of the estimate due to a slowdown in project completions.\n\n<b>(e)</b>  At Neon Coolers, the chief accountant is not competent for his tasks. Arjun feels errors could arise in many balances and many assertions.\n\n👇 <i>Answer the 5 polls below</i>"
+   },
+   {
+    "type": "quiz",
+    "question": "Q1. Item (a): The most appropriate benchmark for Neon Coolers is:",
+    "options": [
+     "Profit before tax, as the company earns regular profits",
+     "Share capital, as shareholders focus on equity",
+     "Cash and bank balance, as it is the least volatile",
+     "Total assets, as SA 320 fixes assets for manufacturers"
+    ],
+    "correct": 0,
+    "explanation": "Regular profits → users focus on earnings → PBT is a suitable benchmark (ICAI's air-conditioner case). SA 320 fixes no benchmark by industry.\n📖 ICAI SM Ch 4, Para 1 (TYK Q1)"
+   },
+   {
+    "type": "quiz",
+    "question": "Q2. Item (b): The most appropriate benchmark for loss-making Pillar Infra is:",
+    "options": [
+     "Profit before tax, since the same benchmark must be used for the group",
+     "No benchmark – materiality is not set for loss-making entities",
+     "Revenue or gross profit, as profit is negative and volatile",
+     "Share capital, as losses wipe out profit-based figures"
+    ],
+    "correct": 2,
+    "explanation": "Losses make PBT unsuitable (volatile/negative). ICAI's answer for the infrastructure company: revenue or gross profit.\n📖 ICAI SM Ch 4, Para 1 (TYK Q1)"
+   },
+   {
+    "type": "quiz",
+    "question": "Q3. Item (c): What is the overall audit risk at Pillar Infra?",
+    "options": [
+     "10%",
+     "4%",
+     "24%",
+     "6%"
+    ],
+    "correct": 1,
+    "explanation": "IR 40% × CR 25% (100−75) = RMM 10%. DR = 100−60 = 40%. AR = 10% × 40% = 4%.\n📖 ICAI SM Ch 4, Para 1.2 (TYK Q4)"
+   },
+   {
+    "type": "quiz",
+    "question": "Q4. Item (d): Before evaluating uncorrected misstatements at Pillar Infra, Arjun should:",
+    "options": [
+     "Keep the planning materiality – it cannot change after planning",
+     "Reassess materiality only if management agrees to it",
+     "Use the 11-month sales figure, as it is more reliable",
+     "Reassess materiality using actual results; if lower, revisit performance materiality and procedures"
+    ],
+    "correct": 3,
+    "explanation": "SA 450: reassess SA 320 materiality on actual results before evaluating. Lower materiality → reconsider performance materiality and NTE of procedures.\n📖 ICAI SM Ch 4, Para 1 (TYK Q7)"
+   },
+   {
+    "type": "quiz",
+    "question": "Q5. Item (e): The risk from the incompetent chief accountant is a risk at the:",
+    "options": [
+     "Assertion level – only completeness of sales is affected",
+     "Financial statement level – it is pervasive and affects many assertions",
+     "Detection risk level – it relates to the auditor's own procedures",
+     "Nowhere – as long as some controls exist, no risk arises"
+    ],
+    "correct": 1,
+    "explanation": "Pervasive risk touching many balances and assertions = FS-level risk (ICAI example of an incompetent top accountant).\n📖 ICAI SM Ch 4, Para 1.2"
+   }
+  ],
+  "evening": "✅ <b>CA FINAL AUDIT – Day 25 Answers</b>\n\n📚 <b>Ch 4 Materiality, Risk Assessment &amp; Internal Control – Materiality benchmarks, audit risk computation &amp; levels of risk</b>\n\n━━━━━━━━━━━━━━\n\n<b>Q1  ➜  Answer (A)</b>\n✔️ <b>Profit before tax, as the company earns regular profits</b>\n\nUnder SA 320, a percentage is applied to a chosen benchmark as a starting point. Factors include the elements of the FS, items on which users focus, the nature and life cycle of the entity, ownership and financing, and the volatility of the benchmark. For a manufacturer with regular profits, users focus on earnings, so profit before tax is appropriate. The choice is professional judgment – no SA fixes a benchmark by industry.\n\n📖 <i>ICAI SM (May 27), Ch 4, Para 1 (TYK Q1)</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q2  ➜  Answer (C)</b>\n✔️ <b>Revenue or gross profit, as profit is negative and volatile</b>\n\nVolatility of the benchmark is a factor. When an entity has incurred losses, profit is not a meaningful base. ICAI suggests revenue or gross profit for the loss-making infrastructure company; for public utility programmes, total or net cost; where an entity has custody of assets, assets may be suitable. Materiality is always determined – losses don't remove it, and each entity's benchmark is chosen on its own facts.\n\n📖 <i>ICAI SM (May 27), Ch 4, Para 1 (TYK Q1)</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q3  ➜  Answer (B)</b>\n✔️ <b>4%</b>\n\nAudit Risk = RMM × Detection Risk, and RMM = Inherent Risk × Control Risk. Inherent risk = 40%. Controls prevent 75%, so control risk = 25%. RMM = 40% × 25% = 10%. Arjun's procedures give 60% satisfaction, so detection risk = 40%. Audit risk = 10% × 40% = 4%. (10% is only the RMM; 24% wrongly uses 60% instead of 40%.)\n\n📖 <i>ICAI SM (May 27), Ch 4, Para 1.2 (TYK Q4)</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q4  ➜  Answer (D)</b>\n✔️ <b>Reassess materiality using actual results; if lower, revisit performance materiality and procedures</b>\n\nPlanning materiality is often based on estimates. SA 450 requires the auditor to reassess materiality under SA 320 before evaluating uncorrected misstatements, to confirm it is still appropriate given actual results. If the revised amount is lower, he reconsiders performance materiality and whether the nature, timing and extent of further procedures remain appropriate (ICAI's MINI Builders case).\n\n📖 <i>ICAI SM (May 27), Ch 4, Para 1 (TYK Q7)</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q5  ➜  Answer (B)</b>\n✔️ <b>Financial statement level – it is pervasive and affects many assertions</b>\n\nRoMM is assessed at two levels: the overall FS level (risks relating pervasively to the FS as a whole and potentially affecting many assertions) and the assertion level (specific classes of transactions, balances and disclosures). An incompetent top accountant can cause errors that are not confined to one balance or one assertion – a pervasive, FS-level risk. Detection risk relates to the auditor's procedures, not to the entity's staff.\n\n📖 <i>ICAI SM (May 27), Ch 4, Para 1.2</i>",
+  "traps": [
+   "Benchmark is judgment: regular profits → PBT; losses/volatile profit → revenue or gross profit.",
+   "AR = IR × CR × DR. CR = 100% − % prevented by controls; DR = 100% − auditor's satisfaction.",
+   "RMM (IR × CR) is not the audit risk – multiply by DR too.",
+   "Actual results differ from estimates → reassess materiality BEFORE evaluating uncorrected misstatements.",
+   "Pervasive (many assertions) = FS level; specific balance/assertion = assertion level."
+  ],
+  "remember": "Benchmark → Users' focus · Nature · Volatility | AR → IR × CR × DR | Reassess → Before evaluating | Levels → FS (pervasive) · Assertion"
+ },
+ {
+  "day": 26,
+  "date": "2026-12-30",
+  "subject": "Audit",
+  "morning": [
+   {
+    "type": "text",
+    "text": "🟩 <b>CA FINAL AUDIT – Daily MCQ | Day 26</b>\n\n📚 <b>Ch 4 Materiality, Risk Assessment &amp; Internal Control – Assertions, deviations from controls &amp; the risk-based audit approach</b>\n\n👇 Read the case below, then answer the 5 quiz polls.\n\n🎯 Vote once and see instantly if you are right – only you can see your answer. Tap 💡 for why.\n\n⏰ Full answers at <b>4:00 PM</b>"
+   },
+   {
+    "type": "text",
+    "text": "📝 <b>Case Scenario</b>\n\nCA R audits a Divisional Office (DO) of Suraksha General Insurance Co. (public sector) for FY 2025-26.\n\n<b>(a)</b>  As per delegation of powers, surveyors for property claims estimated above ₹30 lakh must be appointed by the Divisional Claims Committee. In 5 of 10 such claims, the Divisional Manager appointed them instead. R had assessed RoMM as low.\n\n<b>(b)</b>  Claims settled on 2 and 3 April 2026 were recorded in March 2026.\n\n<b>(c)</b>  R plans to skip all substantive procedures on premium income because he has assessed its RoMM as low.\n\n<b>(d)</b>  Motor claims below ₹50,000 are processed fully by the claims software with no manual intervention.\n\n<b>(e)</b>  R's articled assistant asks which steps belong to the risk assessment phase of a risk-based audit.\n\n👇 <i>Answer the 5 polls below</i>"
+   },
+   {
+    "type": "quiz",
+    "question": "Q1. Item (a): Effect of the delegation-of-powers violations on R's assessment:",
+    "options": [
+     "None – 5 cases are too few to affect a low assessment",
+     "None – surveyor appointment is an administrative matter",
+     "Control risk – and so RoMM – may need revision, with changes to planned substantive procedures",
+     "He must qualify the report at once for all claims"
+    ],
+    "correct": 2,
+    "explanation": "Controls not operating as laid down → revise control risk → RoMM revised → modify nature, timing and extent of substantive procedures (ICAI's DO case).\n📖 ICAI SM Ch 4, Para 2.2.2 (TYU 1)"
+   },
+   {
+    "type": "quiz",
+    "question": "Q2. Item (b): April claims recorded in March mainly affect which assertion?",
+    "options": [
+     "Cut-off",
+     "Existence",
+     "Rights and obligations",
+     "Classification"
+    ],
+    "correct": 0,
+    "explanation": "Cut-off: transactions and events are recorded in the correct accounting period.\n📖 ICAI SM Ch 4, Para 1.2"
+   },
+   {
+    "type": "quiz",
+    "question": "Q3. Item (c): Can R skip all substantive procedures on premium income?",
+    "options": [
+     "Yes – a low RoMM means no audit work on that area",
+     "Yes – if he has tested the related controls and found them effective",
+     "No – low-risk areas require 100% checking of entries",
+     "No – substantive procedures are needed for each material class, whatever the assessed risk"
+    ],
+    "correct": 3,
+    "explanation": "SA 330: irrespective of assessed RoMM, design and perform substantive procedures for each material class of transactions, balance and disclosure.\n📖 ICAI SM Ch 4, Para 7"
+   },
+   {
+    "type": "quiz",
+    "question": "Q4. Item (d): For the fully automated motor claims, R should:",
+    "options": [
+     "Rely on the software and do no testing at all",
+     "Test the operating effectiveness of controls, as substantive procedures alone may not suffice",
+     "Perform only inquiry of the IT staff",
+     "Treat these claims as outside the scope of audit"
+    ],
+    "correct": 1,
+    "explanation": "Highly automated processing with little manual intervention → assertions may not be addressable by substantive procedures alone → test controls.\n📖 ICAI SM Ch 4, Para 2.2.2"
+   },
+   {
+    "type": "quiz",
+    "question": "Q5. Item (e): Which step belongs to the RISK ASSESSMENT phase of a risk-based audit?",
+    "options": [
+     "Identifying significant risks that need special audit consideration",
+     "Performing tests of details on claims paid",
+     "Deciding the wording of the auditor's report",
+     "Performing substantive analytical procedures on premium"
+    ],
+    "correct": 0,
+    "explanation": "Risk assessment phase: acceptance, planning, understanding business, assessing design of controls, assessing RoMM, identifying significant risks.\n📖 ICAI SM Ch 4, Para 2.2.1"
+   }
+  ],
+  "evening": "✅ <b>CA FINAL AUDIT – Day 26 Answers</b>\n\n📚 <b>Ch 4 Materiality, Risk Assessment &amp; Internal Control – Assertions, deviations from controls &amp; the risk-based audit approach</b>\n\n━━━━━━━━━━━━━━\n\n<b>Q1  ➜  Answer (C)</b>\n✔️ <b>Control risk – and so RoMM – may need revision, with changes to planned substantive procedures</b>\n\nEvaluation of internal controls influences the assessment of RoMM, which includes control risk. Half of the tested appointments violated delegated powers – controls are not operating effectively. Such deviations may lead R to conclude that the control risk assessment needs revision, which revises RoMM and may change the nature, timing and extent of planned substantive procedures. It is not an automatic qualification.\n\n📖 <i>ICAI SM (May 27), Ch 4, Para 2.2.2 (TYU 1)</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q2  ➜  Answer (A)</b>\n✔️ <b>Cut-off</b>\n\nSA 315 assertions about classes of transactions include occurrence, completeness, accuracy, cut-off and classification. Cut-off means transactions are recorded in the correct accounting period. Claims settled in April but booked in March breach cut-off. Existence and rights and obligations are assertions about account balances; classification is about the proper accounts.\n\n📖 <i>ICAI SM (May 27), Ch 4, Para 1.2</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q3  ➜  Answer (D)</b>\n✔️ <b>No – substantive procedures are needed for each material class, whatever the assessed risk</b>\n\nIn a risk-based audit, more resources go to high-risk areas, but SA 330 requires that, irrespective of the assessed risks of material misstatement, the auditor designs and performs substantive procedures for each material class of transactions, account balance and disclosure. Low risk reduces the extent of work – it does not remove it, and effective controls do not replace all substantive work. 100% checking is not required.\n\n📖 <i>ICAI SM (May 27), Ch 4, Para 7</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q4  ➜  Answer (B)</b>\n✔️ <b>Test the operating effectiveness of controls, as substantive procedures alone may not suffice</b>\n\nIn the risk response phase, one matter to consider is assertions that cannot be addressed by substantive procedures alone – this can occur where there is highly automated processing with little or no manual intervention. SA 330 then requires tests of controls. Inquiry alone is not enough, and automated systems are not exempt from audit.\n\n📖 <i>ICAI SM (May 27), Ch 4, Para 2.2.2</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q5  ➜  Answer (A)</b>\n✔️ <b>Identifying significant risks that need special audit consideration</b>\n\nRBA has three phases. Risk assessment: client acceptance/continuance, planning, risk assessment procedures, assessing design and implementation of controls, assessing RoMM, identifying significant risks, and communicating material weaknesses. Risk response: tests of controls and substantive procedures (tests of details, analytical procedures). Reporting: evaluating evidence, forming the opinion and wording the report.\n\n📖 <i>ICAI SM (May 27), Ch 4, Para 2.2.1</i>",
+  "traps": [
+   "Deviations from laid-down controls → revise control risk → revise RoMM → change NTE of substantive work.",
+   "Cut-off = correct period; Classification = correct account; Existence is for balances.",
+   "SA 330: substantive procedures for every MATERIAL class, balance and disclosure – whatever the risk.",
+   "Highly automated, no manual touch → substantive alone may not suffice → test controls.",
+   "RBA phases: Risk assessment → Risk response → Reporting."
+  ],
+  "remember": "Deviations → Revise CR · RMM · NTE | Assertions → Occurrence · Completeness · Accuracy · Cut-off · Classification | RBA → Assess · Respond · Report"
+ },
+ {
+  "day": 27,
+  "date": "2026-12-31",
+  "subject": "Audit",
+  "morning": [
+   {
+    "type": "text",
+    "text": "🟩 <b>CA FINAL AUDIT – Daily MCQ | Day 27</b>\n\n📚 <b>Ch 4 Materiality, Risk Assessment &amp; Internal Control – Internal control – scope, limitations, tests of control &amp; structure</b>\n\n👇 Read the case below, then answer the 5 quiz polls.\n\n🎯 Vote once and see instantly if you are right – only you can see your answer. Tap 💡 for why.\n\n⏰ Full answers at <b>4:00 PM</b>"
+   },
+   {
+    "type": "text",
+    "text": "📝 <b>Case Scenario</b>\n\nCA Divya audits Kaveri Textiles Ltd. for FY 2025-26. Kaveri has a detailed internal control manual approved by its board.\n\n<b>(a)</b>  Kaveri's MD says: \"Our controls are so well designed that they give absolute assurance. You need not test them.\"\n\n<b>(b)</b>  Two senior employees together bypassed the rule that every payment above ₹5 lakh needs two signatures.\n\n<b>(c)</b>  Divya observed segregation of duties at the cash counter on one visit in November.\n\n<b>(d)</b>  Divya assessed control risk for sales as low and wants to rely on controls.\n\n<b>(e)</b>  Kaveri also has quality control, time-and-motion studies and pricing policies, which the MD calls administrative controls.\n\n👇 <i>Answer the 5 polls below</i>"
+   },
+   {
+    "type": "quiz",
+    "question": "Q1. Item (a): Is the MD's claim correct?",
+    "options": [
+     "Yes – a well-designed system gives absolute assurance",
+     "Yes – if the internal auditor certifies the system",
+     "No – internal control, however effective, gives only reasonable assurance",
+     "No – internal control gives no assurance at all"
+    ],
+    "correct": 2,
+    "explanation": "IC gives reasonable, not absolute, assurance because of inherent limitations: cost-benefit, human error, collusion, management override.\n📖 ICAI SM Ch 4, Para 3.3.1"
+   },
+   {
+    "type": "quiz",
+    "question": "Q2. Item (b): The two employees bypassing the two-signature rule is an example of:",
+    "options": [
+     "Management's cost-benefit consideration",
+     "Controls not directed at unusual transactions",
+     "Human error due to carelessness",
+     "Circumvention of controls through collusion"
+    ],
+    "correct": 3,
+    "explanation": "Collusion among employees (or with outsiders) can circumvent controls – an inherent limitation of internal control.\n📖 ICAI SM Ch 4, Para 3.3.1"
+   },
+   {
+    "type": "quiz",
+    "question": "Q3. Item (c): What does Divya's one-time observation of the cash counter prove?",
+    "options": [
+     "Only that the control worked at that point of time – she needs other tests for the rest of the year",
+     "That the control worked throughout the year",
+     "Nothing – observation is not a test of control",
+     "Enough, if management confirms it in writing"
+    ],
+    "correct": 0,
+    "explanation": "Evidence from observation relates only to the point in time when observed; supplement with tests covering other periods.\n📖 ICAI SM Ch 4, Para 3"
+   },
+   {
+    "type": "quiz",
+    "question": "Q4. Item (d): Having assessed control risk as low, Divya must:",
+    "options": [
+     "Do no tests, since control risk is already assessed as low",
+     "Obtain evidence through tests of control – the lower the assessment, the more evidence she needs",
+     "Test controls only if control risk is assessed as high",
+     "Rely on last year's control testing without any update"
+    ],
+    "correct": 1,
+    "explanation": "Evidence through tests of control is needed to support any control-risk assessment below high; lower assessment → more evidence.\n📖 ICAI SM Ch 4, Para 3"
+   },
+   {
+    "type": "quiz",
+    "question": "Q5. Item (e): How should Divya treat Kaveri's administrative controls?",
+    "options": [
+     "Evaluate every administrative control in full",
+     "Ignore all administrative controls in a financial audit",
+     "Evaluate only those administrative controls that bear on the reliability of financial records",
+     "Report on their efficiency in her audit report"
+    ],
+    "correct": 2,
+    "explanation": "Administrative controls have only a remote link to financial records; the auditor evaluates only those bearing on their reliability.\n📖 ICAI SM Ch 4, Para 3.2"
+   }
+  ],
+  "evening": "✅ <b>CA FINAL AUDIT – Day 27 Answers</b>\n\n📚 <b>Ch 4 Materiality, Risk Assessment &amp; Internal Control – Internal control – scope, limitations, tests of control &amp; structure</b>\n\n━━━━━━━━━━━━━━\n\n<b>Q1  ➜  Answer (C)</b>\n✔️ <b>No – internal control, however effective, gives only reasonable assurance</b>\n\nInternal control, no matter how effective, provides only reasonable assurance about achieving operational, financial reporting and compliance objectives. Inherent limitations include cost-benefit decisions, controls not aimed at unusual transactions, human error, collusion, management override and manipulation of estimates. So the auditor still tests controls he intends to rely on.\n\n📖 <i>ICAI SM (May 27), Ch 4, Para 3.3.1</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q2  ➜  Answer (D)</b>\n✔️ <b>Circumvention of controls through collusion</b>\n\nOne inherent limitation of internal control is the possibility of circumvention through collusion with employees or with parties outside the entity. Two people acting together defeat a dual-signature control. Cost-benefit, unusual transactions and human error are other limitations, but they do not describe deliberate joint bypassing.\n\n📖 <i>ICAI SM (May 27), Ch 4, Para 3.3.1</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q3  ➜  Answer (A)</b>\n✔️ <b>Only that the control worked at that point of time – she needs other tests for the rest of the year</b>\n\nThe auditor may obtain evidence about segregation of duties by observation or inquiry. But evidence from observation pertains only to the point in time at which the procedure was applied. The auditor may therefore supplement it with other tests of control that give evidence about other periods. He also considers whether controls were in use throughout the period.\n\n📖 <i>ICAI SM (May 27), Ch 4, Para 3</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q4  ➜  Answer (B)</b>\n✔️ <b>Obtain evidence through tests of control – the lower the assessment, the more evidence she needs</b>\n\nThe auditor should obtain audit evidence through tests of control to support any assessment of control risk which is less than high. The lower the assessment of control risk, the more evidence he should obtain that the systems are suitably designed and operating effectively. If control risk is high, he does not rely on controls and does more substantive work instead.\n\n📖 <i>ICAI SM (May 27), Ch 4, Para 3</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q5  ➜  Answer (C)</b>\n✔️ <b>Evaluate only those administrative controls that bear on the reliability of financial records</b>\n\nThe scope of internal control extends beyond accounting controls to administrative controls such as quality control, time and motion study, pricing policies and budgetary control. In a financial audit, the auditor is primarily concerned with controls bearing on FS assertions. Administrative controls have only a remote relationship with financial records, so he evaluates only those that bear on their reliability (e.g. production statistics used in analytical procedures).\n\n📖 <i>ICAI SM (May 27), Ch 4, Para 3.2</i>",
+  "traps": [
+   "IC = reasonable assurance only. Limitations: cost-benefit, unusual transactions, human error, collusion, override.",
+   "Two people jointly bypassing a control = collusion, not human error.",
+   "Observation = evidence at a point of time only; cover the rest of the period with other tests.",
+   "Control risk below high → tests of control needed; lower CR → more evidence.",
+   "Administrative controls → evaluate only those affecting reliability of financial records."
+  ],
+  "remember": "IC → Reasonable assurance | Limits → Cost · Unusual · Error · Collusion · Override | Tests → Point-in-time · Lower CR = More evidence | Scope → Accounting + relevant administrative"
+ },
+ {
+  "day": 28,
+  "date": "2027-01-01",
+  "subject": "Audit",
+  "morning": [
+   {
+    "type": "text",
+    "text": "🟩 <b>CA FINAL AUDIT – Daily MCQ | Day 28</b>\n\n📚 <b>Ch 4 Materiality, Risk Assessment &amp; Internal Control – Components of internal control – which component is it?</b>\n\n👇 Read the case below, then answer the 5 quiz polls.\n\n🎯 Vote once and see instantly if you are right – only you can see your answer. Tap 💡 for why.\n\n⏰ Full answers at <b>4:00 PM</b>"
+   },
+   {
+    "type": "text",
+    "text": "📝 <b>Case Scenario</b>\n\nVayu Appliances Ltd. makes home appliances. CA Mehul, the statutory auditor for FY 2025-26, is studying its internal control.\n\n<b>(a)</b>  Every quarter, budgeted sales targets are compared with actual sales. Product heads who miss targets must explain why and say how they will make up the shortfall.\n\n<b>(b)</b>  Vayu recruits staff with emphasis on integrity and past performance, runs training programmes and promotes people through periodic appraisals.\n\n<b>(c)</b>  This year Vayu replaced its accounting software with a new ERP, entered two foreign markets and grew rapidly. Management studies how these changes create new risks to financial reporting.\n\n<b>(d)</b>  The ERP runs edit checks on input data and numerical sequence checks on invoices. Separately, only the IT head can change programs.\n\n<b>(e)</b>  The CFO checks every month whether bank reconciliations are being prepared on time, and internal auditors check sales staff's compliance with contract terms.\n\n👇 <i>Answer the 5 polls below</i>"
+   },
+   {
+    "type": "quiz",
+    "question": "Q1. Item (a): The quarterly budget-vs-actual review belongs to which component?",
+    "options": [
+     "Monitoring of controls",
+     "Control environment",
+     "Entity's risk assessment process",
+     "Control activities – performance reviews"
+    ],
+    "correct": 3,
+    "explanation": "Reviews of actual vs budget with investigation and corrective action = performance reviews, a type of control activity (ICAI TYU 4).\n📖 ICAI SM Ch 4, Para 4.3"
+   },
+   {
+    "type": "quiz",
+    "question": "Q2. Item (b): Vayu's recruitment, training and promotion policies are part of:",
+    "options": [
+     "Control activities – physical controls",
+     "Control environment – human resource policies and practices",
+     "Information system and communication",
+     "Monitoring of controls"
+    ],
+    "correct": 1,
+    "explanation": "HR policies (recruiting for integrity, training, appraisal-based promotions) are an element of the control environment.\n📖 ICAI SM Ch 4, Para 4.1"
+   },
+   {
+    "type": "quiz",
+    "question": "Q3. Item (c): Management's study of risks from the new ERP, foreign markets and rapid growth is part of:",
+    "options": [
+     "The entity's risk assessment process",
+     "Control activities – information processing",
+     "Monitoring of controls",
+     "Control environment – organisational structure"
+    ],
+    "correct": 0,
+    "explanation": "New IT systems, foreign operations and rapid growth are listed circumstances in which risks arise or change – addressed by the entity's risk assessment process.\n📖 ICAI SM Ch 4, Para 4.2"
+   },
+   {
+    "type": "quiz",
+    "question": "Q4. Item (d): The ERP's edit checks and numerical sequence checks are:",
+    "options": [
+     "General IT controls",
+     "Physical controls",
+     "Application controls",
+     "Monitoring of controls"
+    ],
+    "correct": 2,
+    "explanation": "Application controls apply to individual applications: edit checks, sequence checks, arithmetic checks. Program-change and access controls are general IT controls.\n📖 ICAI SM Ch 4, Para 4.3"
+   },
+   {
+    "type": "quiz",
+    "question": "Q5. Item (e): The CFO's check on bank reconciliations and internal audit's check on sales terms are part of:",
+    "options": [
+     "Control activities – segregation of duties",
+     "Information system and communication",
+     "Entity's risk assessment process",
+     "Monitoring of controls"
+    ],
+    "correct": 3,
+    "explanation": "Monitoring = checking that controls keep operating as intended over time, e.g. reviewing timely bank reconciliations; internal audit evaluations.\n📖 ICAI SM Ch 4, Para 4.5"
+   }
+  ],
+  "evening": "✅ <b>CA FINAL AUDIT – Day 28 Answers</b>\n\n📚 <b>Ch 4 Materiality, Risk Assessment &amp; Internal Control – Components of internal control – which component is it?</b>\n\n━━━━━━━━━━━━━━\n\n<b>Q1  ➜  Answer (D)</b>\n✔️ <b>Control activities – performance reviews</b>\n\nControl activities include performance reviews: reviews and analyses of actual performance versus budgets, forecasts and prior periods, relating different sets of data, and investigative and corrective action. ICAI's answer to the budgeted sales case is 'control activities – performance reviews'. Monitoring concerns whether controls themselves keep operating as intended.\n\n📖 <i>ICAI SM (May 27), Ch 4, Para 4.3</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q2  ➜  Answer (B)</b>\n✔️ <b>Control environment – human resource policies and practices</b>\n\nThe control environment includes integrity and ethical values, commitment to competence, participation of TCWG, management's philosophy and operating style, organisational structure, assignment of authority and responsibility, and human resource policies and practices. Standards for recruiting, training and appraisal-based promotion show the entity's commitment to competent and trustworthy people.\n\n📖 <i>ICAI SM (May 27), Ch 4, Para 4.1</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q3  ➜  Answer (A)</b>\n✔️ <b>The entity's risk assessment process</b>\n\nThe entity's risk assessment process covers how management identifies business risks relevant to financial reporting, estimates their significance and likelihood, and decides on responses. Risks can arise or change due to changes in operating environment, new personnel, new information systems, rapid growth, new technology, new products, restructurings, expanded foreign operations and new accounting pronouncements (ICAI TYK Q14).\n\n📖 <i>ICAI SM (May 27), Ch 4, Para 4.2</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q4  ➜  Answer (C)</b>\n✔️ <b>Application controls</b>\n\nInformation processing controls are of two types. Application controls apply to processing individual applications – e.g. arithmetical accuracy checks, edit checks of input data, numerical sequence checks and follow-up of exception reports. General IT controls relate to many applications – e.g. program change controls and access restrictions (like only the IT head changing programs).\n\n📖 <i>ICAI SM (May 27), Ch 4, Para 4.3</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q5  ➜  Answer (D)</b>\n✔️ <b>Monitoring of controls</b>\n\nMonitoring of controls includes considering whether controls are operating as intended and modified for changed conditions – e.g. management's review of whether bank reconciliations are prepared on time and internal auditors' evaluation of sales personnel's compliance with terms of sales contracts. Without monitoring, staff may stop preparing reconciliations.\n\n📖 <i>ICAI SM (May 27), Ch 4, Para 4.5</i>",
+  "traps": [
+   "Budget vs actual + corrective action = Control activities (performance reviews), not monitoring.",
+   "HR policies, integrity, competence, TCWG, philosophy, structure = Control environment.",
+   "New ERP / foreign markets / rapid growth → risks arise or change → Entity's risk assessment process.",
+   "Edit & sequence checks = application controls; program change & access = general IT controls.",
+   "Checking that controls keep working (bank reco review, IA evaluations) = Monitoring."
+  ],
+  "remember": "5 Components → Environment · Risk assessment · Information & communication · Control activities · Monitoring | Activities → Performance reviews · Information processing · Physical · Segregation"
+ },
+ {
+  "day": 29,
+  "date": "2027-01-02",
+  "subject": "Audit",
+  "morning": [
+   {
+    "type": "text",
+    "text": "🟩 <b>CA FINAL AUDIT – Daily MCQ | Day 29</b>\n\n📚 <b>Ch 4 Materiality, Risk Assessment &amp; Internal Control – Internal check system &amp; review of internal controls</b>\n\n👇 Read the case below, then answer the 5 quiz polls.\n\n🎯 Vote once and see instantly if you are right – only you can see your answer. Tap 💡 for why.\n\n⏰ Full answers at <b>4:00 PM</b>"
+   },
+   {
+    "type": "text",
+    "text": "📝 <b>Case Scenario</b>\n\nMahi Leather Ltd. has made leather goods for 12 years. You are its internal auditor; CA Kunal is its statutory auditor for the fourth year.\n\n<b>(a)</b>  Mr. Sumit, head of procurement, places orders, receives goods and approves supplier payments. Nobody reviews his work.\n\n<b>(b)</b>  Mr. Abhishek, the store manager, holds the inventory and also maintains the inventory records.\n\n<b>(c)</b>  Finance manager Mr. Krishna has done the same job for 7 years and has not taken leave in that time.\n\n<b>(d)</b>  Kunal is unsure how much review of internal controls he needs in his fourth year.\n\n<b>(e)</b>  Kunal finds control over cash weak. Cash is physically verified every year on 31 March, which all staff know.\n\n👇 <i>Answer the 5 polls below</i>"
+   },
+   {
+    "type": "quiz",
+    "question": "Q1. Item (a): Mr. Sumit's role violates which condition of a good internal check system?",
+    "options": [
+     "Staff duties should be rotated from time to time",
+     "No single person should have complete control over an important aspect of the business",
+     "Every staff member should take leave once a year",
+     "Mechanical devices should be used to prevent loss of cash"
+    ],
+    "correct": 1,
+    "explanation": "Purchasing + receiving + approving payments with no review = one person controlling a full transaction (ICAI's ROPE/AMRO case).\n📖 ICAI SM Ch 4, Para 4.5 (Internal check)"
+   },
+   {
+    "type": "quiz",
+    "question": "Q2. Item (b): Mr. Abhishek's dual role violates the condition that:",
+    "options": [
+     "Inventory taking should be done by staff of several sections",
+     "Budgetary control should be exercised",
+     "Financial powers should be distributed judiciously",
+     "Persons with physical custody of assets must not have access to the books"
+    ],
+    "correct": 3,
+    "explanation": "Custody of inventory + keeping inventory records = custody and recording in one hand.\n📖 ICAI SM Ch 4, Para 4.5 (Internal check)"
+   },
+   {
+    "type": "quiz",
+    "question": "Q3. Item (c): Rotating Mr. Krishna's duties would mainly ensure that:",
+    "options": [
+     "A fraud or error by one person does not stay undetected for long",
+     "Every employee learns all the jobs in the company",
+     "Salary costs of the finance team fall",
+     "The statutory auditor need not test finance controls"
+    ],
+    "correct": 0,
+    "explanation": "Rotation: fraud/error doesn't remain undetected long, no vested interest develops, work stays up to date.\n📖 ICAI SM Ch 4, Para 3.4.1"
+   },
+   {
+    "type": "quiz",
+    "question": "Q4. Item (d): In his fourth year, Kunal's review of internal controls should be:",
+    "options": [
+     "None – a review is needed only in the first year",
+     "A full comprehensive review every year without exception",
+     "A review of changes since last year, with a comprehensive review at intervals of about 3 years",
+     "Replaced fully by the internal auditor's review"
+    ],
+    "correct": 2,
+    "explanation": "Continuing auditor may review only changes, but a comprehensive review should be made at an interval of, say, 3 years.\n📖 ICAI SM Ch 4, Para 5"
+   },
+   {
+    "type": "quiz",
+    "question": "Q5. Item (e): Given weak control over cash, Kunal should plan:",
+    "options": [
+     "A surprise cash count – more useful if done just after the routine 31 March count",
+     "A cash count only on 31 March, as staff expect",
+     "No cash count, as the weakness will be reported anyway",
+     "A certificate from the cashier instead of a count"
+    ],
+    "correct": 0,
+    "explanation": "Routine verification is known to staff → surprise count on a day before or after it; more useful after the routine count.\n📖 ICAI SM Ch 4, Para 5"
+   }
+  ],
+  "evening": "✅ <b>CA FINAL AUDIT – Day 29 Answers</b>\n\n📚 <b>Ch 4 Materiality, Risk Assessment &amp; Internal Control – Internal check system &amp; review of internal controls</b>\n\n━━━━━━━━━━━━━━\n\n<b>Q1  ➜  Answer (B)</b>\n✔️ <b>No single person should have complete control over an important aspect of the business</b>\n\nA general condition of internal check is that no single person should have complete control over any important aspect of the business operation, and every employee's action should come under review of another person. Sumit controls the whole procurement cycle without oversight – ICAI treats this as a violation of exactly this condition.\n\n📖 <i>ICAI SM (May 27), Ch 4, Para 4.5 (Internal check)</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q2  ➜  Answer (D)</b>\n✔️ <b>Persons with physical custody of assets must not have access to the books</b>\n\nOne condition of internal check is that persons having physical custody of assets must not be permitted to have access to the books of accounts. A store manager who holds stock and also writes the stock records can conceal shortages. ICAI's answer to the ROPE case identifies this violation.\n\n📖 <i>ICAI SM (May 27), Ch 4, Para 4.5 (Internal check)</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q3  ➜  Answer (A)</b>\n✔️ <b>A fraud or error by one person does not stay undetected for long</b>\n\nPeriodic rotation of duties ensures that if a fraud or error is committed, it does not remain undetected for long; that no one develops a vested interest by holding a position too long; and that work is kept up to date, since employees know others will review it. Internal check also requires that staff take leave at least once a year.\n\n📖 <i>ICAI SM (May 27), Ch 4, Para 3.4.1</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q4  ➜  Answer (C)</b>\n✔️ <b>A review of changes since last year, with a comprehensive review at intervals of about 3 years</b>\n\nIf the auditor, through his continuing relationship, already knows the features and efficacy of internal controls, he may review just the changes in the intervening period. However, a comprehensive review must be made at an interval of, say, 3 years. Timing of the review is a matter of the auditor's judgment, ordinarily as a distinct phase before finalising the audit programme.\n\n📖 <i>ICAI SM (May 27), Ch 4, Para 5</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q5  ➜  Answer (A)</b>\n✔️ <b>A surprise cash count – more useful if done just after the routine 31 March count</b>\n\nReview of internal control helps the auditor locate weaknesses and adjust the audit programme. ICAI's example: where cash and investments are routinely verified at period end and staff know it, a weakness calls for a surprise cash count or investment verification on a day preceding or succeeding the routine verification – a surprise check being more useful after the routine verification is over.\n\n📖 <i>ICAI SM (May 27), Ch 4, Para 5</i>",
+  "traps": [
+   "One person controlling a full transaction cycle = violation of 'no single person' condition.",
+   "Custodian of assets must not keep the books of those assets.",
+   "Rotation + annual leave → frauds surface; no vested interest.",
+   "Continuing audit: review changes; comprehensive review about every 3 years.",
+   "Weak cash control → surprise count, best just after the routine count."
+  ],
+  "remember": "Internal check → No single control · Review by another · Rotation · Leave · Custody ≠ Records | Review → Changes yearly · Full every ~3 yrs | Weakness → Surprise checks"
+ },
+ {
+  "day": 30,
+  "date": "2027-01-03",
+  "subject": "Audit",
+  "morning": [
+   {
+    "type": "text",
+    "text": "🟩 <b>CA FINAL AUDIT – Daily MCQ | Day 30</b>\n\n📚 <b>Ch 4 Materiality, Risk Assessment &amp; Internal Control – ICQ, check list, flow chart &amp; reporting weaknesses (SA 265)</b>\n\n👇 Read the case below, then answer the 5 quiz polls.\n\n🎯 Vote once and see instantly if you are right – only you can see your answer. Tap 💡 for why.\n\n⏰ Full answers at <b>4:00 PM</b>"
+   },
+   {
+    "type": "text",
+    "text": "📝 <b>Case Scenario</b>\n\nCA Chintan is auditing Super Ltd. for FY 2025-26 – his first year as its auditor.\n\n<b>(a)</b>  Chintan wonders whether to issue an internal control questionnaire (ICQ) this year and in later years.\n\n<b>(b)</b>  His staff will fill a check list on the cashier's duties, while Super's executives will answer the ICQ.\n\n<b>(c)</b>  He wants a graphic, bird's-eye view of how purchase documents are raised, copied, authorised, filed and finally disposed of.\n\n<b>(d)</b>  He finds that transactions in which management is financially interested are not scrutinised by those charged with governance, and that some assets are exposed to loss. He concludes these are significant deficiencies.\n\n<b>(e)</b>  He is drafting a letter of weakness to management on cash handling, inventory and authorisation weaknesses.\n\n👇 <i>Answer the 5 polls below</i>"
+   },
+   {
+    "type": "quiz",
+    "question": "Q1. Item (a): Regarding the ICQ, Chintan should:",
+    "options": [
+     "Skip it, as the previous auditor's ICQ is enough",
+     "Issue it now; in later years get changes confirmed, and re-issue about every third year",
+     "Issue a fresh ICQ every year without exception",
+     "Issue it only if he already suspects weak controls"
+    ],
+    "correct": 1,
+    "explanation": "First year: ICQ necessary. Later: client confirms changes; good practice to re-issue every third year even without change.\n📖 ICAI SM Ch 4, Para 6.1.1"
+   },
+   {
+    "type": "quiz",
+    "question": "Q2. Item (b): Which statement on ICQ vs check list is correct?",
+    "options": [
+     "ICQ is answered by the auditor's staff; a check list by executives",
+     "A 'No' in an ICQ automatically shows the weakness is material",
+     "ICQ is usually answered by company executives; a check list by the auditor's staff",
+     "A check list has far more detailed questions than an ICQ"
+    ],
+    "correct": 2,
+    "explanation": "ICQ: many detailed questions, answered by executives; 'No' shows weakness but not its significance. Check list: main control objectives, answered by auditor/staff.\n📖 ICAI SM Ch 4, Para 6.1.2"
+   },
+   {
+    "type": "quiz",
+    "question": "Q3. Item (c): For a graphic view of the flow of purchase documents, the best technique is:",
+    "options": [
+     "Flow chart",
+     "Internal control questionnaire",
+     "Check list",
+     "Management representation letter"
+    ],
+    "correct": 0,
+    "explanation": "Flow chart = graphic, bird's-eye view: where documents are raised, copies, stages, distribution, authorisation, filing, disposal.\n📖 ICAI SM Ch 4, Para 6.1.3"
+   },
+   {
+    "type": "quiz",
+    "question": "Q4. Item (d): How must Chintan communicate the significant deficiencies?",
+    "options": [
+     "Orally to the CFO only",
+     "Only through a qualification in the auditor's report",
+     "In writing to the shareholders at the AGM",
+     "In writing to TCWG on a timely basis, and also to management at an appropriate level"
+    ],
+    "correct": 3,
+    "explanation": "SA 265: significant deficiencies → in writing to TCWG, timely; also to management at an appropriate level (unless inappropriate).\n📖 ICAI SM Ch 4, Para 7 (SA 265)"
+   },
+   {
+    "type": "quiz",
+    "question": "Q5. Item (e): Which point should Chintan include in his letter of weakness?",
+    "options": [
+     "That he certifies all other controls as effective",
+     "That his examination was not designed to determine the adequacy of internal control for management",
+     "That the letter replaces any qualification in his audit report",
+     "That management alone will be liable for any future fraud"
+    ],
+    "correct": 1,
+    "explanation": "Letter must say it covers only weaknesses noticed during the audit and the audit was not designed to assess IC adequacy for management.\n📖 ICAI SM Ch 4, Para 7"
+   }
+  ],
+  "evening": "✅ <b>CA FINAL AUDIT – Day 30 Answers</b>\n\n📚 <b>Ch 4 Materiality, Risk Assessment &amp; Internal Control – ICQ, check list, flow chart &amp; reporting weaknesses (SA 265)</b>\n\n━━━━━━━━━━━━━━\n\n<b>Q1  ➜  Answer (B)</b>\n✔️ <b>Issue it now; in later years get changes confirmed, and re-issue about every third year</b>\n\nFor the first year of engagement, issuing a questionnaire is necessary. In subsequent years, the auditor may ask the client to confirm whether the business or control system has changed and note changes in the questionnaire. Even without change, it is good practice to issue a questionnaire, say, every third year – to catch unnoticed changes and keep the client control-conscious.\n\n📖 <i>ICAI SM (May 27), Ch 4, Para 6.1.1</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q2  ➜  Answer (C)</b>\n✔️ <b>ICQ is usually answered by company executives; a check list by the auditor's staff</b>\n\nDifferences: (1) an ICQ has a large number of detailed questions, while a check list covers questions on the main control objective; (2) ICQ questions are usually answered by company executives, check list questions by the auditor or his staff; (3) a 'No' in an ICQ indicates a weakness, but its significance is not revealed automatically – a check list needs a specific statement where a weakness may be material.\n\n📖 <i>ICAI SM (May 27), Ch 4, Para 6.1.2</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q3  ➜  Answer (A)</b>\n✔️ <b>Flow chart</b>\n\nA flow chart is a graphic presentation of internal controls, normally drawn section-wise. It gives a bird's-eye view and can show at what point a document is raised or received, the number of copies, intermediate stages, distribution, checking/authorisation, filing and final disposal. It is the most concise way to present controls, but needs sound knowledge of control requirements.\n\n📖 <i>ICAI SM (May 27), Ch 4, Para 6.1.3</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q4  ➜  Answer (D)</b>\n✔️ <b>In writing to TCWG on a timely basis, and also to management at an appropriate level</b>\n\nSA 265 requires the auditor to communicate in writing significant deficiencies in internal control identified during the audit to those charged with governance on a timely basis. He also communicates to management at an appropriate level, in writing, the significant deficiencies (unless inappropriate to communicate directly to management), and other deficiencies of sufficient importance. The communication includes a description and potential effects plus context (ICAI's LAL Ltd. case).\n\n📖 <i>ICAI SM (May 27), Ch 4, Para 7 (SA 265)</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q5  ➜  Answer (B)</b>\n✔️ <b>That his examination was not designed to determine the adequacy of internal control for management</b>\n\nA letter of weakness lists the weak areas and suggests improvements; states that it discusses only weaknesses that came to the auditor's attention and that his examination was not designed to determine the adequacy of internal control for management; serves as a reference for management; and may help minimise the auditor's liability (Re S.P. Catterson). It does not absolve him from qualifying the report where needed.\n\n📖 <i>ICAI SM (May 27), Ch 4, Para 7</i>",
+  "traps": [
+   "ICQ: must in year 1; later confirm changes; re-issue about every 3rd year.",
+   "ICQ → executives answer, detailed; check list → auditor's staff, main objectives.",
+   "Flow chart → graphic bird's-eye view of document flow, section-wise.",
+   "SA 265: significant deficiencies → WRITING → TCWG (timely) + management.",
+   "Letter of weakness never replaces a qualification; it states the audit was not designed to assess IC."
+  ],
+  "remember": "Techniques → ICQ · Check list · Flow chart | SA 265 → Writing · TCWG · Management · Description + Effects + Context | Letter → Weaknesses noticed · Suggestions · Limits"
  }
 ]
