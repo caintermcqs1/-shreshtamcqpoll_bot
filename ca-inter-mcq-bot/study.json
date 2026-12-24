@@ -526,5 +526,101 @@
    "body": "• Step 1: finish opening WIP – 1,000 × 40% = 400.\n• Step 2: units started and finished – 8,000 − 1,000 = 7,000.\n• Step 3: closing WIP – 2,000 × 40% = 800.\n• Equivalent units = 8,200.\n• ⚠️ Watch out: under the average method, take the completed units in full (8,000) + closing WIP.\n• 📖 ICAI Study Material – Process Costing",
    "link": "Linked to today's MCQ: Process – FIFO equivalent units"
   }
+ },
+ "2026-12-28": {
+  "g1": {
+   "format": "Quick Notes",
+   "subject": "Taxation – Income Tax",
+   "title": "House property loss – set-off",
+   "body": "• Old regime: loss from house property can be set off against other heads up to ₹2,00,000 a year.\n• The balance is carried forward for 8 years, only against house property income.\n• Default regime: no set-off against any other head.\n• ⚠️ Watch out: first set off the loss against income from another house property – there is no ₹2 lakh limit there.\n• 📖 Income-tax Act – Sec 71(3A) and 71B, A.Y. 2026-27",
+   "link": "Linked to today's MCQ: House property loss – set-off"
+  },
+  "g2": {
+   "format": "Quick Notes",
+   "subject": "Auditing & Ethics",
+   "title": "SA 706 – Emphasis of Matter",
+   "body": "• Emphasis of Matter – a matter already presented or disclosed properly in the financial statements.\n• Other Matter – a matter NOT in the financial statements, but relevant to understanding the audit or the report.\n• Both are separate paragraphs, and neither modifies the opinion.\n• ⚠️ Watch out: EOM cannot be used in place of a qualified opinion.\n• 📖 SA 706",
+   "link": "Linked to today's MCQ: SA 706 – Emphasis of Matter"
+  }
+ },
+ "2026-12-29": {
+  "g1": {
+   "format": "Quick Notes",
+   "subject": "Advanced Accounting",
+   "title": "AS 3 – Cash equivalents",
+   "body": "• Cash = cash on hand + demand deposits with banks.\n• Cash equivalents = short-term, highly liquid, easily converted into known amounts of cash, with very low risk of change in value.\n• Purchase or sale of cash equivalents is not a cash flow – it is part of cash management.\n• ⚠️ Watch out: equity shares are not cash equivalents, as their value can change.\n• 📖 AS 3 – Cash Flow Statements",
+   "link": "Linked to today's MCQ: AS 3 – Cash equivalents"
+  },
+  "g2": {
+   "format": "Quick Notes",
+   "subject": "Cost & Management Accounting",
+   "title": "Labour rate variance",
+   "body": "• LRV = (Standard rate − Actual rate) × Actual hours paid = (20 − 22) × 1,000 = ₹2,000 Adverse.\n• Labour efficiency variance = (Standard hours for actual output − Actual hours worked) × Standard rate.\n• Idle time variance = Idle hours × Standard rate – always adverse.\n• ⚠️ Watch out: hours PAID for the rate variance, hours WORKED for the efficiency variance.\n• 📖 ICAI Study Material – Standard Costing",
+   "link": "Linked to today's MCQ: Labour rate variance"
+  }
+ },
+ "2026-12-30": {
+  "g1": {
+   "format": "Quick Notes",
+   "subject": "Taxation – Income Tax",
+   "title": "Sec 80G – 100% without limit",
+   "body": "• 100% without limit: PM's National Relief Fund, National Defence Fund, PM CARES Fund and similar notified funds.\n• For donations with a qualifying limit, the limit is 10% of adjusted gross total income.\n• Cash donation above ₹2,000 gets no deduction.\n• ⚠️ Watch out: 80G is allowed only under the old regime. Donations in kind do not qualify.\n• 📖 Income-tax Act – Sec 80G, A.Y. 2026-27",
+   "link": "Linked to today's MCQ: Sec 80G – 100% without limit"
+  },
+  "g2": {
+   "format": "Quick Notes",
+   "subject": "Financial Management",
+   "title": "ADR vs GDR",
+   "body": "• ADR – issued in the US, in US dollars.\n• GDR – issued in markets outside the US, such as London or Luxembourg.\n• IDR – issued in India, in rupees, by a foreign company.\n• ⚠️ Watch out: a depository receipt stands for shares of the company; an FCCB is a bond that can be converted into shares.\n• 📖 ICAI Study Material – Types of Financing",
+   "link": "Linked to today's MCQ: ADR vs GDR"
+  }
+ },
+ "2026-12-31": {
+  "g1": {
+   "format": "Quick Notes",
+   "subject": "Taxation – GST",
+   "title": "Place of supply – Immovable property",
+   "body": "• Supplier and recipient both in India → place of supply = where the property is located.\n• Covers architects, interior decorators, estate agents, hotel stay, and halls for functions.\n• Property in more than one State → value is split between those States.\n• ⚠️ Watch out: if the property is outside India, place of supply = location of the recipient.\n• 📖 IGST Act – Sec 12(3)",
+   "link": "Linked to today's MCQ: Place of supply – Immovable property"
+  },
+  "g2": {
+   "format": "Quick Notes",
+   "subject": "Auditing & Ethics",
+   "title": "Bank audit – NPA",
+   "body": "• Term loan: interest or instalment overdue for more than 90 days.\n• Cash credit/overdraft: account is 'out of order' for more than 90 days.\n• Sub-standard: NPA for up to 12 months. Doubtful: sub-standard for 12 months. Loss: loss identified but not fully written off.\n• ⚠️ Watch out: NPA status is decided borrower-wise, not facility-wise.\n• 📖 ICAI Study Material – Audit of Banks",
+   "link": "Linked to today's MCQ: Bank audit – NPA"
+  }
+ },
+ "2027-01-01": {
+  "g1": {
+   "format": "Quick Notes",
+   "subject": "Advanced Accounting",
+   "title": "AS 15 – Actuarial gains and losses",
+   "body": "• Defined contribution plan: expense = contribution due for the year; no actuarial risk for the employer.\n• Defined benefit plan: the employer bears the actuarial and investment risk.\n• Actuarial gains and losses → P&L immediately, in full.\n• ⚠️ Watch out: do not write 'other comprehensive income' in an AS answer – that is Ind AS 19.\n• 📖 AS 15 – Employee Benefits",
+   "link": "Linked to today's MCQ: AS 15 – Actuarial gains and losses"
+  },
+  "g2": {
+   "format": "Quick Notes",
+   "subject": "Cost & Management Accounting",
+   "title": "Flexible budget – fixed element",
+   "body": "• Step 1: Variable cost per 1% = Change in cost ÷ Change in capacity = 15,000 ÷ 25 = ₹600.\n• Step 2: Variable cost at 50% = 600 × 50 = ₹30,000.\n• Step 3: Fixed cost = 50,000 − 30,000 = ₹20,000.\n• Check at 75%: 45,000 + 20,000 = ₹65,000 ✔\n• ⚠️ Watch out: fixed cost stays the same in total, but falls per unit as output rises.\n• 📖 ICAI Study Material – Budgets and Budgetary Control",
+   "link": "Linked to today's MCQ: Flexible budget – fixed element"
+  }
+ },
+ "2027-01-02": {
+  "g1": {
+   "format": "Quick Notes",
+   "subject": "Corporate & Other Laws",
+   "title": "Sec 118 – Minutes",
+   "body": "• Minutes are kept for general meetings, Board meetings, committee meetings and resolutions passed by postal ballot.\n• Time limit: within 30 days of the conclusion of the meeting.\n• Minutes kept as per Sec 118 are evidence of the proceedings recorded in them.\n• ⚠️ Watch out: the chairman may leave out matter that is defamatory, irrelevant or harmful to the company's interests.\n• 📖 Companies Act, 2013 – Sec 118",
+   "link": "Linked to today's MCQ: Sec 118 – Minutes"
+  },
+  "g2": {
+   "format": "Quick Notes",
+   "subject": "Strategic Management",
+   "title": "Value chain – primary activity",
+   "body": "• Primary (5): inbound logistics, operations, outbound logistics, marketing and sales, service.\n• Support (4): procurement, technology development, human resource management, firm infrastructure.\n• Support activities help all the primary activities.\n• ⚠️ Watch out: receiving and storing inputs = inbound logistics; buying them = procurement.\n• 📖 ICAI Study Material – Strategic Analysis: Internal Environment",
+   "link": "Linked to today's MCQ: Value chain – primary activity"
+  }
  }
 }

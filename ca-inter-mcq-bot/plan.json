@@ -6498,5 +6498,869 @@
    }
   ],
   "remember": "Costing: FIFO EU = finish opening WIP + started and finished + closing WIP | Audit: SA 700 – date the report only after evidence is complete | FM: Quick ratio = (CA − inventory) ÷ CL | SM: Benchmarking = compare with best practices"
+ },
+ {
+  "day": 42,
+  "group": "Group 1",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Advanced Accounting",
+    "topic": "Branch – loading",
+    "q": "Goods are invoiced to the branch at cost plus 25%. Goods sent at invoice price ₹1,00,000. Loading included:",
+    "o": [
+     "₹25,000",
+     "₹80,000",
+     "₹20,000",
+     "₹1,25,000"
+    ],
+    "ans": 2,
+    "why": "Cost + 25% means loading = 25/125 = 20% of invoice price. 20% × 1,00,000 = ₹20,000.",
+    "trap": "25% is on cost – on invoice price it becomes 20%.",
+    "source": "Branch Accounting",
+    "exp": "Cost + 25% means loading = 25/125 = 20% of invoice price. 20% × 1,00,000 = ₹20,000."
+   },
+   {
+    "subject": "Corporate & Other Laws",
+    "topic": "Sec 173 – Board meetings",
+    "q": "The maximum gap between two consecutive Board meetings is:",
+    "o": [
+     "120 days",
+     "90 days",
+     "180 days",
+     "60 days"
+    ],
+    "ans": 0,
+    "why": "Sec 173(1): at least four Board meetings a year, with not more than 120 days between two consecutive meetings.",
+    "trap": "The first Board meeting must be held within 30 days of incorporation.",
+    "source": "Companies Act, 2013 – Sec 173",
+    "exp": "Sec 173(1): at least four Board meetings a year, with not more than 120 days between two consecutive meetings."
+   },
+   {
+    "subject": "Taxation – Income Tax",
+    "topic": "House property loss – set-off",
+    "q": "Under the old regime, loss under 'house property' can be set off against other heads in a year up to:",
+    "o": [
+     "₹1,00,000",
+     "No limit",
+     "₹50,000",
+     "₹2,00,000"
+    ],
+    "ans": 3,
+    "why": "Sec 71(3A): set-off against other heads is limited to ₹2 lakh; the balance is carried forward for 8 years against house property income only.",
+    "trap": "Under the default regime, such inter-head set-off is not allowed.",
+    "source": "Income-tax Act – Sec 71(3A), A.Y. 2026-27",
+    "exp": "Sec 71(3A): set-off against other heads is limited to ₹2 lakh; the balance is carried forward for 8 years against house property income only."
+   },
+   {
+    "subject": "Taxation – GST",
+    "topic": "GSTR-3B – Due date",
+    "q": "For a monthly filer (not QRMP), GSTR-3B is due by:",
+    "o": [
+     "11th of the next month",
+     "20th of the next month",
+     "13th of the next month",
+     "Last day of the next month"
+    ],
+    "ans": 1,
+    "why": "GSTR-3B for monthly filers is due on the 20th of the following month. GSTR-1 is due on the 11th.",
+    "trap": "11th is GSTR-1, not GSTR-3B.",
+    "source": "CGST Act, 2017 – Sec 39",
+    "exp": "GSTR-3B for monthly filers is due on the 20th of the following month. GSTR-1 is due on the 11th."
+   }
+  ],
+  "remember": "Accounts: Cost + 25% = 20% of invoice price | Law: Board meetings – at least 4 a year, gap not more than 120 days | Income Tax: HP loss vs other heads – max ₹2 lakh (old regime) | GST: GSTR-1 – 11th; GSTR-3B – 20th (monthly filer)"
+ },
+ {
+  "day": 42,
+  "group": "Group 2",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Cost & Management Accounting",
+    "topic": "Service costing – hospital",
+    "q": "The usual cost unit for a hospital is:",
+    "o": [
+     "Per bed",
+     "Patient-day",
+     "Per doctor",
+     "Tonne-km"
+    ],
+    "ans": 1,
+    "why": "Hospitals commonly use patient-day (or bed-day) as the cost unit.",
+    "trap": "Tonne-km is for goods transport.",
+    "source": "Service costing",
+    "exp": "Hospitals commonly use patient-day (or bed-day) as the cost unit."
+   },
+   {
+    "subject": "Auditing & Ethics",
+    "topic": "SA 706 – Emphasis of Matter",
+    "q": "An Emphasis of Matter paragraph is used for a matter that is:",
+    "o": [
+     "Materially misstated",
+     "Outside the financial statements",
+     "Not disclosed by management",
+     "Appropriately presented or disclosed and fundamental to users' understanding"
+    ],
+    "ans": 3,
+    "why": "SA 706: EOM draws attention to a matter properly presented/disclosed that is fundamental to understanding (e.g. uncertainty of an exceptional lawsuit).",
+    "trap": "An EOM does NOT modify the opinion.",
+    "source": "SA 706",
+    "exp": "SA 706: EOM draws attention to a matter properly presented/disclosed that is fundamental to understanding (e.g. uncertainty of an exceptional lawsuit)."
+   },
+   {
+    "subject": "Financial Management",
+    "topic": "Interest coverage ratio",
+    "q": "EBIT ₹5,00,000; interest ₹1,00,000. Interest coverage ratio:",
+    "o": [
+     "5 times",
+     "4 times",
+     "0.2 times",
+     "6 times"
+    ],
+    "ans": 0,
+    "why": "Interest coverage = EBIT ÷ Interest = 5,00,000 ÷ 1,00,000 = 5 times.",
+    "trap": "Use EBIT (before interest), not EBT.",
+    "source": "Ratio analysis – Coverage",
+    "exp": "Interest coverage = EBIT ÷ Interest = 5,00,000 ÷ 1,00,000 = 5 times."
+   },
+   {
+    "subject": "Strategic Management",
+    "topic": "Premise control",
+    "q": "Strategic control that checks whether the assumptions behind a strategy are still valid is:",
+    "o": [
+     "Special alert control",
+     "Implementation control",
+     "Premise control",
+     "Operational control"
+    ],
+    "ans": 2,
+    "why": "Premise control systematically checks the planning premises (assumptions about environment and industry).",
+    "trap": "Special alert control reacts to sudden, unexpected events.",
+    "source": "Strategy evaluation – Strategic control",
+    "exp": "Premise control systematically checks the planning premises (assumptions about environment and industry)."
+   }
+  ],
+  "remember": "Costing: Hospital – cost unit is patient-day | Audit: Emphasis of Matter does not modify the opinion | FM: Interest coverage = EBIT ÷ Interest | SM: Premise control = are the assumptions still valid?"
+ },
+ {
+  "day": 43,
+  "group": "Group 1",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Advanced Accounting",
+    "topic": "AS 3 – Cash equivalents",
+    "q": "An investment normally qualifies as a cash equivalent under AS 3 when it has a short maturity of:",
+    "o": [
+     "12 months or less",
+     "6 months or less",
+     "3 months or less from the date of acquisition",
+     "1 month or less"
+    ],
+    "ans": 2,
+    "why": "AS 3: cash equivalents are short-term, highly liquid investments, normally with maturity of three months or less from the date of acquisition.",
+    "trap": "Count 3 months from the date of ACQUISITION, not from the balance sheet date.",
+    "source": "AS 3 – Cash Flow Statements",
+    "exp": "AS 3: cash equivalents are short-term, highly liquid investments, normally with maturity of three months or less from the date of acquisition."
+   },
+   {
+    "subject": "Corporate & Other Laws",
+    "topic": "Sec 139(6) – First auditor",
+    "q": "The first auditor of a non-Government company is appointed by the Board within:",
+    "o": [
+     "30 days of registration",
+     "60 days of registration",
+     "90 days of registration",
+     "the first AGM"
+    ],
+    "ans": 0,
+    "why": "Sec 139(6): the Board appoints the first auditor within 30 days of registration; if it fails, members appoint within 90 days at an EGM.",
+    "trap": "The first auditor holds office till the conclusion of the first AGM.",
+    "source": "Companies Act, 2013 – Sec 139",
+    "exp": "Sec 139(6): the Board appoints the first auditor within 30 days of registration; if it fails, members appoint within 90 days at an EGM."
+   },
+   {
+    "subject": "Taxation – Income Tax",
+    "topic": "Unabsorbed depreciation",
+    "q": "Unabsorbed depreciation can be carried forward for:",
+    "o": [
+     "4 years",
+     "8 years",
+     "10 years",
+     "Indefinitely"
+    ],
+    "ans": 3,
+    "why": "Sec 32(2): unabsorbed depreciation is carried forward indefinitely and can be set off against any head (except salary).",
+    "trap": "The 8-year limit applies to business losses, not depreciation.",
+    "source": "Income-tax Act – Sec 32(2), A.Y. 2026-27",
+    "exp": "Sec 32(2): unabsorbed depreciation is carried forward indefinitely and can be set off against any head (except salary)."
+   },
+   {
+    "subject": "Taxation – GST",
+    "topic": "Sec 50 – Interest",
+    "q": "Interest on delayed payment of tax u/s 50(1) is:",
+    "o": [
+     "12% p.a.",
+     "18% p.a.",
+     "24% p.a.",
+     "15% p.a."
+    ],
+    "ans": 1,
+    "why": "Sec 50(1): 18% p.a. from the day after the due date. Interest on cash portion only, where tax is paid late through the return.",
+    "trap": "24% under Sec 50(3) was reduced to 18% for wrongly availed and utilised ITC.",
+    "source": "CGST Act, 2017 – Sec 50",
+    "exp": "Sec 50(1): 18% p.a. from the day after the due date. Interest on cash portion only, where tax is paid late through the return."
+   }
+  ],
+  "remember": "Accounts: Cash equivalent – 3 months or less from ACQUISITION | Law: First auditor – Board within 30 days of registration | Income Tax: Unabsorbed depreciation – no time limit | GST: Interest on late payment – 18% p.a."
+ },
+ {
+  "day": 43,
+  "group": "Group 2",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Cost & Management Accounting",
+    "topic": "Labour rate variance",
+    "q": "Standard rate ₹20/hour; actual rate ₹22/hour; actual hours paid 1,000. Labour rate variance:",
+    "o": [
+     "₹2,000 (F)",
+     "₹2,000 (A)",
+     "₹22,000 (A)",
+     "₹20,000 (A)"
+    ],
+    "ans": 1,
+    "why": "LRV = (Standard rate − Actual rate) × Actual hours paid = (20 − 22) × 1,000 = ₹2,000 Adverse.",
+    "trap": "Use actual hours PAID for the rate variance.",
+    "source": "Standard costing – Labour variances",
+    "exp": "LRV = (Standard rate − Actual rate) × Actual hours paid = (20 − 22) × 1,000 = ₹2,000 Adverse."
+   },
+   {
+    "subject": "Auditing & Ethics",
+    "topic": "Sec 143(1) – Inquiries",
+    "q": "Under Sec 143(1), the auditor inquires whether loans and advances made on the basis of security have been:",
+    "o": [
+     "Approved by the Board",
+     "Repaid in full",
+     "Reported to RBI",
+     "Properly secured and their terms are not prejudicial"
+    ],
+    "ans": 3,
+    "why": "Sec 143(1)(a): whether loans and advances made on the basis of security have been properly secured and whether their terms are prejudicial to the company or members.",
+    "trap": "These inquiries are reported only if the auditor is not satisfied.",
+    "source": "Companies Act, 2013 – Sec 143(1)",
+    "exp": "Sec 143(1)(a): whether loans and advances made on the basis of security have been properly secured and whether their terms are prejudicial to the company or members."
+   },
+   {
+    "subject": "Financial Management",
+    "topic": "Commercial paper",
+    "q": "Commercial paper is:",
+    "o": [
+     "An unsecured short-term money market instrument",
+     "A secured long-term loan",
+     "An equity instrument",
+     "A type of preference share"
+    ],
+    "ans": 0,
+    "why": "Commercial paper is an unsecured promissory note issued by highly rated companies for short-term funds (up to one year).",
+    "trap": "It is issued at a discount and redeemed at face value.",
+    "source": "Sources of finance – Short-term",
+    "exp": "Commercial paper is an unsecured promissory note issued by highly rated companies for short-term funds (up to one year)."
+   },
+   {
+    "subject": "Strategic Management",
+    "topic": "Combination strategy",
+    "q": "A firm expands one business, holds another steady and divests a third at the same time. This is a:",
+    "o": [
+     "Stability strategy",
+     "Expansion strategy",
+     "Combination strategy",
+     "Retrenchment strategy"
+    ],
+    "ans": 2,
+    "why": "A combination strategy uses stability, expansion and retrenchment together across different businesses.",
+    "trap": "Common in large diversified groups.",
+    "source": "Strategic choices – Grand strategies",
+    "exp": "A combination strategy uses stability, expansion and retrenchment together across different businesses."
+   }
+  ],
+  "remember": "Costing: Labour rate variance = (SR − AR) × Actual hours paid | Audit: Sec 143(1) – are loans on security properly secured? | FM: Commercial paper = unsecured, short-term | SM: Combination = stability + expansion + retrenchment"
+ },
+ {
+  "day": 44,
+  "group": "Group 1",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Advanced Accounting",
+    "topic": "AS 20 – Diluted EPS",
+    "q": "For diluted EPS, interest on convertible debentures (net of tax) is:",
+    "o": [
+     "Ignored",
+     "Deducted from profit",
+     "Added back to profit attributable to equity shareholders",
+     "Added to the number of shares"
+    ],
+    "ans": 2,
+    "why": "If the debentures are converted, their interest is saved – so post-tax interest is added back to the numerator, and the potential shares are added to the denominator.",
+    "trap": "Add back interest NET of tax, not gross.",
+    "source": "AS 20 – Earnings Per Share",
+    "exp": "If the debentures are converted, their interest is saved – so post-tax interest is added back to the numerator, and the potential shares are added to the denominator."
+   },
+   {
+    "subject": "Corporate & Other Laws",
+    "topic": "LLP – Minimum partners",
+    "q": "If an LLP carries on business with only one partner for more than ___, that partner becomes personally liable for its obligations during that period:",
+    "o": [
+     "6 months",
+     "3 months",
+     "1 year",
+     "2 years"
+    ],
+    "ans": 0,
+    "why": "Sec 6(2), LLP Act: if partners fall below two and the LLP carries on business for more than 6 months with one partner, he is personally liable (if he knows it).",
+    "trap": "An LLP needs at least 2 partners – there is no maximum.",
+    "source": "LLP Act, 2008 – Sec 6",
+    "exp": "Sec 6(2), LLP Act: if partners fall below two and the LLP carries on business for more than 6 months with one partner, he is personally liable (if he knows it)."
+   },
+   {
+    "subject": "Taxation – Income Tax",
+    "topic": "Sec 80G – 100% without limit",
+    "q": "Donation to the Prime Minister's National Relief Fund is deductible u/s 80G (old regime) at:",
+    "o": [
+     "50% subject to qualifying limit",
+     "100% subject to qualifying limit",
+     "50% without qualifying limit",
+     "100% without any qualifying limit"
+    ],
+    "ans": 3,
+    "why": "PM National Relief Fund: 100% deduction without qualifying limit. Cash donations above ₹2,000 are not allowed.",
+    "trap": "80G is not available under the default regime.",
+    "source": "Income-tax Act – Sec 80G, A.Y. 2026-27",
+    "exp": "PM National Relief Fund: 100% deduction without qualifying limit. Cash donations above ₹2,000 are not allowed."
+   },
+   {
+    "subject": "Taxation – GST",
+    "topic": "Schedule II – Renting",
+    "q": "Renting of immovable property for business is treated as:",
+    "o": [
+     "Supply of goods",
+     "Supply of services",
+     "Neither goods nor services",
+     "Exempt in all cases"
+    ],
+    "ans": 1,
+    "why": "Schedule II para 2(b): any lease, tenancy, easement or licence to occupy land is a supply of services; para 5(a) covers renting of immovable property.",
+    "trap": "Renting of residential dwelling for residence is exempt only in specific cases – commercial renting is taxable.",
+    "source": "CGST Act, 2017 – Schedule II",
+    "exp": "Schedule II para 2(b): any lease, tenancy, easement or licence to occupy land is a supply of services; para 5(a) covers renting of immovable property."
+   }
+  ],
+  "remember": "Accounts: Diluted EPS – add back interest NET of tax | Law: LLP with one partner for over 6 months – he is personally liable | Income Tax: PM National Relief Fund – 100%, no limit | GST: Renting property for business = supply of services"
+ },
+ {
+  "day": 44,
+  "group": "Group 2",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Cost & Management Accounting",
+    "topic": "Material price variance",
+    "q": "Standard price ₹10/kg; actual price ₹9/kg; actual quantity 5,000 kg. Material price variance:",
+    "o": [
+     "₹5,000 (A)",
+     "₹5,000 (F)",
+     "₹45,000 (F)",
+     "₹50,000 (A)"
+    ],
+    "ans": 1,
+    "why": "MPV = (SP − AP) × AQ = (10 − 9) × 5,000 = ₹5,000 Favourable.",
+    "trap": "Paying less than standard is favourable for cost variances.",
+    "source": "Standard costing – Material variances",
+    "exp": "MPV = (SP − AP) × AQ = (10 − 9) × 5,000 = ₹5,000 Favourable."
+   },
+   {
+    "subject": "Auditing & Ethics",
+    "topic": "Sec 146 – General meeting",
+    "q": "The auditor of a company:",
+    "o": [
+     "Cannot attend general meetings",
+     "Attends only if invited by the Board",
+     "Must chair the AGM",
+     "Is entitled to receive notice of and attend general meetings"
+    ],
+    "ans": 3,
+    "why": "Sec 146: notices of general meetings must be sent to the auditor, who is entitled to attend and be heard on matters concerning him as auditor.",
+    "trap": "It is also a duty – unless exempted by the company, the auditor must attend himself or through an authorised representative qualified to be an auditor.",
+    "source": "Companies Act, 2013 – Sec 146",
+    "exp": "Sec 146: notices of general meetings must be sent to the auditor, who is entitled to attend and be heard on matters concerning him as auditor."
+   },
+   {
+    "subject": "Financial Management",
+    "topic": "ADR vs GDR",
+    "q": "Depository receipts issued in the US market are called:",
+    "o": [
+     "ADRs",
+     "GDRs",
+     "IDRs",
+     "FCCBs"
+    ],
+    "ans": 0,
+    "why": "ADRs are issued in the US; GDRs are issued in other international markets (e.g. London, Luxembourg); IDRs are issued in India by foreign companies.",
+    "trap": "FCCBs are bonds, not depository receipts.",
+    "source": "Sources of finance – International",
+    "exp": "ADRs are issued in the US; GDRs are issued in other international markets (e.g. London, Luxembourg); IDRs are issued in India by foreign companies."
+   },
+   {
+    "subject": "Strategic Management",
+    "topic": "Conglomerate diversification",
+    "q": "A food company entering the cement business is an example of:",
+    "o": [
+     "Concentric diversification",
+     "Market penetration",
+     "Conglomerate diversification",
+     "Horizontal integration"
+    ],
+    "ans": 2,
+    "why": "Conglomerate (unrelated) diversification enters a business unrelated to the existing one in technology or markets.",
+    "trap": "Concentric = related diversification.",
+    "source": "Strategic choices – Diversification",
+    "exp": "Conglomerate (unrelated) diversification enters a business unrelated to the existing one in technology or markets."
+   }
+  ],
+  "remember": "Costing: Material price variance = (SP − AP) × AQ | Audit: Sec 146 – auditor gets notice of general meetings | FM: ADR = US market; GDR = other markets; IDR = India | SM: Unrelated business = conglomerate diversification"
+ },
+ {
+  "day": 45,
+  "group": "Group 1",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Advanced Accounting",
+    "topic": "Schedule III – Current liability",
+    "q": "Under Schedule III, a liability is classified as current if it is expected to be settled within:",
+    "o": [
+     "6 months",
+     "24 months",
+     "The operating cycle or 12 months after the reporting date",
+     "The next accounting year only"
+    ],
+    "ans": 2,
+    "why": "A liability is current if it is settled in the normal operating cycle, held for trading, due within 12 months after the reporting date, or there is no unconditional right to defer it.",
+    "trap": "Current maturities of long-term debt are shown under current liabilities (short-term borrowings).",
+    "source": "Schedule III – Division I",
+    "exp": "A liability is current if it is settled in the normal operating cycle, held for trading, due within 12 months after the reporting date, or there is no unconditional right to defer it."
+   },
+   {
+    "subject": "Corporate & Other Laws",
+    "topic": "Mischief rule",
+    "q": "The rule of interpretation that asks 'what mischief was the law meant to remedy?' is the:",
+    "o": [
+     "Mischief rule (Heydon's case)",
+     "Golden rule",
+     "Literal rule",
+     "Rule of harmonious construction"
+    ],
+    "ans": 0,
+    "why": "Heydon's case: consider the common law before the Act, the mischief it did not cover, the remedy Parliament provided, and the reason for that remedy.",
+    "trap": "The golden rule only modifies the literal meaning to avoid absurdity.",
+    "source": "Interpretation of Statutes – Rules of interpretation",
+    "exp": "Heydon's case: consider the common law before the Act, the mischief it did not cover, the remedy Parliament provided, and the reason for that remedy."
+   },
+   {
+    "subject": "Taxation – Income Tax",
+    "topic": "Sec 194J – TDS rate",
+    "q": "TDS on fees for professional services u/s 194J is deducted at:",
+    "o": [
+     "2%",
+     "5%",
+     "1%",
+     "10%"
+    ],
+    "ans": 3,
+    "why": "Sec 194J: 10% on fees for professional services; 2% on fees for technical services (not being professional services), royalty for films and call-centre business.",
+    "trap": "2% applies to technical services – check which type is given.",
+    "source": "Income-tax Act – Sec 194J, A.Y. 2026-27",
+    "exp": "Sec 194J: 10% on fees for professional services; 2% on fees for technical services (not being professional services), royalty for films and call-centre business."
+   },
+   {
+    "subject": "Taxation – GST",
+    "topic": "Place of supply – Immovable property",
+    "q": "Place of supply of services directly related to immovable property (e.g. architect services) is:",
+    "o": [
+     "Location of the supplier",
+     "Location of the immovable property",
+     "Location of the recipient",
+     "Where the invoice is issued"
+    ],
+    "ans": 1,
+    "why": "Sec 12(3) IGST Act: location where the immovable property is located (or intended to be located).",
+    "trap": "If the property is outside India, the place of supply is the recipient's location.",
+    "source": "IGST Act, 2017 – Sec 12(3)",
+    "exp": "Sec 12(3) IGST Act: location where the immovable property is located (or intended to be located)."
+   }
+  ],
+  "remember": "Accounts: Current = within operating cycle or 12 months | Law: Mischief rule = Heydon's case | Income Tax: 194J – professional 10%, technical 2% | GST: Immovable property services – place of supply is where the property is"
+ },
+ {
+  "day": 45,
+  "group": "Group 2",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Cost & Management Accounting",
+    "topic": "Marginal vs absorption profit",
+    "q": "Closing stock is higher than opening stock. Profit under absorption costing will be:",
+    "o": [
+     "Lower than under marginal costing",
+     "Higher than under marginal costing",
+     "Equal",
+     "Nil"
+    ],
+    "ans": 1,
+    "why": "Absorption costing carries part of fixed overheads forward in the extra closing stock, so its profit is higher when stock increases.",
+    "trap": "When stock falls, marginal costing shows the higher profit.",
+    "source": "Marginal costing",
+    "exp": "Absorption costing carries part of fixed overheads forward in the extra closing stock, so its profit is higher when stock increases."
+   },
+   {
+    "subject": "Auditing & Ethics",
+    "topic": "Bank audit – NPA",
+    "q": "A term loan account becomes a Non-Performing Asset when interest or instalment remains overdue for more than:",
+    "o": [
+     "30 days",
+     "60 days",
+     "180 days",
+     "90 days"
+    ],
+    "ans": 3,
+    "why": "As per RBI norms, a term loan is NPA if interest/instalment is overdue for more than 90 days.",
+    "trap": "For agricultural loans, crop seasons decide the NPA status.",
+    "source": "Audit of Banks – Asset classification",
+    "exp": "As per RBI norms, a term loan is NPA if interest/instalment is overdue for more than 90 days."
+   },
+   {
+    "subject": "Financial Management",
+    "topic": "Optimum capital structure",
+    "q": "The optimum capital structure is the one at which:",
+    "o": [
+     "WACC is minimum and firm value is maximum",
+     "Debt is maximum",
+     "Equity is maximum",
+     "EPS is zero"
+    ],
+    "ans": 0,
+    "why": "The optimal mix of debt and equity minimises the overall cost of capital and maximises the value of the firm.",
+    "trap": "Maximum debt is not optimal – financial risk raises Ke and Kd.",
+    "source": "Capital structure",
+    "exp": "The optimal mix of debt and equity minimises the overall cost of capital and maximises the value of the firm."
+   },
+   {
+    "subject": "Strategic Management",
+    "topic": "Intangible resources",
+    "q": "Which of these is an INTANGIBLE resource of a firm?",
+    "o": [
+     "Factory building",
+     "Cash balance",
+     "Brand reputation",
+     "Machinery"
+    ],
+    "ans": 2,
+    "why": "Intangible resources include brand, reputation, patents, culture and knowledge – often the hardest for rivals to copy.",
+    "trap": "Cash and machinery are tangible resources.",
+    "source": "Strategic analysis – Internal environment",
+    "exp": "Intangible resources include brand, reputation, patents, culture and knowledge – often the hardest for rivals to copy."
+   }
+  ],
+  "remember": "Costing: Stock rises → absorption profit is higher | Audit: NPA – overdue for more than 90 days | FM: Optimum structure = lowest WACC, highest firm value | SM: Brand and reputation = intangible resources"
+ },
+ {
+  "day": 46,
+  "group": "Group 1",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Advanced Accounting",
+    "topic": "AS 15 – Actuarial gains and losses",
+    "q": "Under AS 15, actuarial gains and losses on defined benefit plans are recognised:",
+    "o": [
+     "Over the remaining working life",
+     "In other comprehensive income",
+     "Immediately in the statement of profit and loss",
+     "Only on settlement"
+    ],
+    "ans": 2,
+    "why": "AS 15 (revised 2005) requires actuarial gains and losses to be recognised immediately in the statement of profit and loss.",
+    "trap": "OCI treatment belongs to Ind AS 19, not AS 15.",
+    "source": "AS 15 – Employee Benefits",
+    "exp": "AS 15 (revised 2005) requires actuarial gains and losses to be recognised immediately in the statement of profit and loss."
+   },
+   {
+    "subject": "Corporate & Other Laws",
+    "topic": "FEMA – Penalty",
+    "q": "Under Sec 13 of FEMA, a contravention where the amount is quantifiable attracts a penalty of up to:",
+    "o": [
+     "Thrice the sum involved",
+     "Twice the sum involved",
+     "₹2 lakh only",
+     "10 times the sum involved"
+    ],
+    "ans": 0,
+    "why": "Sec 13(1): up to thrice the sum involved where quantifiable, or up to ₹2 lakh where not quantifiable; plus up to ₹5,000 per day for a continuing contravention.",
+    "trap": "₹2 lakh applies only where the amount is NOT quantifiable.",
+    "source": "FEMA, 1999 – Sec 13",
+    "exp": "Sec 13(1): up to thrice the sum involved where quantifiable, or up to ₹2 lakh where not quantifiable; plus up to ₹5,000 per day for a continuing contravention."
+   },
+   {
+    "subject": "Taxation – Income Tax",
+    "topic": "Sec 87A – Old regime",
+    "q": "Under the old regime, a resident individual with total income up to ₹5 lakh gets a rebate u/s 87A of up to:",
+    "o": [
+     "₹5,000",
+     "₹25,000",
+     "₹60,000",
+     "₹12,500"
+    ],
+    "ans": 3,
+    "why": "Old regime: rebate up to ₹12,500 for total income ≤ ₹5 lakh. Default regime: up to ₹60,000 for total income ≤ ₹12 lakh.",
+    "trap": "₹60,000 is the default-regime rebate.",
+    "source": "Income-tax Act – Sec 87A, A.Y. 2026-27",
+    "exp": "Old regime: rebate up to ₹12,500 for total income ≤ ₹5 lakh. Default regime: up to ₹60,000 for total income ≤ ₹12 lakh."
+   },
+   {
+    "subject": "Taxation – GST",
+    "topic": "Schedule I – Import from related person",
+    "q": "Import of services by a taxable person from a related person outside India, in the course of business, without consideration is:",
+    "o": [
+     "Not a supply",
+     "A supply",
+     "Exempt",
+     "A zero-rated supply"
+    ],
+    "ans": 1,
+    "why": "Schedule I para 4: import of services from a related person or own establishment outside India, in the course of business, is a supply even without consideration.",
+    "trap": "Without consideration from an UNRELATED person, import of services is not a supply.",
+    "source": "CGST Act, 2017 – Schedule I",
+    "exp": "Schedule I para 4: import of services from a related person or own establishment outside India, in the course of business, is a supply even without consideration."
+   }
+  ],
+  "remember": "Accounts: AS 15 – actuarial gains and losses go to P&L at once | Law: FEMA – up to thrice the sum involved | Income Tax: 87A – old regime ₹12,500, default regime ₹60,000 | GST: Import of service from a related person – supply even without consideration"
+ },
+ {
+  "day": 46,
+  "group": "Group 2",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Cost & Management Accounting",
+    "topic": "Flexible budget – fixed element",
+    "q": "Total cost at 50% capacity ₹50,000 and at 75% capacity ₹65,000. Fixed cost element:",
+    "o": [
+     "₹30,000",
+     "₹20,000",
+     "₹15,000",
+     "₹35,000"
+    ],
+    "ans": 1,
+    "why": "Variable cost per 1% = 15,000 ÷ 25 = ₹600. At 50%: variable = ₹30,000, so fixed = 50,000 − 30,000 = ₹20,000.",
+    "trap": "Use the change in cost between the two levels to find the variable rate first.",
+    "source": "Budgetary control – Flexible budget",
+    "exp": "Variable cost per 1% = 15,000 ÷ 25 = ₹600. At 50%: variable = ₹30,000, so fixed = 50,000 − 30,000 = ₹20,000."
+   },
+   {
+    "subject": "Auditing & Ethics",
+    "topic": "Code of Ethics – Sharing fees",
+    "q": "A Chartered Accountant in practice may share fees or profits with:",
+    "o": [
+     "A non-member who introduces clients",
+     "An employee of the client",
+     "Any professional",
+     "Another member of ICAI in practice or his partner"
+    ],
+    "ans": 3,
+    "why": "First Schedule, Part I, Clause (2): sharing fees with anyone other than a member or partner is professional misconduct (sharing with members/partners and permitted firms is allowed).",
+    "trap": "Paying a non-member for introducing clients is misconduct.",
+    "source": "Code of Ethics – CA Act, First Schedule",
+    "exp": "First Schedule, Part I, Clause (2): sharing fees with anyone other than a member or partner is professional misconduct (sharing with members/partners and permitted firms is allowed)."
+   },
+   {
+    "subject": "Financial Management",
+    "topic": "Risk-adjusted discount rate",
+    "q": "Under the risk-adjusted discount rate method, a riskier project is evaluated using:",
+    "o": [
+     "A higher discount rate",
+     "A lower discount rate",
+     "The risk-free rate",
+     "No discounting"
+    ],
+    "ans": 0,
+    "why": "RADR adds a risk premium to the discount rate for riskier projects, lowering their NPV.",
+    "trap": "The certainty-equivalent method adjusts the CASH FLOWS instead.",
+    "source": "Risk analysis in capital budgeting",
+    "exp": "RADR adds a risk premium to the discount rate for riskier projects, lowering their NPV."
+   },
+   {
+    "subject": "Strategic Management",
+    "topic": "PLC – Growth stage",
+    "q": "In the growth stage of the product life cycle:",
+    "o": [
+     "Sales fall and firms exit",
+     "Sales are flat and the market is saturated",
+     "Sales rise rapidly and competitors enter",
+     "The product is just launched"
+    ],
+    "ans": 2,
+    "why": "Growth stage: fast rising sales, rising profits and new competitors entering.",
+    "trap": "Flat sales and saturation describe maturity.",
+    "source": "Strategic analysis – Product life cycle",
+    "exp": "Growth stage: fast rising sales, rising profits and new competitors entering."
+   }
+  ],
+  "remember": "Costing: Variable cost = Change in cost ÷ Change in activity | Audit: Share fees only with members or partners | FM: Riskier project → higher discount rate | SM: Growth stage – sales rise fast, rivals enter"
+ },
+ {
+  "day": 47,
+  "group": "Group 1",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Advanced Accounting",
+    "topic": "AS 22 – Deferred tax liability",
+    "q": "Accounting income is ₹10 lakh and taxable income is ₹8 lakh, only due to a timing difference in depreciation. Tax rate is 30%. AS 22 requires:",
+    "o": [
+     "Deferred tax asset of ₹60,000",
+     "Deferred tax liability of ₹2,00,000",
+     "Deferred tax liability of ₹60,000",
+     "No deferred tax"
+    ],
+    "ans": 2,
+    "why": "Less tax is paid now and more will be paid later, so DTL = (10 − 8) lakh × 30% = ₹60,000.",
+    "trap": "A permanent difference never gives rise to deferred tax.",
+    "source": "AS 22 – Accounting for Taxes on Income",
+    "exp": "Less tax is paid now and more will be paid later, so DTL = (10 − 8) lakh × 30% = ₹60,000."
+   },
+   {
+    "subject": "Corporate & Other Laws",
+    "topic": "Sec 118 – Minutes",
+    "q": "Minutes of a general meeting must be prepared, signed and kept in the minutes book within:",
+    "o": [
+     "30 days of the meeting",
+     "15 days of the meeting",
+     "60 days of the meeting",
+     "7 days of the meeting"
+    ],
+    "ans": 0,
+    "why": "Sec 118(1): minutes of every general meeting, Board meeting and committee meeting must be kept within 30 days of the conclusion of the meeting.",
+    "trap": "The same 30 days apply to Board meeting minutes too.",
+    "source": "Companies Act, 2013 – Sec 118",
+    "exp": "Sec 118(1): minutes of every general meeting, Board meeting and committee meeting must be kept within 30 days of the conclusion of the meeting."
+   },
+   {
+    "subject": "Taxation – Income Tax",
+    "topic": "Sec 80CCD(1B) – NPS",
+    "q": "Under the old regime, the additional deduction u/s 80CCD(1B) for an individual's own contribution to NPS is up to:",
+    "o": [
+     "₹1,50,000",
+     "₹25,000",
+     "₹1,00,000",
+     "₹50,000"
+    ],
+    "ans": 3,
+    "why": "Sec 80CCD(1B): up to ₹50,000, over and above the ₹1,50,000 limit of Sec 80CCE.",
+    "trap": "It is not available under the default regime; only the employer's contribution u/s 80CCD(2) is.",
+    "source": "Income-tax Act – Sec 80CCD(1B), A.Y. 2026-27",
+    "exp": "Sec 80CCD(1B): up to ₹50,000, over and above the ₹1,50,000 limit of Sec 80CCE."
+   },
+   {
+    "subject": "Taxation – GST",
+    "topic": "Sec 44 – Annual return",
+    "q": "The GST annual return (GSTR-9) for a financial year is due by:",
+    "o": [
+     "30 September following the end of that year",
+     "31 December following the end of that year",
+     "30 November following the end of that year",
+     "31 March of the same year"
+    ],
+    "ans": 1,
+    "why": "Sec 44 read with Rule 80: on or before 31 December following the end of the financial year.",
+    "trap": "30 November is the last date for ITC and credit notes of that year.",
+    "source": "CGST Act, 2017 – Sec 44",
+    "exp": "Sec 44 read with Rule 80: on or before 31 December following the end of the financial year."
+   }
+  ],
+  "remember": "Accounts: Accounting income above taxable income (timing) → DTL | Law: Minutes – within 30 days of the meeting | Income Tax: 80CCD(1B) – extra ₹50,000 for NPS (old regime) | GST: GSTR-9 – 31 December"
+ },
+ {
+  "day": 47,
+  "group": "Group 2",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Cost & Management Accounting",
+    "topic": "Material usage variance",
+    "q": "Standard quantity for actual output 1,000 kg; actual quantity 1,100 kg; standard price ₹10 per kg. Material usage variance:",
+    "o": [
+     "₹1,000 (F)",
+     "₹1,000 (A)",
+     "₹11,000 (A)",
+     "₹10,000 (A)"
+    ],
+    "ans": 1,
+    "why": "MUV = (SQ − AQ) × SP = (1,000 − 1,100) × 10 = ₹1,000 Adverse.",
+    "trap": "SQ must be for ACTUAL output, and the price must be the standard price.",
+    "source": "Standard costing – Material variances",
+    "exp": "MUV = (SQ − AQ) × SP = (1,000 − 1,100) × 10 = ₹1,000 Adverse."
+   },
+   {
+    "subject": "Auditing & Ethics",
+    "topic": "SA 530 – Sampling risk",
+    "q": "The risk that the auditor's conclusion from a sample may differ from the conclusion if the whole population were tested is:",
+    "o": [
+     "Non-sampling risk",
+     "Inherent risk",
+     "Control risk",
+     "Sampling risk"
+    ],
+    "ans": 3,
+    "why": "SA 530: sampling risk arises because only a part of the population is tested. A larger sample reduces it.",
+    "trap": "Using a wrong procedure or misreading evidence is NON-sampling risk.",
+    "source": "SA 530 – Audit Sampling",
+    "exp": "SA 530: sampling risk arises because only a part of the population is tested. A larger sample reduces it."
+   },
+   {
+    "subject": "Financial Management",
+    "topic": "Perpetuity – Present value",
+    "q": "An investment pays ₹10,000 every year forever, starting one year from now. At a discount rate of 8%, its present value is:",
+    "o": [
+     "₹1,25,000",
+     "₹80,000",
+     "₹1,08,000",
+     "₹12,500"
+    ],
+    "ans": 0,
+    "why": "PV of a perpetuity = Annual cash flow ÷ r = 10,000 ÷ 0.08 = ₹1,25,000.",
+    "trap": "If the cash flow grows at g every year, divide by (r − g).",
+    "source": "Time value of money – Perpetuity",
+    "exp": "PV of a perpetuity = Annual cash flow ÷ r = 10,000 ÷ 0.08 = ₹1,25,000."
+   },
+   {
+    "subject": "Strategic Management",
+    "topic": "Value chain – primary activity",
+    "q": "In Porter's value chain, which of these is a PRIMARY activity?",
+    "o": [
+     "Procurement",
+     "Human resource management",
+     "After-sales service",
+     "Technology development"
+    ],
+    "ans": 2,
+    "why": "Primary: inbound logistics, operations, outbound logistics, marketing and sales, and service. The other three options are support activities.",
+    "trap": "Procurement is a support activity, though it sounds like inbound logistics.",
+    "source": "Strategic analysis – Value chain",
+    "exp": "Primary: inbound logistics, operations, outbound logistics, marketing and sales, and service. The other three options are support activities."
+   }
+  ],
+  "remember": "Costing: Material usage variance = (SQ − AQ) × SP | Audit: Larger sample → lower sampling risk | FM: PV of a perpetuity = Cash flow ÷ r | SM: Service is a primary activity; procurement is support"
  }
 ]
