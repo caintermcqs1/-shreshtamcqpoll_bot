@@ -43,6 +43,8 @@
     "2026-12-24:countdown:g1": true,
     "2026-12-24:countdown:g2": true,
     "2026-12-24:study:g1": true,
-    "2026-12-24:study:g2": true
+    "2026-12-24:study:g2": true,
+    "2026-12-24:fact:g1": true,
+    "2026-12-24:fact:g2": true
   }
 }
