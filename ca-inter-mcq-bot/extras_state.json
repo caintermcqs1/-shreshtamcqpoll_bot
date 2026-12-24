@@ -131,7 +131,7 @@
   "motivation_index": 4,
   "tip_index_g1": 5,
   "promo_index": 2,
-  "last_promo_date": "2026-12-22",
+  "last_promo_date": "2026-12-24",
   "study_last_date": "2026-12-24",
   "tip_index_g2": 5,
   "yt_page_seeded": true,
@@ -188,12 +188,12 @@
     "nEmXFMFoxd0"
   ],
   "promo2_done": [
-    "2026-12-22:ca",
-    "2026-12-22:cma",
-    "2026-12-22:frat"
+    "2026-12-24:ca",
+    "2026-12-24:cma",
+    "2026-12-24:frat"
   ],
-  "promo2_index": 1,
-  "promo2_last_date": "2026-12-22",
+  "promo2_index": 2,
+  "promo2_last_date": "2026-12-24",
   "review_done": [
     "2026-12-20:ca",
     "2026-12-20:cma"
