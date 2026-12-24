@@ -5358,5 +5358,869 @@
    }
   ],
   "remember": "FM: DCL = DOL × DFL | FM: Walter – r > Ke → payout 0% | BDA: Data mining = finding hidden patterns | BDA: CV = SD ÷ Mean × 100; lower = more consistent"
+ },
+ {
+  "day": 39,
+  "group": "Group 1",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Cost Accounting (P8)",
+    "topic": "EOQ",
+    "q": "Annual usage 10,000 units; ordering cost ₹200 per order; carrying cost ₹4 per unit per year. EOQ is:",
+    "o": [
+     "500 units",
+     "1,000 units",
+     "2,000 units",
+     "1,414 units"
+    ],
+    "ans": 1,
+    "why": "EOQ = √(2AO ÷ C) = √(2 × 10,000 × 200 ÷ 4) = √10,00,000 = 1,000 units.",
+    "trap": "Leaving out the 2 in the formula gives a wrong, smaller figure.",
+    "source": "CMA Inter P8 – Material cost",
+    "exp": "EOQ = √(2AO ÷ C) = √(2 × 10,000 × 200 ÷ 4) = √10,00,000 = 1,000 units."
+   },
+   {
+    "subject": "Cost Accounting (P8)",
+    "topic": "Overtime premium",
+    "q": "Overtime is worked at the customer's request to finish his job early. The overtime premium is:",
+    "o": [
+     "Charged to factory overheads",
+     "Written off to Costing P&L",
+     "Ignored in cost accounts",
+     "Charged directly to that job"
+    ],
+    "ans": 3,
+    "why": "The customer caused the overtime, so the premium is a direct cost of his job.",
+    "trap": "Overtime due to general work pressure is treated as factory overhead.",
+    "source": "CMA Inter P8 – Employee cost",
+    "exp": "The customer caused the overtime, so the premium is a direct cost of his job."
+   },
+   {
+    "subject": "Cost Accounting (P8)",
+    "topic": "Contract costing – retention money",
+    "q": "Work certified is ₹20,00,000 and the contractee retains 10%. Cash received by the contractor is:",
+    "o": [
+     "₹18,00,000",
+     "₹20,00,000",
+     "₹2,00,000",
+     "₹22,00,000"
+    ],
+    "ans": 0,
+    "why": "Cash received = Work certified − Retention money = 20,00,000 − 10% of 20,00,000 = ₹18,00,000.",
+    "trap": "₹2,00,000 is the retention money, not the cash received.",
+    "source": "CMA Inter P8 – Contract costing",
+    "exp": "Cash received = Work certified − Retention money = 20,00,000 − 10% of 20,00,000 = ₹18,00,000."
+   },
+   {
+    "subject": "Cost Accounting (P8)",
+    "topic": "Process costing – scrap of normal loss",
+    "q": "The scrap value of normal loss in a process is:",
+    "o": [
+     "Credited to Costing P&L",
+     "Debited to the Abnormal Loss Account",
+     "Credited to the Process Account",
+     "Added to the cost of good units"
+    ],
+    "ans": 2,
+    "why": "Normal loss is part of the process. Its scrap value reduces the process cost, so it is credited to the Process Account.",
+    "trap": "Only abnormal loss or gain goes to Costing P&L.",
+    "source": "CMA Inter P8 – Process costing",
+    "exp": "Normal loss is part of the process. Its scrap value reduces the process cost, so it is credited to the Process Account."
+   }
+  ],
+  "remember": "Costing: EOQ = √(2AO ÷ C) | Costing: Overtime at customer's request → charge to the job | Costing: Cash received = Work certified − Retention | Costing: Scrap of normal loss → credit Process A/c"
+ },
+ {
+  "day": 39,
+  "group": "Group 2",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Management Accounting (P12)",
+    "topic": "Material usage variance",
+    "q": "Standard quantity for actual output is 500 kg; actual quantity used is 540 kg; standard price is ₹20 per kg. Material usage variance is:",
+    "o": [
+     "₹800 (Favourable)",
+     "₹10,000 (Adverse)",
+     "₹800 (Adverse)",
+     "₹10,800 (Adverse)"
+    ],
+    "ans": 2,
+    "why": "Usage variance = (SQ − AQ) × SP = (500 − 540) × 20 = ₹800 Adverse, as more material was used than allowed.",
+    "trap": "Use the standard price here, not the actual price.",
+    "source": "CMA Inter P12 – Standard costing",
+    "exp": "Usage variance = (SQ − AQ) × SP = (500 − 540) × 20 = ₹800 Adverse, as more material was used than allowed."
+   },
+   {
+    "subject": "Management Accounting (P12)",
+    "topic": "Fixed overhead expenditure variance",
+    "q": "Budgeted fixed overheads ₹1,00,000; actual fixed overheads ₹1,08,000. Fixed overhead expenditure variance is:",
+    "o": [
+     "₹8,000 (Adverse)",
+     "₹8,000 (Favourable)",
+     "₹1,08,000 (Adverse)",
+     "Nil"
+    ],
+    "ans": 0,
+    "why": "Expenditure variance = Budgeted − Actual fixed overheads = 1,00,000 − 1,08,000 = ₹8,000 Adverse.",
+    "trap": "Absorbed overheads are used in the volume variance, not here.",
+    "source": "CMA Inter P12 – Overhead variances",
+    "exp": "Expenditure variance = Budgeted − Actual fixed overheads = 1,00,000 − 1,08,000 = ₹8,000 Adverse."
+   },
+   {
+    "subject": "Management Accounting (P12)",
+    "topic": "Sunk cost",
+    "q": "A machine was bought 3 years ago for ₹5,00,000. While deciding whether to replace it now, this ₹5,00,000 is:",
+    "o": [
+     "A relevant cost",
+     "An opportunity cost",
+     "An avoidable cost",
+     "A sunk cost – ignore it"
+    ],
+    "ans": 3,
+    "why": "The amount is already spent and no decision taken now can change it, so it is a sunk cost and not relevant.",
+    "trap": "The machine's present resale value IS relevant.",
+    "source": "CMA Inter P12 – Decision making",
+    "exp": "The amount is already spent and no decision taken now can change it, so it is a sunk cost and not relevant."
+   },
+   {
+    "subject": "Management Accounting (P12)",
+    "topic": "Transfer price at full capacity",
+    "q": "A division works at full capacity. Variable cost is ₹60 per unit and all output can be sold outside at ₹100. The minimum transfer price is:",
+    "o": [
+     "₹60",
+     "₹100",
+     "₹40",
+     "₹160"
+    ],
+    "ans": 1,
+    "why": "Minimum transfer price = Variable cost + Contribution lost on outside sale = 60 + (100 − 60) = ₹100.",
+    "trap": "₹60 would be right only if there were spare capacity.",
+    "source": "CMA Inter P12 – Transfer pricing",
+    "exp": "Minimum transfer price = Variable cost + Contribution lost on outside sale = 60 + (100 − 60) = ₹100."
+   }
+  ],
+  "remember": "Mgmt. Accounting: Usage variance = (SQ − AQ) × SP | Mgmt. Accounting: FOH expenditure variance = Budgeted − Actual | Mgmt. Accounting: Sunk cost is never relevant | Mgmt. Accounting: Full capacity – TP = Variable cost + Contribution lost"
+ },
+ {
+  "day": 40,
+  "group": "Group 1",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Business Laws & Ethics (P5)",
+    "topic": "Contract of indemnity",
+    "q": "A promises to save B from loss caused to him by the conduct of A himself or of any other person. This is a contract of:",
+    "o": [
+     "Guarantee",
+     "Bailment",
+     "Indemnity",
+     "Agency"
+    ],
+    "ans": 2,
+    "why": "Sec 124 of the Contract Act: a contract to save the other party from loss caused by the promisor or any other person is a contract of indemnity.",
+    "trap": "A guarantee has three parties; an indemnity has only two.",
+    "source": "Indian Contract Act, 1872 – Sec 124",
+    "exp": "Sec 124 of the Contract Act: a contract to save the other party from loss caused by the promisor or any other person is a contract of indemnity."
+   },
+   {
+    "subject": "Business Laws & Ethics (P5)",
+    "topic": "Minor admitted to partnership benefits",
+    "q": "A minor admitted to the benefits of a firm attains majority. He must give public notice of his choice to become a partner or not within:",
+    "o": [
+     "6 months",
+     "30 days",
+     "3 months",
+     "1 year"
+    ],
+    "ans": 0,
+    "why": "Sec 30(5): within 6 months of attaining majority, or of learning that he was admitted to the benefits, whichever is later.",
+    "trap": "If he gives no notice, he becomes a partner when the 6 months end.",
+    "source": "Indian Partnership Act, 1932 – Sec 30",
+    "exp": "Sec 30(5): within 6 months of attaining majority, or of learning that he was admitted to the benefits, whichever is later."
+   },
+   {
+    "subject": "Business Laws & Ethics (P5)",
+    "topic": "Order cheque – negotiation",
+    "q": "A cheque payable to order is negotiated by:",
+    "o": [
+     "Delivery alone",
+     "Endorsement alone",
+     "Registration",
+     "Endorsement and delivery"
+    ],
+    "ans": 3,
+    "why": "Sec 48 of the NI Act: an instrument payable to order is negotiated by the holder by endorsement and delivery.",
+    "trap": "Delivery alone is enough only for a bearer instrument (Sec 47).",
+    "source": "Negotiable Instruments Act, 1881 – Sec 48",
+    "exp": "Sec 48 of the NI Act: an instrument payable to order is negotiated by the holder by endorsement and delivery."
+   },
+   {
+    "subject": "Business Laws & Ethics (P5)",
+    "topic": "Auction sale",
+    "q": "In an auction, the sale is complete when:",
+    "o": [
+     "The highest bid is made",
+     "The auctioneer announces it by the fall of the hammer",
+     "The price is paid",
+     "The goods are delivered"
+    ],
+    "ans": 1,
+    "why": "Sec 64(2) of the Sale of Goods Act: the sale is complete when the auctioneer announces it by the fall of the hammer or in another customary manner.",
+    "trap": "Until then, any bidder may withdraw his bid.",
+    "source": "Sale of Goods Act, 1930 – Sec 64",
+    "exp": "Sec 64(2) of the Sale of Goods Act: the sale is complete when the auctioneer announces it by the fall of the hammer or in another customary manner."
+   }
+  ],
+  "remember": "Laws: Indemnity – 2 parties; guarantee – 3 parties | Laws: Minor on majority – notice within 6 months | Laws: Order cheque = endorsement + delivery | Laws: Auction is complete at the fall of the hammer"
+ },
+ {
+  "day": 40,
+  "group": "Group 2",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Operations Management (P9A)",
+    "topic": "Standard time",
+    "q": "Observed time is 10 minutes, performance rating is 120% and allowances are 10% of normal time. Standard time is:",
+    "o": [
+     "12 minutes",
+     "13.2 minutes",
+     "11 minutes",
+     "13 minutes"
+    ],
+    "ans": 1,
+    "why": "Normal time = 10 × 120% = 12 minutes. Standard time = 12 + 10% of 12 = 13.2 minutes.",
+    "trap": "12 minutes is the normal time – allowances are still to be added.",
+    "source": "CMA Inter P9A – Work measurement",
+    "exp": "Normal time = 10 × 120% = 12 minutes. Standard time = 12 + 10% of 12 = 13.2 minutes."
+   },
+   {
+    "subject": "Operations Management (P9A)",
+    "topic": "Poka-yoke",
+    "q": "A plug is shaped so that it fits the socket in only one way, making a wrong connection impossible. This is an example of:",
+    "o": [
+     "Kanban",
+     "Kaizen",
+     "Benchmarking",
+     "Poka-yoke (mistake-proofing)"
+    ],
+    "ans": 3,
+    "why": "Poka-yoke designs the product or process so that a mistake cannot happen or is noticed at once.",
+    "trap": "Kanban is a signal card used in JIT; Kaizen is continuous small improvement.",
+    "source": "CMA Inter P9A – Quality management",
+    "exp": "Poka-yoke designs the product or process so that a mistake cannot happen or is noticed at once."
+   },
+   {
+    "subject": "Strategic Management (P9B)",
+    "topic": "Vision statement",
+    "q": "Which statement answers the question 'What do we want to become in the future?'",
+    "o": [
+     "Vision statement",
+     "Mission statement",
+     "Budget statement",
+     "Cash flow statement"
+    ],
+    "ans": 0,
+    "why": "Vision describes the future position the organisation wants to reach.",
+    "trap": "Mission tells what the business is and why it exists today.",
+    "source": "CMA Inter P9B – Strategic intent",
+    "exp": "Vision describes the future position the organisation wants to reach."
+   },
+   {
+    "subject": "Strategic Management (P9B)",
+    "topic": "Blue Ocean strategy",
+    "q": "Creating a new market space where competition becomes irrelevant is called:",
+    "o": [
+     "Red Ocean strategy",
+     "Retrenchment strategy",
+     "Blue Ocean strategy",
+     "Cost leadership strategy"
+    ],
+    "ans": 2,
+    "why": "Blue Ocean strategy (Kim and Mauborgne) creates uncontested market space instead of fighting rivals in the existing market.",
+    "trap": "Red Ocean means competing in an existing, crowded market.",
+    "source": "CMA Inter P9B – Competitive strategy",
+    "exp": "Blue Ocean strategy (Kim and Mauborgne) creates uncontested market space instead of fighting rivals in the existing market."
+   }
+  ],
+  "remember": "OM: Standard time = Normal time + Allowances | OM: Poka-yoke = mistake-proofing | SM: Vision = future; Mission = present purpose | SM: Blue Ocean = new market, no rivals"
+ },
+ {
+  "day": 41,
+  "group": "Group 1",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Financial Accounting (P6)",
+    "topic": "Trade discount",
+    "q": "Trade discount allowed by a supplier is:",
+    "o": [
+     "Debited to Discount Allowed",
+     "Credited to Discount Received",
+     "Not recorded separately in the books",
+     "Debited to the Purchases Return Account"
+    ],
+    "ans": 2,
+    "why": "Trade discount is deducted in the invoice itself. Purchases and sales are recorded at the net amount.",
+    "trap": "Cash discount IS recorded, because it depends on prompt payment.",
+    "source": "CMA Inter P6 – Books of original entry",
+    "exp": "Trade discount is deducted in the invoice itself. Purchases and sales are recorded at the net amount."
+   },
+   {
+    "subject": "Financial Accounting (P6)",
+    "topic": "Error of principle",
+    "q": "Repairs to machinery are wrongly debited to the Machinery Account. The trial balance will:",
+    "o": [
+     "Still agree – it is an error of principle",
+     "Not agree",
+     "Show a suspense balance",
+     "Agree only after closing entries"
+    ],
+    "ans": 0,
+    "why": "Revenue expenditure treated as capital is an error of principle. Debit equals credit, so the trial balance still agrees.",
+    "trap": "An agreed trial balance does not prove that the books are free of errors.",
+    "source": "CMA Inter P6 – Rectification of errors",
+    "exp": "Revenue expenditure treated as capital is an error of principle. Debit equals credit, so the trial balance still agrees."
+   },
+   {
+    "subject": "Financial Accounting (P6)",
+    "topic": "Garner v. Murray",
+    "q": "As per Garner v. Murray, the capital deficiency of an insolvent partner is borne by the solvent partners in the ratio of their:",
+    "o": [
+     "Profit-sharing ratio",
+     "Gaining ratio",
+     "Loans to the firm",
+     "Last agreed capitals"
+    ],
+    "ans": 3,
+    "why": "The rule treats it as a capital loss, so solvent partners share it in the ratio of their last agreed capitals (just before dissolution).",
+    "trap": "The normal loss on realisation is shared in the profit-sharing ratio.",
+    "source": "CMA Inter P6 – Dissolution of partnership",
+    "exp": "The rule treats it as a capital loss, so solvent partners share it in the ratio of their last agreed capitals (just before dissolution)."
+   },
+   {
+    "subject": "Financial Accounting (P6)",
+    "topic": "Cost of goods sold",
+    "q": "Opening stock ₹40,000; purchases ₹2,00,000; closing stock ₹50,000. Cost of goods sold is:",
+    "o": [
+     "₹2,10,000",
+     "₹1,90,000",
+     "₹2,90,000",
+     "₹2,40,000"
+    ],
+    "ans": 1,
+    "why": "Cost of goods sold = Opening stock + Purchases − Closing stock = 40,000 + 2,00,000 − 50,000 = ₹1,90,000.",
+    "trap": "₹2,40,000 forgets to deduct the closing stock.",
+    "source": "CMA Inter P6 – Final accounts",
+    "exp": "Cost of goods sold = Opening stock + Purchases − Closing stock = 40,000 + 2,00,000 − 50,000 = ₹1,90,000."
+   }
+  ],
+  "remember": "Fin. Accounting: Trade discount is not recorded | Fin. Accounting: Error of principle – trial balance still agrees | Fin. Accounting: Garner v. Murray → last agreed capital ratio | Fin. Accounting: COGS = Opening + Purchases − Closing"
+ },
+ {
+  "day": 41,
+  "group": "Group 2",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Corporate Accounting (P10A)",
+    "topic": "Underwriting commission – shares",
+    "q": "The maximum underwriting commission on an issue of shares is ___ of the issue price, or the rate in the articles, whichever is less:",
+    "o": [
+     "2.5%",
+     "10%",
+     "1%",
+     "5%"
+    ],
+    "ans": 3,
+    "why": "Sec 40(6) and Rule 13: shares – 5% of the issue price or the rate in the articles, whichever is less.",
+    "trap": "2.5% is the limit for debentures.",
+    "source": "Companies Act, 2013 – Sec 40(6)",
+    "exp": "Sec 40(6) and Rule 13: shares – 5% of the issue price or the rate in the articles, whichever is less."
+   },
+   {
+    "subject": "Corporate Accounting (P10A)",
+    "topic": "Profit prior to incorporation",
+    "q": "Profit earned before the date of incorporation of a company is transferred to:",
+    "o": [
+     "General Reserve",
+     "Capital Reserve",
+     "Dividend Account",
+     "Securities Premium"
+    ],
+    "ans": 1,
+    "why": "Profit before incorporation is a capital profit. It is transferred to Capital Reserve and is not available for dividend.",
+    "trap": "A loss before incorporation is generally debited to Goodwill.",
+    "source": "CMA Inter P10A – Profit prior to incorporation",
+    "exp": "Profit before incorporation is a capital profit. It is transferred to Capital Reserve and is not available for dividend."
+   },
+   {
+    "subject": "Auditing (P10B)",
+    "topic": "SA 570 – Going concern",
+    "q": "Which SA deals with the auditor's work on management's use of the going concern basis?",
+    "o": [
+     "SA 560",
+     "SA 505",
+     "SA 570",
+     "SA 230"
+    ],
+    "ans": 2,
+    "why": "SA 570 – Going Concern: the auditor concludes whether the going concern basis is appropriate and whether a material uncertainty exists.",
+    "trap": "SA 560 deals with subsequent events.",
+    "source": "SA 570 – Going Concern",
+    "exp": "SA 570 – Going Concern: the auditor concludes whether the going concern basis is appropriate and whether a material uncertainty exists."
+   },
+   {
+    "subject": "Auditing (P10B)",
+    "topic": "Reporting of fraud – Sec 143(12)",
+    "q": "The auditor must report fraud by officers or employees to the Central Government when the amount involved is:",
+    "o": [
+     "₹1 crore or more",
+     "₹10 lakh or more",
+     "₹25 lakh or more",
+     "₹50 lakh or more"
+    ],
+    "ans": 0,
+    "why": "Sec 143(12) with Rule 13: fraud of ₹1 crore or more is reported to the Central Government.",
+    "trap": "Fraud below ₹1 crore is reported to the Audit Committee or the Board.",
+    "source": "Companies Act, 2013 – Sec 143(12)",
+    "exp": "Sec 143(12) with Rule 13: fraud of ₹1 crore or more is reported to the Central Government."
+   }
+  ],
+  "remember": "Corp. Accounting: Underwriting – shares 5%, debentures 2.5% | Corp. Accounting: Pre-incorporation profit → Capital Reserve | Audit: SA 570 = Going concern | Audit: Fraud ₹1 crore or more → Central Government"
+ },
+ {
+  "day": 42,
+  "group": "Group 1",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Direct Taxation (P7A)",
+    "topic": "Lottery winnings",
+    "q": "Winnings from a lottery are taxed at:",
+    "o": [
+     "The normal slab rates",
+     "A flat rate of 30%",
+     "A flat rate of 20%",
+     "A flat rate of 10%"
+    ],
+    "ans": 1,
+    "why": "Winnings from lotteries, crossword puzzles, races and card games are taxed at a flat 30% (plus surcharge and cess).",
+    "trap": "No expense or basic exemption limit can be used against such winnings.",
+    "source": "CMA Inter P7A – Income from other sources",
+    "exp": "Winnings from lotteries, crossword puzzles, races and card games are taxed at a flat 30% (plus surcharge and cess)."
+   },
+   {
+    "subject": "Direct Taxation (P7A)",
+    "topic": "Standard deduction – default regime",
+    "q": "Under the default (new) tax regime, the maximum standard deduction from salary is:",
+    "o": [
+     "₹50,000",
+     "₹40,000",
+     "₹75,000",
+     "₹1,00,000"
+    ],
+    "ans": 2,
+    "why": "In the default regime, the deduction is ₹75,000 or the amount of salary, whichever is less.",
+    "trap": "₹50,000 is the limit under the old regime.",
+    "source": "CMA Inter P7A – Income from salaries",
+    "exp": "In the default regime, the deduction is ₹75,000 or the amount of salary, whichever is less."
+   },
+   {
+    "subject": "Indirect Taxation (P7B)",
+    "topic": "GST – time limit to register",
+    "q": "A person who becomes liable to register under GST must apply within:",
+    "o": [
+     "30 days",
+     "7 days",
+     "60 days",
+     "90 days"
+    ],
+    "ans": 0,
+    "why": "Sec 25(1) CGST: apply within 30 days from the date on which he becomes liable to registration.",
+    "trap": "A casual taxable person must apply at least 5 days BEFORE starting business.",
+    "source": "CGST Act, 2017 – Sec 25",
+    "exp": "Sec 25(1) CGST: apply within 30 days from the date on which he becomes liable to registration."
+   },
+   {
+    "subject": "Indirect Taxation (P7B)",
+    "topic": "Customs – BCD and SWS",
+    "q": "Assessable value is ₹1,00,000. Basic customs duty is 10% and social welfare surcharge is 10%. BCD plus SWS is:",
+    "o": [
+     "₹20,000",
+     "₹10,000",
+     "₹10,100",
+     "₹11,000"
+    ],
+    "ans": 3,
+    "why": "BCD = 10% of 1,00,000 = ₹10,000. SWS = 10% of the duty (10,000) = ₹1,000. Total = ₹11,000 (before IGST).",
+    "trap": "SWS is calculated on the customs duty, not on the assessable value.",
+    "source": "CMA Inter P7B – Customs duty",
+    "exp": "BCD = 10% of 1,00,000 = ₹10,000. SWS = 10% of the duty (10,000) = ₹1,000. Total = ₹11,000 (before IGST)."
+   }
+  ],
+  "remember": "DT: Lottery winnings – flat 30% | DT: Standard deduction (default regime) – ₹75,000 | IDT: GST registration – apply within 30 days | IDT: SWS is 10% of the customs duty, not of the value"
+ },
+ {
+  "day": 42,
+  "group": "Group 2",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Financial Management (P11A)",
+    "topic": "Debt-equity ratio",
+    "q": "Long-term debt is ₹6,00,000 and shareholders' funds are ₹4,00,000. The debt-equity ratio is:",
+    "o": [
+     "1.5 : 1",
+     "0.67 : 1",
+     "0.6 : 1",
+     "2.5 : 1"
+    ],
+    "ans": 0,
+    "why": "Debt-equity ratio = Long-term debt ÷ Shareholders' funds = 6,00,000 ÷ 4,00,000 = 1.5 : 1.",
+    "trap": "0.6 is the debt to total funds ratio (6 ÷ 10).",
+    "source": "CMA Inter P11A – Ratio analysis",
+    "exp": "Debt-equity ratio = Long-term debt ÷ Shareholders' funds = 6,00,000 ÷ 4,00,000 = 1.5 : 1."
+   },
+   {
+    "subject": "Financial Management (P11A)",
+    "topic": "Commercial paper",
+    "q": "Commercial paper is:",
+    "o": [
+     "A secured long-term bond",
+     "A type of equity share",
+     "An unsecured short-term promissory note",
+     "A bank fixed deposit"
+    ],
+    "ans": 2,
+    "why": "Commercial paper is an unsecured promissory note issued at a discount by highly rated companies, for up to one year.",
+    "trap": "It is a money market instrument, not a long-term source.",
+    "source": "CMA Inter P11A – Sources of finance",
+    "exp": "Commercial paper is an unsecured promissory note issued at a discount by highly rated companies, for up to one year."
+   },
+   {
+    "subject": "Business Data Analytics (P11B)",
+    "topic": "Data warehouse",
+    "q": "A central store that keeps integrated, historical data from many sources for analysis is called a:",
+    "o": [
+     "Web browser",
+     "Data warehouse",
+     "Spreadsheet cell",
+     "Firewall"
+    ],
+    "ans": 1,
+    "why": "A data warehouse brings together cleaned historical data from different systems so that it can be used for reports and analysis.",
+    "trap": "The daily transaction database records operations; the warehouse supports analysis.",
+    "source": "CMA Inter P11B – Data storage",
+    "exp": "A data warehouse brings together cleaned historical data from different systems so that it can be used for reports and analysis."
+   },
+   {
+    "subject": "Business Data Analytics (P11B)",
+    "topic": "Combined mean",
+    "q": "40 students have an average of 60 marks and another 60 students have an average of 70 marks. The combined average is:",
+    "o": [
+     "65",
+     "64",
+     "130",
+     "66"
+    ],
+    "ans": 3,
+    "why": "Combined mean = (40 × 60 + 60 × 70) ÷ (40 + 60) = 6,600 ÷ 100 = 66.",
+    "trap": "65 is the simple average – it ignores the size of each group.",
+    "source": "CMA Inter P11B – Measures of central tendency",
+    "exp": "Combined mean = (40 × 60 + 60 × 70) ÷ (40 + 60) = 6,600 ÷ 100 = 66."
+   }
+  ],
+  "remember": "FM: Debt-equity = Long-term debt ÷ Shareholders' funds | FM: Commercial paper = unsecured, short-term | BDA: Data warehouse = integrated historical data for analysis | BDA: Combined mean – weight by group size"
+ },
+ {
+  "day": 43,
+  "group": "Group 1",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Cost Accounting (P8)",
+    "topic": "Perpetual inventory system",
+    "q": "A system that records receipts, issues and the stock balance after every transaction is called:",
+    "o": [
+     "Periodic inventory system",
+     "Just-in-time system",
+     "Two-bin system",
+     "Perpetual inventory system"
+    ],
+    "ans": 3,
+    "why": "Perpetual inventory shows the stock balance at any time through the bin card and stores ledger.",
+    "trap": "Continuous stock-taking is the physical checking that supports this system.",
+    "source": "CMA Inter P8 – Material cost",
+    "exp": "Perpetual inventory shows the stock balance at any time through the bin card and stores ledger."
+   },
+   {
+    "subject": "Cost Accounting (P8)",
+    "topic": "Overhead rate on direct wages",
+    "q": "Factory overheads are ₹1,20,000 and direct wages are ₹80,000. The overhead rate as a percentage of direct wages is:",
+    "o": [
+     "150%",
+     "66.67%",
+     "60%",
+     "40%"
+    ],
+    "ans": 0,
+    "why": "Rate = Overheads ÷ Direct wages × 100 = 1,20,000 ÷ 80,000 × 100 = 150%.",
+    "trap": "66.67% comes from turning the fraction upside down.",
+    "source": "CMA Inter P8 – Overheads",
+    "exp": "Rate = Overheads ÷ Direct wages × 100 = 1,20,000 ÷ 80,000 × 100 = 150%."
+   },
+   {
+    "subject": "Cost Accounting (P8)",
+    "topic": "Process costing – abnormal gain",
+    "q": "Input is 1,000 units, normal loss is 10% and actual output is 920 units. Abnormal gain is:",
+    "o": [
+     "80 units",
+     "100 units",
+     "20 units",
+     "Nil"
+    ],
+    "ans": 2,
+    "why": "Expected output = 1,000 − 100 = 900 units. Actual output 920 − 900 = 20 units abnormal gain.",
+    "trap": "80 units is the actual total loss, not the gain.",
+    "source": "CMA Inter P8 – Process costing",
+    "exp": "Expected output = 1,000 − 100 = 900 units. Actual output 920 − 900 = 20 units abnormal gain."
+   },
+   {
+    "subject": "Cost Accounting (P8)",
+    "topic": "Semi-variable cost",
+    "q": "A telephone bill with a fixed monthly rent plus a charge per call is a:",
+    "o": [
+     "Fixed cost",
+     "Semi-variable cost",
+     "Variable cost",
+     "Sunk cost"
+    ],
+    "ans": 1,
+    "why": "It has a fixed part (rent) and a part that changes with use (calls), so it is semi-variable.",
+    "trap": "Split it into fixed and variable parts before preparing a flexible budget.",
+    "source": "CMA Inter P8 – Cost classification",
+    "exp": "It has a fixed part (rent) and a part that changes with use (calls), so it is semi-variable."
+   }
+  ],
+  "remember": "Costing: Perpetual inventory = stock balance after every transaction | Costing: Overhead % on wages = Overheads ÷ Wages × 100 | Costing: Abnormal gain = Actual output − Expected output | Costing: Semi-variable = fixed part + variable part"
+ },
+ {
+  "day": 43,
+  "group": "Group 2",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Management Accounting (P12)",
+    "topic": "Special order – spare capacity",
+    "q": "Variable cost is ₹70 per unit and the normal price is ₹100. There is spare capacity and an export order comes at ₹80 with no extra fixed cost. The company should:",
+    "o": [
+     "Reject – the price is below ₹100",
+     "Reject – it causes a loss of ₹20 per unit",
+     "Accept – it adds ₹10 contribution per unit",
+     "Accept only at ₹100"
+    ],
+    "ans": 2,
+    "why": "Contribution = 80 − 70 = ₹10 per unit. With spare capacity and no extra fixed cost, the order adds to profit.",
+    "trap": "Check that regular customers will not ask for the lower price.",
+    "source": "CMA Inter P12 – Decision making",
+    "exp": "Contribution = 80 − 70 = ₹10 per unit. With spare capacity and no extra fixed cost, the order adds to profit."
+   },
+   {
+    "subject": "Management Accounting (P12)",
+    "topic": "Efficiency ratio",
+    "q": "Standard hours for actual production are 1,100 and actual hours worked are 1,000. The efficiency ratio is:",
+    "o": [
+     "90.9%",
+     "110%",
+     "100%",
+     "10%"
+    ],
+    "ans": 1,
+    "why": "Efficiency ratio = Standard hours for actual production ÷ Actual hours × 100 = 1,100 ÷ 1,000 × 100 = 110%.",
+    "trap": "Above 100% means the work took less time than the standard.",
+    "source": "CMA Inter P12 – Budgetary control ratios",
+    "exp": "Efficiency ratio = Standard hours for actual production ÷ Actual hours × 100 = 1,100 ÷ 1,000 × 100 = 110%."
+   },
+   {
+    "subject": "Management Accounting (P12)",
+    "topic": "Cost centre",
+    "q": "A manager is responsible only for controlling costs, not for revenue or investment. His department is a:",
+    "o": [
+     "Profit centre",
+     "Investment centre",
+     "Revenue centre",
+     "Cost centre"
+    ],
+    "ans": 3,
+    "why": "In a cost centre, performance is judged by comparing actual costs with budgeted or standard costs.",
+    "trap": "A profit centre is responsible for both cost and revenue.",
+    "source": "CMA Inter P12 – Responsibility accounting",
+    "exp": "In a cost centre, performance is judged by comparing actual costs with budgeted or standard costs."
+   },
+   {
+    "subject": "Management Accounting (P12)",
+    "topic": "Rolling budget",
+    "q": "A budget in which a new month is added as each month ends, so that it always covers the next 12 months, is a:",
+    "o": [
+     "Rolling budget",
+     "Fixed budget",
+     "Flexible budget",
+     "Zero-based budget"
+    ],
+    "ans": 0,
+    "why": "A rolling (continuous) budget is updated regularly by dropping the completed period and adding a new one.",
+    "trap": "A flexible budget changes with activity level, not with time.",
+    "source": "CMA Inter P12 – Budgetary control",
+    "exp": "A rolling (continuous) budget is updated regularly by dropping the completed period and adding a new one."
+   }
+  ],
+  "remember": "Mgmt. Accounting: Spare capacity – accept if price is above variable cost | Mgmt. Accounting: Efficiency ratio = Standard hours ÷ Actual hours | Mgmt. Accounting: Cost centre – only costs are controlled | Mgmt. Accounting: Rolling budget – always 12 months ahead"
+ },
+ {
+  "day": 44,
+  "group": "Group 1",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Business Laws & Ethics (P5)",
+    "topic": "Agreement without consideration",
+    "q": "A father promises ₹50,000 to his son out of natural love and affection, without consideration. This is valid only if it is:",
+    "o": [
+     "Made orally before a witness",
+     "In writing and registered",
+     "Approved by a court",
+     "Made on stamp paper only"
+    ],
+    "ans": 1,
+    "why": "Sec 25(1): such an agreement is valid if it is in writing, registered, and made out of natural love and affection between near relatives.",
+    "trap": "Writing alone is not enough – registration is also needed.",
+    "source": "Indian Contract Act, 1872 – Sec 25(1)",
+    "exp": "Sec 25(1): such an agreement is valid if it is in writing, registered, and made out of natural love and affection between near relatives."
+   },
+   {
+    "subject": "Business Laws & Ethics (P5)",
+    "topic": "Sale by sample and description",
+    "q": "Goods are sold by sample as well as by description. The goods must match:",
+    "o": [
+     "The sample only",
+     "The description only",
+     "Either of the two",
+     "Both the sample and the description"
+    ],
+    "ans": 3,
+    "why": "Sec 15 of the Sale of Goods Act: in such a sale, it is not enough that the goods match the sample if they do not also match the description.",
+    "trap": "If they match only one of the two, the buyer can reject the goods.",
+    "source": "Sale of Goods Act, 1930 – Sec 15",
+    "exp": "Sec 15 of the Sale of Goods Act: in such a sale, it is not enough that the goods match the sample if they do not also match the description."
+   },
+   {
+    "subject": "Business Laws & Ethics (P5)",
+    "topic": "Sans recourse endorsement",
+    "q": "An endorser writes 'sans recourse' with his signature on a bill. The effect is that:",
+    "o": [
+     "He is not liable if the bill is dishonoured",
+     "The bill cannot be transferred further",
+     "The bill becomes invalid",
+     "He becomes the acceptor"
+    ],
+    "ans": 0,
+    "why": "Sec 52 of the NI Act: by express words, an endorser can exclude his own liability on the instrument.",
+    "trap": "It does not stop further transfer – a restrictive endorsement like 'Pay C only' does that.",
+    "source": "Negotiable Instruments Act, 1881 – Sec 52",
+    "exp": "Sec 52 of the NI Act: by express words, an endorser can exclude his own liability on the instrument."
+   },
+   {
+    "subject": "Business Laws & Ethics (P5)",
+    "topic": "Private company – maximum members",
+    "q": "The maximum number of members in a private company (other than an OPC) is:",
+    "o": [
+     "50",
+     "100",
+     "200",
+     "No limit"
+    ],
+    "ans": 2,
+    "why": "Sec 2(68) of the Companies Act, 2013 limits members to 200, not counting present employees, and past employees who became members while employed.",
+    "trap": "Joint holders of a share are counted as one member.",
+    "source": "Companies Act, 2013 – Sec 2(68)",
+    "exp": "Sec 2(68) of the Companies Act, 2013 limits members to 200, not counting present employees, and past employees who became members while employed."
+   }
+  ],
+  "remember": "Laws: Love and affection – in writing + registered (Sec 25) | Laws: Sample + description – goods must match both | Laws: Sans recourse = endorser is not liable | Laws: Private company – maximum 200 members"
+ },
+ {
+  "day": 44,
+  "group": "Group 2",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Operations Management (P9A)",
+    "topic": "Johnson's rule",
+    "q": "Johnson's rule is used to:",
+    "o": [
+     "Find the economic order quantity",
+     "Locate a new plant",
+     "Measure worker fatigue",
+     "Sequence jobs on two machines in the least total time"
+    ],
+    "ans": 3,
+    "why": "Johnson's rule gives the order of n jobs on two machines that keeps the total elapsed time to the minimum.",
+    "trap": "Smallest time on machine 1 → job goes first; on machine 2 → job goes last.",
+    "source": "CMA Inter P9A – Sequencing",
+    "exp": "Johnson's rule gives the order of n jobs on two machines that keeps the total elapsed time to the minimum."
+   },
+   {
+    "subject": "Operations Management (P9A)",
+    "topic": "Exponential smoothing",
+    "q": "Last forecast was 100 units, actual demand was 120 units and α = 0.2. The new forecast is:",
+    "o": [
+     "120 units",
+     "104 units",
+     "116 units",
+     "110 units"
+    ],
+    "ans": 1,
+    "why": "New forecast = Old forecast + α (Actual − Old forecast) = 100 + 0.2 × 20 = 104 units.",
+    "trap": "116 comes from giving the 0.8 weight to the actual demand.",
+    "source": "CMA Inter P9A – Demand forecasting",
+    "exp": "New forecast = Old forecast + α (Actual − Old forecast) = 100 + 0.2 × 20 = 104 units."
+   },
+   {
+    "subject": "Strategic Management (P9B)",
+    "topic": "Lewin's change model",
+    "q": "The correct order of the stages in Kurt Lewin's model of change is:",
+    "o": [
+     "Changing → Unfreezing → Refreezing",
+     "Refreezing → Changing → Unfreezing",
+     "Unfreezing → Changing → Refreezing",
+     "Unfreezing → Refreezing → Changing"
+    ],
+    "ans": 2,
+    "why": "First prepare people for change (unfreeze), then bring the change, and then make it permanent (refreeze).",
+    "trap": "Without refreezing, people slip back to old habits.",
+    "source": "CMA Inter P9B – Managing change",
+    "exp": "First prepare people for change (unfreeze), then bring the change, and then make it permanent (refreeze)."
+   },
+   {
+    "subject": "Strategic Management (P9B)",
+    "topic": "GE matrix",
+    "q": "The two dimensions of the GE nine-cell matrix are:",
+    "o": [
+     "Industry attractiveness and business strength",
+     "Market growth and market share",
+     "Product and market",
+     "Cost and differentiation"
+    ],
+    "ans": 0,
+    "why": "The GE matrix places each business by industry attractiveness and business strength (competitive position), in nine cells.",
+    "trap": "Market growth and relative market share are the BCG matrix dimensions.",
+    "source": "CMA Inter P9B – Portfolio analysis",
+    "exp": "The GE matrix places each business by industry attractiveness and business strength (competitive position), in nine cells."
+   }
+  ],
+  "remember": "OM: Johnson's rule – n jobs on 2 machines, least total time | OM: New forecast = Old + α (Actual − Old) | SM: Lewin – Unfreeze, Change, Refreeze | SM: GE matrix – attractiveness and business strength"
  }
 ]
