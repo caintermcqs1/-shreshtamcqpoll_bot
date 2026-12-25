@@ -790,7 +790,41 @@
         ]
       ],
       "answered": true,
-      "feedback": 817
+      "feedback": 817,
+      "fb": [
+        8,
+        6,
+        1
+      ],
+      "fb_reported": true
+    },
+    "2026-12-25": {
+      "day": 21,
+      "sent": 7,
+      "polls": [
+        {
+          "id": 820,
+          "correct": 3
+        },
+        {
+          "id": 821,
+          "correct": 1
+        },
+        {
+          "id": 822,
+          "correct": 2
+        },
+        {
+          "id": 823,
+          "correct": 0
+        },
+        {
+          "id": 824,
+          "correct": 1
+        }
+      ],
+      "banner": 818,
+      "head": 818
     }
   },
   "announced": [
