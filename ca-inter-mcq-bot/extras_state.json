@@ -48,7 +48,8 @@
     "Post Qualification Examination schedule on Diploma on Management and Business Finance (DMBF) - February 2027. - (09-12-2026)",
     "Schedule of Examinations, May 2027 - (21-12-2026)",
     "Announcement regarding Phase IV of the Peer Review Mandates - (24-12-2026)",
-    "Draft Bank Branch Auditors' Panel (MEF) for the year 2026-27 - (28-12-2026)"
+    "Draft Bank Branch Auditors' Panel (MEF) for the year 2026-27 - (28-12-2026)",
+    "Announcement regarding Peer Review Guidelines 2026 - (28-12-2026)"
   ],
   "yt_seen": [
     "5s8kirlXceY",
@@ -256,6 +257,12 @@
       "date": "2026-12-28",
       "title": "Draft Bank Branch Auditors' Panel (MEF) for the year 2026-27 - (28-12-2026)",
       "url": "https://www.icai.org/post/mefp2026-27",
+      "status": "skipped"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Announcement regarding Peer Review Guidelines 2026 - (28-12-2026)",
+      "url": "https://www.icai.org/post/prb-guidelines-2026",
       "status": "skipped"
     }
   ]
