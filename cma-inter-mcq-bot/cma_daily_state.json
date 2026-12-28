@@ -1,9 +1,5 @@
 {
   "done": {
-    "2026-12-12:examday:g1": true,
-    "2026-12-12:examday:g2": true,
-    "2026-12-13:examday:g1": true,
-    "2026-12-13:examday:g2": true,
     "2026-12-14:examday:g1": true,
     "2026-12-14:examday:g2": true,
     "2026-12-15:examday:g1": true,
@@ -53,6 +49,8 @@
     "2026-12-26:study:g1": true,
     "2026-12-26:study:g2": true,
     "2026-12-26:fact:g1": true,
-    "2026-12-26:fact:g2": true
+    "2026-12-26:fact:g2": true,
+    "2026-12-28:countdown:g1": true,
+    "2026-12-28:countdown:g2": true
   }
 }
