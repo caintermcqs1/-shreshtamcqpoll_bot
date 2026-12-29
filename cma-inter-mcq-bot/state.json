@@ -1,56 +1,6 @@
 {
-  "next_index": 77,
-  "pending": {
-    "date": "2026-12-29",
-    "sets": [
-      {
-        "index": 77,
-        "case_message_id": 1652,
-        "poll_message_ids": [
-          1653,
-          1654,
-          1655,
-          1656
-        ],
-        "mirrors": [
-          {
-            "chat_id": -1001311488542,
-            "thread": 166244,
-            "case_message_id": 169749,
-            "poll_message_ids": [
-              169750,
-              169751,
-              169752,
-              169753
-            ]
-          }
-        ]
-      },
-      {
-        "index": 78,
-        "case_message_id": 1658,
-        "poll_message_ids": [
-          1659,
-          1660,
-          1661,
-          1662
-        ],
-        "mirrors": [
-          {
-            "chat_id": -1001311488542,
-            "thread": 166244,
-            "case_message_id": 169756,
-            "poll_message_ids": [
-              169758,
-              169759,
-              169762,
-              169764
-            ]
-          }
-        ]
-      }
-    ]
-  },
+  "next_index": 79,
+  "pending": null,
   "history": [
     {
       "date": "2026-11-12",
@@ -1897,6 +1847,54 @@
         {
           "total": 1,
           "correct": 0
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "day": 40,
+      "group": "Group 1",
+      "kind": "general",
+      "results": [
+        {
+          "total": 2,
+          "correct": 2
+        },
+        {
+          "total": 3,
+          "correct": 1
+        },
+        {
+          "total": 3,
+          "correct": 2
+        },
+        {
+          "total": 3,
+          "correct": 3
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "day": 40,
+      "group": "Group 2",
+      "kind": "general",
+      "results": [
+        {
+          "total": 3,
+          "correct": 1
+        },
+        {
+          "total": 3,
+          "correct": 2
+        },
+        {
+          "total": 3,
+          "correct": 3
+        },
+        {
+          "total": 3,
+          "correct": 2
         }
       ]
     }
