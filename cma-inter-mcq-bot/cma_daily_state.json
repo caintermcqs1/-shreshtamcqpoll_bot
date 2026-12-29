@@ -55,6 +55,8 @@
     "2026-12-28:fact:g1": true,
     "2026-12-28:fact:g2": true,
     "2026-12-29:countdown:g1": true,
-    "2026-12-29:countdown:g2": true
+    "2026-12-29:countdown:g2": true,
+    "2026-12-29:study:g1": true,
+    "2026-12-29:study:g2": true
   }
 }
