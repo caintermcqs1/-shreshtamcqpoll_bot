@@ -2518,5 +2518,593 @@
    "Letter of weakness never replaces a qualification; it states the audit was not designed to assess IC."
   ],
   "remember": "Techniques → ICQ · Check list · Flow chart | SA 265 → Writing · TCWG · Management · Description + Effects + Context | Letter → Weaknesses noticed · Suggestions · Limits"
+ },
+ {
+  "day": 31,
+  "date": "2027-01-04",
+  "subject": "Audit",
+  "morning": [
+   {
+    "type": "text",
+    "text": "🟩 <b>CA FINAL AUDIT – Daily MCQ | Day 31</b>\n\n📚 <b>Ch 4 Materiality, Risk Assessment &amp; Internal Control – SA 265 significant deficiencies, SA 330 reliance &amp; internal control frameworks</b>\n\n👇 Read the case below, then answer the 5 quiz polls.\n\n🎯 Vote once and see instantly if you are right – only you can see your answer. Tap 💡 for why.\n\n⏰ Full answers at <b>4:00 PM</b>"
+   },
+   {
+    "type": "text",
+    "text": "📝 <b>Case Scenario</b>\n\nCA S is the statutory auditor of Vistar Ltd., a listed company, for FY 2025-26. Vistar also has a subsidiary listed in the USA, Vistar Inc.\n\n<b>(a)</b>  S finds that Vistar's controls may fail to capture insurance premiums that have fallen due on its plant and inventory policies. So far, no premium has actually lapsed and no misstatement has been found.\n\n<b>(b)</b>  S's draft written communication of significant deficiencies states: (i) a description of each deficiency and its potential effects; (ii) that the audit included consideration of internal control in order to express an opinion on its effectiveness; (iii) that the matters reported are limited to deficiencies S identified and judged important enough to report; (iv) that the purpose of the audit was to express an opinion on the financial statements.\n\n<b>(c)</b>  S plans to place a high degree of reliance on Vistar's automated revenue controls to reduce substantive testing.\n\n<b>(d)</b>  Vistar's audit committee asks about global frameworks. S notes: (i) COSO has 17 principles under its five components; (ii) COSO groups objectives into operations, reporting and compliance; (iii) COBIT was issued by the Treadway Commission for IT governance; (iv) CoCo sets 20 criteria in four areas – purpose, commitment, capability, and monitoring and learning.\n\n<b>(e)</b>  For Vistar Inc., the CFO says that under Sarbanes-Oxley Section 404 the external auditor gives only one opinion.\n\n👇 <i>Answer the 5 polls below</i>"
+   },
+   {
+    "type": "quiz",
+    "question": "Q1. Item (a): Can the insurance-premium gap be a significant deficiency though no misstatement has been found?",
+    "options": [
+     "No – a deficiency is significant only once a material misstatement actually arises",
+     "Yes – it depends on likelihood and magnitude, not actual misstatement; asset-loss risk counts",
+     "Yes – but only if management accepts that it is significant",
+     "No – lapsed insurance is a business risk, not an internal control deficiency"
+    ],
+    "correct": 1,
+    "explanation": "SA 265: significance depends on likelihood + potential magnitude; can exist with no misstatement found. Susceptibility to loss of an asset is a factor.\n📖 ICAI SM Ch 4, Para 7 (TYU 5)"
+   },
+   {
+    "type": "quiz",
+    "question": "Q2. Item (b): Which of statements (i)–(iv) belong in S's written communication?",
+    "options": [
+     "(i), (ii) and (iv) only",
+     "(i) and (iii) only",
+     "All of (i) to (iv)",
+     "(i), (iii) and (iv) only"
+    ],
+    "correct": 3,
+    "explanation": "(ii) is wrong: IC is considered to design audit procedures, NOT to express an opinion on its effectiveness. (i), (iii), (iv) are required.\n📖 ICAI SM Ch 4, Para 7"
+   },
+   {
+    "type": "quiz",
+    "question": "Q3. Item (c): Given the high reliance S plans on the revenue controls, SA 330 requires him to:",
+    "options": [
+     "Obtain more persuasive evidence on the controls' operating effectiveness, the greater the reliance",
+     "Reduce tests of controls, since high reliance shows the controls are already strong",
+     "Drop all substantive procedures on revenue once controls are found effective",
+     "Obtain the same evidence as for low reliance and change only substantive work"
+    ],
+    "correct": 0,
+    "explanation": "SA 330: the greater the reliance on a control, the more persuasive the evidence on its operating effectiveness. Substantive work on material revenue still required.\n📖 ICAI SM Ch 4, Para 7"
+   },
+   {
+    "type": "quiz",
+    "question": "Q4. Item (d): Which of S's statements (i)–(iv) on frameworks are correct?",
+    "options": [
+     "(i) and (ii) only",
+     "(ii), (iii) and (iv) only",
+     "(i), (ii) and (iv) only",
+     "All of (i) to (iv)"
+    ],
+    "correct": 2,
+    "explanation": "(iii) is wrong: COBIT was created by ISACA (34 processes, 210 control objectives, 4 domains). COSO, CoCo facts in (i), (ii), (iv) are correct.\n📖 ICAI SM Ch 4, Para 8.1"
+   },
+   {
+    "type": "quiz",
+    "question": "Q5. Item (e): Is the CFO right about SOX Section 404 for Vistar Inc.?",
+    "options": [
+     "Yes – the auditor opines only on the FS; ICFR is reported by management alone",
+     "No – the PCAOB audits ICFR itself, and the auditor opines only on the FS",
+     "Yes – directors review controls yearly and report to shareholders, as under Turnbull",
+     "No – management assesses ICFR; auditor gives 2 opinions (ICFR and FS) in one integrated audit"
+    ],
+    "correct": 3,
+    "explanation": "SEC/PCAOB under SOX 404: management assesses ICFR in its annual report; external auditor gives 2 opinions (ICFR + FS) in a single integrated audit.\n📖 ICAI SM Ch 4, Para 8.1"
+   }
+  ],
+  "evening": "✅ <b>CA FINAL AUDIT – Day 31 Answers</b>\n\n📚 <b>Ch 4 Materiality, Risk Assessment &amp; Internal Control – SA 265 significant deficiencies, SA 330 reliance &amp; internal control frameworks</b>\n\n━━━━━━━━━━━━━━\n\n<b>Q1  ➜  Answer (B)</b>\n✔️ <b>Yes – it depends on likelihood and magnitude, not actual misstatement; asset-loss risk counts</b>\n\nA deficiency exists when a control is unable to prevent, or detect and correct, misstatements on a timely basis, or a needed control is missing. Under SA 265, significance depends not only on whether a misstatement has occurred but also on the likelihood that one could occur and its potential magnitude – so significant deficiencies may exist even though no misstatement was identified. Susceptibility to loss of an asset is a factor: uninsured plant and inventory could cause losses. It must be communicated in writing to TCWG.\n\n📖 <i>ICAI SM (May 27), Ch 4, Para 7 (TYU 5)</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q2  ➜  Answer (D)</b>\n✔️ <b>(i), (iii) and (iv) only</b>\n\nThe written communication must include (a) a description of the deficiencies and an explanation of their potential effects, and (b) context: the purpose of the audit was to express an opinion on the FS; the audit included consideration of internal control relevant to preparing the FS in order to design appropriate audit procedures, but NOT for expressing an opinion on the effectiveness of internal control; and the matters reported are limited to deficiencies identified and judged important enough. Statement (ii) reverses the key limitation.\n\n📖 <i>ICAI SM (May 27), Ch 4, Para 7</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q3  ➜  Answer (A)</b>\n✔️ <b>Obtain more persuasive evidence on the controls' operating effectiveness, the greater the reliance</b>\n\nSA 330 requires tests of controls when the auditor intends to rely on their operating effectiveness, or when substantive procedures alone cannot give sufficient evidence. In designing tests of controls, he must obtain more persuasive audit evidence the greater the reliance he places on the effectiveness of a control. Further, irrespective of assessed risks, substantive procedures are needed for each material class of transactions, balance and disclosure – so revenue can never be left without substantive work.\n\n📖 <i>ICAI SM (May 27), Ch 4, Para 7</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q4  ➜  Answer (C)</b>\n✔️ <b>(i), (ii) and (iv) only</b>\n\nCOSO's Internal Control – Integrated Framework (1992) has 17 principles under five components and groups objectives into operations, reporting and compliance. CoCo (Canadian Institute of Chartered Accountants) has 20 criteria in four areas: purpose, commitment, capability, and monitoring and learning. COBIT (Control Objectives for Information and Related Technology) was created by ISACA for IT governance – 34 high-level processes, 210 control objectives, four domains. The Treadway Commission sponsors COSO, not COBIT.\n\n📖 <i>ICAI SM (May 27), Ch 4, Para 8.1</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q5  ➜  Answer (D)</b>\n✔️ <b>No – management assesses ICFR; auditor gives 2 opinions (ICFR and FS) in one integrated audit</b>\n\nSarbanes-Oxley Section 404 requires publicly traded companies to establish, document, test and maintain internal controls over financial reporting. SEC rules and the PCAOB standard require management to formally assess ICFR (including tests of design and operating effectiveness) and include that assessment in its annual report; the external auditors give two opinions in a single integrated audit – one on the effectiveness of ICFR and the traditional one on the FS. PCAOB regulates auditors; it does not audit companies. Annual directors' review is the Turnbull guidance.\n\n📖 <i>ICAI SM (May 27), Ch 4, Para 8.1</i>",
+  "traps": [
+   "No misstatement found ≠ no significant deficiency – judge likelihood, magnitude and asset-loss risk.",
+   "Written communication says IC was considered to design procedures – NOT to opine on its effectiveness.",
+   "More reliance on a control → MORE persuasive evidence of its operating effectiveness.",
+   "COBIT = ISACA (34 processes, 210 objectives, 4 domains); COSO = 17 principles, 5 components.",
+   "SOX 404: management assesses ICFR + auditor gives TWO opinions in ONE integrated audit."
+  ],
+  "remember": "SA 265 → Likelihood · Magnitude · Writing · Context | SA 330 → More reliance = More persuasive | COSO 17/5 · CoCo 20/4 · COBIT ISACA 34/210/4 · Turnbull annual review · SOX 404 two opinions"
+ },
+ {
+  "day": 32,
+  "date": "2027-01-05",
+  "subject": "Audit",
+  "morning": [
+   {
+    "type": "text",
+    "text": "🟩 <b>CA FINAL AUDIT – Daily MCQ | Day 32</b>\n\n📚 <b>Ch 4 Materiality, Risk Assessment &amp; Internal Control – Integrated case – internal check, cash collection controls &amp; materiality for a particular class</b>\n\n👇 Read the case below, then answer the 5 quiz polls.\n\n🎯 Vote once and see instantly if you are right – only you can see your answer. Tap 💡 for why.\n\n⏰ Full answers at <b>4:00 PM</b>"
+   },
+   {
+    "type": "text",
+    "text": "📝 <b>Case Scenario</b>\n\nFunland Parks Ltd. runs five amusement centres within 200 km, with all collections in cash. It also imports rides from abroad. CA Ritu is its statutory auditor for FY 2025-26; its internal audit is done in-house.\n\n<b>(a)</b>  Ritu observes: the purchase head, a relative of the promoter, has for years both bought and sanctioned payments, and nobody questions him; the chief accountant, close to major customers, has never been rotated; the storekeeper keeps no proper stock records and no physical verification has been done since he joined.\n\n<b>(b)</b>  Funland's proposed ticket controls: (i) serially numbered pre-printed tickets with a separate series for each denomination; (ii) daily reconciliation of cash with tickets sold at each counter and machine; (iii) collections kept at the centre and banked once a week to save bank charges; (iv) entrance tickets cancelled at the gate.\n\n<b>(c)</b>  Counter staff give group-booking discounts on verbal requests and note the reason in a register.\n\n<b>(d)</b>  During the year Funland imported rides worth a large sum in foreign exchange. Ritu, who set materiality only for the FS as a whole, now wants a lower materiality for these transactions.\n\n<b>(e)</b>  Internal audit asks what extra check would best protect cash collections.\n\n👇 <i>Answer the 5 polls below</i>"
+   },
+   {
+    "type": "quiz",
+    "question": "Q1. Item (a): Which is the correct effect of the deficiencies in item (a) on Ritu's risk assessment?",
+    "options": [
+     "Only detection risk rises, as Ritu must now do more testing",
+     "Inherent risk falls, as these are control matters and not business matters",
+     "Inherent risk stays unmitigated and control risk rises, so RoMM rises in purchases and inventory",
+     "No change, unless an actual misstatement has already been found"
+    ],
+    "correct": 2,
+    "explanation": "ICAI: procurement/inventory are inherently fraud-prone and now unmitigated; no rotation and no stock records → high control risk → higher RoMM.\n📖 ICAI SM Ch 4, Para 4.5 (TYK Q11)"
+   },
+   {
+    "type": "quiz",
+    "question": "Q2. Item (b): Which of Funland's proposed ticket controls (i)–(iv) are adequate?",
+    "options": [
+     "(i), (ii) and (iv) only",
+     "(i) and (ii) only",
+     "All of (i) to (iv)",
+     "(ii), (iii) and (iv) only"
+    ],
+    "correct": 0,
+    "explanation": "(iii) is weak: collections should be banked the next working day, held meanwhile in authorised (preferably joint) custody with a signed cash report.\n📖 ICAI SM Ch 4, Para 4.3 (TYK Q6)"
+   },
+   {
+    "type": "quiz",
+    "question": "Q3. Item (c): What should Funland's control over group discounts be?",
+    "options": [
+     "Acceptable if each day's cash matches the tickets sold",
+     "Concessions must be properly authorised, and the signed authorisation forms preserved",
+     "Counter staff may grant them if the reason is noted in a register",
+     "None needed – discounts affect revenue, not internal control"
+    ],
+    "correct": 1,
+    "explanation": "Concessions must be authorised with signed forms preserved. A cash-to-ticket match can't detect unauthorised discounts.\n📖 ICAI SM Ch 4, Para 4.3 (TYK Q6)"
+   },
+   {
+    "type": "quiz",
+    "question": "Q4. Item (d): Can Ritu set a lower materiality for the imported rides?",
+    "options": [
+     "No – SA 320 allows a single materiality for the FS as a whole only",
+     "Yes – but only with TCWG's prior approval of the lower amount",
+     "No – materiality cannot change once the overall audit strategy is set",
+     "Yes – if lesser misstatements there could influence users; then revisit PM and NTE"
+    ],
+    "correct": 3,
+    "explanation": "SA 320: lower materiality for particular classes/balances/disclosures where lesser misstatements could influence users; revise on new info; then revisit PM and NTE.\n📖 ICAI SM Ch 4, Para 1 (TYK Q8)"
+   },
+   {
+    "type": "quiz",
+    "question": "Q5. Item (e): The best extra check for internal audit to protect cash collections is:",
+    "options": [
+     "Monthly cash counts announced to centre staff in advance",
+     "An annual written confirmation of collections from centre managers",
+     "Periodic surprise checks of cash, daily banking, reconciliations and unsold ticket stock",
+     "Fixing CCTV cameras at counters in place of counting cash"
+    ],
+    "correct": 2,
+    "explanation": "ICAI: internal audit should carry out periodic SURPRISE checks of cash counts, daily banking, reconciliation and stock of unsold tickets.\n📖 ICAI SM Ch 4, Para 4.3 (TYK Q6)"
+   }
+  ],
+  "evening": "✅ <b>CA FINAL AUDIT – Day 32 Answers</b>\n\n📚 <b>Ch 4 Materiality, Risk Assessment &amp; Internal Control – Integrated case – internal check, cash collection controls &amp; materiality for a particular class</b>\n\n━━━━━━━━━━━━━━\n\n<b>Q1  ➜  Answer (C)</b>\n✔️ <b>Inherent risk stays unmitigated and control risk rises, so RoMM rises in purchases and inventory</b>\n\nThe three facts violate internal check: no single person should control an important aspect (and powers must be distributed and reviewed); duties must be rotated; custodians must not keep records, with accounting control and periodic inspection of each class of assets. ICAI's analysis: procurement and inventory are inherently susceptible to fictitious purchases, overbilling and theft, and these inherent risks are not mitigated; non-rotation and absent stock records raise control risk. RoMM (IR × CR) rises. Detection risk is the auditor's own response, not the cause.\n\n📖 <i>ICAI SM (May 27), Ch 4, Para 4.5 (TYK Q11)</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q2  ➜  Answer (A)</b>\n✔️ <b>(i), (ii) and (iv) only</b>\n\nICAI's control system for Y Co.'s entertainment centres: serially numbered pre-printed tickets, separate series per denomination; sales from a central office, preferably by machine; daily reconciliation of cash with tickets sold; daily banking on the next working day, with cash held meanwhile by authorised persons, preferably jointly, with a signed daily cash report; cancellation of entrance tickets at the gate; control over advance bookings; authorised discounts; surprise checks. Weekly banking breaks the daily banking control.\n\n📖 <i>ICAI SM (May 27), Ch 4, Para 4.3 (TYK Q6)</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q3  ➜  Answer (B)</b>\n✔️ <b>Concessions must be properly authorised, and the signed authorisation forms preserved</b>\n\nThe discount policy should ensure that concessional rates, say for group bookings, are properly authorised and the signed authorisation forms preserved. A daily cash-to-ticket reconciliation would not catch an improper discount, because the lower cash simply matches a discounted ticket. A register written by the same staff who give the discount is self-review, not authorisation.\n\n📖 <i>ICAI SM (May 27), Ch 4, Para 4.3 (TYK Q6)</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q4  ➜  Answer (D)</b>\n✔️ <b>Yes – if lesser misstatements there could influence users; then revisit PM and NTE</b>\n\nSA 320 requires materiality for the FS as a whole and, where misstatements of lesser amounts in particular classes of transactions, balances or disclosures could reasonably influence users' decisions, a lower materiality level for them. Materiality is revised when the auditor becomes aware of information that would have led to a different amount initially. If lower, he decides whether to revise performance materiality and whether the nature, timing and extent of further procedures remain appropriate (ICAI's Deepti &amp; Co./Magma case). No TCWG approval is needed.\n\n📖 <i>ICAI SM (May 27), Ch 4, Para 1 (TYK Q8)</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q5  ➜  Answer (C)</b>\n✔️ <b>Periodic surprise checks of cash, daily banking, reconciliations and unsold ticket stock</b>\n\nAnnounced counts let staff cover up shortages before the count; confirmations from the same managers who control the cash are self-serving; CCTV may help but does not verify balances. ICAI's suggested system ends with periodic surprise checks by internal audit of cash counts, daily banking, reconciliations and the stock of unsold tickets – the same logic as surprise verification when routine checks are known to staff.\n\n📖 <i>ICAI SM (May 27), Ch 4, Para 4.3 (TYK Q6)</i>",
+  "traps": [
+   "Weak internal check → inherent risk unmitigated + control risk up → RoMM up. Detection risk is the auditor's response.",
+   "Cash business: next-day banking with joint custody – weekly banking is a weakness.",
+   "Daily cash-to-ticket match cannot catch an unauthorised discount – needs signed authorisation.",
+   "SA 320 allows lower materiality for a particular class; then revisit PM and NTE.",
+   "Surprise checks beat announced counts."
+  ],
+  "remember": "Internal check → Single control · Rotation · Custody ≠ Records | Tickets → Serial · Reconcile daily · Bank next day · Cancel at gate · Authorise discounts · Surprise checks | SA 320 → Particular class materiality"
+ },
+ {
+  "day": 33,
+  "date": "2027-01-06",
+  "subject": "Audit",
+  "morning": [
+   {
+    "type": "text",
+    "text": "🟩 <b>CA FINAL AUDIT – Daily MCQ | Day 33</b>\n\n📚 <b>Ch 5 Audit Evidence – SA 501 – inventory: attendance, count instructions, third-party custody</b>\n\n👇 Read the case below, then answer the 5 quiz polls.\n\n🎯 Vote once and see instantly if you are right – only you can see your answer. Tap 💡 for why.\n\n⏰ Full answers at <b>4:00 PM</b>"
+   },
+   {
+    "type": "text",
+    "text": "📝 <b>Case Scenario</b>\n\nCA Careful audits Tasty Foods Ltd. (rice milling, NCR) for FY 2025-26; inventory is material. Paddy in jute bags of near-standard size lies in heaps under sheets, and in steel silos fitted with strain gauges. Group company Coccyx Ltd. stores uniforms in 5 border warehouses.\n\n<b>(a)</b>  Management's count instructions: (i) the count is supervised by the officer in charge of storage; (ii) receipts and despatches continue normally during the count; (iii) paddy in silos is estimated using silo capacity; (iv) count sheets are signed by each team member.\n\n<b>(b)</b>  Tasty's MD says management will count 100% of inventory and give a written representation that inventory exists and is in good condition, so Careful need not attend.\n\n<b>(c)</b>  Coccyx's auditor could not attend the border-warehouse counts because the sites are in a high-security zone that may endanger his safety. Sales of these stocks after year-end are documented.\n\n<b>(d)</b>  At another client, Careful could not attend on 31 March because protestors blocked the plant for a month; the blockade has now been lifted.\n\n<b>(e)</b>  Tasty's finished rice worth ₹3 crore is held by a third-party warehouse whose owner was recently arrested in a fake-billing scam.\n\n👇 <i>Answer the 5 polls below</i>"
+   },
+   {
+    "type": "quiz",
+    "question": "Q1. Item (a): Which of management's instructions (i)–(iv) are acceptable as they stand?",
+    "options": [
+     "(i) and (iv) only",
+     "(iv) only",
+     "(iii) and (iv) only",
+     "(ii), (iii) and (iv) only"
+    ],
+    "correct": 1,
+    "explanation": "(i) Supervision should be by a responsible officer not in charge of storage; (ii) movement must stop; (iii) use strain gauges, not capacity. Only (iv) is fine.\n📖 ICAI SM Ch 5, Para 2 (TYK Q6)"
+   },
+   {
+    "type": "quiz",
+    "question": "Q2. Item (b): Is the MD's proposal acceptable?",
+    "options": [
+     "Yes – a 100% count by management plus written representation is sufficient",
+     "Yes – attendance would only duplicate management's own count",
+     "No – but a written representation from TCWG instead of management would suffice",
+     "No – for material inventory he must attend (unless impracticable) and test the final records"
+    ],
+    "correct": 3,
+    "explanation": "SA 501: attend unless impracticable – evaluate instructions, observe, inspect, test count – and audit final records. Written reps are never sufficient alone.\n📖 ICAI SM Ch 5, Para 2 (TYK Q12)"
+   },
+   {
+    "type": "quiz",
+    "question": "Q3. Item (c): For the border warehouses, Coccyx's auditor should:",
+    "options": [
+     "Treat as impracticable; use alternatives like subsequent sales; if insufficient, modify opinion",
+     "Treat it as inconvenience and attend anyway, whatever the safety risk",
+     "Accept management's count sheets alone, as attendance is impracticable",
+     "Disclaim the opinion straightaway, as attendance is impossible"
+    ],
+    "correct": 0,
+    "explanation": "Safety threats can make attendance impracticable → alternative procedures (subsequent sales documents). If still insufficient → SA 705 scope modification.\n📖 ICAI SM Ch 5, Para 2 (TYK Q1)"
+   },
+   {
+    "type": "quiz",
+    "question": "Q4. Item (d): For the blocked plant, the correct approach is:",
+    "options": [
+     "Treat it as impracticable and rely only on alternative procedures",
+     "Qualify the opinion for scope limitation, as the 31 March count was missed",
+     "Count or observe counts on an alternative date and perform procedures on intervening transactions",
+     "Rely on management's 31 March count, as the delay was not the auditor's fault"
+    ],
+    "correct": 2,
+    "explanation": "Unforeseen circumstances ≠ impracticable. SA 501: make or observe some physical counts on an alternative date + audit intervening transactions.\n📖 ICAI SM Ch 5, Para 2 (TYU 2)"
+   },
+   {
+    "type": "quiz",
+    "question": "Q5. Item (e): For the rice held by the third-party warehouse, Careful should:",
+    "options": [
+     "Obtain confirmation from the warehouse – that alone always suffices",
+     "Not rely on confirmation alone – also attend the count or inspect challans and e-way bills",
+     "Exclude the stock, as goods with third parties are outside the audit",
+     "Rely on management's representation that the stock is safe"
+    ],
+    "correct": 1,
+    "explanation": "Material stock with third party: confirm and/or inspect. Doubts about the third party's integrity → other procedures instead of, or in addition to, confirmation.\n📖 ICAI SM Ch 5, Para 2 (TYU 4)"
+   }
+  ],
+  "evening": "✅ <b>CA FINAL AUDIT – Day 33 Answers</b>\n\n📚 <b>Ch 5 Audit Evidence – SA 501 – inventory: attendance, count instructions, third-party custody</b>\n\n━━━━━━━━━━━━━━\n\n<b>Q1  ➜  Answer (B)</b>\n✔️ <b>(iv) only</b>\n\nICAI's Tasty Foods answer: the count should be supervised by a responsible officer preferably from finance, not the person responsible for storage (storage in-charge may only coordinate); inward and outward movement must not be allowed during the count as it distorts results; paddy in silos must be measured with the strain gauges, since silo capacity ignores paddy already used; WIP is estimated stage-wise, not for the plant as a whole. Count sheets signed by each team member is a correct instruction.\n\n📖 <i>ICAI SM (May 27), Ch 5, Para 2 (TYK Q6)</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q2  ➜  Answer (D)</b>\n✔️ <b>No – for material inventory he must attend (unless impracticable) and test the final records</b>\n\nWhen inventory is material, SA 501 requires sufficient appropriate evidence on existence and condition by (1) attendance at physical counting, unless impracticable, to evaluate management's instructions, observe the count, inspect the inventory and perform test counts; and (2) audit procedures over the final inventory records. Management's count is the thing being tested, not a substitute. Under SA 580, written representations do not provide sufficient appropriate evidence on their own – whoever signs them.\n\n📖 <i>ICAI SM (May 27), Ch 5, Para 2 (TYK Q12)</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q3  ➜  Answer (A)</b>\n✔️ <b>Treat as impracticable; use alternatives like subsequent sales; if insufficient, modify opinion</b>\n\nAttendance may be impracticable due to the nature and location of inventory, e.g. where it poses threats to the auditor's safety; mere inconvenience, time or cost is not enough. Where impracticable, alternative procedures such as inspecting documentation of subsequent sale of items acquired before the count may give sufficient appropriate evidence. Only if alternatives fail does SA 705 require a modified opinion for scope limitation – not an automatic disclaimer, and not reliance on management's sheets alone.\n\n📖 <i>ICAI SM (May 27), Ch 5, Para 2 (TYK Q1)</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q4  ➜  Answer (C)</b>\n✔️ <b>Count or observe counts on an alternative date and perform procedures on intervening transactions</b>\n\nICAI distinguishes impracticability (nature/location of inventory) from unforeseen circumstances that stop the auditor attending on the planned date. For the latter, SA 501 requires the auditor to make or observe some physical counts on an alternative date and perform audit procedures on intervening transactions. Since the blockade is lifted, the auditor attends now and rolls back – no modification is needed if this gives sufficient evidence.\n\n📖 <i>ICAI SM (May 27), Ch 5, Para 2 (TYU 2)</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q5  ➜  Answer (B)</b>\n✔️ <b>Not rely on confirmation alone – also attend the count or inspect challans and e-way bills</b>\n\nSA 501: when inventory under the custody and control of a third party is material, the auditor obtains evidence of existence and condition by confirmation from the third party and/or inspection or other procedures. Where information raises doubts about the third party's integrity and objectivity (here, arrest in a fake-billing scam), other procedures may be performed instead of or in addition to confirmation – attending or arranging another auditor to attend the count, another auditor's or service auditor's report, or inspecting documents such as challans and e-way bills.\n\n📖 <i>ICAI SM (May 27), Ch 5, Para 2 (TYU 4)</i>",
+  "traps": [
+   "Count supervisor must NOT be the storage in-charge; no movement of goods during the count.",
+   "Silos → strain gauges, not capacity; WIP → stage-wise, not plant-wise.",
+   "Management's 100% count + written rep ≠ attendance. Reps are never sufficient alone.",
+   "Impracticable (safety/location) → alternative procedures. Unforeseen (blockade) → alternative date + intervening transactions.",
+   "Doubtful third-party custodian → more than confirmation: attend, other auditor's report, inspect challans/e-way bills."
+  ],
+  "remember": "SA 501 Inventory → Attend · Evaluate instructions · Observe · Inspect · Test count · Final records | Impracticable → Alternatives → SA 705 | Unforeseen → Alternative date | Third party → Confirm and/or Inspect"
+ },
+ {
+  "day": 34,
+  "date": "2027-01-07",
+  "subject": "Audit",
+  "morning": [
+   {
+    "type": "text",
+    "text": "🟩 <b>CA FINAL AUDIT – Daily MCQ | Day 34</b>\n\n📚 <b>Ch 5 Audit Evidence – SA 505 – positive vs negative, exceptions, non-response, refusal &amp; reliability</b>\n\n👇 Read the case below, then answer the 5 quiz polls.\n\n🎯 Vote once and see instantly if you are right – only you can see your answer. Tap 💡 for why.\n\n⏰ Full answers at <b>4:00 PM</b>"
+   },
+   {
+    "type": "text",
+    "text": "📝 <b>Case Scenario</b>\n\nCA Suyash audits Looks Ltd. for FY 2025-26 and sends external confirmations for receivables and payables.\n\n<b>(a)</b>  A positive request to a debtor shows ₹15,50,000 per books; the debtor replies that it owes ₹14,90,000. A negative request to a creditor for ₹13,25,000 gets no reply.\n\n<b>(b)</b>  For an old creditor balance of ₹20 lakh, also on a negative request, no reply is received; all other creditor balances are small.\n\n<b>(c)</b>  Suyash sends positive requests to the top 3 customers. Two days later, management hands him signed replies from all three.\n\n<b>(d)</b>  Of 30 small creditors who confirmed within a week, 25 had their GST registrations cancelled earlier in the year, with no fresh registration under their PANs.\n\n<b>(e)</b>  Management refuses to let Suyash confirm one major customer, saying the customer is in a dispute with Looks. Suyash is considering when negative confirmations alone may be enough: (i) RoMM assessed low and relevant controls effective; (ii) a large number of small, homogeneous balances; (iii) a very low exception rate expected; (iv) a high exception rate expected but the client is co-operative.\n\n👇 <i>Answer the 5 polls below</i>"
+   },
+   {
+    "type": "quiz",
+    "question": "Q1. Item (a): What should Suyash do about the debtor's reply and the creditor's silence?",
+    "options": [
+     "Debtor: treat ₹60,000 as a misstatement at once; creditor: send a second request",
+     "Debtor: accept the debtor's figure without inquiry; creditor: treat as unconfirmed",
+     "Both: perform alternative procedures, as neither confirmed the book balance",
+     "Debtor: exception to investigate and reconcile; creditor: no action on negative non-response"
+    ],
+    "correct": 3,
+    "explanation": "Positive reply with a difference = exception → investigate cause, reconcile. Negative non-response = agreement (ICAI Looks Ltd.).\n📖 ICAI SM Ch 5, Para 3 (TYK Q7)"
+   },
+   {
+    "type": "quiz",
+    "question": "Q2. Item (b): For the ₹20 lakh old creditor with no reply, the best view is:",
+    "options": [
+     "Silence is far less persuasive evidence; check subsequent payments, correspondence and GRNs",
+     "Silence proves the balance is correct – no further work",
+     "Silence proves a misstatement of ₹20 lakh, so it must be adjusted",
+     "Silence makes a qualified opinion unavoidable"
+    ],
+    "correct": 0,
+    "explanation": "Negative non-response is far less persuasive; it doesn't prove receipt or accuracy. Check subsequent payments, correspondence, GRNs.\n📖 ICAI SM Ch 5, Para 3 (TYK Q4)"
+   },
+   {
+    "type": "quiz",
+    "question": "Q3. Item (c): The replies handed over by management are:",
+    "options": [
+     "Reliable – they are signed by the customers themselves",
+     "Reliable – external evidence is always more reliable than internal",
+     "Of doubtful reliability – received indirectly; reassess fraud risk and get further evidence",
+     "Acceptable – if management also gives a written representation"
+    ],
+    "correct": 2,
+    "explanation": "Responses received indirectly / not appearing to come from the intended party raise doubts → further evidence; reassess RoMM incl. fraud.\n📖 ICAI SM Ch 5, Para 3 (TYK Q9)"
+   },
+   {
+    "type": "quiz",
+    "question": "Q4. Item (d): Given the cancelled GST registrations, Suyash should:",
+    "options": [
+     "Treat the replies as unreliable; evaluate effect on RoMM incl. fraud and on other procedures",
+     "Accept the replies, as all 30 parties responded promptly",
+     "Accept them, as GST status is irrelevant to balance confirmation",
+     "Send the same requests again to the same addresses and accept repeat replies"
+    ],
+    "correct": 0,
+    "explanation": "SA 505: if a response is not reliable → evaluate implications on RoMM (incl. fraud) and on NTE of other procedures. Closed businesses replying in March = red flag.\n📖 ICAI SM Ch 5, Para 3 (TYU 5)"
+   },
+   {
+    "type": "quiz",
+    "question": "Q5. Item (e): Which conditions (i)–(iv) must exist for negative confirmations to be the sole substantive procedure?",
+    "options": [
+     "(i) and (ii) only",
+     "(ii), (iii) and (iv) only",
+     "(i), (ii) and (iv) only",
+     "(i), (ii) and (iii) – plus no known reason for recipients to disregard requests"
+    ],
+    "correct": 3,
+    "explanation": "Negative alone: low RoMM + effective controls, many small homogeneous items, very LOW exception rate, no reason to ignore. (iv) is wrong.\n📖 ICAI SM Ch 5, Para 3"
+   }
+  ],
+  "evening": "✅ <b>CA FINAL AUDIT – Day 34 Answers</b>\n\n📚 <b>Ch 5 Audit Evidence – SA 505 – positive vs negative, exceptions, non-response, refusal &amp; reliability</b>\n\n━━━━━━━━━━━━━━\n\n<b>Q1  ➜  Answer (D)</b>\n✔️ <b>Debtor: exception to investigate and reconcile; creditor: no action on negative non-response</b>\n\nAn exception is a response showing a difference between the information requested or in the entity's records and that given by the confirming party. The auditor investigates exceptions to determine whether they indicate misstatements – differences may be timing or posting issues – and the company is asked to reconcile. For the negative request, ICAI's answer: non-response implies the creditor agrees, so no action is needed. Treating it as an automatic misstatement or accepting the debtor's figure blindly are both wrong.\n\n📖 <i>ICAI SM (May 27), Ch 5, Para 3 (TYK Q7)</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q2  ➜  Answer (A)</b>\n✔️ <b>Silence is far less persuasive evidence; check subsequent payments, correspondence and GRNs</b>\n\nNegative confirmations are less persuasive than positive ones. Failure to respond does not show that the request was received or that the information is accurate, and parties are more likely to reply only when the information is not in their favour. For a large, old payable, ICAI suggests examining subsequent cash disbursements, correspondence from third parties and other records such as goods received notes. Non-response does not by itself mean a misstatement.\n\n📖 <i>ICAI SM (May 27), Ch 5, Para 3 (TYK Q4)</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q3  ➜  Answer (C)</b>\n✔️ <b>Of doubtful reliability – received indirectly; reassess fraud risk and get further evidence</b>\n\nSA 500 notes that even external evidence may be unreliable; all responses carry risk of interception, alteration or fraud. Factors indicating doubt include a response received by the auditor indirectly or one that appears not to come from the intended confirming party. Replies routed through management (ABC Ltd. case) raise questions on reliability and are a fraud risk factor; the auditor obtains additional evidence and reassesses RoMM, including fraud, and further procedures. A representation can't cure this.\n\n📖 <i>ICAI SM (May 27), Ch 5, Para 3 (TYK Q9)</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q4  ➜  Answer (A)</b>\n✔️ <b>Treat the replies as unreliable; evaluate effect on RoMM incl. fraud and on other procedures</b>\n\nIf the auditor determines that a response is not reliable, SA 505 requires him to evaluate the implications on the assessment of relevant RoMM, including the risk of fraud, and on the related nature, timing and extent of other procedures. Businesses whose GST registrations were cancelled during the year, with no new registration, still 'responding' promptly casts doubt on who actually replied. Prompt replies and re-sending to the same addresses add nothing.\n\n📖 <i>ICAI SM (May 27), Ch 5, Para 3 (TYU 5)</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q5  ➜  Answer (D)</b>\n✔️ <b>(i), (ii) and (iii) – plus no known reason for recipients to disregard requests</b>\n\nSA 505 allows negative confirmations as the sole substantive procedure only when all are present: RoMM assessed low with evidence that relevant controls operate effectively; a population of a large number of small, homogeneous balances or transactions; a very low exception rate expected; and the auditor is not aware of circumstances that would cause recipients to disregard requests. A high expected exception rate rules it out. (For management's refusal: inquire into reasons, evaluate effect on RoMM, perform alternatives; if unreasonable, communicate with TCWG.)\n\n📖 <i>ICAI SM (May 27), Ch 5, Para 3</i>",
+  "traps": [
+   "Positive reply with a difference = EXCEPTION → investigate cause; not automatically a misstatement.",
+   "Negative request non-response is weak evidence – for big/old balances, check subsequent payments/GRNs.",
+   "Reply handed over by management = received indirectly = reliability doubt + fraud risk.",
+   "Unreliable responses → reassess RoMM incl. fraud and change other procedures.",
+   "Negative alone: low risk + effective controls + many small homogeneous items + very low exceptions + no reason to ignore."
+  ],
+  "remember": "SA 505 → Positive · Negative · Exception · Non-response → Alternatives | Refusal → Inquire · Evaluate · Alternatives · TCWG | Reliability → Direct receipt"
+ },
+ {
+  "day": 35,
+  "date": "2027-01-08",
+  "subject": "Audit",
+  "morning": [
+   {
+    "type": "text",
+    "text": "🟩 <b>CA FINAL AUDIT – Daily MCQ | Day 35</b>\n\n📚 <b>Ch 5 Audit Evidence – SA 500 management's expert &amp; SA 501 litigation and segment information</b>\n\n👇 Read the case below, then answer the 5 quiz polls.\n\n🎯 Vote once and see instantly if you are right – only you can see your answer. Tap 💡 for why.\n\n⏰ Full answers at <b>4:00 PM</b>"
+   },
+   {
+    "type": "text",
+    "text": "📝 <b>Case Scenario</b>\n\nCA Meera audits Evershine Refineries Ltd. for FY 2025-26. CA Rukma, her partner, audits Nizovus Pharmaceuticals Ltd.\n\n<b>(a)</b>  Evershine cut its decommissioning provision by 15% based on a report by its own CTO, a qualified engineer with 20 years' service whose incentives are linked to profit targets. Meera's team lacks engineering expertise; no external benchmarks exist.\n\n<b>(b)</b>  Separately, Evershine's environmental liabilities were assessed by Mr. Aman, an outside expert re-appointed by management for 5 years. A trainee says an independently engaged expert's objectivity cannot be questioned.\n\n<b>(c)</b>  At Nizovus, a large fee was paid to an IP-litigation law firm; board minutes hint at a patent claim. Management calls it 'general advisory', refuses Rukma's direct letter to the lawyers citing confidentiality, and offers a written representation that no material litigation exists.\n\n<b>(d)</b>  Rukma's options for identifying litigation include: (i) inquiry of management and in-house legal counsel; (ii) reviewing TCWG minutes and correspondence with external counsel; (iii) reviewing the legal expense account; (iv) a letter of inquiry drafted and sent by the auditor directly to the lawyer without informing management.\n\n<b>(e)</b>  Nizovus also presents segment information; Rukma wants to understand management's methods.\n\n👇 <i>Answer the 5 polls below</i>"
+   },
+   {
+    "type": "quiz",
+    "question": "Q1. Item (a): Can Meera rely on the CTO's report?",
+    "options": [
+     "Yes – his competence and long service make the report reliable",
+     "Not alone – evaluate his objectivity, assumptions, methods and data; consider an auditor's expert",
+     "Yes – SA 500 needs only an evaluation of competence, which he clearly has",
+     "No – reports of employees can never be used as audit evidence"
+    ],
+    "correct": 1,
+    "explanation": "SA 500: evaluate competence, capabilities AND objectivity; understand the work; evaluate appropriateness. Profit-linked incentives threaten objectivity.\n📖 ICAI SM Ch 5, Para 1 (TYK Q11)"
+   },
+   {
+    "type": "quiz",
+    "question": "Q2. Item (b): The trainee's view on Mr. Aman is:",
+    "options": [
+     "Wrong – an engaged expert's objectivity must still be evaluated (interests, relationships)",
+     "Right – only experts employed by the entity need an objectivity check",
+     "Right – re-appointment for 5 years proves his independence",
+     "Wrong – an engaged expert's work can never be used as audit evidence"
+    ],
+    "correct": 0,
+    "explanation": "Objectivity of any management's expert must be evaluated – discuss interests, relationships (financial, business, other services) and safeguards.\n📖 ICAI SM Ch 5, Para 1 (TYK Q5)"
+   },
+   {
+    "type": "quiz",
+    "question": "Q3. Item (c): Is management's written representation enough at Nizovus?",
+    "options": [
+     "Yes – a written representation replaces the legal confirmation",
+     "Yes – if TCWG also sign the representation",
+     "No – reps aren't enough alone; do other procedures and, if still insufficient, modify opinion",
+     "No – Rukma must withdraw from the engagement immediately"
+    ],
+    "correct": 2,
+    "explanation": "SA 580: reps never sufficient alone. SA 501: material litigation indicated → seek direct communication with external counsel; refusal + no other evidence → SA 705.\n📖 ICAI SM Ch 5, Para 2 (TYK Q10)"
+   },
+   {
+    "type": "quiz",
+    "question": "Q4. Item (d): Which of Rukma's procedures (i)–(iv) are proper under SA 501?",
+    "options": [
+     "(i) and (ii) only",
+     "(ii), (iii) and (iv) only",
+     "All of (i) to (iv)",
+     "(i), (ii) and (iii) only"
+    ],
+    "correct": 3,
+    "explanation": "(iv) wrong: the letter of inquiry is prepared by management and sent by the auditor – management is made aware. (i)–(iii) are SA 501 procedures.\n📖 ICAI SM Ch 5, Para 2 (TYU 3)"
+   },
+   {
+    "type": "quiz",
+    "question": "Q5. Item (e): Which is NOT an example SA 501 gives for understanding management's segment methods?",
+    "options": [
+     "Sales, transfers and charges between segments, and elimination of inter-segment amounts",
+     "Whether each segment earns at least 10% of total profit",
+     "Comparisons with budgets and expected results, e.g. operating profit as % of sales",
+     "Allocation of assets and costs among segments"
+    ],
+    "correct": 1,
+    "explanation": "SA 501 examples: inter-segment sales/eliminations; budget comparisons; allocation of assets and costs; consistency. A 10% test is not one.\n📖 ICAI SM Ch 5, Para 2 (TYK Q2)"
+   }
+  ],
+  "evening": "✅ <b>CA FINAL AUDIT – Day 35 Answers</b>\n\n📚 <b>Ch 5 Audit Evidence – SA 500 management's expert &amp; SA 501 litigation and segment information</b>\n\n━━━━━━━━━━━━━━\n\n<b>Q1  ➜  Answer (B)</b>\n✔️ <b>Not alone – evaluate his objectivity, assumptions, methods and data; consider an auditor's expert</b>\n\nWhen information is prepared using a management's expert, SA 500 requires the auditor, to the extent necessary, to evaluate the expert's competence, capabilities and objectivity, understand the expert's work, and evaluate its appropriateness as evidence – relevance and reasonableness of findings, assumptions and methods, and source data. The CTO is competent, but profit-linked incentives create a threat to objectivity, and the estimate is highly uncertain. Meera cannot rely solely on him; lacking expertise in-house, she may need an auditor's expert (SA 620).\n\n📖 <i>ICAI SM (May 27), Ch 5, Para 1 (TYK Q11)</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q2  ➜  Answer (A)</b>\n✔️ <b>Wrong – an engaged expert's objectivity must still be evaluated (interests, relationships)</b>\n\nThreats to objectivity include self-interest, advocacy, familiarity, self-review and intimidation. Some threats (e.g. intimidation) may be less for an expert engaged by the entity than for one employed, and safeguards may be stronger – but objectivity must still be evaluated. The auditor may discuss with management and the expert any interests and relationships (financial interests, business and personal relationships, provision of other services) and evaluate safeguards. ICAI's Black Mountain answer supports the partner who insisted on evaluating objectivity.\n\n📖 <i>ICAI SM (May 27), Ch 5, Para 1 (TYK Q5)</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q3  ➜  Answer (C)</b>\n✔️ <b>No – reps aren't enough alone; do other procedures and, if still insufficient, modify opinion</b>\n\nWhere procedures indicate material litigation or claims may exist, SA 501 requires the auditor to seek direct communication with external legal counsel through a letter of inquiry prepared by management and sent by the auditor. Management's refusal is a significant concern and may be a scope limitation. Written representations provide necessary evidence but are not sufficient on their own. Rukma should perform additional procedures; if she still cannot obtain sufficient appropriate evidence, she modifies the opinion under SA 705. Immediate withdrawal is not required.\n\n📖 <i>ICAI SM (May 27), Ch 5, Para 2 (TYK Q10)</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q4  ➜  Answer (D)</b>\n✔️ <b>(i), (ii) and (iii) only</b>\n\nSA 501 procedures to identify litigation and claims: inquiry of management and others within the entity, including in-house legal counsel; reviewing minutes of TCWG and correspondence with external legal counsel; and reviewing legal expense accounts. Direct communication with external counsel is through a letter of inquiry prepared by management and sent by the auditor. ICAI's TYU 3 answer criticises an auditor who wrote to the lawyer without making management aware.\n\n📖 <i>ICAI SM (May 27), Ch 5, Para 2 (TYU 3)</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q5  ➜  Answer (B)</b>\n✔️ <b>Whether each segment earns at least 10% of total profit</b>\n\nSA 501 lists matters that may be relevant when understanding the methods management used to determine segment information: sales, transfers and charges between segments and elimination of inter-segment amounts; comparisons with budgets and other expected results (e.g. operating profit as a percentage of sales); allocation of assets and costs among segments; and consistency with prior periods and adequacy of disclosures about inconsistencies. A quantitative threshold test is a reporting-framework rule, not one of SA 501's examples.\n\n📖 <i>ICAI SM (May 27), Ch 5, Para 2 (TYK Q2)</i>",
+  "traps": [
+   "Management's expert: evaluate competence, capabilities AND objectivity; understand the work; evaluate appropriateness.",
+   "Engaged (not employed) expert still needs an objectivity check – interests, relationships, other services.",
+   "Written reps are never sufficient alone; refusal to contact lawyers may become an SA 705 matter.",
+   "Letter of inquiry: prepared by management, sent by the auditor.",
+   "Segment methods: inter-segment eliminations, budget comparisons, allocation, consistency."
+  ],
+  "remember": "SA 500 Mgmt expert → Competence · Capability · Objectivity · Understand · Appropriateness | SA 501 Litigation → Inquiry · Minutes · Legal expenses · Letter (mgmt prepares, auditor sends) | Segments → Inter-segment · Budgets · Allocation · Consistency"
+ },
+ {
+  "day": 36,
+  "date": "2027-01-09",
+  "subject": "Audit",
+  "morning": [
+   {
+    "type": "text",
+    "text": "🟩 <b>CA FINAL AUDIT – Daily MCQ | Day 36</b>\n\n📚 <b>Ch 5 Audit Evidence – SA 510 opening balances &amp; SA 530 audit sampling</b>\n\n👇 Read the case below, then answer the 5 quiz polls.\n\n🎯 Vote once and see instantly if you are right – only you can see your answer. Tap 💡 for why.\n\n⏰ Full answers at <b>4:00 PM</b>"
+   },
+   {
+    "type": "text",
+    "text": "📝 <b>Case Scenario</b>\n\nCA Zora has accepted the first-year audit of Segment Ltd. for FY 2025-26; FY 2024-25 was audited by CA Rohan. CA Ritesh, her senior, uses sampling at another client.\n\n<b>(a)</b>  Zora considers: (i) checking that last year's closing balances are correctly brought forward; (ii) checking that opening balances reflect appropriate accounting policies; (iii) perusing Rohan's audited financial statements; (iv) relying fully on Rohan's report, so no further work on opening balances is ever needed.\n\n<b>(b)</b>  Segment Ltd.'s opening inventory is material. Zora's current-year procedures on closing inventory are complete.\n\n<b>(c)</b>  Rohan's FY 2024-25 report was qualified for unverified opening receivables; the matter is still relevant and material this year.\n\n<b>(d)</b>  Ritesh's samples led him to conclude that access controls are less effective than they actually are, and that WIP of ₹5 crore is materially misstated when it is not.\n\n<b>(e)</b>  In another sample, one voucher is missing and cannot be traced; a second deviation came from a one-off fire in the records room.\n\n👇 <i>Answer the 5 polls below</i>"
+   },
+   {
+    "type": "quiz",
+    "question": "Q1. Item (a): Which of Zora's steps (i)–(iv) are consistent with SA 510?",
+    "options": [
+     "(i), (ii) and (iii) only",
+     "(i) and (ii) only",
+     "(i), (iii) and (iv) only",
+     "All of (i) to (iv)"
+    ],
+    "correct": 0,
+    "explanation": "SA 510: correctly brought forward; appropriate policies; then predecessor's FS, current or specific procedures. (iv) wrong – reliance has limits.\n📖 ICAI SM Ch 5, Para 4 (TYK Q13)"
+   },
+   {
+    "type": "quiz",
+    "question": "Q2. Item (b): For the material opening inventory, Zora should:",
+    "options": [
+     "Nothing more – closing inventory work also proves opening inventory",
+     "Rely only on management's representation about opening stock",
+     "Qualify the opinion automatically as opening stock was not counted by her",
+     "Do more – e.g. reconcile a current count back, test opening valuation, gross profit and cut-off"
+    ],
+    "correct": 3,
+    "explanation": "Current procedures on closing inventory give little evidence on opening inventory → additional procedures (roll-back count, valuation, GP and cut-off).\n📖 ICAI SM Ch 5, Para 4 (TYU 6)"
+   },
+   {
+    "type": "quiz",
+    "question": "Q3. Item (c): Effect of Rohan's qualification on Zora's report:",
+    "options": [
+     "None – a predecessor's modification never affects the current report",
+     "She must give an adverse opinion, whatever the materiality",
+     "If still relevant and material to this year's FS, Zora modifies her opinion this year",
+     "She only mentions it in an Other Matter paragraph"
+    ],
+    "correct": 2,
+    "explanation": "SA 510: if predecessor's modification remains relevant and material to current FS → modify current opinion.\n📖 ICAI SM Ch 5, Para 4"
+   },
+   {
+    "type": "quiz",
+    "question": "Q4. Item (d): Ritesh's errors are examples of:",
+    "options": [
+     "Non-sampling risk – caused by wrong procedures, not sample selection",
+     "Sampling risk – both conclusions are the inefficient kind, leading to extra work",
+     "Sampling risk – both reduce audit effectiveness, giving a wrong opinion",
+     "Detection risk unrelated to sampling – both need an SA 705 modification"
+    ],
+    "correct": 1,
+    "explanation": "Sampling risk: sample conclusion differs from full-population result. 'Controls less effective'/'misstated when not' → efficiency issue, extra work.\n📖 ICAI SM Ch 5, Para 5 (TYU 7)"
+   },
+   {
+    "type": "quiz",
+    "question": "Q5. Item (e): How should the missing voucher and the fire-related deviation be treated?",
+    "options": [
+     "Replace the missing voucher with another item; ignore the fire item as an anomaly",
+     "Both are anomalies and can be excluded without further work",
+     "Both are deviations and must always be projected to the population",
+     "Missing voucher = deviation; fire item is an anomaly only with high certainty it's unrepresentative"
+    ],
+    "correct": 3,
+    "explanation": "Unable to apply a designed procedure to a selected item → treat as a deviation/misstatement. Anomaly needs procedures giving high certainty it's not representative.\n📖 ICAI SM Ch 5, Para 5"
+   }
+  ],
+  "evening": "✅ <b>CA FINAL AUDIT – Day 36 Answers</b>\n\n📚 <b>Ch 5 Audit Evidence – SA 510 opening balances &amp; SA 530 audit sampling</b>\n\n━━━━━━━━━━━━━━\n\n<b>Q1  ➜  Answer (A)</b>\n✔️ <b>(i), (ii) and (iii) only</b>\n\nSA 510 requires the auditor to read the most recent FS and predecessor's report, determine whether the prior closing balances were correctly brought forward (or adjustments disclosed), whether opening balances reflect appropriate accounting policies, and perform one or more of: perusing the predecessor's audited FS, evaluating whether current procedures give relevant evidence, or performing specific procedures. Ordinarily the auditor can rely on audited closing balances, except when current procedures indicate possible misstatement – so 'never needed' is wrong.\n\n📖 <i>ICAI SM (May 27), Ch 5, Para 4 (TYK Q13)</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q2  ➜  Answer (D)</b>\n✔️ <b>Do more – e.g. reconcile a current count back, test opening valuation, gross profit and cut-off</b>\n\nFor current assets like receivables, current-year collections give some evidence on opening balances. But for inventory, current-period procedures on closing balance provide little evidence about inventory at the beginning. SA 510 suggests one or more of: observing a current count and reconciling to opening quantities, procedures on valuation of opening items, and procedures on gross profit and cut-off. A modified opinion arises only if sufficient evidence still cannot be obtained.\n\n📖 <i>ICAI SM (May 27), Ch 5, Para 4 (TYU 6)</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q3  ➜  Answer (C)</b>\n✔️ <b>If still relevant and material to this year's FS, Zora modifies her opinion this year</b>\n\nSA 510 requires the auditor, where the predecessor's opinion was modified, to evaluate the effect of the matter on the current period's FS. If the modification remains relevant and material to the current period, the auditor modifies the current opinion. Separately, if evidence on opening balances can't be obtained → qualified or disclaimer; if opening balances contain an uncorrected material misstatement → qualified or adverse.\n\n📖 <i>ICAI SM (May 27), Ch 5, Para 4</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q4  ➜  Answer (B)</b>\n✔️ <b>Sampling risk – both conclusions are the inefficient kind, leading to extra work</b>\n\nSampling risk is the risk that the auditor's conclusion from a sample differs from the conclusion if the whole population were tested. It has two types: concluding controls are more effective or no material misstatement exists when that's not true (affects effectiveness – inappropriate opinion), and concluding controls are less effective or a misstatement exists when it doesn't (affects efficiency – extra work). Ritesh's errors are both the second type (ICAI TYU 7).\n\n📖 <i>ICAI SM (May 27), Ch 5, Para 5 (TYU 7)</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q5  ➜  Answer (D)</b>\n✔️ <b>Missing voucher = deviation; fire item is an anomaly only with high certainty it's unrepresentative</b>\n\nSA 530: if a procedure is not applicable to a selected item, the auditor uses a replacement – but if he is unable to apply the designed procedure (e.g. documentation lost), he treats the item as a deviation (tests of controls) or misstatement (tests of details). A deviation may be treated as an anomaly only in rare cases, after performing additional procedures to obtain a high degree of certainty that it is not representative of the population. Misstatements in tests of details are projected; anomalies may be excluded from projection.\n\n📖 <i>ICAI SM (May 27), Ch 5, Para 5</i>",
+  "traps": [
+   "SA 510: brought forward + appropriate policies + (peruse predecessor FS / current procedures / specific procedures).",
+   "Opening inventory: closing-stock work proves little – roll back counts, test valuation, GP and cut-off.",
+   "Predecessor's modification still relevant and material → modify current opinion.",
+   "Sampling risk: 'less effective / misstated when not' = efficiency; the reverse = effectiveness.",
+   "Lost document ≠ replacement item → treat as a deviation. Anomaly needs high certainty."
+  ],
+  "remember": "SA 510 → B/F · Policies · Predecessor FS · Current/Specific procedures | Can't verify → Qualified/Disclaimer · Misstated → Qualified/Adverse | SA 530 → Sampling risk · Replacement vs Deviation · Anomaly · Projection"
+ },
+ {
+  "day": 37,
+  "date": "2027-01-10",
+  "subject": "Audit",
+  "morning": [
+   {
+    "type": "text",
+    "text": "🟩 <b>CA FINAL AUDIT – Daily MCQ | Day 37</b>\n\n📚 <b>Ch 5 Audit Evidence – SA 550 related parties – undisclosed RPTs, business rationale &amp; government exemption</b>\n\n👇 Read the case below, then answer the 5 quiz polls.\n\n🎯 Vote once and see instantly if you are right – only you can see your answer. Tap 💡 for why.\n\n⏰ Full answers at <b>4:00 PM</b>"
+   },
+   {
+    "type": "text",
+    "text": "📝 <b>Case Scenario</b>\n\nM/s ST &amp; Co. audit PQR Ltd., a construction and real-estate company. CA Chirag audits Electric Corporation Ltd., a Government company.\n\n<b>(a)</b>  CA T, the engagement partner, finds service agreements on terms outside PQR's normal business, suggesting related party transactions management never disclosed.\n\n<b>(b)</b>  T's planned steps: (i) share the information promptly with the engagement team; (ii) ask management to identify all transactions with the newly found parties; (iii) inquire why PQR's controls failed to identify them; (iv) stop all work on other related parties, since they were already disclosed.\n\n<b>(c)</b>  PQR sold part of an old blanket-making machine to Living Well Pvt. Ltd., a related party that does not make blankets.\n\n<b>(d)</b>  Electric Corporation bought spares of ₹700 crore through PCDC India Ltd., also controlled by the Government of India. Management says no disclosure is needed between state-controlled enterprises.\n\n<b>(e)</b>  T plans the written representation from PQR's management.\n\n👇 <i>Answer the 5 polls below</i>"
+   },
+   {
+    "type": "quiz",
+    "question": "Q1. Item (a): T's first concern on finding these agreements should be to:",
+    "options": [
+     "Determine whether the circumstances confirm the existence of those relationships or transactions",
+     "Qualify the opinion immediately for undisclosed related parties",
+     "Report the matter to the ROC as a fraud",
+     "Accept management's explanation if the amounts are small"
+    ],
+    "correct": 0,
+    "explanation": "SA 550: on signs of undisclosed RPTs → first confirm they exist; then communicate, request, inquire, test, reassess.\n📖 ICAI SM Ch 5, Para 6 (TYK Q8)"
+   },
+   {
+    "type": "quiz",
+    "question": "Q2. Item (b): Which of T's planned steps (i)–(iv) are correct?",
+    "options": [
+     "(i) and (ii) only",
+     "(ii), (iii) and (iv) only",
+     "(i), (ii) and (iii) only",
+     "All of (i) to (iv)"
+    ],
+    "correct": 2,
+    "explanation": "(iv) wrong: SA 550 requires reconsidering the risk that OTHER unidentified/undisclosed related parties exist and performing more procedures.\n📖 ICAI SM Ch 5, Para 6"
+   },
+   {
+    "type": "quiz",
+    "question": "Q3. Item (c): The sale of the blanket machine to Living Well indicates:",
+    "options": [
+     "A normal sale, as related parties may trade at any price",
+     "Only a disclosure matter – rationale is not the auditor's concern",
+     "A sign of good governance, as idle assets were disposed of",
+     "No apparent business rationale from the related party's side – a fraud risk factor to evaluate"
+    ],
+    "correct": 3,
+    "explanation": "Significant RPT outside normal course → evaluate business rationale (incl. from the related party's view); rationale inconsistent with its business = fraud risk factor.\n📖 ICAI SM Ch 5, Para 6 (TYU 8)"
+   },
+   {
+    "type": "quiz",
+    "question": "Q4. Item (d): Is Electric Corporation's management right?",
+    "options": [
+     "Yes – Ind AS 24 fully exempts transactions between state-controlled entities",
+     "No – even under Ind AS 24's exemption: government, relationship and significant transactions",
+     "Yes – but only if PCDC also makes no disclosure",
+     "No – the exemption is available only to unlisted companies"
+    ],
+    "correct": 1,
+    "explanation": "Ind AS 24 government exemption still requires: name of government, nature of relationship, nature and amount of each individually significant transaction.\n📖 ICAI SM Ch 5, Para 6 (TYK Q15)"
+   },
+   {
+    "type": "quiz",
+    "question": "Q5. Item (e): The written representation T obtains should state that management has:",
+    "options": [
+     "Disclosed all known related parties and transactions, and accounted for and disclosed them properly",
+     "Disclosed only related parties that exceed materiality",
+     "Accepted that the auditor is responsible for identifying related parties",
+     "Confirmed that all related party transactions were at arm's length"
+    ],
+    "correct": 0,
+    "explanation": "SA 550 written reps: (a) all known related parties and transactions disclosed to the auditor; (b) properly accounted for and disclosed per the framework.\n📖 ICAI SM Ch 5, Para 6"
+   }
+  ],
+  "evening": "✅ <b>CA FINAL AUDIT – Day 37 Answers</b>\n\n📚 <b>Ch 5 Audit Evidence – SA 550 related parties – undisclosed RPTs, business rationale &amp; government exemption</b>\n\n━━━━━━━━━━━━━━\n\n<b>Q1  ➜  Answer (A)</b>\n✔️ <b>Determine whether the circumstances confirm the existence of those relationships or transactions</b>\n\nIf the auditor identifies arrangements or information suggesting related party relationships or transactions that management has not identified or disclosed, he first determines whether the underlying circumstances confirm their existence. Then he communicates promptly to the engagement team, requests management to identify all transactions with the newly identified parties, inquires why controls failed, performs appropriate substantive procedures, reconsiders the risk of other unidentified related parties, and evaluates implications if non-disclosure appears intentional.\n\n📖 <i>ICAI SM (May 27), Ch 5, Para 6 (TYK Q8)</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q2  ➜  Answer (C)</b>\n✔️ <b>(i), (ii) and (iii) only</b>\n\nSA 550 steps after finding previously unidentified related parties: communicate the information to the engagement team; request management to identify all transactions with them; inquire why controls failed; perform substantive procedures on these parties and transactions; reconsider the risk that other related parties or significant transactions exist that management has not identified, and perform additional procedures as needed; and evaluate implications if non-disclosure seems intentional. Stopping work on others is the opposite of what is needed.\n\n📖 <i>ICAI SM (May 27), Ch 5, Para 6</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q3  ➜  Answer (D)</b>\n✔️ <b>No apparent business rationale from the related party's side – a fraud risk factor to evaluate</b>\n\nFor significant related party transactions outside the entity's normal course of business, SA 550 requires the auditor to inspect underlying contracts and evaluate whether the business rationale (or lack of it) suggests they were entered into for fraudulent financial reporting or to conceal misappropriation, whether terms match management's explanations, and whether they are properly accounted for and disclosed. Living Well does not make blankets, so buying blanket-machine parts has no rationale from its side – a fraud risk factor.\n\n📖 <i>ICAI SM (May 27), Ch 5, Para 6 (TYU 8)</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q4  ➜  Answer (B)</b>\n✔️ <b>No – even under Ind AS 24's exemption: government, relationship and significant transactions</b>\n\nInd AS 24 exempts a reporting entity from full RPT disclosures with a government controlling it and with other entities controlled by the same government. But an entity using the exemption must disclose the name of the government and its relationship (control, joint control or significant influence), the nature and amount of each individually significant transaction, and an indication of the extent of collectively significant ones. A ₹700 crore purchase is individually significant. Under SA 550, Chirag evaluates whether RPTs are properly disclosed before forming his opinion.\n\n📖 <i>ICAI SM (May 27), Ch 5, Para 6 (TYK Q15)</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q5  ➜  Answer (A)</b>\n✔️ <b>Disclosed all known related parties and transactions, and accounted for and disclosed them properly</b>\n\nSA 550 requires written representations from management and, where appropriate, TCWG that they have disclosed to the auditor the identity of the entity's related parties and all related party relationships and transactions of which they are aware, and that they have appropriately accounted for and disclosed them in accordance with the framework. Arm's length is an assertion the auditor must have evidence for – not a standard representation – and responsibility to identify related parties lies with management.\n\n📖 <i>ICAI SM (May 27), Ch 5, Para 6</i>",
+  "traps": [
+   "Undisclosed RPT indicators → first confirm existence; then communicate, request, inquire, test, reassess others.",
+   "Never stop work on other related parties – SA 550 asks you to reconsider them.",
+   "Significant RPT outside normal course → evaluate business rationale, incl. from the related party's side.",
+   "Ind AS 24 government exemption ≠ no disclosure: name, relationship, significant transactions.",
+   "Written rep: all known RPs/RPTs disclosed AND properly accounted for and disclosed."
+  ],
+  "remember": "SA 550 → Understand · Alert · Share with team | Undisclosed → Confirm · Communicate · Request · Inquire · Test · Reassess | Outside normal course → Rationale · Terms · Authorisation | Reps → Disclosed + Accounted"
  }
 ]
