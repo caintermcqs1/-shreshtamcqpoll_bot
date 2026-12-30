@@ -60,10 +60,18 @@ def groups_for(title, desc=""):
 CMA_FOUND = re.compile(r"\bCMA\s*Foundation\b", re.I)
 
 
+CA_FIN = re.compile(r"\bCA\s*Final\b|\bFinal\s*(DT|IDT|Audit|FR|AFM|IBS)\b|\bCA\s*(and|&|/)\s*CMA\s*Final\b", re.I)
+CMA_FIN = re.compile(r"\bCMA\s*Final\b", re.I)
+
+
 def _levels(text, title_rule):
     lv = set(_groups(text, title_rule))
     if FOUND.search(text) and not CMA_FOUND.search(text) and not CS.search(text):
         lv.add("found")
+    if CA_FIN.search(text):
+        lv.add("ca_final")
+    if CMA_FIN.search(text):
+        lv.add("cma_final")
     return lv
 
 
