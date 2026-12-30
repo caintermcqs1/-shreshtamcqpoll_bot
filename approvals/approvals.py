@@ -211,6 +211,9 @@ def do_poll(d):
         offset = max(offset, u["update_id"] + 1)
         collect_join(u, joins)
         cq = u.get("callback_query")
+        if cq and str(cq.get("data", "")).startswith("jm:"):
+            changed = join_decision(d, cq) or changed
+            continue
         if cq and str(cq.get("data", "")).startswith("apv:"):
             _, iid, ans = cq["data"].split(":", 2)
             it = by_id.get(iid)
@@ -258,6 +261,10 @@ def do_poll(d):
                     text=f"📝 Comment saved for #{it['id']}. Claude will act on it in the next session.")
                 changed = True
     log_joins(joins)
+    try:
+        changed = screen_joins(d, joins) or changed
+    except Exception as e:
+        print("join screening failed:", e)
     if offset != d.get("update_offset", 0):
         d["update_offset"] = offset
         changed = True
@@ -524,6 +531,135 @@ def do_sync(d):
         it["shown"] = True
         changed = True
     return changed
+
+
+# ---------- join screening (user, 30 Dec) ----------
+# The group links are printed in the books/courses, so they can't be changed or put on approval.
+# Instead every new member of the ENROLLED groups is checked here (every run, ~10 min):
+#   spam  -> banned at once (messages deleted) and reported to CHAT;
+#   doubt -> muted, and CHAT gets ✅ Allow / ❌ Remove buttons;
+#   normal student -> nothing.
+import re as _re
+RTL = _re.compile(r"[\u0590-\u08FF\uFB1D-\uFDFF\uFE70-\uFEFF]")           # Arabic / Hebrew / Persian script
+DECOR = _re.compile("[❁✧✦✩✰✿❀❥❦♡꒰꒱ꕤ୨୧𐙚𓆩𓆪𓍯₊˚ᰔ⋆༺༻꧁꧂ʚɞ⊹☁︎♥❣]")
+FOREIGN = _re.compile(r"[\u0400-\u04FF\u0E00-\u0E7F\u1000-\u109F\u3040-\u30FF\u4E00-\u9FFF\uAC00-\uD7AF]")  # Cyrillic, Thai, Burmese, CJK, Korean
+LETTER = _re.compile(r"[A-Za-z\u0900-\u0DFF]")                                  # Latin or Indian scripts
+SPAM_BIO = _re.compile(r"onlyfans|\bescort|\bsex|\bnude|18\+|\bdating\b|\bmy dm\b|\bdm me\b|\bdm is open|"
+                       r"\bearn\b|\bearning|\bincome\b|\binvestment|\bcrypto|\bforex\b|\bbitcoin|\busdt\b|\bcasino|\bbetting\b|\bloan\b|\bwhatsapp", _re.I)
+LINK_BIO = _re.compile(r"t\.me/|https?://|www\.", _re.I)
+SPAM_USER = _re.compile(r"vip\d|_x\d|bot$", _re.I)
+
+
+def screen(user, bio):
+    """('spam' | 'doubt' | 'ok', reasons)"""
+    name = (user.get("first_name", "") + " " + user.get("last_name", "")).strip()
+    uname = user.get("username") or ""
+    why = []
+    if user.get("is_bot"):
+        return "ok", ["bot"]   # bots are added by admins; Rose locks other bots
+    if RTL.search(name) or RTL.search(bio or ""):
+        why.append("Arabic-script name/bio")
+    if len(DECOR.findall(name)) >= 2:
+        why.append("decorated name")
+    if bio and SPAM_BIO.search(bio):
+        why.append("spam words/links in bio")
+    if why:
+        return "spam", why
+    if DECOR.search(name):
+        why.append("decorated name")
+    if FOREIGN.search(name):
+        why.append("foreign-script name")
+    if not LETTER.search(name):
+        why.append("no normal letters in name")
+    elif name and not (name[0].isalnum() or LETTER.match(name)):
+        why.append("name starts with an emoji/symbol")
+    if SPAM_USER.search(uname):
+        why.append("spam-like username")
+    if bio and LINK_BIO.search(bio):
+        why.append("link in bio")
+    return ("doubt", why) if why else ("ok", [])
+
+
+def _desc(user):
+    name, uname = person(user)
+    return f"{esc(name)} {esc(uname)} (id {user['id']})".strip()
+
+
+def screen_joins(d, joins):
+    changed = False
+    holds = d.setdefault("join_holds", {})
+    for (cid, uid), j in joins.items():
+        user = j["user"]
+        if j.get("by"):
+            continue   # added by an admin / member by hand
+        bio = ""
+        try:
+            bio = api("getChat", chat_id=uid).get("bio", "") or ""
+        except Exception as e:
+            print("getChat user failed", uid, e)
+        verdict, why = screen(user, bio)
+        gname = WATCH.get(cid, cid).split(" ENROLLED")[0]
+        print("join screen:", cid, uid, verdict, why)
+        if verdict == "spam":
+            try:
+                api("banChatMember", chat_id=cid, user_id=uid, revoke_messages=True)
+                safe("sendMessage", chat_id=CHAT, parse_mode="HTML", disable_notification=True,
+                     text=f"🚫 <b>Spam account removed</b> – {esc(gname)}\n👤 {_desc(user)}\n"
+                          f"Reason: {esc(', '.join(why))}" + (f"\nBio: {esc(bio[:200])}" if bio else ""))
+            except Exception as e:
+                print("ban failed", cid, uid, e)
+            changed = True
+        elif verdict == "doubt":
+            key = f"{cid}:{uid}"
+            if key in holds:
+                continue
+            try:
+                api("restrictChatMember", chat_id=cid, user_id=uid,
+                    permissions={"can_send_messages": False, "can_send_audios": False,
+                                 "can_send_documents": False, "can_send_photos": False,
+                                 "can_send_videos": False, "can_send_video_notes": False,
+                                 "can_send_voice_notes": False, "can_send_polls": False,
+                                 "can_send_other_messages": False, "can_add_web_page_previews": False},
+                    use_independent_chat_permissions=True)
+            except Exception as e:
+                print("mute failed", cid, uid, e)
+            m = safe("sendMessage", chat_id=CHAT, parse_mode="HTML",
+                     text=f"⚠️ <b>Check this new member</b> – {esc(gname)}\n👤 {_desc(user)}\n"
+                          f"Why: {esc(', '.join(why))}" + (f"\nBio: {esc(bio[:200])}" if bio else "\nBio: –") +
+                          "\n\nMuted for now. Tap ✅ if this is our student, ❌ to remove.",
+                     reply_markup={"inline_keyboard": [[{"text": "✅ Allow", "callback_data": f"jm:ok:{cid}:{uid}"},
+                                                        {"text": "❌ Remove", "callback_data": f"jm:no:{cid}:{uid}"}]]})
+            holds[key] = {"name": person(user)[0], "at": now.isoformat(timespec="minutes"),
+                          "message_id": (m or {}).get("message_id")}
+            changed = True
+    return changed
+
+
+def join_decision(d, cq):
+    _, ans, cid, uid = cq["data"].split(":", 3)
+    holds = d.setdefault("join_holds", {})
+    key = f"{cid}:{uid}"
+    if str(cq["message"]["chat"]["id"]) != CHAT or not is_admin(cq["from"]["id"]):
+        safe("answerCallbackQuery", callback_query_id=cq["id"], text="Only group admins can decide.")
+        return False
+    who = cq["from"].get("first_name", "")
+    try:
+        if ans == "ok":
+            perms = api("getChat", chat_id=cid).get("permissions") or {"can_send_messages": True}
+            api("restrictChatMember", chat_id=cid, user_id=int(uid), permissions=perms,
+                use_independent_chat_permissions=True)
+            mark = f"✅ Allowed by {who}"
+        else:
+            api("banChatMember", chat_id=cid, user_id=int(uid), revoke_messages=True)
+            mark = f"❌ Removed by {who}"
+    except Exception as e:
+        safe("answerCallbackQuery", callback_query_id=cq["id"], text=f"Failed: {str(e)[:150]}")
+        return False
+    safe("answerCallbackQuery", callback_query_id=cq["id"], text=mark)
+    safe("editMessageText", chat_id=CHAT, message_id=cq["message"]["message_id"], parse_mode="HTML",
+         text=esc(cq["message"].get("text", "")) + f"\n\n<b>{esc(mark)}</b>")
+    holds.pop(key, None)
+    return True
 
 
 def do_remind(d):
