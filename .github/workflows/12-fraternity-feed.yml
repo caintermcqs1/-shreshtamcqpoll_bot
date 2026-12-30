@@ -8,7 +8,7 @@ on:
       mode:
         description: "What to run"
         type: choice
-        options: [youtube, recent, latest, info]
+        options: [youtube, recent, latest, topics, info]
         default: youtube
 
 permissions:
