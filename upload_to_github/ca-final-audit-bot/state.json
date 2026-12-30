@@ -889,7 +889,8 @@
           "correct": 2
         }
       ],
-      "head": 169815
+      "head": 169815,
+      "answered": true
     }
   }
 }
