@@ -57,6 +57,26 @@ def groups_for(title, desc=""):
     return _groups(intro(desc), False)
 
 
+CMA_FOUND = re.compile(r"\bCMA\s*Foundation\b", re.I)
+
+
+def _levels(text, title_rule):
+    lv = set(_groups(text, title_rule))
+    if FOUND.search(text) and not CMA_FOUND.search(text) and not CS.search(text):
+        lv.add("found")
+    return lv
+
+
+def levels_for(title, desc=""):
+    """Like groups_for, plus 'found' for CA Foundation videos (FRATERNITY level topics)."""
+    if has_level(title):
+        return _levels(title, True)
+    lv = _levels(title, True)
+    if lv:
+        return lv
+    return _levels(intro(desc), False)
+
+
 # ---------- community posts ----------
 
 def fetch_posts(fetch, channel_url):
