@@ -18,6 +18,7 @@ CA_I = re.compile(r"\bCA\s*Inter(mediate)?\b|\bCA\s*(and|&|/)\s*CMA\s*Inter", re
 CMA_I = re.compile(r"\bCMA\s*Inter(mediate)?\b|\bCA\s*(and|&|/)\s*CMA\s*Inter", re.I)
 CMA_ANY = re.compile(r"\bCMA\b(?!\s*(Final|Foundation))", re.I)   # old CMA title rule
 COMMON = re.compile(r"\bGST\b|\bIDT\b|Indirect\s*Tax", re.I)
+DTAX = re.compile(r"\bDT\b|Direct\s*Tax|Income\s*Tax", re.I)   # DT syllabus is the same in CA and CMA (user, 30 Dec)
 FOOTER = re.compile(r"Enrol for Various courses|Welcome to My Channel|Also Join our Telegram|Follow us on|#\w+\s*#\w+", re.I)
 
 
@@ -40,6 +41,8 @@ def _groups(text, title_rule):
         g.add("cma")
     if COMMON.search(text) and not excluded:
         g |= {"ca", "cma"}
+    if g and DTAX.search(text) and not excluded:
+        g |= {"ca", "cma"}   # a CA Inter / CMA Inter Direct Tax video goes to both
     return g
 
 
@@ -51,10 +54,10 @@ def groups_for(title, desc=""):
     """Set of Inter groups ('ca', 'cma') this video belongs to."""
     if has_level(title):
         return _groups(title, True)
-    g = _groups(title, True)
-    if g:
+    g = _groups(intro(desc), False)   # title names no level: Sir's description decides first
+    if g or has_level(intro(desc)):
         return g
-    return _groups(intro(desc), False)
+    return _groups(title, True)
 
 
 CMA_FOUND = re.compile(r"\bCMA\s*Foundation\b", re.I)
@@ -72,6 +75,8 @@ def _levels(text, title_rule):
         lv.add("ca_final")
     if CMA_FIN.search(text):
         lv.add("cma_final")
+    if lv & {"ca_final", "cma_final"} and (COMMON.search(text) or DTAX.search(text)):
+        lv |= {"ca_final", "cma_final"}   # DT / GST / IDT are common to CA Final and CMA Final (user, 30 Dec)
     return lv
 
 
@@ -79,10 +84,10 @@ def levels_for(title, desc=""):
     """Like groups_for, plus 'found' for CA Foundation videos (FRATERNITY level topics)."""
     if has_level(title):
         return _levels(title, True)
-    lv = _levels(title, True)
-    if lv:
+    lv = _levels(intro(desc), False)   # title names no level: Sir's description decides first
+    if lv or has_level(intro(desc)):
         return lv
-    return _levels(intro(desc), False)
+    return _levels(title, True)
 
 
 # ---------- community posts ----------
