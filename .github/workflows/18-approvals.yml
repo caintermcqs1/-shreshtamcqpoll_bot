@@ -5,7 +5,7 @@ on:
     branches: [main]
     paths: ["approvals/approvals.json"]
   schedule:
-    - cron: "*/10 2-17 * * *"   # every 10 min, 7:30 AM – 11:30 PM IST
+    - cron: "*/10 * * * *"   # every 10 min, all day (new members of the enrolled groups are screened every run)
   workflow_dispatch:
     inputs:
       join_report:
