@@ -60,11 +60,13 @@ def tg(method, data):
     return res["result"]
 
 
-def send(text):
+def send(text, topic="general"):
+    if topic == "general":
+        topic = CFG.get("topic_id")
     data = {"chat_id": CFG["chat_id"], "text": text, "parse_mode": "HTML",
             "disable_web_page_preview": "false"}
-    if CFG.get("topic_id"):
-        data["message_thread_id"] = CFG["topic_id"]
+    if topic:
+        data["message_thread_id"] = topic
     tg("sendMessage", data)
     print("Sent:", text.splitlines()[0][:80])
 
@@ -147,13 +149,53 @@ def check_youtube(state):
         post_video(vid, title)
         state["shared"].append(vid)
         save_state(state)
+        post_to_topics(state, vid, title)
     # Sir's community posts (Posts tab) – all of them go to FRATERNITY
     yt.check_posts(state, fetch, CFG["youtube_channel_url"], lambda t: True,
                    lambda cap, photo: yt.tg_post(TOKEN, CFG["chat_id"], CFG.get("topic_id"), cap, photo),
                    "📢 <b>New post from CA Ram Harsha YouTube Channel!</b>")
 
 
-def post_video(vid, title):
+def video_desc(vid):
+    """The video's description (watch page), used to find its level when the title doesn't say."""
+    try:
+        page = fetch(f"https://www.youtube.com/watch?v={vid}")
+        m = re.search(r'"shortDescription":"((?:[^"\\]|\\.)*)"', page)
+        return json.loads('"' + m.group(1) + '"') if m else ""
+    except Exception as e:
+        print("Description failed:", vid, e)
+        return ""
+
+
+def post_to_topics(state, vid, title):
+    """Also post the video in the FRATERNITY topic(s) of its level (user, 30 Dec):
+    CA Inter -> Only Doubts CA Inter + Free Resources CA Inter, CMA Inter -> Only Doubts CMA Inter,
+    CA Foundation -> Only Doubts CA Foundation. Topic ids are in feed_config.json "level_topics"."""
+    lt = CFG.get("level_topics") or {}
+    if not lt:
+        return
+    done = state.setdefault("topic_shared", {})
+    sent = done.setdefault(vid, [])
+    levels = yt.levels_for(title, video_desc(vid))
+    print("Levels for", vid, sorted(levels))
+    for lvl in sorted(levels):
+        for tid in lt.get(lvl, []):
+            if tid in sent:
+                continue
+            try:
+                post_video(vid, title, tid)
+                sent.append(tid)
+                save_state(state)
+            except Exception as e:
+                print("Topic post failed:", lvl, tid, e)
+    if len(done) > 300:
+        for k in list(done)[:-300]:
+            done.pop(k)
+
+
+def post_video(vid, title, topic="general"):
+    if topic == "general":
+        topic = CFG.get("topic_id")
     text = (
         "\U0001f3a5 <b>New video from CA Ram Harsha YouTube Channel!</b>\n\n"
         f"{html.escape(title)}\n\n"
@@ -164,15 +206,15 @@ def post_video(vid, title):
     for q in ("maxresdefault", "hqdefault"):
         data = {"chat_id": CFG["chat_id"], "photo": f"https://i.ytimg.com/vi/{vid}/{q}.jpg",
                 "caption": text, "parse_mode": "HTML"}
-        if CFG.get("topic_id"):
-            data["message_thread_id"] = CFG["topic_id"]
+        if topic:
+            data["message_thread_id"] = topic
         try:
             tg("sendPhoto", data)
             print("Sent video photo:", vid)
             return
         except Exception as e:
             print("YouTube photo", q, "failed:", e)
-    send(text)
+    send(text, topic)
 
 
 def post_latest(state):
@@ -222,11 +264,13 @@ def post_recent(state, hours=24):
         if vid not in shared and vid not in [v for v, _ in found]:
             found.append((vid, 99))
     for vid, _ in sorted(found, key=lambda x: -x[1]):
-        post_video(vid, video_title(vid))
+        title = video_title(vid)
+        post_video(vid, title)
         shared.append(vid)
         if vid not in seen:
             seen.append(vid)
         save_state(state)
+        post_to_topics(state, vid, title)
     print("Posted", len(found), "recent video(s)")
 
 
@@ -241,6 +285,10 @@ def main():
             post_latest(state)
         elif mode == "recent":
             post_recent(state)
+        elif mode == "topics":
+            # catch-up: post the ids in feed_config.json "topics_now" into their level topics only
+            for vid in CFG.get("topics_now", []):
+                post_to_topics(state, vid, video_title(vid))
         else:
             check_youtube(state)
     finally:
