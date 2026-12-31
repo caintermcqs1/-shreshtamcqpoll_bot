@@ -1,6 +1,6 @@
 {
  "_how": "Add a request with status \"new\" -> workflow 18 posts it to the MCQ'S poll group with Approve/Reject buttons. Decisions are written back here (status approved/rejected, decided_by, decided_at, comments).",
- "update_offset": 780404104,
+ "update_offset": 780404128,
  "items": [
   {
    "id": "cma-mcq-changes-16nov",
@@ -150,6 +150,166 @@
    "name": "🍡 ❦ تريزا ❦",
    "username": "@huda_583",
    "id": 7704667050,
+   "verdict": "Spam / Banned",
+   "why": "Arabic-script name/bio, decorated name",
+   "source": "Joined with invite link https://t.me/+xCfQCNhr... (link made by CA Ram Harsha Inavolu @ramharshaca)"
+  },
+  {
+   "at": "31 Dec 10:04 PM",
+   "group": "CA Inter",
+   "name": "🎈 آمنة",
+   "username": "@sara_p270",
+   "id": 7874813749,
+   "verdict": "Spam / Banned",
+   "why": "Arabic-script name/bio",
+   "source": "Joined with invite link https://t.me/+xCfQCNhr... (link made by CA Ram Harsha Inavolu @ramharshaca)"
+  },
+  {
+   "at": "31 Dec 10:04 PM",
+   "group": "CA Inter",
+   "name": "🩷 ❁ سبأ ❁",
+   "username": "@maya_vip72",
+   "id": 8778610857,
+   "verdict": "Spam / Banned",
+   "why": "Arabic-script name/bio, decorated name",
+   "source": "Joined with invite link https://t.me/+xCfQCNhr... (link made by CA Ram Harsha Inavolu @ramharshaca)"
+  },
+  {
+   "at": "31 Dec 10:04 PM",
+   "group": "CA Inter",
+   "name": "🌹 ❀ نوال ❀",
+   "username": "@zahra_vip72",
+   "id": 1516929488,
+   "verdict": "Spam / Banned",
+   "why": "Arabic-script name/bio, decorated name",
+   "source": "Joined with invite link https://t.me/+xCfQCNhr... (link made by CA Ram Harsha Inavolu @ramharshaca)"
+  },
+  {
+   "at": "31 Dec 10:04 PM",
+   "group": "CA Inter",
+   "name": "🍒 ⊹ أصالة ⊹",
+   "username": "@maya_465",
+   "id": 9158413612,
+   "verdict": "Spam / Banned",
+   "why": "Arabic-script name/bio, decorated name",
+   "source": "Joined with invite link https://t.me/+xCfQCNhr... (link made by CA Ram Harsha Inavolu @ramharshaca)"
+  },
+  {
+   "at": "31 Dec 10:04 PM",
+   "group": "CA Inter",
+   "name": "💝 ᰔ رونق ᰔ",
+   "username": "@shams_549",
+   "id": 6566875383,
+   "verdict": "Spam / Banned",
+   "why": "Arabic-script name/bio, decorated name",
+   "source": "Joined with invite link https://t.me/+xCfQCNhr... (link made by CA Ram Harsha Inavolu @ramharshaca)"
+  },
+  {
+   "at": "31 Dec 10:04 PM",
+   "group": "CA Inter",
+   "name": "💕 ღ نجيبة ღ",
+   "username": "@noor_vip55",
+   "id": 8965730745,
+   "verdict": "Spam / Banned",
+   "why": "Arabic-script name/bio, decorated name",
+   "source": "Joined with invite link https://t.me/+xCfQCNhr... (link made by CA Ram Harsha Inavolu @ramharshaca)"
+  },
+  {
+   "at": "31 Dec 10:04 PM",
+   "group": "CA Inter",
+   "name": "🫧 ⋆ نوف ⋆",
+   "username": "@sara3868",
+   "id": 7351172981,
+   "verdict": "Spam / Banned",
+   "why": "Arabic-script name/bio, decorated name",
+   "source": "Joined with invite link https://t.me/+xCfQCNhr... (link made by CA Ram Harsha Inavolu @ramharshaca)"
+  },
+  {
+   "at": "31 Dec 10:04 PM",
+   "group": "CA Inter",
+   "name": "🐱 ୨ مهيرة ୧",
+   "username": "@Vivek14Vivek141297",
+   "id": 8655147848,
+   "verdict": "Spam / Banned",
+   "why": "Arabic-script name/bio, decorated name",
+   "source": "Joined with invite link https://t.me/+xCfQCNhr... (link made by CA Ram Harsha Inavolu @ramharshaca)"
+  },
+  {
+   "at": "31 Dec 10:04 PM",
+   "group": "CA Inter",
+   "name": "🍓 ༄ أمل ༄",
+   "username": "@Ankit_chudasma",
+   "id": 5985077475,
+   "verdict": "Spam / Banned",
+   "why": "Arabic-script name/bio",
+   "source": "Joined with invite link https://t.me/+xCfQCNhr... (link made by CA Ram Harsha Inavolu @ramharshaca)"
+  },
+  {
+   "at": "31 Dec 10:04 PM",
+   "group": "CA Inter",
+   "name": "🫧 𓇼 راوية 𓇼",
+   "username": "@dalia_136",
+   "id": 8063009707,
+   "verdict": "Spam / Banned",
+   "why": "Arabic-script name/bio, decorated name",
+   "source": "Joined with invite link https://t.me/+xCfQCNhr... (link made by CA Ram Harsha Inavolu @ramharshaca)"
+  },
+  {
+   "at": "31 Dec 10:04 PM",
+   "group": "CA Inter",
+   "name": "🪻 ᰔ بهية ᰔ",
+   "username": "@alia_629",
+   "id": 7744577234,
+   "verdict": "Spam / Banned",
+   "why": "Arabic-script name/bio, decorated name",
+   "source": "Joined with invite link https://t.me/+xCfQCNhr... (link made by CA Ram Harsha Inavolu @ramharshaca)"
+  },
+  {
+   "at": "31 Dec 10:04 PM",
+   "group": "CA Inter",
+   "name": "💞 ღ جوخة ღ",
+   "username": "@noor7163",
+   "id": 8997213174,
+   "verdict": "Spam / Banned",
+   "why": "Arabic-script name/bio, decorated name",
+   "source": "Joined with invite link https://t.me/+xCfQCNhr... (link made by CA Ram Harsha Inavolu @ramharshaca)"
+  },
+  {
+   "at": "31 Dec 10:04 PM",
+   "group": "CA Inter",
+   "name": "🌻 ₊˚ نرجس ♡",
+   "username": "@shams_842",
+   "id": 8790430345,
+   "verdict": "Spam / Banned",
+   "why": "Arabic-script name/bio",
+   "source": "Joined with invite link https://t.me/+xCfQCNhr... (link made by CA Ram Harsha Inavolu @ramharshaca)"
+  },
+  {
+   "at": "31 Dec 10:04 PM",
+   "group": "CA Inter",
+   "name": "🌈 ⊹ يافا ⊹",
+   "username": "@zahra3364",
+   "id": 7706621067,
+   "verdict": "Spam / Banned",
+   "why": "Arabic-script name/bio, decorated name",
+   "source": "Joined with invite link https://t.me/+xCfQCNhr... (link made by CA Ram Harsha Inavolu @ramharshaca)"
+  },
+  {
+   "at": "31 Dec 10:04 PM",
+   "group": "CA Inter",
+   "name": "🌹 ೀ حصّة ೀ",
+   "username": "@reem_549",
+   "id": 7370593629,
+   "verdict": "Spam / Banned",
+   "why": "Arabic-script name/bio, decorated name",
+   "source": "Joined with invite link https://t.me/+xCfQCNhr... (link made by CA Ram Harsha Inavolu @ramharshaca)"
+  },
+  {
+   "at": "31 Dec 10:04 PM",
+   "group": "CA Inter",
+   "name": "💖 ꧁ أديبة ꧂",
+   "username": "@zahra_vip38",
+   "id": 6439560653,
    "verdict": "Spam / Banned",
    "why": "Arabic-script name/bio, decorated name",
    "source": "Joined with invite link https://t.me/+xCfQCNhr... (link made by CA Ram Harsha Inavolu @ramharshaca)"
