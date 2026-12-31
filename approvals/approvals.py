@@ -603,9 +603,9 @@ def screen_joins(d, joins):
         if verdict == "spam":
             try:
                 api("banChatMember", chat_id=cid, user_id=uid, revoke_messages=True)
-                safe("sendMessage", chat_id=CHAT, parse_mode="HTML", disable_notification=True,
-                     text=f"🚫 <b>Spam account removed</b> – {esc(gname)}\n👤 {_desc(user)}\n"
-                          f"Reason: {esc(', '.join(why))}" + (f"\nBio: {esc(bio[:200])}" if bio else ""))
+                # no message per ban (user, 31 Dec) – only one summary a day (do_spam_summary)
+                sm = d.setdefault("spam_summary", {})
+                sm[gname] = sm.get(gname, 0) + 1
             except Exception as e:
                 print("ban failed", cid, uid, e)
             changed = True
@@ -633,6 +633,21 @@ def screen_joins(d, joins):
                           "message_id": (m or {}).get("message_id")}
             changed = True
     return changed
+
+
+def do_spam_summary(d):
+    """One quiet line a day (from 9 PM) with how many spam accounts were removed (user, 31 Dec)."""
+    today = now.date().isoformat()
+    sm = d.get("spam_summary") or {}
+    if now.hour < 21 or d.get("spam_summary_sent") == today:
+        return False
+    if sm:
+        parts = ", ".join(f"{g}: {c}" for g, c in sm.items())
+        safe("sendMessage", chat_id=CHAT, disable_notification=True,
+             text=f"🛡️ Today the bot removed {sum(sm.values())} spam account(s) automatically – {parts}.")
+    d["spam_summary"] = {}
+    d["spam_summary_sent"] = today
+    return True
 
 
 def join_decision(d, cq):
@@ -684,6 +699,7 @@ if __name__ == "__main__":
         c = do_poll(d) or c
         c = do_sync(d) or c
         c = do_remind(d) or c
+        c = do_spam_summary(d) or c
         c = do_weekly(d, force=os.environ.get("JOIN_REPORT") == "now") or c
     finally:
         save(d)  # always keep decisions already recorded
