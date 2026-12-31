@@ -298,6 +298,8 @@ def collect_join(u, joins):
             if cm.get("invite_link"):
                 lk = cm["invite_link"]
                 how = "Joined with invite link " + (lk.get("name") or lk.get("invite_link", ""))
+                if lk.get("creator"):
+                    how += " (link made by " + " ".join(x for x in person(lk["creator"]) if x) + ")"
                 if cm.get("via_join_request"):
                     how += " (join request approved)"
             elif by.get("id") and by["id"] != user["id"]:
@@ -591,15 +593,16 @@ def _desc(user):
     return f"{esc(name)} {esc(uname)} (id {user['id']})".strip()
 
 
-def _block(d, cid, user, verdict, why):
-    """Ban (silently) and remember it for the 9 PM summary."""
+def _block(d, cid, user, verdict, why, source=""):
+    """Ban silently and log it for the daily PDF report (user, 31 Dec: nothing in any group,
+    one PDF a day with who was blocked, why, and through which link / whose link they came)."""
     gname = SCREEN.get(cid, cid).split(" ENROLLED")[0]
     api("banChatMember", chat_id=cid, user_id=user["id"], revoke_messages=True)
-    sm = d.setdefault("spam_summary", {})
-    sm[gname] = sm.get(gname, 0) + 1
-    if verdict == "doubt":   # list the borderline ones by name, so a real student can be unbanned
-        name, uname = person(user)
-        d.setdefault("doubt_blocked", []).append(f"{name} {uname} (id {user['id']}) – {gname}: {', '.join(why)}")
+    name, uname = person(user)
+    d.setdefault("blocked_log", []).append({
+        "at": dt.datetime.now(IST).strftime("%d %b %I:%M %p"), "group": gname, "name": name,
+        "username": uname, "id": user["id"], "verdict": "Spam" if verdict == "spam" else "Doubtful",
+        "why": ", ".join(why), "source": source or "–"})
 
 
 def join_request(d, jr):
@@ -615,8 +618,13 @@ def join_request(d, jr):
         safe("approveChatJoinRequest", chat_id=cid, user_id=user["id"])
         return False
     safe("declineChatJoinRequest", chat_id=cid, user_id=user["id"])
+    lk = jr.get("invite_link") or {}
+    source = "Join request" + (" via link " + (lk.get("name") or lk.get("invite_link", "")) if lk
+                               else " (public link t.me/shreshtaforca)")
+    if lk.get("creator"):
+        source += " (link made by " + " ".join(x for x in person(lk["creator"]) if x) + ")"
     try:
-        _block(d, cid, user, verdict, why)
+        _block(d, cid, user, verdict, why, source)
     except Exception as e:
         print("ban after decline failed", cid, user["id"], e)
     return True
@@ -638,29 +646,95 @@ def screen_joins(d, joins):
         print("join screen:", cid, uid, verdict, why)
         if verdict in ("spam", "doubt"):
             try:
-                _block(d, cid, user, verdict, why)
+                _block(d, cid, user, verdict, why, j.get("how", ""))
             except Exception as e:
                 print("ban failed", cid, uid, e)
             changed = True
     return changed
 
 
+def build_block_pdf(path, rows, period):
+    try:
+        import reportlab  # noqa: F401
+    except ImportError:
+        subprocess.run([sys.executable, "-m", "pip", "install", "-q", "reportlab"], check=True)
+    from reportlab.lib import colors
+    from reportlab.lib.pagesizes import A4, landscape
+    from reportlab.lib.styles import getSampleStyleSheet
+    from reportlab.lib.units import mm
+    from reportlab.pdfbase import pdfmetrics
+    from reportlab.pdfbase.ttfonts import TTFont
+    from reportlab.platypus import Paragraph, SimpleDocTemplate, Spacer, Table, TableStyle
+    font, bold = "Helvetica", "Helvetica-Bold"
+    f = "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
+    if os.path.exists(f):
+        pdfmetrics.registerFont(TTFont("DV", f))
+        pdfmetrics.registerFont(TTFont("DVB", f.replace("DejaVuSans.ttf", "DejaVuSans-Bold.ttf")))
+        font, bold = "DV", "DVB"
+    ss = getSampleStyleSheet()
+    for st in ss.byName.values():
+        st.fontName = font
+    ss["Title"].fontName = ss["Heading2"].fontName = bold
+    cell = ss["BodyText"].clone("cell", fontSize=7.5, leading=9)
+    grid = [("FONTNAME", (0, 0), (-1, 0), bold), ("FONTSIZE", (0, 0), (-1, -1), 8),
+            ("BACKGROUND", (0, 0), (-1, 0), colors.HexColor("#e8eef7")),
+            ("GRID", (0, 0), (-1, -1), 0.3, colors.grey), ("VALIGN", (0, 0), (-1, -1), "TOP")]
+    P = lambda x: Paragraph(html.escape(str(x)), cell)
+    story = [Paragraph("Spam accounts blocked by the bot", ss["Title"]), Paragraph(period, ss["Normal"]),
+             Spacer(1, 4 * mm)]
+    # 1. where they came from – so the link can be restricted
+    by_src, by_grp = {}, {}
+    for x in rows:
+        by_src[(x["group"], x["source"])] = by_src.get((x["group"], x["source"]), 0) + 1
+        by_grp[x["group"]] = by_grp.get(x["group"], 0) + 1
+    t = Table([["Group", "Blocked"]] + [[g, str(c)] for g, c in by_grp.items()] + [["Total", str(len(rows))]],
+              colWidths=[90 * mm, 30 * mm])
+    t.setStyle(TableStyle(grid))
+    story += [t, Spacer(1, 5 * mm), Paragraph("1. Where they came from (link / source)", ss["Heading2"])]
+    t = Table([["Group", "Joined through", "Count"]] +
+              [[P(g), P(s), str(c)] for (g, s), c in sorted(by_src.items(), key=lambda kv: -kv[1])],
+              colWidths=[50 * mm, 190 * mm, 20 * mm], repeatRows=1)
+    t.setStyle(TableStyle(grid))
+    story += [t, Spacer(1, 5 * mm), Paragraph("2. Every blocked account", ss["Heading2"])]
+    data = [["#", "Time (IST)", "Group", "Name", "Username", "Telegram ID", "Type", "Why", "Joined through"]]
+    for i, x in enumerate(rows):
+        data.append([str(i + 1), P(x["at"]), P(x["group"]), P(x["name"]), P(x["username"]), P(x["id"]),
+                     P(x["verdict"]), P(x["why"]), P(x["source"])])
+    t = Table(data, colWidths=[8 * mm, 22 * mm, 26 * mm, 38 * mm, 30 * mm, 22 * mm, 19 * mm, 40 * mm, 72 * mm],
+              repeatRows=1)
+    t.setStyle(TableStyle(grid))
+    story += [t, Spacer(1, 4 * mm),
+              Paragraph("Type 'Doubtful' = not sure it was spam. If any of them is our student, tell Claude to unban.",
+                        ss["Normal"])]
+    SimpleDocTemplate(path, pagesize=landscape(A4), leftMargin=8 * mm, rightMargin=8 * mm,
+                      topMargin=8 * mm, bottomMargin=8 * mm, title="Spam accounts blocked").build(story)
+
+
 def do_spam_summary(d):
-    """One quiet line a day (from 9 PM) with how many spam accounts were removed (user, 31 Dec)."""
+    """From 9 PM IST, once a day: ONE PDF (no notification) of every account the bot blocked since
+    the last report, with the link / link owner they came through. Nothing is posted otherwise."""
     today = now.date().isoformat()
-    sm = d.get("spam_summary") or {}
     if now.hour < 21 or d.get("spam_summary_sent") == today:
         return False
-    if sm:
-        parts = ", ".join(f"{g}: {c}" for g, c in sm.items())
-        text = f"🛡️ Today the bot removed {sum(sm.values())} spam account(s) automatically – {parts}."
-        doubt = d.get("doubt_blocked") or []
-        if doubt:
-            text += ("\n\nBorderline ones (unban if any of them is our student):\n• " +
-                     "\n• ".join(doubt[:30]) + (f"\n…and {len(doubt) - 30} more" if len(doubt) > 30 else ""))
-        safe("sendMessage", chat_id=CHAT, disable_notification=True, text=text[:4000])
-    d["spam_summary"] = {}
-    d["doubt_blocked"] = []
+    rows = d.get("blocked_log") or []
+    if rows:
+        path = f"/tmp/Spam_blocked_{now:%d%b%Y}.pdf"
+        build_block_pdf(path, rows, f"Up to {now:%a %d %b %Y, %I:%M %p} IST – {len(rows)} account(s)")
+        boundary = "----spm" + now.strftime("%H%M%S%f")
+        fields = {"chat_id": CHAT, "disable_notification": "true",
+                  "caption": f"🛡️ Spam report – {len(rows)} account(s) blocked automatically (details inside)."}
+        parts = [f'--{boundary}\r\nContent-Disposition: form-data; name="{k}"\r\n\r\n{v}\r\n'.encode()
+                 for k, v in fields.items()]
+        parts.append(f'--{boundary}\r\nContent-Disposition: form-data; name="document"; '
+                     f'filename="{os.path.basename(path)}"\r\nContent-Type: application/pdf\r\n\r\n'.encode()
+                     + open(path, "rb").read() + b"\r\n")
+        parts.append(f"--{boundary}--\r\n".encode())
+        req = urllib.request.Request(f"https://api.telegram.org/bot{TOKEN}/sendDocument", data=b"".join(parts),
+                                     headers={"Content-Type": f"multipart/form-data; boundary={boundary}"})
+        urllib.request.urlopen(req, timeout=120).read()
+    d["blocked_log"] = []
+    d.pop("spam_summary", None)
+    d.pop("doubt_blocked", None)
     d["spam_summary_sent"] = today
     return True
 
