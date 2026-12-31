@@ -245,6 +245,8 @@ def do_poll(d):
             changed = True
             continue
         msg = u.get("message")
+        if msg and str(msg["chat"]["id"]) in SCREEN and msg.get("from"):
+            changed = watch_message(d, msg) or changed
         if msg and str(msg["chat"]["id"]) == CHAT and is_send(msg.get("text")):
             # admin typed "send": re-send every post that is due and missing (health check in force mode)
             if not is_admin(msg["from"]["id"]):
@@ -600,26 +602,57 @@ def _block(d, cid, user, verdict, why, source=""):
     one PDF a day with who was blocked, why, and through which link / whose link they came)."""
     gname = SCREEN.get(cid, cid).split(" ENROLLED")[0]
     # user, 31 Dec 12:17: a banned genuine student never comes back, so only CLEAR spam is banned.
-    # Doubtful accounts are only muted (enrolled groups) or their join request is left waiting
-    # (FRATERNITY), and listed in the 9 PM PDF so the team can verify them first.
     if verdict == "spam":
         api("banChatMember", chat_id=cid, user_id=user["id"], revoke_messages=True)
         action = "Banned"
-    elif source.startswith("Join request"):
-        action = "Request left waiting – verify"
     else:
-        api("restrictChatMember", chat_id=cid, user_id=user["id"],
-            permissions={"can_send_messages": False, "can_send_audios": False, "can_send_documents": False,
-                         "can_send_photos": False, "can_send_videos": False, "can_send_video_notes": False,
-                         "can_send_voice_notes": False, "can_send_polls": False,
-                         "can_send_other_messages": False, "can_add_web_page_previews": False},
-            use_independent_chat_permissions=True)
-        action = "Muted – verify"
+        # user, 31 Dec 12:20: let doubtful accounts in, but watch them – the first 18+ / junk message
+        # gets them banned for good (watch_message)
+        if source.startswith("Join request"):
+            safe("approveChatJoinRequest", chat_id=cid, user_id=user["id"])
+        watch(d, cid, user["id"], days=14)
+        action = "Allowed – watching"
     name, uname = person(user)
     d.setdefault("blocked_log", []).append({
         "at": dt.datetime.now(IST).strftime("%d %b %I:%M %p"), "group": gname, "name": name,
         "username": uname, "id": user["id"], "verdict": ("Spam" if verdict == "spam" else "Doubtful") + " / " + action,
         "why": ", ".join(why), "source": source or "–"})
+
+
+# Message check (user, 31 Dec 12:20): new members are watched; if one posts 18+ / junk, the bot
+# deletes the message and bans them for good. Clear spam text only – normal doubts are never touched.
+SPAM_TEXT = _re.compile(r"\bporn|\bnude|\bnudes\b|\bsex\b|\bsexy\b|\bxxx\b|18\+|🔞|🫦|👙|💋|onlyfans|\bescort|"
+                        r"\bdm is open|\bdm me baby|\byour girl\b|\bkiss me\b|\bhot girls?\b|\bcam show|"
+                        r"\bsweet girl\b|\bprivate vibes|\bget closer\b|\bmy handsome\b|"
+                        r"\bearn (?:money|daily)|\bdaily income|\bwork from home|\bpart time job|\binvestment plan|"
+                        r"\bdouble your money|\bguaranteed (?:profit|returns)|\bcasino|\bbetting\b|[?&]ref=", _re.I)
+
+
+def watch(d, cid, uid, days=7):
+    w = d.setdefault("watch", {})
+    w[f"{cid}:{uid}"] = int(time.time()) + days * 86400
+
+
+def watch_message(d, msg):
+    """A watched member's message: delete + ban for good if it is clearly spam / 18+ / Arabic junk."""
+    cid, frm = str(msg["chat"]["id"]), msg.get("from") or {}
+    w = d.get("watch") or {}
+    key = f"{cid}:{frm.get('id')}"
+    if key not in w:
+        return False
+    if w[key] < time.time():
+        w.pop(key, None)
+        return True
+    text = (msg.get("text") or "") + " " + (msg.get("caption") or "")
+    if not (SPAM_TEXT.search(text) or RTL.search(text)):
+        return False
+    safe("deleteMessage", chat_id=cid, message_id=msg["message_id"])
+    w.pop(key, None)
+    try:
+        _block(d, cid, frm, "spam", ["posted: " + text.strip()[:120]], "Message in the group")
+    except Exception as e:
+        print("ban after spam message failed", cid, frm.get("id"), e)
+    return True
 
 
 def join_request(d, jr):
@@ -633,7 +666,8 @@ def join_request(d, jr):
     print("join request:", cid, user["id"], verdict, why)
     if verdict == "ok":
         safe("approveChatJoinRequest", chat_id=cid, user_id=user["id"])
-        return False
+        watch(d, cid, user["id"], days=7)
+        return True
     if verdict == "spam":
         safe("declineChatJoinRequest", chat_id=cid, user_id=user["id"])
     lk = jr.get("invite_link") or {}
@@ -649,7 +683,7 @@ def join_request(d, jr):
 
 
 def screen_joins(d, joins):
-    """Members who got in directly (enrolled groups' links): spam or doubtful -> banned at once."""
+    """New members: clear spam -> banned at once; doubtful / normal -> allowed and watched."""
     changed = False
     for (cid, uid), j in joins.items():
         user = j["user"]
@@ -662,6 +696,9 @@ def screen_joins(d, joins):
             print("getChat user failed", uid, e)
         verdict, why = screen(user, bio)
         print("join screen:", cid, uid, verdict, why)
+        if verdict == "ok":
+            watch(d, cid, uid, days=7)   # every new member is watched for a week
+            changed = True
         if verdict in ("spam", "doubt"):
             try:
                 _block(d, cid, user, verdict, why, j.get("how", ""))
@@ -722,9 +759,8 @@ def build_block_pdf(path, rows, period):
               repeatRows=1)
     t.setStyle(TableStyle(grid))
     story += [t, Spacer(1, 4 * mm),
-              Paragraph("'Spam / Banned' = clear spam, removed for good. 'Doubtful' = NOT banned: muted in the group, or "
-                        "the FRATERNITY join request is still waiting. Check these and approve / unmute our students "
-                        "(or tell Claude).",
+              Paragraph("'Spam / Banned' = clear spam (name, bio or an 18+ / junk message), removed for good. "
+                        "'Doubtful / Allowed – watching' = NOT banned; let in, and banned only if they post spam.",
                         ss["Normal"])]
     SimpleDocTemplate(path, pagesize=landscape(A4), leftMargin=8 * mm, rightMargin=8 * mm,
                       topMargin=8 * mm, bottomMargin=8 * mm, title="Spam accounts blocked").build(story)
@@ -753,6 +789,7 @@ def do_spam_summary(d):
                                      headers={"Content-Type": f"multipart/form-data; boundary={boundary}"})
         urllib.request.urlopen(req, timeout=120).read()
     d["blocked_log"] = []
+    d["watch"] = {k: v for k, v in (d.get("watch") or {}).items() if v > time.time()}
     d.pop("spam_summary", None)
     d.pop("doubt_blocked", None)
     d["spam_summary_sent"] = today
