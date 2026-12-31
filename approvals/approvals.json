@@ -1,6 +1,6 @@
 {
  "_how": "Add a request with status \"new\" -> workflow 18 posts it to the MCQ'S poll group with Approve/Reject buttons. Decisions are written back here (status approved/rejected, decided_by, decided_at, comments).",
- "update_offset": 780404048,
+ "update_offset": 780404049,
  "items": [
   {
    "id": "cma-mcq-changes-16nov",
@@ -102,5 +102,17 @@
  "join_report_sent": "2026-12-27",
  "join_report_upto": 1798381842,
  "join_report_pin": 423,
- "join_holds": {}
+ "join_holds": {},
+ "blocked_log": [
+  {
+   "at": "31 Dec 11:56 AM",
+   "group": "SHRESHTA's FRATERNITY!",
+   "name": "𝘽𝙞𝙜 𝘽𝙚𝙣",
+   "username": "@CallMeHero",
+   "id": 5365242725,
+   "verdict": "Doubtful",
+   "why": "no normal letters in name",
+   "source": "Join request (public link t.me/shreshtaforca)"
+  }
+ ]
 }
