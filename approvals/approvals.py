@@ -777,7 +777,9 @@ def do_spam_summary(d):
         path = f"/tmp/Spam_blocked_{now:%d%b%Y}.pdf"
         build_block_pdf(path, rows, f"Up to {now:%a %d %b %Y, %I:%M %p} IST – {len(rows)} account(s)")
         boundary = "----spm" + now.strftime("%H%M%S%f")
-        fields = {"chat_id": CHAT, "disable_notification": "true",
+        # user, 31 Dec 12:22: never post this in any group (not even the reports group) – only to the
+        # user's private chat with the bot (Vangala Ranganath, 774708349)
+        fields = {"chat_id": os.environ.get("SPAM_REPORT_TO", "774708349"), "disable_notification": "true",
                   "caption": f"🛡️ Spam report – {len(rows)} account(s) blocked automatically (details inside)."}
         parts = [f'--{boundary}\r\nContent-Disposition: form-data; name="{k}"\r\n\r\n{v}\r\n'.encode()
                  for k, v in fields.items()]
