@@ -41,6 +41,9 @@ SEED = os.path.join(HERE, "joins_seed.json")  # one-off: entries to merge into t
 # Enrolled-student groups: every new member is logged and reported weekly to CHAT.
 WATCH = {"-1002303769901": "CA Inter ENROLLED Students Group",
          "-1002255328356": "CMA Inter ENROLLED Course Students"}
+# Groups whose new members / join requests are screened for spam (user, 31 Dec): the two
+# enrolled groups + the public FRATERNITY group (joins there are by request, approved by the bot).
+SCREEN = dict(WATCH, **{"-1001311488542": "SHRESHTA's FRATERNITY!"})
 now = dt.datetime.now(IST)
 
 
@@ -201,7 +204,7 @@ def is_admin(user_id):
 def do_poll(d):
     changed = False
     offset = d.get("update_offset", 0)
-    ups = api("getUpdates", offset=offset, timeout=0, allowed_updates=["callback_query", "message", "chat_member"])
+    ups = api("getUpdates", offset=offset, timeout=0, allowed_updates=["callback_query", "message", "chat_member", "chat_join_request"])
     by_id = {it["id"]: it for it in d["items"]}
     by_msg = {it.get("message_id"): it for it in d["items"] if it.get("message_id")}
     print("updates:", [(u["update_id"], [k for k in u if k != "update_id"][0],
@@ -210,6 +213,9 @@ def do_poll(d):
     for u in ups:
         offset = max(offset, u["update_id"] + 1)
         collect_join(u, joins)
+        if u.get("chat_join_request"):
+            changed = join_request(d, u["chat_join_request"]) or changed
+            continue
         cq = u.get("callback_query")
         if cq and str(cq.get("data", "")).startswith("jm:"):
             changed = join_decision(d, cq) or changed
@@ -280,7 +286,7 @@ def collect_join(u, joins):
     """New members of the watched groups, from chat_member updates (reliable) and from
     "X joined / X added Y" service messages (backup). One alert per person per group."""
     cm = u.get("chat_member")
-    if cm and str(cm["chat"]["id"]) in WATCH:
+    if cm and str(cm["chat"]["id"]) in SCREEN:
         old, new = cm["old_chat_member"], cm["new_chat_member"]
         was_in = old["status"] in ("member", "administrator", "creator") or (
             old["status"] == "restricted" and old.get("is_member"))
@@ -303,7 +309,7 @@ def collect_join(u, joins):
                 "by": by if by.get("id") and by["id"] != user["id"] else None}
         return
     msg = u.get("message")
-    if msg and str(msg["chat"]["id"]) in WATCH and msg.get("new_chat_members"):
+    if msg and str(msg["chat"]["id"]) in SCREEN and msg.get("new_chat_members"):
         by = msg.get("from", {})
         for user in msg["new_chat_members"]:
             key = (str(msg["chat"]["id"]), user["id"])
@@ -585,9 +591,40 @@ def _desc(user):
     return f"{esc(name)} {esc(uname)} (id {user['id']})".strip()
 
 
+def _block(d, cid, user, verdict, why):
+    """Ban (silently) and remember it for the 9 PM summary."""
+    gname = SCREEN.get(cid, cid).split(" ENROLLED")[0]
+    api("banChatMember", chat_id=cid, user_id=user["id"], revoke_messages=True)
+    sm = d.setdefault("spam_summary", {})
+    sm[gname] = sm.get(gname, 0) + 1
+    if verdict == "doubt":   # list the borderline ones by name, so a real student can be unbanned
+        name, uname = person(user)
+        d.setdefault("doubt_blocked", []).append(f"{name} {uname} (id {user['id']}) – {gname}: {', '.join(why)}")
+
+
+def join_request(d, jr):
+    """Join request (FRATERNITY, or any link with approval): the bot approves students and
+    declines + bans spam / doubtful accounts, so they never get into the group."""
+    cid = str(jr["chat"]["id"])
+    if cid not in SCREEN:
+        return False
+    user = jr["from"]
+    verdict, why = screen(user, jr.get("bio", "") or "")
+    print("join request:", cid, user["id"], verdict, why)
+    if verdict == "ok":
+        safe("approveChatJoinRequest", chat_id=cid, user_id=user["id"])
+        return False
+    safe("declineChatJoinRequest", chat_id=cid, user_id=user["id"])
+    try:
+        _block(d, cid, user, verdict, why)
+    except Exception as e:
+        print("ban after decline failed", cid, user["id"], e)
+    return True
+
+
 def screen_joins(d, joins):
+    """Members who got in directly (enrolled groups' links): spam or doubtful -> banned at once."""
     changed = False
-    holds = d.setdefault("join_holds", {})
     for (cid, uid), j in joins.items():
         user = j["user"]
         if j.get("by"):
@@ -598,39 +635,12 @@ def screen_joins(d, joins):
         except Exception as e:
             print("getChat user failed", uid, e)
         verdict, why = screen(user, bio)
-        gname = WATCH.get(cid, cid).split(" ENROLLED")[0]
         print("join screen:", cid, uid, verdict, why)
-        if verdict == "spam":
+        if verdict in ("spam", "doubt"):
             try:
-                api("banChatMember", chat_id=cid, user_id=uid, revoke_messages=True)
-                # no message per ban (user, 31 Dec) – only one summary a day (do_spam_summary)
-                sm = d.setdefault("spam_summary", {})
-                sm[gname] = sm.get(gname, 0) + 1
+                _block(d, cid, user, verdict, why)
             except Exception as e:
                 print("ban failed", cid, uid, e)
-            changed = True
-        elif verdict == "doubt":
-            key = f"{cid}:{uid}"
-            if key in holds:
-                continue
-            try:
-                api("restrictChatMember", chat_id=cid, user_id=uid,
-                    permissions={"can_send_messages": False, "can_send_audios": False,
-                                 "can_send_documents": False, "can_send_photos": False,
-                                 "can_send_videos": False, "can_send_video_notes": False,
-                                 "can_send_voice_notes": False, "can_send_polls": False,
-                                 "can_send_other_messages": False, "can_add_web_page_previews": False},
-                    use_independent_chat_permissions=True)
-            except Exception as e:
-                print("mute failed", cid, uid, e)
-            m = safe("sendMessage", chat_id=CHAT, parse_mode="HTML",
-                     text=f"⚠️ <b>Check this new member</b> – {esc(gname)}\n👤 {_desc(user)}\n"
-                          f"Why: {esc(', '.join(why))}" + (f"\nBio: {esc(bio[:200])}" if bio else "\nBio: –") +
-                          "\n\nMuted for now. Tap ✅ if this is our student, ❌ to remove.",
-                     reply_markup={"inline_keyboard": [[{"text": "✅ Allow", "callback_data": f"jm:ok:{cid}:{uid}"},
-                                                        {"text": "❌ Remove", "callback_data": f"jm:no:{cid}:{uid}"}]]})
-            holds[key] = {"name": person(user)[0], "at": now.isoformat(timespec="minutes"),
-                          "message_id": (m or {}).get("message_id")}
             changed = True
     return changed
 
@@ -643,9 +653,14 @@ def do_spam_summary(d):
         return False
     if sm:
         parts = ", ".join(f"{g}: {c}" for g, c in sm.items())
-        safe("sendMessage", chat_id=CHAT, disable_notification=True,
-             text=f"🛡️ Today the bot removed {sum(sm.values())} spam account(s) automatically – {parts}.")
+        text = f"🛡️ Today the bot removed {sum(sm.values())} spam account(s) automatically – {parts}."
+        doubt = d.get("doubt_blocked") or []
+        if doubt:
+            text += ("\n\nBorderline ones (unban if any of them is our student):\n• " +
+                     "\n• ".join(doubt[:30]) + (f"\n…and {len(doubt) - 30} more" if len(doubt) > 30 else ""))
+        safe("sendMessage", chat_id=CHAT, disable_notification=True, text=text[:4000])
     d["spam_summary"] = {}
+    d["doubt_blocked"] = []
     d["spam_summary_sent"] = today
     return True
 
