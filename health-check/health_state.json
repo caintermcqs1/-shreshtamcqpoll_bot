@@ -1,7 +1,9 @@
 {
   "date": "2026-12-31",
   "tries": {},
-  "alerted": [],
+  "alerted": [
+    "icai_fail"
+  ],
   "fixed": [],
   "runs_reported": [
     43815006665,
