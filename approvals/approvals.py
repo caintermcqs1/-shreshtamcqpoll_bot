@@ -560,7 +560,9 @@ SPAM_USER = _re.compile(r"vip\d|_x\d|bot$|^[a-z]+_\d{3}$")   # raid accounts: ma
 
 def screen(user, bio):
     """('spam' | 'doubt' | 'ok', reasons)"""
-    name = (user.get("first_name", "") + " " + user.get("last_name", "")).strip()
+    import unicodedata
+    # NFKC turns fancy-font letters (𝘽𝙞𝙜 𝘽𝙚𝙣) into normal ones, so they aren't mistaken for spam
+    name = unicodedata.normalize("NFKC", (user.get("first_name", "") + " " + user.get("last_name", "")).strip())
     uname = user.get("username") or ""
     why = []
     if user.get("is_bot"):
