@@ -1,1429 +1,1428 @@
-📦 <b>WEEKLY CONTENT BACKUP – Mon 28 Dec – Sat 2 Jan (already scheduled)</b>
+📦 <b>WEEKLY CONTENT BACKUP – Mon 4 Jan – Sat 9 Jan (already scheduled)</b>
 
-All of this week's content is already live (loaded by the daily content guard on Thu 24 Dec, CA commit bc3bcd1, CMA commit 499df58). This weekly run found nothing missing, so nothing new was added – this is the backup copy of what will be posted.
-• CA Inter – Concept of the Day (9 AM), 4 PM study, MCQ plan Days 42–47 (10:30 AM; answers 5:30 PM): 6 days × 2 groups, 48 MCQs.
-• CMA Inter – 9 AM Concept of the Day, study, tip, MCQ plan Days 39–44: 6 days × 2 groups, 48 MCQs.
+All of this week's content is already live (loaded by the daily content guard on Thu 31 Dec, CA commit d0ad984, CMA commit e2a1f9c). This weekly run found nothing missing, so nothing new was added – this is the backup copy of what will be posted.
+• CA Inter – Concept of the Day (9 AM), 4 PM study, MCQ plan Days 48–53 (10:30 AM; answers 5:30 PM): 6 days × 2 groups, 48 MCQs.
+• CMA Inter – 9 AM Concept of the Day, study, tip, MCQ plan Days 45–50: 6 days × 2 groups, 48 MCQs.
 All 96 answers re-checked this run. CMA wording checked. No schedule changes.
 CA Inter exams: G1 2, 4, 6 Jan · G2 8, 10, 12 Jan.
 =====
-<b>📅 Mon 28 Dec – CA Inter Concept of the Day</b>
+<b>📅 Mon 4 Jan – CA Inter Concept of the Day</b>
 
 <b>[Group 1]</b>
 🧠 <b>CONCEPT OF THE DAY – Group 1</b>
-📘 <b>Advanced Accounting</b>
+📘 <b>Corporate &amp; Other Laws</b>
 
-<b>AS 9 and AS 29 – quick revision</b>
+<b>Companies Act – time limits at a glance</b>
 
-• <b>AS 9 – sale of goods:</b> recognise revenue when significant risks and rewards of ownership pass and no significant uncertainty exists about consideration.
-• <b>AS 9 – services:</b> proportionate completion or completed service contract method; <b>interest</b> on time basis, <b>royalties</b> on accrual, <b>dividends</b> when the right to receive is established.
-• <b>AS 29 – provision:</b> present obligation from a past event, probable outflow and reliable estimate. Provisions are not discounted to present value (except decommissioning and restoration costs).
-• <b>Contingent liability:</b> disclose unless remote. <b>Contingent asset:</b> neither recognised nor disclosed in the financial statements.
+• <b>Board meetings (Sec 173):</b> at least 4 a year; gap not more than 120 days.
+• <b>Return of allotment (Sec 39):</b> 30 days; private placement (Sec 42): 15 days.
+• <b>Resolutions (Sec 117):</b> file within 30 days.
+• <b>After the AGM:</b> financial statements (Sec 137) – 30 days; annual return (Sec 92) – 60 days.
+• <b>Charge (Sec 77):</b> register within 30 days of creation.
+• <b>Dividend (Sec 124, 127):</b> pay within 30 days; move the unpaid amount to the special account within the next 7 days.
 
-📝 <b>Exam tip:</b> Paper 1 is on Sat 2 Jan – revise AS formats and journal entries today.
+📝 <b>Exam tip:</b> Law paper is today. Write the provision first, then the facts, then the conclusion – three short paragraphs.
 
-🎯 <i>Revise it tonight, recall it in the exam hall.</i>
+🎯 <i>Every concept you master is a mark you protect.</i>
 
 <b>[Group 2]</b>
 🧠 <b>CONCEPT OF THE DAY – Group 2</b>
 📘 <b>Cost &amp; Management Accounting</b>
 
-<b>Cost sheet – order of build-up</b>
+<b>Standard costing – overhead variances</b>
 
-• <b>Prime cost</b> = direct materials + direct labour + direct expenses.
-• <b>Works (factory) cost</b> = prime cost + factory overheads + opening WIP − closing WIP.
-• <b>Cost of production</b> = works cost + quality control + R&amp;D (production-related) + administration overheads (production-related) − sale of scrap.
-• <b>Cost of sales</b> = cost of production + opening FG − closing FG + selling and distribution overheads.
+• <b>Variable OH expenditure:</b> (Standard rate − Actual rate) × Actual hours.
+• <b>Variable OH efficiency:</b> (Standard hours − Actual hours) × Standard rate.
+• <b>Fixed OH expenditure:</b> Budgeted − Actual.
+• <b>Fixed OH volume:</b> Absorbed − Budgeted.
+• <b>Fixed OH total:</b> Absorbed − Actual = Expenditure + Volume.
 
-📝 <b>Exam tip:</b> Interest, donations and income-tax are financial items – they never enter the cost sheet.
+📝 <b>Exam tip:</b> Absorbed overhead = standard rate × ACTUAL output. Find this figure first; most sums open up after it.
 
-🎯 <i>Revise it tonight, recall it in the exam hall.</i>
+🎯 <i>Every concept you master is a mark you protect.</i>
 =====
-<b>📅 Mon 28 Dec – CA Inter 4 PM study</b>
+<b>📅 Mon 4 Jan – CA Inter 4 PM study</b>
 
-<b>[Group 1] Quick Notes – Taxation – Income Tax</b>
-<b>House property loss – set-off</b>
-• Old regime: loss from house property can be set off against other heads up to ₹2,00,000 a year.
-• The balance is carried forward for 8 years, only against house property income.
-• Default regime: no set-off against any other head.
-• ⚠️ Watch out: first set off the loss against income from another house property – there is no ₹2 lakh limit there.
-• 📖 Income-tax Act – Sec 71(3A) and 71B, A.Y. 2026-27
-
-<b>[Group 2] Quick Notes – Auditing &amp; Ethics</b>
-<b>SA 706 – Emphasis of Matter</b>
-• Emphasis of Matter – a matter already presented or disclosed properly in the financial statements.
-• Other Matter – a matter NOT in the financial statements, but relevant to understanding the audit or the report.
-• Both are separate paragraphs, and neither modifies the opinion.
-• ⚠️ Watch out: EOM cannot be used in place of a qualified opinion.
-• 📖 SA 706
-=====
-<b>📅 Mon 28 Dec – CA Inter MCQs – Day 42 | Group 1</b>
-
-<b>Q1 · Advanced Accounting</b> – Branch – loading
-Goods are invoiced to the branch at cost plus 25%. Goods sent at invoice price ₹1,00,000. Loading included:
-A) ₹25,000
-B) ₹80,000
-C) ₹20,000
-D) ₹1,25,000
-✔ <b>Answer: C) ₹20,000</b>
-Why: Cost + 25% means loading = 25/125 = 20% of invoice price. 20% × 1,00,000 = ₹20,000.
-
-<b>Q2 · Corporate &amp; Other Laws</b> – Sec 173 – Board meetings
-The maximum gap between two consecutive Board meetings is:
-A) 120 days
-B) 90 days
-C) 180 days
-D) 60 days
-✔ <b>Answer: A) 120 days</b>
-Why: Sec 173(1): at least four Board meetings a year, with not more than 120 days between two consecutive meetings.
-
-<b>Q3 · Taxation – Income Tax</b> – House property loss – set-off
-Under the old regime, loss under 'house property' can be set off against other heads in a year up to:
-A) ₹1,00,000
-B) No limit
-C) ₹50,000
-D) ₹2,00,000
-✔ <b>Answer: D) ₹2,00,000</b>
-Why: Sec 71(3A): set-off against other heads is limited to ₹2 lakh; the balance is carried forward for 8 years against house property income only.
-
-<b>Q4 · Taxation – GST</b> – GSTR-3B – Due date
-For a monthly filer (not QRMP), GSTR-3B is due by:
-A) 11th of the next month
-B) 20th of the next month
-C) 13th of the next month
-D) Last day of the next month
-✔ <b>Answer: B) 20th of the next month</b>
-Why: GSTR-3B for monthly filers is due on the 20th of the following month. GSTR-1 is due on the 11th.
-
-🧠 <b>Remember:</b> Accounts: Cost + 25% = 20% of invoice price | Law: Board meetings – at least 4 a year, gap not more than 120 days | Income Tax: HP loss vs other heads – max ₹2 lakh (old regime) | GST: GSTR-1 – 11th; GSTR-3B – 20th (monthly filer)
-
-=====
-<b>📅 Mon 28 Dec – CA Inter MCQs – Day 42 | Group 2</b>
-
-<b>Q1 · Cost &amp; Management Accounting</b> – Service costing – hospital
-The usual cost unit for a hospital is:
-A) Per bed
-B) Patient-day
-C) Per doctor
-D) Tonne-km
-✔ <b>Answer: B) Patient-day</b>
-Why: Hospitals commonly use patient-day (or bed-day) as the cost unit.
-
-<b>Q2 · Auditing &amp; Ethics</b> – SA 706 – Emphasis of Matter
-An Emphasis of Matter paragraph is used for a matter that is:
-A) Materially misstated
-B) Outside the financial statements
-C) Not disclosed by management
-D) Appropriately presented or disclosed and fundamental to users' understanding
-✔ <b>Answer: D) Appropriately presented or disclosed and fundamental to users' understanding</b>
-Why: SA 706: EOM draws attention to a matter properly presented/disclosed that is fundamental to understanding (e.g. uncertainty of an exceptional lawsuit).
-
-<b>Q3 · Financial Management</b> – Interest coverage ratio
-EBIT ₹5,00,000; interest ₹1,00,000. Interest coverage ratio:
-A) 5 times
-B) 4 times
-C) 0.2 times
-D) 6 times
-✔ <b>Answer: A) 5 times</b>
-Why: Interest coverage = EBIT ÷ Interest = 5,00,000 ÷ 1,00,000 = 5 times.
-
-<b>Q4 · Strategic Management</b> – Premise control
-Strategic control that checks whether the assumptions behind a strategy are still valid is:
-A) Special alert control
-B) Implementation control
-C) Premise control
-D) Operational control
-✔ <b>Answer: C) Premise control</b>
-Why: Premise control systematically checks the planning premises (assumptions about environment and industry).
-
-🧠 <b>Remember:</b> Costing: Hospital – cost unit is patient-day | Audit: Emphasis of Matter does not modify the opinion | FM: Interest coverage = EBIT ÷ Interest | SM: Premise control = are the assumptions still valid?
-
-=====
-<b>📅 Mon 28 Dec – CMA Inter 9 AM Concept of the Day</b>
-
-<b>[Group 1]</b>
-🧮 <b>Formula of the Day – P8 Cost Accounting</b>
-<b>Stock levels</b>
-• Re-order level = Maximum usage × Maximum lead time
-• Minimum level = Re-order level − (Normal usage × Normal lead time)
-• Maximum level = Re-order level + Re-order quantity − (Minimum usage × Minimum lead time)
-• Average level = Minimum level + ½ × Re-order quantity
-
-💪 <i>Every concept you learn adds value – just like a CMA adds value to every business.</i>
-
-<b>[Group 2]</b>
-🧮 <b>Formula of the Day – P12 Management Accounting</b>
-<b>Fixed overhead variances</b>
-• Cost variance = Absorbed overheads − Actual overheads
-• Expenditure variance = Budgeted overheads − Actual overheads
-• Volume variance = Absorbed overheads − Budgeted overheads
-• Check: Expenditure + Volume = Cost variance
-• ⚠️ Absorbed = Standard hours for actual output × Standard rate per hour
-
-💪 <i>Every concept you learn adds value – just like a CMA adds value to every business.</i>
-=====
-<b>📅 Mon 28 Dec – CMA Inter study + tip</b>
-
-<b>[Group 1]</b>
-📚 <b>Quick Notes – P8 Cost Accounting</b>
-
-<b>Overtime premium – where does it go?</b>
-• At the customer's request → charged to that job
-• General work pressure → factory overheads
-• Fault of a department → charged to that department
-• Abnormal reasons (flood, breakdown) → Costing P&amp;L
-• ⚠️ Only the premium is treated this way; the normal wage of direct workers stays a direct cost.
-• 📖 CMA Inter P8 – Employee cost
-
-🔗 Linked to today's MCQ: <i>Overtime premium</i>
-💪 <i>Small daily practice = big result in the exam!</i>
-
-📝 <b>Study Tip – Costing: write the unit next to each figure</b>
-
-Units, kg, hours, ₹ per unit – write it beside each number. Most slips in EOQ and stock level sums come from mixing weekly usage with yearly usage.
-
-💪 <i>Every concept you learn adds value – just like a CMA adds value to every business.</i>
-
-<b>[Group 2]</b>
-📚 <b>Quick Notes – P12 Management Accounting</b>
-
-<b>Minimum transfer price</b>
-• Spare capacity → Variable cost only
-• Full capacity → Variable cost + Contribution lost on outside sale
-• Here: 60 + 40 = ₹100
-• The buying division will not pay more than the outside market price.
-• ⚠️ If selling costs are saved on internal transfer, deduct them.
-• 📖 CMA Inter P12 – Transfer pricing
-
-🔗 Linked to today's MCQ: <i>Transfer price at full capacity</i>
-💪 <i>Small daily practice = big result in the exam!</i>
-
-📝 <b>Study Tip – Decisions: cross out what does not change</b>
-
-In a decision sum, first strike off sunk costs and fixed costs that will continue anyway. Work only with what is left – the answer becomes short.
-
-💪 <i>Every concept you learn adds value – just like a CMA adds value to every business.</i>
-=====
-<b>📅 Mon 28 Dec – CMA Inter MCQs – Day 39 | Group 1</b>
-
-<b>Q1 · Cost Accounting (P8)</b> – EOQ
-Annual usage 10,000 units; ordering cost ₹200 per order; carrying cost ₹4 per unit per year. EOQ is:
-A) 500 units
-B) 1,000 units
-C) 2,000 units
-D) 1,414 units
-✔ <b>Answer: B) 1,000 units</b>
-Why: EOQ = √(2AO ÷ C) = √(2 × 10,000 × 200 ÷ 4) = √10,00,000 = 1,000 units.
-
-<b>Q2 · Cost Accounting (P8)</b> – Overtime premium
-Overtime is worked at the customer's request to finish his job early. The overtime premium is:
-A) Charged to factory overheads
-B) Written off to Costing P&amp;L
-C) Ignored in cost accounts
-D) Charged directly to that job
-✔ <b>Answer: D) Charged directly to that job</b>
-Why: The customer caused the overtime, so the premium is a direct cost of his job.
-
-<b>Q3 · Cost Accounting (P8)</b> – Contract costing – retention money
-Work certified is ₹20,00,000 and the contractee retains 10%. Cash received by the contractor is:
-A) ₹18,00,000
-B) ₹20,00,000
-C) ₹2,00,000
-D) ₹22,00,000
-✔ <b>Answer: A) ₹18,00,000</b>
-Why: Cash received = Work certified − Retention money = 20,00,000 − 10% of 20,00,000 = ₹18,00,000.
-
-<b>Q4 · Cost Accounting (P8)</b> – Process costing – scrap of normal loss
-The scrap value of normal loss in a process is:
-A) Credited to Costing P&amp;L
-B) Debited to the Abnormal Loss Account
-C) Credited to the Process Account
-D) Added to the cost of good units
-✔ <b>Answer: C) Credited to the Process Account</b>
-Why: Normal loss is part of the process. Its scrap value reduces the process cost, so it is credited to the Process Account.
-
-🧠 <b>Remember:</b> Costing: EOQ = √(2AO ÷ C) | Costing: Overtime at customer's request → charge to the job | Costing: Cash received = Work certified − Retention | Costing: Scrap of normal loss → credit Process A/c
-
-=====
-<b>📅 Mon 28 Dec – CMA Inter MCQs – Day 39 | Group 2</b>
-
-<b>Q1 · Management Accounting (P12)</b> – Material usage variance
-Standard quantity for actual output is 500 kg; actual quantity used is 540 kg; standard price is ₹20 per kg. Material usage variance is:
-A) ₹800 (Favourable)
-B) ₹10,000 (Adverse)
-C) ₹800 (Adverse)
-D) ₹10,800 (Adverse)
-✔ <b>Answer: C) ₹800 (Adverse)</b>
-Why: Usage variance = (SQ − AQ) × SP = (500 − 540) × 20 = ₹800 Adverse, as more material was used than allowed.
-
-<b>Q2 · Management Accounting (P12)</b> – Fixed overhead expenditure variance
-Budgeted fixed overheads ₹1,00,000; actual fixed overheads ₹1,08,000. Fixed overhead expenditure variance is:
-A) ₹8,000 (Adverse)
-B) ₹8,000 (Favourable)
-C) ₹1,08,000 (Adverse)
-D) Nil
-✔ <b>Answer: A) ₹8,000 (Adverse)</b>
-Why: Expenditure variance = Budgeted − Actual fixed overheads = 1,00,000 − 1,08,000 = ₹8,000 Adverse.
-
-<b>Q3 · Management Accounting (P12)</b> – Sunk cost
-A machine was bought 3 years ago for ₹5,00,000. While deciding whether to replace it now, this ₹5,00,000 is:
-A) A relevant cost
-B) An opportunity cost
-C) An avoidable cost
-D) A sunk cost – ignore it
-✔ <b>Answer: D) A sunk cost – ignore it</b>
-Why: The amount is already spent and no decision taken now can change it, so it is a sunk cost and not relevant.
-
-<b>Q4 · Management Accounting (P12)</b> – Transfer price at full capacity
-A division works at full capacity. Variable cost is ₹60 per unit and all output can be sold outside at ₹100. The minimum transfer price is:
-A) ₹60
-B) ₹100
-C) ₹40
-D) ₹160
-✔ <b>Answer: B) ₹100</b>
-Why: Minimum transfer price = Variable cost + Contribution lost on outside sale = 60 + (100 − 60) = ₹100.
-
-🧠 <b>Remember:</b> Mgmt. Accounting: Usage variance = (SQ − AQ) × SP | Mgmt. Accounting: FOH expenditure variance = Budgeted − Actual | Mgmt. Accounting: Sunk cost is never relevant | Mgmt. Accounting: Full capacity – TP = Variable cost + Contribution lost
-
-=====
-<b>📅 Tue 29 Dec – CA Inter Concept of the Day</b>
-
-<b>[Group 1]</b>
-🧠 <b>CONCEPT OF THE DAY – Group 1</b>
-📘 <b>Taxation – Income Tax</b>
-
-<b>Advance tax and interest – Sec 208 to 234C</b>
-
-• <b>Liability:</b> advance tax is payable if tax payable is ₹10,000 or more for the year.
-• <b>Instalments:</b> 15% by 15 June, 45% by 15 Sept, 75% by 15 Dec, 100% by 15 March (presumptive 44AD/44ADA: 100% by 15 March).
-• <b>Exemption:</b> a resident senior citizen with no business or profession income need not pay advance tax.
-• <b>Interest:</b> 234A – late return; 234B – shortfall below 90% of assessed tax; 234C – deferment of instalments (1% per month).
-
-📝 <b>Exam tip:</b> Paper 3 (Tax) is on Wed 6 Jan – practise one full computation of total income daily.
-
-🎯 <i>One concept clear today = one question right in the exam.</i>
-
-<b>[Group 2]</b>
-🧠 <b>CONCEPT OF THE DAY – Group 2</b>
-📘 <b>Auditing &amp; Ethics</b>
-
-<b>CARO 2020 – key reporting areas</b>
-
-• <b>Applies</b> to companies (with exclusions like banking, insurance, OPC and small companies, and certain private companies).
-• <b>Property, plant and equipment:</b> records, physical verification, title deeds of immovable property, revaluation.
-• <b>Inventory and working capital:</b> physical verification; sanctioned working capital limits above ₹5 crore and agreement with quarterly returns.
-• <b>Others:</b> loans and guarantees, deposits, statutory dues, defaults in repayment, fraud, whistle-blower complaints, cash losses, auditor resignation.
-
-📝 <b>Exam tip:</b> CARO does NOT apply to consolidated statements except for clause 3(xxi).
-
-🎯 <i>One concept clear today = one question right in the exam.</i>
-=====
-<b>📅 Tue 29 Dec – CA Inter 4 PM study</b>
-
-<b>[Group 1] Quick Notes – Advanced Accounting</b>
-<b>AS 3 – Cash equivalents</b>
-• Cash = cash on hand + demand deposits with banks.
-• Cash equivalents = short-term, highly liquid, easily converted into known amounts of cash, with very low risk of change in value.
-• Purchase or sale of cash equivalents is not a cash flow – it is part of cash management.
-• ⚠️ Watch out: equity shares are not cash equivalents, as their value can change.
-• 📖 AS 3 – Cash Flow Statements
+<b>[Group 1] Quick Notes – Corporate &amp; Other Laws</b>
+<b>Sec 128 – Books of account</b>
+• Kept at the registered office, on accrual basis and double entry system.
+• Kept at another place in India? File a notice with the Registrar within 7 days of the Board decision.
+• Preserve for at least 8 financial years immediately before the current year.
+• ⚠️ Watch out: books can be kept in electronic mode, but must remain accessible in India.
+• 📖 Companies Act, 2013 – Sec 128
 
 <b>[Group 2] Quick Notes – Cost &amp; Management Accounting</b>
-<b>Labour rate variance</b>
-• LRV = (Standard rate − Actual rate) × Actual hours paid = (20 − 22) × 1,000 = ₹2,000 Adverse.
-• Labour efficiency variance = (Standard hours for actual output − Actual hours worked) × Standard rate.
-• Idle time variance = Idle hours × Standard rate – always adverse.
-• ⚠️ Watch out: hours PAID for the rate variance, hours WORKED for the efficiency variance.
-• 📖 ICAI Study Material – Standard Costing
+<b>Marginal costing – sales for desired profit</b>
+• Sales in ₹ = (Fixed cost + Desired profit) ÷ P/V ratio.
+• Sales in units = (Fixed cost + Desired profit) ÷ Contribution per unit.
+• Here: (3,00,000 + 1,00,000) ÷ 40% = ₹10,00,000.
+• ⚠️ Watch out: if profit is given AFTER tax, first convert it – Profit before tax = Profit after tax ÷ (1 − t).
+• 📖 ICAI Study Material – Marginal Costing
 =====
-<b>📅 Tue 29 Dec – CA Inter MCQs – Day 43 | Group 1</b>
+<b>📅 Mon 4 Jan – CA Inter MCQs – Day 48 | Group 1</b>
 
-<b>Q1 · Advanced Accounting</b> – AS 3 – Cash equivalents
-An investment normally qualifies as a cash equivalent under AS 3 when it has a short maturity of:
-A) 12 months or less
-B) 6 months or less
-C) 3 months or less from the date of acquisition
-D) 1 month or less
-✔ <b>Answer: C) 3 months or less from the date of acquisition</b>
-Why: AS 3: cash equivalents are short-term, highly liquid investments, normally with maturity of three months or less from the date of acquisition.
+<b>Q1 · Advanced Accounting</b> – AS 24 – Discontinuing operations
+Under AS 24, the initial disclosure event for a discontinuing operation is the binding sale agreement for substantially all its assets, or the Board's approval AND announcement of a detailed formal plan, whichever is:
+A) Later
+B) Approved by the auditor
+C) Earlier
+D) Closer to the year-end
+✔ <b>Answer: C) Earlier</b>
+Why: AS 24: disclosure starts from the earlier of the two – a binding sale agreement, or a detailed formal plan that is both approved and announced.
 
-<b>Q2 · Corporate &amp; Other Laws</b> – Sec 139(6) – First auditor
-The first auditor of a non-Government company is appointed by the Board within:
-A) 30 days of registration
-B) 60 days of registration
-C) 90 days of registration
-D) the first AGM
-✔ <b>Answer: A) 30 days of registration</b>
-Why: Sec 139(6): the Board appoints the first auditor within 30 days of registration; if it fails, members appoint within 90 days at an EGM.
+<b>Q2 · Corporate &amp; Other Laws</b> – Sec 128 – Books of account
+A company must preserve its books of account, with the relevant vouchers, for a period of not less than:
+A) 5 financial years
+B) 10 financial years
+C) 6 financial years
+D) 8 financial years
+✔ <b>Answer: D) 8 financial years</b>
+Why: Sec 128(5): books are kept in good order for at least 8 financial years immediately before the current year (or all years, if the company is newer).
 
-<b>Q3 · Taxation – Income Tax</b> – Unabsorbed depreciation
-Unabsorbed depreciation can be carried forward for:
-A) 4 years
-B) 8 years
-C) 10 years
-D) Indefinitely
-✔ <b>Answer: D) Indefinitely</b>
-Why: Sec 32(2): unabsorbed depreciation is carried forward indefinitely and can be set off against any head (except salary).
+<b>Q3 · Taxation – Income Tax</b> – House property – Municipal taxes
+Municipal taxes on a let-out house are deducted from the gross annual value only when they are:
+A) Due for the year, even if unpaid
+B) Paid by the owner during the previous year
+C) Paid by the tenant
+D) Paid before the date of filing the return
+✔ <b>Answer: B) Paid by the owner during the previous year</b>
+Why: Proviso to Sec 23(1): only taxes borne by the owner and actually paid during the previous year are deducted.
 
-<b>Q4 · Taxation – GST</b> – Sec 50 – Interest
-Interest on delayed payment of tax u/s 50(1) is:
-A) 12% p.a.
-B) 18% p.a.
-C) 24% p.a.
-D) 15% p.a.
-✔ <b>Answer: B) 18% p.a.</b>
-Why: Sec 50(1): 18% p.a. from the day after the due date. Interest on cash portion only, where tax is paid late through the return.
+<b>Q4 · Taxation – GST</b> – Sec 36 – Retention of accounts
+A registered person must keep GST accounts and records until the expiry of how many months from the due date of the annual return for that year?
+A) 72 months
+B) 60 months
+C) 36 months
+D) 96 months
+✔ <b>Answer: A) 72 months</b>
+Why: Sec 36 of the CGST Act: 72 months (6 years) from the due date of furnishing the annual return for that year.
 
-🧠 <b>Remember:</b> Accounts: Cash equivalent – 3 months or less from ACQUISITION | Law: First auditor – Board within 30 days of registration | Income Tax: Unabsorbed depreciation – no time limit | GST: Interest on late payment – 18% p.a.
-
+🧠 <b>Remember:</b> Accounts: AS 24 – earlier of binding sale or announced plan | Law: Books of account – 8 financial years | Income Tax: Municipal tax – only if paid by the owner | GST: Records – 72 months from the annual return due date
 =====
-<b>📅 Tue 29 Dec – CA Inter MCQs – Day 43 | Group 2</b>
+<b>📅 Mon 4 Jan – CA Inter MCQs – Day 48 | Group 2</b>
 
-<b>Q1 · Cost &amp; Management Accounting</b> – Labour rate variance
-Standard rate ₹20/hour; actual rate ₹22/hour; actual hours paid 1,000. Labour rate variance:
-A) ₹2,000 (F)
-B) ₹2,000 (A)
-C) ₹22,000 (A)
-D) ₹20,000 (A)
-✔ <b>Answer: B) ₹2,000 (A)</b>
-Why: LRV = (Standard rate − Actual rate) × Actual hours paid = (20 − 22) × 1,000 = ₹2,000 Adverse.
+<b>Q1 · Cost &amp; Management Accounting</b> – Marginal costing – sales for desired profit
+Fixed cost is ₹3,00,000 and the P/V ratio is 40%. Sales needed to earn a profit of ₹1,00,000:
+A) ₹7,50,000
+B) ₹2,50,000
+C) ₹4,00,000
+D) ₹10,00,000
+✔ <b>Answer: D) ₹10,00,000</b>
+Why: Required sales = (Fixed cost + Desired profit) ÷ P/V ratio = (3,00,000 + 1,00,000) ÷ 40% = ₹10,00,000.
 
-<b>Q2 · Auditing &amp; Ethics</b> – Sec 143(1) – Inquiries
-Under Sec 143(1), the auditor inquires whether loans and advances made on the basis of security have been:
-A) Approved by the Board
-B) Repaid in full
-C) Reported to RBI
-D) Properly secured and their terms are not prejudicial
-✔ <b>Answer: D) Properly secured and their terms are not prejudicial</b>
-Why: Sec 143(1)(a): whether loans and advances made on the basis of security have been properly secured and whether their terms are prejudicial to the company or members.
+<b>Q2 · Auditing &amp; Ethics</b> – SA 260 – Communication with TCWG
+As per SA 260, significant difficulties faced during the audit are communicated to:
+A) The Registrar of Companies
+B) Those charged with governance
+C) The bankers of the company
+D) All the shareholders by post
+✔ <b>Answer: B) Those charged with governance</b>
+Why: SA 260 requires the auditor to communicate significant findings, including significant difficulties during the audit, to those charged with governance.
 
-<b>Q3 · Financial Management</b> – Commercial paper
-Commercial paper is:
-A) An unsecured short-term money market instrument
-B) A secured long-term loan
-C) An equity instrument
-D) A type of preference share
-✔ <b>Answer: A) An unsecured short-term money market instrument</b>
-Why: Commercial paper is an unsecured promissory note issued by highly rated companies for short-term funds (up to one year).
+<b>Q3 · Financial Management</b> – Cost of redeemable preference shares
+10% preference shares of ₹100 are issued at ₹95 and redeemable after 5 years at ₹105. Using the approximation formula, their cost is:
+A) 10%
+B) 10.53%
+C) 12%
+D) 11%
+✔ <b>Answer: C) 12%</b>
+Why: Kp = [10 + (105 − 95) ÷ 5] ÷ [(105 + 95) ÷ 2] = 12 ÷ 100 = 12%.
 
-<b>Q4 · Strategic Management</b> – Combination strategy
-A firm expands one business, holds another steady and divests a third at the same time. This is a:
-A) Stability strategy
-B) Expansion strategy
-C) Combination strategy
-D) Retrenchment strategy
-✔ <b>Answer: C) Combination strategy</b>
-Why: A combination strategy uses stability, expansion and retrenchment together across different businesses.
+<b>Q4 · Strategic Management</b> – Horizontal integration
+A cement company takes over another cement company that sells in the same market. This is:
+A) Horizontal integration
+B) Forward integration
+C) Backward integration
+D) Conglomerate diversification
+✔ <b>Answer: A) Horizontal integration</b>
+Why: Joining with a firm at the same stage of the same industry is horizontal integration. It adds market share and scale.
 
-🧠 <b>Remember:</b> Costing: Labour rate variance = (SR − AR) × Actual hours paid | Audit: Sec 143(1) – are loans on security properly secured? | FM: Commercial paper = unsecured, short-term | SM: Combination = stability + expansion + retrenchment
-
+🧠 <b>Remember:</b> Costing: Sales for profit = (Fixed cost + Profit) ÷ P/V ratio | Audit: SA 260 – communicate with TCWG | FM: Redeemable Kp – spread the discount and premium, no tax | SM: Same industry, same stage = horizontal integration
 =====
-<b>📅 Tue 29 Dec – CMA Inter 9 AM Concept of the Day</b>
-
-<b>[Group 1]</b>
-📜 <b>Section of the Day – P5 Business Laws</b>
-<b>Sec 10 – What makes an agreement a contract?</b>
-• Free consent of the parties
-• Parties competent to contract (major, of sound mind, not disqualified by law)
-• Lawful consideration and lawful object
-• Not expressly declared to be void
-• ⚠️ Writing or registration is needed only where a law asks for it.
-
-💪 <i>Small daily practice = big result in the exam!</i>
-
-<b>[Group 2]</b>
-🧠 <b>Concept of the Day – P9B Strategic Management</b>
-<b>Vision, mission and objectives</b>
-• Vision – where the organisation wants to be in the long run.
-• Mission – what business it is in and why it exists.
-• Objectives – the results to be achieved to fulfil the mission.
-• Good objectives are SMART – specific, measurable, achievable, relevant and time-bound.
-• ⚠️ Vision looks to the future; mission is about the present.
-
-💪 <i>Small daily practice = big result in the exam!</i>
-=====
-<b>📅 Tue 29 Dec – CMA Inter study + tip</b>
-
-<b>[Group 1]</b>
-📚 <b>Quick Notes – P5 Business Laws</b>
-
-<b>Indemnity vs guarantee</b>
-• Indemnity (Sec 124) – 2 parties; the indemnifier's liability is primary.
-• Guarantee (Sec 126) – 3 parties: surety, principal debtor and creditor; the surety's liability is secondary.
-• Indemnity – 1 contract; guarantee – 3 contracts.
-• ⚠️ A surety who pays can recover from the principal debtor (Sec 140 and 145).
-• 📖 Indian Contract Act, 1872 – Sec 124 to 147
-
-🔗 Linked to today's MCQ: <i>Contract of indemnity</i>
-💪 <i>Every concept you learn adds value – just like a CMA adds value to every business.</i>
-
-💡 <b>Fun Fact – Your cheque follows an 1881 law</b>
-
-The Negotiable Instruments Act was passed in 1881, long before computers or UPI. It still governs promissory notes, bills of exchange and cheques in India.
-📌 <b>Link to your syllabus:</b> Negotiable Instruments Act (P5).
-
-<i>Source: Negotiable Instruments Act, 1881</i>
-💪 <i>Small daily practice = big result in the exam!</i>
-
-<b>[Group 2]</b>
-📚 <b>Quick Notes – P9A Operations Management</b>
-
-<b>Standard time in 3 steps</b>
-• Step 1: Observed time – by stop watch.
-• Step 2: Normal time = Observed time × Rating = 10 × 120% = 12 minutes
-• Step 3: Standard time = Normal time + Allowances = 12 + 1.2 = 13.2 minutes
-• ⚠️ If allowances are given as a % of standard time, divide: Normal time ÷ (1 − Allowance %).
-• 📖 CMA Inter P9A – Work measurement
-
-🔗 Linked to today's MCQ: <i>Standard time</i>
-💪 <i>Every concept you learn adds value – just like a CMA adds value to every business.</i>
-
-💡 <b>Fun Fact – Poka-yoke had another name first</b>
-
-Japanese engineer Shigeo Shingo developed mistake-proofing in the 1960s. It was first called 'baka-yoke' (fool-proofing), but the name was changed to 'poka-yoke' because the first one hurt workers.
-📌 <b>Link to your syllabus:</b> Quality management (P9A).
-
-<i>Source: Works of Shigeo Shingo on poka-yoke</i>
-💪 <i>Small daily practice = big result in the exam!</i>
-=====
-<b>📅 Tue 29 Dec – CMA Inter MCQs – Day 40 | Group 1</b>
-
-<b>Q1 · Business Laws &amp; Ethics (P5)</b> – Contract of indemnity
-A promises to save B from loss caused to him by the conduct of A himself or of any other person. This is a contract of:
-A) Guarantee
-B) Bailment
-C) Indemnity
-D) Agency
-✔ <b>Answer: C) Indemnity</b>
-Why: Sec 124 of the Contract Act: a contract to save the other party from loss caused by the promisor or any other person is a contract of indemnity.
-
-<b>Q2 · Business Laws &amp; Ethics (P5)</b> – Minor admitted to partnership benefits
-A minor admitted to the benefits of a firm attains majority. He must give public notice of his choice to become a partner or not within:
-A) 6 months
-B) 30 days
-C) 3 months
-D) 1 year
-✔ <b>Answer: A) 6 months</b>
-Why: Sec 30(5): within 6 months of attaining majority, or of learning that he was admitted to the benefits, whichever is later.
-
-<b>Q3 · Business Laws &amp; Ethics (P5)</b> – Order cheque – negotiation
-A cheque payable to order is negotiated by:
-A) Delivery alone
-B) Endorsement alone
-C) Registration
-D) Endorsement and delivery
-✔ <b>Answer: D) Endorsement and delivery</b>
-Why: Sec 48 of the NI Act: an instrument payable to order is negotiated by the holder by endorsement and delivery.
-
-<b>Q4 · Business Laws &amp; Ethics (P5)</b> – Auction sale
-In an auction, the sale is complete when:
-A) The highest bid is made
-B) The auctioneer announces it by the fall of the hammer
-C) The price is paid
-D) The goods are delivered
-✔ <b>Answer: B) The auctioneer announces it by the fall of the hammer</b>
-Why: Sec 64(2) of the Sale of Goods Act: the sale is complete when the auctioneer announces it by the fall of the hammer or in another customary manner.
-
-🧠 <b>Remember:</b> Laws: Indemnity – 2 parties; guarantee – 3 parties | Laws: Minor on majority – notice within 6 months | Laws: Order cheque = endorsement + delivery | Laws: Auction is complete at the fall of the hammer
-
-=====
-<b>📅 Tue 29 Dec – CMA Inter MCQs – Day 40 | Group 2</b>
-
-<b>Q1 · Operations Management (P9A)</b> – Standard time
-Observed time is 10 minutes, performance rating is 120% and allowances are 10% of normal time. Standard time is:
-A) 12 minutes
-B) 13.2 minutes
-C) 11 minutes
-D) 13 minutes
-✔ <b>Answer: B) 13.2 minutes</b>
-Why: Normal time = 10 × 120% = 12 minutes. Standard time = 12 + 10% of 12 = 13.2 minutes.
-
-<b>Q2 · Operations Management (P9A)</b> – Poka-yoke
-A plug is shaped so that it fits the socket in only one way, making a wrong connection impossible. This is an example of:
-A) Kanban
-B) Kaizen
-C) Benchmarking
-D) Poka-yoke (mistake-proofing)
-✔ <b>Answer: D) Poka-yoke (mistake-proofing)</b>
-Why: Poka-yoke designs the product or process so that a mistake cannot happen or is noticed at once.
-
-<b>Q3 · Strategic Management (P9B)</b> – Vision statement
-Which statement answers the question 'What do we want to become in the future?'
-A) Vision statement
-B) Mission statement
-C) Budget statement
-D) Cash flow statement
-✔ <b>Answer: A) Vision statement</b>
-Why: Vision describes the future position the organisation wants to reach.
-
-<b>Q4 · Strategic Management (P9B)</b> – Blue Ocean strategy
-Creating a new market space where competition becomes irrelevant is called:
-A) Red Ocean strategy
-B) Retrenchment strategy
-C) Blue Ocean strategy
-D) Cost leadership strategy
-✔ <b>Answer: C) Blue Ocean strategy</b>
-Why: Blue Ocean strategy (Kim and Mauborgne) creates uncontested market space instead of fighting rivals in the existing market.
-
-🧠 <b>Remember:</b> OM: Standard time = Normal time + Allowances | OM: Poka-yoke = mistake-proofing | SM: Vision = future; Mission = present purpose | SM: Blue Ocean = new market, no rivals
-
-=====
-<b>📅 Wed 30 Dec – CA Inter Concept of the Day</b>
-
-<b>[Group 1]</b>
-🧠 <b>CONCEPT OF THE DAY – Group 1</b>
-📘 <b>Taxation – GST</b>
-
-<b>Tax invoice and e-way bill</b>
-
-• <b>Tax invoice – goods:</b> before or at the time of removal (movement) or delivery. <b>Services:</b> within 30 days of supply (45 days for banks, insurers, NBFCs).
-• <b>Bill of supply:</b> issued for exempt supplies and by composition taxpayers instead of a tax invoice.
-• <b>E-way bill:</b> required for movement of goods of consignment value above ₹50,000 (with notified exceptions).
-• <b>Validity:</b> 1 day for every 200 km (normal cargo); for over-dimensional cargo, 1 day for every 20 km.
-
-📝 <b>Exam tip:</b> Consignment value for e-way bill includes GST but excludes the value of exempt goods in a mixed invoice.
-
-🎯 <i>Small daily revisions build big marks in January.</i>
-
-<b>[Group 2]</b>
-🧠 <b>CONCEPT OF THE DAY – Group 2</b>
-📘 <b>Financial Management</b>
-
-<b>Capital budgeting – quick comparison</b>
-
-• <b>Payback:</b> time to recover the investment; ignores time value and cash flows after payback.
-• <b>ARR:</b> average accounting profit ÷ average (or initial) investment; uses profits, not cash flows.
-• <b>NPV:</b> PV of inflows − PV of outflows; accept if positive. <b>PI:</b> PV of inflows ÷ PV of outflows; accept if above 1.
-• <b>IRR:</b> discount rate at which NPV = 0; accept if IRR exceeds the cost of capital.
-
-📝 <b>Exam tip:</b> For mutually exclusive projects with a conflict, NPV is the deciding method.
-
-🎯 <i>Small daily revisions build big marks in January.</i>
-=====
-<b>📅 Wed 30 Dec – CA Inter 4 PM study</b>
-
-<b>[Group 1] Quick Notes – Taxation – Income Tax</b>
-<b>Sec 80G – 100% without limit</b>
-• 100% without limit: PM's National Relief Fund, National Defence Fund, PM CARES Fund and similar notified funds.
-• For donations with a qualifying limit, the limit is 10% of adjusted gross total income.
-• Cash donation above ₹2,000 gets no deduction.
-• ⚠️ Watch out: 80G is allowed only under the old regime. Donations in kind do not qualify.
-• 📖 Income-tax Act – Sec 80G, A.Y. 2026-27
-
-<b>[Group 2] Quick Notes – Financial Management</b>
-<b>ADR vs GDR</b>
-• ADR – issued in the US, in US dollars.
-• GDR – issued in markets outside the US, such as London or Luxembourg.
-• IDR – issued in India, in rupees, by a foreign company.
-• ⚠️ Watch out: a depository receipt stands for shares of the company; an FCCB is a bond that can be converted into shares.
-• 📖 ICAI Study Material – Types of Financing
-=====
-<b>📅 Wed 30 Dec – CA Inter MCQs – Day 44 | Group 1</b>
-
-<b>Q1 · Advanced Accounting</b> – AS 20 – Diluted EPS
-For diluted EPS, interest on convertible debentures (net of tax) is:
-A) Ignored
-B) Deducted from profit
-C) Added back to profit attributable to equity shareholders
-D) Added to the number of shares
-✔ <b>Answer: C) Added back to profit attributable to equity shareholders</b>
-Why: If the debentures are converted, their interest is saved – so post-tax interest is added back to the numerator, and the potential shares are added to the denominator.
-
-<b>Q2 · Corporate &amp; Other Laws</b> – LLP – Minimum partners
-If an LLP carries on business with only one partner for more than ___, that partner becomes personally liable for its obligations during that period:
-A) 6 months
-B) 3 months
-C) 1 year
-D) 2 years
-✔ <b>Answer: A) 6 months</b>
-Why: Sec 6(2), LLP Act: if partners fall below two and the LLP carries on business for more than 6 months with one partner, he is personally liable (if he knows it).
-
-<b>Q3 · Taxation – Income Tax</b> – Sec 80G – 100% without limit
-Donation to the Prime Minister's National Relief Fund is deductible u/s 80G (old regime) at:
-A) 50% subject to qualifying limit
-B) 100% subject to qualifying limit
-C) 50% without qualifying limit
-D) 100% without any qualifying limit
-✔ <b>Answer: D) 100% without any qualifying limit</b>
-Why: PM National Relief Fund: 100% deduction without qualifying limit. Cash donations above ₹2,000 are not allowed.
-
-<b>Q4 · Taxation – GST</b> – Schedule II – Renting
-Renting of immovable property for business is treated as:
-A) Supply of goods
-B) Supply of services
-C) Neither goods nor services
-D) Exempt in all cases
-✔ <b>Answer: B) Supply of services</b>
-Why: Schedule II para 2(b): any lease, tenancy, easement or licence to occupy land is a supply of services; para 5(a) covers renting of immovable property.
-
-🧠 <b>Remember:</b> Accounts: Diluted EPS – add back interest NET of tax | Law: LLP with one partner for over 6 months – he is personally liable | Income Tax: PM National Relief Fund – 100%, no limit | GST: Renting property for business = supply of services
-
-=====
-<b>📅 Wed 30 Dec – CA Inter MCQs – Day 44 | Group 2</b>
-
-<b>Q1 · Cost &amp; Management Accounting</b> – Material price variance
-Standard price ₹10/kg; actual price ₹9/kg; actual quantity 5,000 kg. Material price variance:
-A) ₹5,000 (A)
-B) ₹5,000 (F)
-C) ₹45,000 (F)
-D) ₹50,000 (A)
-✔ <b>Answer: B) ₹5,000 (F)</b>
-Why: MPV = (SP − AP) × AQ = (10 − 9) × 5,000 = ₹5,000 Favourable.
-
-<b>Q2 · Auditing &amp; Ethics</b> – Sec 146 – General meeting
-The auditor of a company:
-A) Cannot attend general meetings
-B) Attends only if invited by the Board
-C) Must chair the AGM
-D) Is entitled to receive notice of and attend general meetings
-✔ <b>Answer: D) Is entitled to receive notice of and attend general meetings</b>
-Why: Sec 146: notices of general meetings must be sent to the auditor, who is entitled to attend and be heard on matters concerning him as auditor.
-
-<b>Q3 · Financial Management</b> – ADR vs GDR
-Depository receipts issued in the US market are called:
-A) ADRs
-B) GDRs
-C) IDRs
-D) FCCBs
-✔ <b>Answer: A) ADRs</b>
-Why: ADRs are issued in the US; GDRs are issued in other international markets (e.g. London, Luxembourg); IDRs are issued in India by foreign companies.
-
-<b>Q4 · Strategic Management</b> – Conglomerate diversification
-A food company entering the cement business is an example of:
-A) Concentric diversification
-B) Market penetration
-C) Conglomerate diversification
-D) Horizontal integration
-✔ <b>Answer: C) Conglomerate diversification</b>
-Why: Conglomerate (unrelated) diversification enters a business unrelated to the existing one in technology or markets.
-
-🧠 <b>Remember:</b> Costing: Material price variance = (SP − AP) × AQ | Audit: Sec 146 – auditor gets notice of general meetings | FM: ADR = US market; GDR = other markets; IDR = India | SM: Unrelated business = conglomerate diversification
-
-=====
-<b>📅 Wed 30 Dec – CMA Inter 9 AM Concept of the Day</b>
+<b>📅 Mon 4 Jan – CMA Inter 9 AM Concept of the Day</b>
 
 <b>[Group 1]</b>
 🧮 <b>Formula of the Day – P6 Financial Accounting</b>
-<b>Profit on cost ↔ profit on sales</b>
-• 1/4 on cost = 1/5 on sales
-• 1/3 on cost = 1/4 on sales
-• 1/5 on cost = 1/6 on sales
-• Rule: a/b on cost = a/(a + b) on sales
-• ⚠️ Use this in insurance claims, consignment and stock sums – check which base the question gives.
+<b>Interest on drawings – average period</b>
+• Fixed amount at the beginning of every month → 6.5 months
+• In the middle of every month → 6 months
+• At the end of every month → 5.5 months
+• Beginning of every quarter → 7.5 months; end of every quarter → 4.5 months
+• Interest = Total drawings × Rate × Average period ÷ 12
+• ⚠️ Use these only when the amount and the gap are equal; otherwise use the product method.
 
 💪 <i>Every concept you learn adds value – just like a CMA adds value to every business.</i>
 
 <b>[Group 2]</b>
-🧮 <b>Formula of the Day – P10A Corporate Accounting</b>
-<b>Goodwill – three methods</b>
-• Average profit method: Average profit × Years' purchase
-• Super profit method: Super profit × Years' purchase
-• Super profit = Average profit − (Capital employed × Normal rate of return)
-• Capitalisation method: (Average profit ÷ Normal rate) − Net assets
-• ⚠️ Remove abnormal gains and add back abnormal losses before averaging.
+📜 <b>Section of the Day – P10B Auditing</b>
+<b>Sec 143(3) – What must the audit report say?</b>
+• Whether he got all the information and explanations needed
+• Whether proper books of account are kept
+• Whether the accounts agree with the books
+• Whether the accounts follow the accounting standards
+• Whether any director is disqualified under Sec 164(2)
+• ⚠️ The report on internal financial controls is also under this section, with an exemption for some private companies.
 
 💪 <i>Every concept you learn adds value – just like a CMA adds value to every business.</i>
 =====
-<b>📅 Wed 30 Dec – CMA Inter study + tip</b>
+<b>📅 Mon 4 Jan – CMA Inter study + tip</b>
 
 <b>[Group 1]</b>
 📚 <b>Quick Notes – P6 Financial Accounting</b>
 
-<b>When a partner is insolvent</b>
-• His capital deficiency is a capital loss for the solvent partners.
-• They share it in the ratio of their last agreed capitals.
-• As per the same case, solvent partners first bring cash equal to their share of the realisation loss.
-• ⚠️ If the partnership deed has its own rule, follow the deed.
-• 📖 CMA Inter P6 – Dissolution of partnership
+<b>Goods on sale or return – year-end steps</b>
+• If recorded as a sale: Sales A/c Dr., To Debtors A/c – at invoice price
+• Then: Stock with customers A/c Dr., To Trading A/c – at cost or NRV, whichever is lower
+• Balance sheet: show it as stock with customers
+• ⚠️ Silence after the fixed period, or using the goods as his own, means approval.
+• 📖 CMA Inter P6 – Goods sent on approval
 
-🔗 Linked to today's MCQ: <i>Garner v. Murray</i>
+🔗 Linked to today's MCQ: <i>Goods sent on approval</i>
 💪 <i>Small daily practice = big result in the exam!</i>
 
-📝 <b>Study Tip – Accounts: finish the working notes first</b>
+📝 <b>Study Tip – Accounts: ask 'whose books?' first</b>
 
-In partnership and company accounts sums, do the ratio, the revaluation and the goodwill working notes first. After that, the ledger accounts are only copying.
+Before any journal entry, write on top whose books you are preparing – consignor or consignee, buyer or seller, firm or partner. Half the wrong entries come from missing this one line.
 
 💪 <i>Every concept you learn adds value – just like a CMA adds value to every business.</i>
 
 <b>[Group 2]</b>
 📚 <b>Quick Notes – P10A Corporate Accounting</b>
 
-<b>Splitting profit – before and after incorporation</b>
-• Gross profit → sales ratio
-• Rent, salaries and other time-based costs → time ratio
-• Commission and other selling costs → sales ratio
-• Directors' fees, debenture interest → after incorporation only
-• ⚠️ Pre-incorporation profit → Capital Reserve; it cannot be used for dividend.
-• 📖 CMA Inter P10A – Profit prior to incorporation
+<b>Buy-back – the entries to remember</b>
+• Cancel the shares: Equity Share Capital A/c Dr. (nominal value)
+• Premium paid: Securities Premium or free reserves A/c Dr.
+• To Equity Shareholders / Bank A/c
+• Then: Free reserves A/c Dr., To Capital Redemption Reserve A/c – equal to nominal value
+• ⚠️ CRR can be used only to issue fully paid bonus shares.
+• 📖 Companies Act, 2013 – Sec 68 and 69
 
-🔗 Linked to today's MCQ: <i>Profit prior to incorporation</i>
+🔗 Linked to today's MCQ: <i>Buy-back – transfer to CRR</i>
 💪 <i>Small daily practice = big result in the exam!</i>
 
-📝 <b>Study Tip – Company accounts: learn the 'why' of each reserve</b>
+📝 <b>Study Tip – Audit: one keyword for each fraud</b>
 
-Ask one question for each reserve – can it be used for dividend or not? Capital profit goes to Capital Reserve; revenue profit to General Reserve. Many MCQs test only this.
+Write a one-line meaning beside each term – teeming and lading, window dressing, secret reserve, kite flying. MCQs usually give the story and ask only for the name.
 
 💪 <i>Every concept you learn adds value – just like a CMA adds value to every business.</i>
 =====
-<b>📅 Wed 30 Dec – CMA Inter MCQs – Day 41 | Group 1</b>
+<b>📅 Mon 4 Jan – CMA Inter MCQs – Day 45 | Group 1</b>
 
-<b>Q1 · Financial Accounting (P6)</b> – Trade discount
-Trade discount allowed by a supplier is:
-A) Debited to Discount Allowed
-B) Credited to Discount Received
-C) Not recorded separately in the books
-D) Debited to the Purchases Return Account
-✔ <b>Answer: C) Not recorded separately in the books</b>
-Why: Trade discount is deducted in the invoice itself. Purchases and sales are recorded at the net amount.
+<b>Q1 · Financial Accounting (P6)</b> – Goods sent on approval
+Goods sent to a customer on sale-or-return basis are not yet approved, and the return period is still open at the year-end. In the final accounts they are:
+A) Treated as sales at invoice price
+B) Included in closing stock at cost
+C) Included in closing stock at selling price
+D) Ignored completely
+✔ <b>Answer: B) Included in closing stock at cost</b>
+Why: Until approval (or expiry of the period) there is no sale. If recorded as a sale, reverse it and include the goods in stock at cost.
 
-<b>Q2 · Financial Accounting (P6)</b> – Error of principle
-Repairs to machinery are wrongly debited to the Machinery Account. The trial balance will:
-A) Still agree – it is an error of principle
-B) Not agree
-C) Show a suspense balance
-D) Agree only after closing entries
-✔ <b>Answer: A) Still agree – it is an error of principle</b>
-Why: Revenue expenditure treated as capital is an error of principle. Debit equals credit, so the trial balance still agrees.
+<b>Q2 · Financial Accounting (P6)</b> – Provision for doubtful debts
+Debtors are ₹2,10,000. Further bad debts of ₹10,000 are to be written off and a 5% provision is needed on debtors. The provision required is:
+A) ₹10,500
+B) ₹11,000
+C) ₹10,000
+D) ₹20,000
+✔ <b>Answer: C) ₹10,000</b>
+Why: First deduct the further bad debts: 2,10,000 − 10,000 = 2,00,000. Provision = 5% × 2,00,000 = ₹10,000.
 
-<b>Q3 · Financial Accounting (P6)</b> – Garner v. Murray
-As per Garner v. Murray, the capital deficiency of an insolvent partner is borne by the solvent partners in the ratio of their:
-A) Profit-sharing ratio
-B) Gaining ratio
-C) Loans to the firm
-D) Last agreed capitals
-✔ <b>Answer: D) Last agreed capitals</b>
-Why: The rule treats it as a capital loss, so solvent partners share it in the ratio of their last agreed capitals (just before dissolution).
+<b>Q3 · Financial Accounting (P6)</b> – Interest on drawings
+A partner draws ₹5,000 at the BEGINNING of every month of the year. Interest on drawings at 12% p.a. is:
+A) ₹3,600
+B) ₹3,300
+C) ₹7,200
+D) ₹3,900
+✔ <b>Answer: D) ₹3,900</b>
+Why: Total drawings ₹60,000; average period = 6.5 months. Interest = 60,000 × 12% × 6.5/12 = ₹3,900.
 
-<b>Q4 · Financial Accounting (P6)</b> – Cost of goods sold
-Opening stock ₹40,000; purchases ₹2,00,000; closing stock ₹50,000. Cost of goods sold is:
-A) ₹2,10,000
-B) ₹1,90,000
-C) ₹2,90,000
-D) ₹2,40,000
-✔ <b>Answer: B) ₹1,90,000</b>
-Why: Cost of goods sold = Opening stock + Purchases − Closing stock = 40,000 + 2,00,000 − 50,000 = ₹1,90,000.
+<b>Q4 · Financial Accounting (P6)</b> – Hire purchase – first year interest
+Cash price of a machine is ₹50,000 and down payment is ₹10,000. Interest is 10% p.a. on the outstanding cash price. Interest for the first year:
+A) ₹4,000
+B) ₹5,000
+C) ₹1,000
+D) ₹6,000
+✔ <b>Answer: A) ₹4,000</b>
+Why: Interest is on the cash price outstanding after the down payment: (50,000 − 10,000) × 10% = ₹4,000.
 
-🧠 <b>Remember:</b> Fin. Accounting: Trade discount is not recorded | Fin. Accounting: Error of principle – trial balance still agrees | Fin. Accounting: Garner v. Murray → last agreed capital ratio | Fin. Accounting: COGS = Opening + Purchases − Closing
-
+🧠 <b>Remember:</b> Fin. Accounting: Goods on approval – stock at cost | Fin. Accounting: Write off bad debts first, then the provision | Fin. Accounting: Drawings at month start – 6.5 months | Fin. Accounting: HP interest – on cash price outstanding
 =====
-<b>📅 Wed 30 Dec – CMA Inter MCQs – Day 41 | Group 2</b>
+<b>📅 Mon 4 Jan – CMA Inter MCQs – Day 45 | Group 2</b>
 
-<b>Q1 · Corporate Accounting (P10A)</b> – Underwriting commission – shares
-The maximum underwriting commission on an issue of shares is ___ of the issue price, or the rate in the articles, whichever is less:
-A) 2.5%
-B) 10%
-C) 1%
-D) 5%
-✔ <b>Answer: D) 5%</b>
-Why: Sec 40(6) and Rule 13: shares – 5% of the issue price or the rate in the articles, whichever is less.
+<b>Q1 · Corporate Accounting (P10A)</b> – Redemption of preference shares – condition
+As per Sec 55 of the Companies Act, 2013, preference shares can be redeemed only if they are:
+A) Fully paid-up
+B) Partly paid-up
+C) Listed on a stock exchange
+D) Held for at least 10 years
+✔ <b>Answer: A) Fully paid-up</b>
+Why: Sec 55: only fully paid preference shares can be redeemed, out of profits available for dividend or a fresh issue of shares.
 
-<b>Q2 · Corporate Accounting (P10A)</b> – Profit prior to incorporation
-Profit earned before the date of incorporation of a company is transferred to:
-A) General Reserve
-B) Capital Reserve
-C) Dividend Account
-D) Securities Premium
-✔ <b>Answer: B) Capital Reserve</b>
-Why: Profit before incorporation is a capital profit. It is transferred to Capital Reserve and is not available for dividend.
+<b>Q2 · Corporate Accounting (P10A)</b> – Buy-back – transfer to CRR
+A company buys back 10,000 equity shares of ₹10 each at ₹15, wholly out of free reserves. The amount transferred to Capital Redemption Reserve is:
+A) ₹1,50,000
+B) ₹50,000
+C) Nil
+D) ₹1,00,000
+✔ <b>Answer: D) ₹1,00,000</b>
+Why: Sec 69: a sum equal to the NOMINAL value of the shares bought back goes to CRR = 10,000 × ₹10 = ₹1,00,000.
 
-<b>Q3 · Auditing (P10B)</b> – SA 570 – Going concern
-Which SA deals with the auditor's work on management's use of the going concern basis?
-A) SA 560
-B) SA 505
-C) SA 570
-D) SA 230
-✔ <b>Answer: C) SA 570</b>
-Why: SA 570 – Going Concern: the auditor concludes whether the going concern basis is appropriate and whether a material uncertainty exists.
+<b>Q3 · Auditing (P10B)</b> – Verification vs vouching
+Checking the existence, ownership and value of assets at the balance sheet date is called:
+A) Vouching
+B) Verification
+C) Test checking
+D) Routine checking
+✔ <b>Answer: B) Verification</b>
+Why: Verification deals with assets and liabilities in the balance sheet. Vouching deals with the transactions in the books.
 
-<b>Q4 · Auditing (P10B)</b> – Reporting of fraud – Sec 143(12)
-The auditor must report fraud by officers or employees to the Central Government when the amount involved is:
-A) ₹1 crore or more
-B) ₹10 lakh or more
-C) ₹25 lakh or more
-D) ₹50 lakh or more
-✔ <b>Answer: A) ₹1 crore or more</b>
-Why: Sec 143(12) with Rule 13: fraud of ₹1 crore or more is reported to the Central Government.
+<b>Q4 · Auditing (P10B)</b> – Teeming and lading
+A cashier keeps the cash received from one customer and covers it later with money received from another customer. This fraud is called:
+A) Window dressing
+B) Secret reserve
+C) Teeming and lading
+D) Kite flying
+✔ <b>Answer: C) Teeming and lading</b>
+Why: Teeming and lading (lapping) hides a misuse of cash by using later receipts to cover earlier ones.
 
-🧠 <b>Remember:</b> Corp. Accounting: Underwriting – shares 5%, debentures 2.5% | Corp. Accounting: Pre-incorporation profit → Capital Reserve | Audit: SA 570 = Going concern | Audit: Fraud ₹1 crore or more → Central Government
-
+🧠 <b>Remember:</b> Corp. Accounting: Only fully paid preference shares are redeemed | Corp. Accounting: Buy-back – CRR = nominal value | Audit: Verification = assets; vouching = transactions | Audit: Teeming and lading – later receipts hide earlier theft
 =====
-<b>📅 Thu 31 Dec – CA Inter Concept of the Day</b>
+<b>📅 Tue 5 Jan – CA Inter Concept of the Day</b>
 
 <b>[Group 1]</b>
 🧠 <b>CONCEPT OF THE DAY – Group 1</b>
-📘 <b>Advanced Accounting</b>
+📘 <b>Taxation – Income Tax</b>
 
-<b>AS 21 and AS 23 – consolidation and associates</b>
+<b>From total income to tax payable (default regime, A.Y. 2026-27)</b>
 
-• <b>AS 21:</b> eliminate the cost of investment against the parent's share of the subsidiary's equity at acquisition – excess is goodwill, shortfall is capital reserve.
-• <b>Minority interest</b> = minority's share of equity at acquisition + its share of post-acquisition changes; shown separately from parent's equity.
-• <b>Intra-group balances and transactions</b> are eliminated in full; unrealised profits on intra-group stock are eliminated.
-• <b>AS 23 – equity method:</b> investment in an associate is carried at cost, adjusted for the investor's share of post-acquisition profits or losses.
+• <b>Slabs:</b> up to ₹4 lakh – nil; 4–8 lakh – 5%; 8–12 lakh – 10%; 12–16 lakh – 15%; 16–20 lakh – 20%; 20–24 lakh – 25%; above 24 lakh – 30%.
+• <b>Special rate income</b> (STCG 111A, LTCG 112A, lottery) is taxed separately at its own rate.
+• <b>Rebate 87A:</b> resident individual, total income up to ₹12 lakh – up to ₹60,000, but not against special rate income.
+• <b>Then:</b> surcharge if any → health and education cess 4% → less TDS and advance tax.
 
-📝 <b>Exam tip:</b> Significant influence is presumed at 20% or more voting power – but can be rebutted by facts.
+📝 <b>Exam tip:</b> Taxation paper is tomorrow. Round off total income (Sec 288A) and tax (Sec 288B) to the nearest ₹10 – an easy step many forget.
 
-🎯 <i>Understand it once, and you won't need to mug it up.</i>
+🎯 <i>Every concept you master is a mark you protect.</i>
 
 <b>[Group 2]</b>
 🧠 <b>CONCEPT OF THE DAY – Group 2</b>
-📘 <b>Strategic Management</b>
+📘 <b>Financial Management</b>
 
-<b>Strategic control – four types</b>
+<b>Cost of capital – formula card</b>
 
-• <b>Premise control:</b> checks whether the assumptions behind the strategy are still valid.
-• <b>Strategic surveillance:</b> broad, unfocused monitoring of events inside and outside the firm.
-• <b>Special alert control:</b> rapid response to sudden, unexpected events (e.g. a disaster or a takeover bid).
-• <b>Implementation control:</b> checks whether the plan's steps and milestones lead to the expected results.
+• <b>Irredeemable debt:</b> Interest (1 − t) ÷ Net proceeds.
+• <b>Redeemable debt:</b> [Interest (1 − t) + (RV − NP) ÷ n] ÷ [(RV + NP) ÷ 2] – approximation.
+• <b>Preference shares:</b> same as debt, but no tax adjustment.
+• <b>Equity:</b> D1 ÷ P0 + g (Gordon) or Rf + β (Rm − Rf) (CAPM).
+• <b>Retained earnings:</b> as equity, but without floatation cost.
 
-📝 <b>Exam tip:</b> Operational control focuses on day-to-day activities – strategic control looks at the direction itself.
+📝 <b>Exam tip:</b> If the question gives D0 (dividend just paid), convert it first: D1 = D0 (1 + g).
 
-🎯 <i>Understand it once, and you won't need to mug it up.</i>
+🎯 <i>Every concept you master is a mark you protect.</i>
 =====
-<b>📅 Thu 31 Dec – CA Inter 4 PM study</b>
+<b>📅 Tue 5 Jan – CA Inter 4 PM study</b>
 
-<b>[Group 1] Quick Notes – Taxation – GST</b>
-<b>Place of supply – Immovable property</b>
-• Supplier and recipient both in India → place of supply = where the property is located.
-• Covers architects, interior decorators, estate agents, hotel stay, and halls for functions.
-• Property in more than one State → value is split between those States.
-• ⚠️ Watch out: if the property is outside India, place of supply = location of the recipient.
-• 📖 IGST Act – Sec 12(3)
+<b>[Group 1] Quick Notes – Taxation – Income Tax</b>
+<b>Sec 80E – Education loan</b>
+• Who: an individual only, under the old regime.
+• For whom: self, spouse, children, or a student of whom he is the legal guardian.
+• What: interest on the loan for higher education – full amount, no limit.
+• How long: the first year of paying interest + the next 7 years, or till the interest is fully paid, whichever is earlier.
+• ⚠️ Watch out: repayment of principal gets no deduction under 80E.
+• 📖 Income-tax Act – Sec 80E
 
-<b>[Group 2] Quick Notes – Auditing &amp; Ethics</b>
-<b>Bank audit – NPA</b>
-• Term loan: interest or instalment overdue for more than 90 days.
-• Cash credit/overdraft: account is 'out of order' for more than 90 days.
-• Sub-standard: NPA for up to 12 months. Doubtful: sub-standard for 12 months. Loss: loss identified but not fully written off.
-• ⚠️ Watch out: NPA status is decided borrower-wise, not facility-wise.
-• 📖 ICAI Study Material – Audit of Banks
+<b>[Group 2] Quick Notes – Cost &amp; Management Accounting</b>
+<b>Fixed overhead volume variance</b>
+• Volume variance = Absorbed overhead − Budgeted overhead.
+• Same result: (Actual output − Budgeted output) × Standard rate per unit.
+• Here: (9,500 − 10,000) × ₹20 = ₹10,000 Adverse.
+• Output below budget → Adverse; output above budget → Favourable.
+• ⚠️ Watch out: it splits further into efficiency and capacity variances.
+• 📖 ICAI Study Material – Standard Costing
 =====
-<b>📅 Thu 31 Dec – CA Inter MCQs – Day 45 | Group 1</b>
+<b>📅 Tue 5 Jan – CA Inter MCQs – Day 49 | Group 1</b>
 
-<b>Q1 · Advanced Accounting</b> – Schedule III – Current liability
-Under Schedule III, a liability is classified as current if it is expected to be settled within:
-A) 6 months
-B) 24 months
-C) The operating cycle or 12 months after the reporting date
-D) The next accounting year only
-✔ <b>Answer: C) The operating cycle or 12 months after the reporting date</b>
-Why: A liability is current if it is settled in the normal operating cycle, held for trading, due within 12 months after the reporting date, or there is no unconditional right to defer it.
+<b>Q1 · Advanced Accounting</b> – AS 27 – Jointly controlled entity
+In consolidated financial statements, a venturer reports its interest in a jointly controlled entity under AS 27 by:
+A) Full consolidation with minority interest
+B) Proportionate consolidation
+C) Equity method
+D) Showing it only at cost
+✔ <b>Answer: B) Proportionate consolidation</b>
+Why: AS 27: in the consolidated statements, the venturer uses proportionate consolidation – its share of each asset, liability, income and expense.
 
-<b>Q2 · Corporate &amp; Other Laws</b> – Mischief rule
-The rule of interpretation that asks 'what mischief was the law meant to remedy?' is the:
-A) Mischief rule (Heydon's case)
-B) Golden rule
-C) Literal rule
-D) Rule of harmonious construction
-✔ <b>Answer: A) Mischief rule (Heydon's case)</b>
-Why: Heydon's case: consider the common law before the Act, the mischief it did not cover, the remedy Parliament provided, and the reason for that remedy.
+<b>Q2 · Corporate &amp; Other Laws</b> – Sec 77 – Registration of charge
+A company creates a charge on its building in favour of a bank. In the normal course, it must be registered with the Registrar within:
+A) 30 days of its creation
+B) 15 days of its creation
+C) 90 days of its creation
+D) 180 days of its creation
+✔ <b>Answer: A) 30 days of its creation</b>
+Why: Sec 77(1): particulars of the charge are filed with the Registrar within 30 days of its creation. Delay needs additional fees.
 
-<b>Q3 · Taxation – Income Tax</b> – Sec 194J – TDS rate
-TDS on fees for professional services u/s 194J is deducted at:
-A) 2%
-B) 5%
-C) 1%
-D) 10%
-✔ <b>Answer: D) 10%</b>
-Why: Sec 194J: 10% on fees for professional services; 2% on fees for technical services (not being professional services), royalty for films and call-centre business.
+<b>Q3 · Taxation – Income Tax</b> – Sec 80E – Education loan
+Under the old regime, deduction u/s 80E for a loan taken for higher education is allowed for:
+A) Principal and interest up to ₹1,50,000
+B) Interest only, up to ₹50,000
+C) Interest only, without any upper limit
+D) Principal only
+✔ <b>Answer: C) Interest only, without any upper limit</b>
+Why: Sec 80E: the whole interest paid in the year is deductible, for the first year of payment and the next 7 years.
 
-<b>Q4 · Taxation – GST</b> – Place of supply – Immovable property
-Place of supply of services directly related to immovable property (e.g. architect services) is:
-A) Location of the supplier
-B) Location of the immovable property
-C) Location of the recipient
-D) Where the invoice is issued
-✔ <b>Answer: B) Location of the immovable property</b>
-Why: Sec 12(3) IGST Act: location where the immovable property is located (or intended to be located).
-
-🧠 <b>Remember:</b> Accounts: Current = within operating cycle or 12 months | Law: Mischief rule = Heydon's case | Income Tax: 194J – professional 10%, technical 2% | GST: Immovable property services – place of supply is where the property is
-
-=====
-<b>📅 Thu 31 Dec – CA Inter MCQs – Day 45 | Group 2</b>
-
-<b>Q1 · Cost &amp; Management Accounting</b> – Marginal vs absorption profit
-Closing stock is higher than opening stock. Profit under absorption costing will be:
-A) Lower than under marginal costing
-B) Higher than under marginal costing
-C) Equal
-D) Nil
-✔ <b>Answer: B) Higher than under marginal costing</b>
-Why: Absorption costing carries part of fixed overheads forward in the extra closing stock, so its profit is higher when stock increases.
-
-<b>Q2 · Auditing &amp; Ethics</b> – Bank audit – NPA
-A term loan account becomes a Non-Performing Asset when interest or instalment remains overdue for more than:
+<b>Q4 · Taxation – GST</b> – Sec 30 – Revocation of cancellation
+The proper officer cancels a GST registration on his own motion. The person may apply for revocation within how many days of service of the order?
 A) 30 days
-B) 60 days
+B) 15 days
 C) 180 days
 D) 90 days
 ✔ <b>Answer: D) 90 days</b>
-Why: As per RBI norms, a term loan is NPA if interest/instalment is overdue for more than 90 days.
+Why: Sec 30 with Rule 23: the application is made within 90 days of service of the cancellation order. The time can be extended by up to 180 days.
 
-<b>Q3 · Financial Management</b> – Optimum capital structure
-The optimum capital structure is the one at which:
-A) WACC is minimum and firm value is maximum
-B) Debt is maximum
-C) Equity is maximum
-D) EPS is zero
-✔ <b>Answer: A) WACC is minimum and firm value is maximum</b>
-Why: The optimal mix of debt and equity minimises the overall cost of capital and maximises the value of the firm.
-
-<b>Q4 · Strategic Management</b> – Intangible resources
-Which of these is an INTANGIBLE resource of a firm?
-A) Factory building
-B) Cash balance
-C) Brand reputation
-D) Machinery
-✔ <b>Answer: C) Brand reputation</b>
-Why: Intangible resources include brand, reputation, patents, culture and knowledge – often the hardest for rivals to copy.
-
-🧠 <b>Remember:</b> Costing: Stock rises → absorption profit is higher | Audit: NPA – overdue for more than 90 days | FM: Optimum structure = lowest WACC, highest firm value | SM: Brand and reputation = intangible resources
-
+🧠 <b>Remember:</b> Accounts: AS 27 – proportionate consolidation | Law: Charge – register within 30 days | Income Tax: 80E – interest only, no limit, 8 years | GST: Revocation – apply within 90 days
 =====
-<b>📅 Thu 31 Dec – CMA Inter 9 AM Concept of the Day</b>
+<b>📅 Tue 5 Jan – CA Inter MCQs – Day 49 | Group 2</b>
+
+<b>Q1 · Cost &amp; Management Accounting</b> – Fixed overhead volume variance
+Budgeted fixed overhead is ₹2,00,000 for 10,000 units. Actual output is 9,500 units. Fixed overhead volume variance:
+A) ₹10,000 (F)
+B) ₹20,000 (A)
+C) ₹10,000 (A)
+D) Nil
+✔ <b>Answer: C) ₹10,000 (A)</b>
+Why: Standard rate = ₹20 per unit. Volume variance = Absorbed (9,500 × 20 = 1,90,000) − Budgeted 2,00,000 = ₹10,000 Adverse.
+
+<b>Q2 · Auditing &amp; Ethics</b> – SA 701 – Key audit matters
+As per SA 701, key audit matters are selected from:
+A) Matters listed by the shareholders
+B) Matters communicated with those charged with governance
+C) Points raised by the internal auditor only
+D) Items below the materiality level
+✔ <b>Answer: B) Matters communicated with those charged with governance</b>
+Why: SA 701: KAM are those matters of most significance in the current audit, selected from matters communicated with TCWG.
+
+<b>Q3 · Financial Management</b> – IRR – Interpolation
+A project has an NPV of +₹6,000 at 10% and −₹2,000 at 14%. By interpolation, its IRR is:
+A) 13%
+B) 12%
+C) 11%
+D) 14%
+✔ <b>Answer: A) 13%</b>
+Why: IRR = 10% + [6,000 ÷ (6,000 + 2,000)] × (14% − 10%) = 10% + 3% = 13%.
+
+<b>Q4 · Strategic Management</b> – McKinsey 7S – Hard elements
+In the McKinsey 7S framework, which of these is a HARD element?
+A) Style
+B) Staff
+C) Shared values
+D) Systems
+✔ <b>Answer: D) Systems</b>
+Why: Hard elements: Strategy, Structure and Systems. Soft elements: Shared values, Style, Staff and Skills.
+
+🧠 <b>Remember:</b> Costing: Volume variance = Absorbed − Budgeted | Audit: KAM come from matters told to TCWG | FM: IRR = Lower rate + (NPV₁ ÷ total gap) × rate difference | SM: Hard S = Strategy, Structure, Systems
+=====
+<b>📅 Tue 5 Jan – CMA Inter 9 AM Concept of the Day</b>
 
 <b>[Group 1]</b>
-🧠 <b>Concept of the Day – P7A Direct Taxation</b>
-<b>Total income – the order of steps</b>
-• 1. Find the residential status
-• 2. Compute income under each of the five heads
-• 3. Add income to be clubbed
-• 4. Set off current and brought-forward losses = Gross total income
-• 5. Less: deductions allowed under the chosen regime = Total income
-• ⚠️ Total income is rounded off to the nearest ₹10.
+📜 <b>Section of the Day – P7B Indirect Taxation</b>
+<b>CGST Sec 31 – When to issue a tax invoice</b>
+• Goods with movement – before or at the time of removal
+• Goods without movement – before or at the time of delivery
+• Services – before or after the supply, within 30 days (45 days for banks, insurers and NBFCs)
+• Continuous supply of goods – before or at the time of each statement or payment
+• ⚠️ Exempt supply or composition dealer → bill of supply, not a tax invoice.
 
 💪 <i>Small daily practice = big result in the exam!</i>
 
 <b>[Group 2]</b>
 🧮 <b>Formula of the Day – P11A Financial Management</b>
-<b>Time value of money</b>
-• Future value = PV × (1 + r)ⁿ
-• Present value = FV ÷ (1 + r)ⁿ
-• PV of a perpetuity = Annual amount ÷ r
-• PV of a growing perpetuity = Next year's amount ÷ (r − g)
-• ⚠️ For half-yearly compounding, use r ÷ 2 and n × 2.
+<b>Working capital ratios in days</b>
+• Debtors: 360 ÷ (Credit sales ÷ Average debtors)
+• Stock: 360 ÷ (Cost of goods sold ÷ Average stock)
+• Creditors: 360 ÷ (Credit purchases ÷ Average creditors)
+• Cash cycle = Stock days + Debtor days − Creditor days
+• ⚠️ Use 365 days if the question says so – the answer changes.
 
 💪 <i>Small daily practice = big result in the exam!</i>
 =====
-<b>📅 Thu 31 Dec – CMA Inter study + tip</b>
+<b>📅 Tue 5 Jan – CMA Inter study + tip</b>
 
 <b>[Group 1]</b>
 📚 <b>Quick Notes – P7B Indirect Taxation</b>
 
-<b>Import duty – step by step</b>
-• Step 1: Assessable value = ₹1,00,000
-• Step 2: BCD 10% on it = ₹10,000
-• Step 3: SWS 10% on BCD = ₹1,000
-• Step 4: IGST is charged on the total of all three = ₹1,11,000
-• ⚠️ ITC is available for IGST, not for BCD and SWS.
-• 📖 CMA Inter P7B – Customs duty
+<b>Aggregate turnover – in or out?</b>
+• IN: taxable supplies, exempt supplies, exports, and inter-State supplies of all units with the same PAN
+• OUT: CGST, SGST, IGST and cess
+• OUT: inward supplies taxed under reverse charge
+• Computed on an all-India basis, not State by State
+• ⚠️ It decides both registration and the composition limit.
+• 📖 CGST Act, 2017 – Sec 2(6)
 
-🔗 Linked to today's MCQ: <i>Customs – BCD and SWS</i>
+🔗 Linked to today's MCQ: <i>Aggregate turnover – exclusions</i>
 💪 <i>Every concept you learn adds value – just like a CMA adds value to every business.</i>
 
-💡 <b>Fun Fact – Income tax in India is over 160 years old</b>
+💡 <b>Fun Fact – GST needed a change in the Constitution</b>
 
-Income tax was first introduced in India in 1860 by James Wilson, to meet the financial losses of 1857.
-📌 <b>Link to your syllabus:</b> Direct Taxation (P7A).
+The Centre and the States could not both tax the same supply earlier. The Constitution (101st Amendment) Act, 2016 gave both of them this power, and GST started on 1 July 2017.
+📌 <b>Link to your syllabus:</b> Introduction to GST (P7B).
 
-<i>Source: Income Tax Department – history of direct taxation</i>
+<i>Source: Constitution (101st Amendment) Act, 2016</i>
 💪 <i>Small daily practice = big result in the exam!</i>
 
 <b>[Group 2]</b>
-📚 <b>Quick Notes – P11B Business Data Analytics</b>
+📚 <b>Quick Notes – P11A Financial Management</b>
 
-<b>Database vs data warehouse</b>
-• Database – day-to-day transactions; current data; many quick updates.
-• Data warehouse – analysis; historical data from many sources; mostly read.
-• Data mart – a smaller warehouse for one department.
-• ⚠️ Data is extracted, transformed and loaded (ETL) into the warehouse.
-• 📖 CMA Inter P11B – Data storage
+<b>CAPM – read the question carefully</b>
+• Ke = Rf + β (Rm − Rf)
+• Here: 6 + 1.5 × (14 − 6) = 18%
+• β = 1 → moves with the market; β above 1 → more risky; β below 1 → less risky
+• ⚠️ "Market return" is Rm; "market risk premium" is already (Rm − Rf).
+• 📖 CMA Inter P11A – Cost of capital
 
-🔗 Linked to today's MCQ: <i>Data warehouse</i>
+🔗 Linked to today's MCQ: <i>CAPM – Cost of equity</i>
 💪 <i>Every concept you learn adds value – just like a CMA adds value to every business.</i>
 
-💡 <b>Fun Fact – The Rule of 72</b>
+💡 <b>Fun Fact – Why is the language called R?</b>
 
-To know roughly how many years money takes to double, divide 72 by the interest rate. At 9%, it doubles in about 8 years.
-📌 <b>Link to your syllabus:</b> Time value of money (P11A).
+R was created by Ross Ihaka and Robert Gentleman at the University of Auckland, New Zealand, in the 1990s. The name comes partly from the first letter of their first names.
+📌 <b>Link to your syllabus:</b> Tools for data analytics (P11B).
 
-<i>Source: CMA Inter P11A – Time value of money</i>
+<i>Source: The R Project – R FAQ</i>
 💪 <i>Small daily practice = big result in the exam!</i>
 =====
-<b>📅 Thu 31 Dec – CMA Inter MCQs – Day 42 | Group 1</b>
+<b>📅 Tue 5 Jan – CMA Inter MCQs – Day 46 | Group 1</b>
 
-<b>Q1 · Direct Taxation (P7A)</b> – Lottery winnings
-Winnings from a lottery are taxed at:
-A) The normal slab rates
-B) A flat rate of 30%
-C) A flat rate of 20%
-D) A flat rate of 10%
-✔ <b>Answer: B) A flat rate of 30%</b>
-Why: Winnings from lotteries, crossword puzzles, races and card games are taxed at a flat 30% (plus surcharge and cess).
+<b>Q1 · Direct Taxation (P7A)</b> – Self-occupied house – annual value
+Mr. R owns one house and lives in it for the whole year. Its annual value for income tax is:
+A) Fair rent
+B) Municipal value
+C) Standard rent
+D) Nil
+✔ <b>Answer: D) Nil</b>
+Why: The annual value of a self-occupied house is nil. This benefit is available for up to two houses.
 
-<b>Q2 · Direct Taxation (P7A)</b> – Standard deduction – default regime
-Under the default (new) tax regime, the maximum standard deduction from salary is:
-A) ₹50,000
-B) ₹40,000
-C) ₹75,000
-D) ₹1,00,000
-✔ <b>Answer: C) ₹75,000</b>
-Why: In the default regime, the deduction is ₹75,000 or the amount of salary, whichever is less.
+<b>Q2 · Direct Taxation (P7A)</b> – Presumptive income – professionals
+A doctor (resident individual) has gross receipts of ₹40 lakh and opts for the presumptive scheme for professionals. His presumptive income is at least:
+A) ₹3.2 lakh
+B) ₹2.4 lakh
+C) ₹20 lakh
+D) ₹12 lakh
+✔ <b>Answer: C) ₹20 lakh</b>
+Why: For specified professionals, presumptive income is 50% of gross receipts: 50% × 40 lakh = ₹20 lakh.
 
-<b>Q3 · Indirect Taxation (P7B)</b> – GST – time limit to register
-A person who becomes liable to register under GST must apply within:
-A) 30 days
-B) 7 days
-C) 60 days
-D) 90 days
-✔ <b>Answer: A) 30 days</b>
-Why: Sec 25(1) CGST: apply within 30 days from the date on which he becomes liable to registration.
+<b>Q3 · Indirect Taxation (P7B)</b> – Aggregate turnover – exclusions
+Which of these is NOT included in 'aggregate turnover' under GST?
+A) Exempt supplies
+B) Inward supplies taxed under reverse charge
+C) Exports
+D) Inter-State supplies between units with the same PAN
+✔ <b>Answer: B) Inward supplies taxed under reverse charge</b>
+Why: Sec 2(6): aggregate turnover excludes inward supplies on which tax is paid under reverse charge, and also excludes the GST itself.
 
-<b>Q4 · Indirect Taxation (P7B)</b> – Customs – BCD and SWS
-Assessable value is ₹1,00,000. Basic customs duty is 10% and social welfare surcharge is 10%. BCD plus SWS is:
-A) ₹20,000
-B) ₹10,000
-C) ₹10,100
-D) ₹11,000
-✔ <b>Answer: D) ₹11,000</b>
-Why: BCD = 10% of 1,00,000 = ₹10,000. SWS = 10% of the duty (10,000) = ₹1,000. Total = ₹11,000 (before IGST).
+<b>Q4 · Indirect Taxation (P7B)</b> – Customs – rate date for imports
+For goods entered for home consumption, the import duty rate is generally the rate in force on the date of:
+A) Presentation of the bill of entry
+B) Order placed with the supplier
+C) Payment to the supplier
+D) Sale of goods in India
+✔ <b>Answer: A) Presentation of the bill of entry</b>
+Why: Sec 15 of the Customs Act: the date on which the bill of entry for home consumption is presented.
 
-🧠 <b>Remember:</b> DT: Lottery winnings – flat 30% | DT: Standard deduction (default regime) – ₹75,000 | IDT: GST registration – apply within 30 days | IDT: SWS is 10% of the customs duty, not of the value
-
+🧠 <b>Remember:</b> DT: Self-occupied house – nil, up to two houses | DT: Presumptive income of professionals – 50% | IDT: Aggregate turnover leaves out inward RCM supplies | IDT: Import duty rate – date of bill of entry
 =====
-<b>📅 Thu 31 Dec – CMA Inter MCQs – Day 42 | Group 2</b>
+<b>📅 Tue 5 Jan – CMA Inter MCQs – Day 46 | Group 2</b>
 
-<b>Q1 · Financial Management (P11A)</b> – Debt-equity ratio
-Long-term debt is ₹6,00,000 and shareholders' funds are ₹4,00,000. The debt-equity ratio is:
-A) 1.5 : 1
-B) 0.67 : 1
-C) 0.6 : 1
-D) 2.5 : 1
-✔ <b>Answer: A) 1.5 : 1</b>
-Why: Debt-equity ratio = Long-term debt ÷ Shareholders' funds = 6,00,000 ÷ 4,00,000 = 1.5 : 1.
+<b>Q1 · Financial Management (P11A)</b> – Average collection period
+Annual credit sales are ₹12,00,000 and average debtors are ₹1,00,000. Taking 360 days in a year, the average collection period is:
+A) 12 days
+B) 30 days
+C) 36 days
+D) 45 days
+✔ <b>Answer: B) 30 days</b>
+Why: Debtors turnover = 12,00,000 ÷ 1,00,000 = 12 times. Collection period = 360 ÷ 12 = 30 days.
 
-<b>Q2 · Financial Management (P11A)</b> – Commercial paper
-Commercial paper is:
-A) A secured long-term bond
-B) A type of equity share
-C) An unsecured short-term promissory note
-D) A bank fixed deposit
-✔ <b>Answer: C) An unsecured short-term promissory note</b>
-Why: Commercial paper is an unsecured promissory note issued at a discount by highly rated companies, for up to one year.
+<b>Q2 · Financial Management (P11A)</b> – CAPM – Cost of equity
+Risk-free rate is 6%, market return is 14% and beta is 1.5. Cost of equity as per CAPM is:
+A) 18%
+B) 21%
+C) 20%
+D) 12%
+✔ <b>Answer: A) 18%</b>
+Why: Ke = Rf + β (Rm − Rf) = 6 + 1.5 × (14 − 6) = 18%.
 
-<b>Q3 · Business Data Analytics (P11B)</b> – Data warehouse
-A central store that keeps integrated, historical data from many sources for analysis is called a:
-A) Web browser
-B) Data warehouse
-C) Spreadsheet cell
-D) Firewall
-✔ <b>Answer: B) Data warehouse</b>
-Why: A data warehouse brings together cleaned historical data from different systems so that it can be used for reports and analysis.
+<b>Q3 · Business Data Analytics (P11B)</b> – Histogram
+Which chart shows the frequency distribution of continuous data using bars with no gap between them?
+A) Pie chart
+B) Scatter plot
+C) Histogram
+D) Line chart
+✔ <b>Answer: C) Histogram</b>
+Why: A histogram groups continuous data into class intervals; the touching bars show the frequency of each class.
 
-<b>Q4 · Business Data Analytics (P11B)</b> – Combined mean
-40 students have an average of 60 marks and another 60 students have an average of 70 marks. The combined average is:
-A) 65
-B) 64
-C) 130
-D) 66
-✔ <b>Answer: D) 66</b>
-Why: Combined mean = (40 × 60 + 60 × 70) ÷ (40 + 60) = 6,600 ÷ 100 = 66.
+<b>Q4 · Business Data Analytics (P11B)</b> – Clustering – unsupervised learning
+A company groups its customers into segments without any pre-defined labels. The technique used is:
+A) Classification
+B) Linear regression
+C) Logistic regression
+D) Clustering
+✔ <b>Answer: D) Clustering</b>
+Why: Clustering is unsupervised learning – it finds natural groups in data that has no labels.
 
-🧠 <b>Remember:</b> FM: Debt-equity = Long-term debt ÷ Shareholders' funds | FM: Commercial paper = unsecured, short-term | BDA: Data warehouse = integrated historical data for analysis | BDA: Combined mean – weight by group size
-
+🧠 <b>Remember:</b> FM: Collection period = Days ÷ Debtors turnover | FM: CAPM – Ke = Rf + β (Rm − Rf) | BDA: Histogram – continuous data, no gaps | BDA: Clustering = no labels
 =====
-<b>📅 Fri 1 Jan – CA Inter Concept of the Day</b>
+<b>📅 Wed 6 Jan – CA Inter Concept of the Day</b>
 
 <b>[Group 1]</b>
 🧠 <b>CONCEPT OF THE DAY – Group 1</b>
-📘 <b>Advanced Accounting</b>
+📘 <b>Taxation – GST</b>
 
-<b>AS 20 – Basic and diluted EPS (exam eve revision)</b>
+<b>GST time limits – last look</b>
 
-• <b>Basic EPS</b> = Net profit attributable to equity shareholders (after preference dividend) ÷ Weighted average equity shares outstanding.
-• <b>Bonus issue / share split:</b> adjust shares for ALL periods presented, as if the event happened at the beginning of the earliest period.
-• <b>Rights issue:</b> adjust for the bonus element using the adjustment factor = Fair value before rights ÷ Theoretical ex-rights fair value.
-• <b>Diluted EPS:</b> add back post-tax interest on convertibles to profit; add potential equity shares to the denominator; ignore anti-dilutive items.
+• <b>Registration:</b> apply within 30 days of becoming liable.
+• <b>Tax invoice – services:</b> within 30 days of supply (45 days for banks, insurers and NBFCs).
+• <b>GSTR-1:</b> 11th of next month; <b>GSTR-3B:</b> 20th of next month (monthly filers).
+• <b>ITC of a year:</b> up to 30 November of the next year or the date of the annual return, whichever is earlier.
+• <b>Annual return:</b> 31 December; <b>Final return:</b> 3 months from cancellation or the order, whichever is later.
 
-📝 <b>Exam tip:</b> Paper 1 tomorrow – sleep well, keep the AS formats ready and attempt every MCQ. All the best!
+📝 <b>Exam tip:</b> Taxation paper is today. Read the note below each GST sum first – it tells you if the amounts include tax and if the supply is inter-State.
 
-🎯 <i>Consistency beats intensity – see you tomorrow at 9 AM!</i>
+🎯 <i>Every concept you master is a mark you protect.</i>
 
 <b>[Group 2]</b>
 🧠 <b>CONCEPT OF THE DAY – Group 2</b>
-📘 <b>Cost &amp; Management Accounting</b>
+📘 <b>Strategic Management</b>
 
-<b>Marginal costing – decisions</b>
+<b>McKinsey 7S framework</b>
 
-• <b>Key (limiting) factor:</b> rank products by contribution per unit of the key factor, not by contribution per unit.
-• <b>Make or buy:</b> buy if the purchase price is below the variable (marginal) cost of making plus any avoidable fixed costs.
-• <b>Accept a special order:</b> if price exceeds marginal cost and capacity is spare (consider effects on existing customers).
-• <b>Shut-down point</b> = avoidable fixed costs ÷ contribution per unit.
+• <b>Hard elements (3):</b> Strategy, Structure, Systems – easy to define and change.
+• <b>Soft elements (4):</b> Shared values, Style, Staff, Skills – harder to see, based on culture.
+• <b>Shared values</b> are at the centre and connect all the others.
+• <b>Use:</b> to check if all seven elements support each other when a strategy is implemented.
+• <b>Limitation:</b> it looks mainly inside the firm and does not explain the external environment.
 
-📝 <b>Exam tip:</b> Fixed costs that continue whether or not you act are irrelevant to the decision.
+📝 <b>Exam tip:</b> In a case question, name the element and then quote the line from the case that shows it.
 
-🎯 <i>Consistency beats intensity – see you tomorrow at 9 AM!</i>
+🎯 <i>Every concept you master is a mark you protect.</i>
 =====
-<b>📅 Fri 1 Jan – CA Inter 4 PM study</b>
+<b>📅 Wed 6 Jan – CA Inter 4 PM study</b>
 
-<b>[Group 1] Quick Notes – Advanced Accounting</b>
-<b>AS 15 – Actuarial gains and losses</b>
-• Defined contribution plan: expense = contribution due for the year; no actuarial risk for the employer.
-• Defined benefit plan: the employer bears the actuarial and investment risk.
-• Actuarial gains and losses → P&amp;L immediately, in full.
-• ⚠️ Watch out: do not write 'other comprehensive income' in an AS answer – that is Ind AS 19.
-• 📖 AS 15 – Employee Benefits
+<b>[Group 1] Quick Notes – Taxation – GST</b>
+<b>Sec 9(5) – E-commerce operator</b>
+• The Government notifies services on which the ECO pays the tax as if it were the supplier.
+• Examples: passenger transport by cab, restaurant service (other than at specified premises), and accommodation or housekeeping by persons not liable to register.
+• The ECO pays this tax in cash; ITC cannot be used for it.
+• ⚠️ Watch out: no TCS u/s 52 on supplies covered by Sec 9(5).
+• 📖 CGST Act, 2017 – Sec 9(5)
 
-<b>[Group 2] Quick Notes – Cost &amp; Management Accounting</b>
-<b>Flexible budget – fixed element</b>
-• Step 1: Variable cost per 1% = Change in cost ÷ Change in capacity = 15,000 ÷ 25 = ₹600.
-• Step 2: Variable cost at 50% = 600 × 50 = ₹30,000.
-• Step 3: Fixed cost = 50,000 − 30,000 = ₹20,000.
-• Check at 75%: 45,000 + 20,000 = ₹65,000 ✔
-• ⚠️ Watch out: fixed cost stays the same in total, but falls per unit as output rises.
-• 📖 ICAI Study Material – Budgets and Budgetary Control
+<b>[Group 2] Quick Notes – Financial Management</b>
+<b>Working capital – Aggressive policy</b>
+• Matching: long-term funds for fixed + permanent current assets; short-term funds for temporary assets.
+• Conservative: long-term funds also finance a part of temporary assets – low risk, low return.
+• Aggressive: short-term funds also finance a part of permanent assets – high risk, high return.
+• ⚠️ Watch out: permanent current assets are the minimum level always needed, though each item keeps changing.
+• 📖 ICAI Study Material – Management of Working Capital
 =====
-<b>📅 Fri 1 Jan – CA Inter MCQs – Day 46 | Group 1</b>
+<b>📅 Wed 6 Jan – CA Inter MCQs – Day 50 | Group 1</b>
 
-<b>Q1 · Advanced Accounting</b> – AS 15 – Actuarial gains and losses
-Under AS 15, actuarial gains and losses on defined benefit plans are recognised:
-A) Over the remaining working life
-B) In other comprehensive income
-C) Immediately in the statement of profit and loss
-D) Only on settlement
-✔ <b>Answer: C) Immediately in the statement of profit and loss</b>
-Why: AS 15 (revised 2005) requires actuarial gains and losses to be recognised immediately in the statement of profit and loss.
+<b>Q1 · Advanced Accounting</b> – Buy-back – 25% resource limit
+Paid-up capital is ₹40 lakh and free reserves (including securities premium) are ₹60 lakh. With a special resolution, the maximum amount for buy-back under the resource test is:
+A) ₹25 lakh
+B) ₹10 lakh
+C) ₹15 lakh
+D) ₹40 lakh
+✔ <b>Answer: A) ₹25 lakh</b>
+Why: Sec 68: up to 25% of paid-up capital + free reserves = 25% × (40 + 60) lakh = ₹25 lakh.
 
-<b>Q2 · Corporate &amp; Other Laws</b> – FEMA – Penalty
-Under Sec 13 of FEMA, a contravention where the amount is quantifiable attracts a penalty of up to:
-A) Thrice the sum involved
-B) Twice the sum involved
-C) ₹2 lakh only
-D) 10 times the sum involved
-✔ <b>Answer: A) Thrice the sum involved</b>
-Why: Sec 13(1): up to thrice the sum involved where quantifiable, or up to ₹2 lakh where not quantifiable; plus up to ₹5,000 per day for a continuing contravention.
+<b>Q2 · Corporate &amp; Other Laws</b> – Sec 52 – Securities premium
+For which purpose can the securities premium account NOT be used?
+A) Issuing fully paid bonus shares
+B) Writing off preliminary expenses
+C) Paying a dividend
+D) Buying back its own shares
+✔ <b>Answer: C) Paying a dividend</b>
+Why: Sec 52(2) allows bonus shares, preliminary and issue expenses, premium on redemption, and buy-back. Dividend is not in the list.
 
-<b>Q3 · Taxation – Income Tax</b> – Sec 87A – Old regime
-Under the old regime, a resident individual with total income up to ₹5 lakh gets a rebate u/s 87A of up to:
-A) ₹5,000
-B) ₹25,000
-C) ₹60,000
-D) ₹12,500
-✔ <b>Answer: D) ₹12,500</b>
-Why: Old regime: rebate up to ₹12,500 for total income ≤ ₹5 lakh. Default regime: up to ₹60,000 for total income ≤ ₹12 lakh.
+<b>Q3 · Taxation – Income Tax</b> – Sec 45(2) – Conversion into stock
+Mr. A converts his land (capital asset) into stock-in-trade in P.Y. 2024-25 and sells it in P.Y. 2025-26. The capital gain on conversion is taxed in:
+A) P.Y. 2024-25, the year of conversion
+B) Both years equally
+C) Neither year
+D) P.Y. 2025-26, the year of sale
+✔ <b>Answer: D) P.Y. 2025-26, the year of sale</b>
+Why: Sec 45(2): conversion is a transfer, but the capital gain is taxed in the year in which the stock is actually sold.
 
-<b>Q4 · Taxation – GST</b> – Schedule I – Import from related person
-Import of services by a taxable person from a related person outside India, in the course of business, without consideration is:
-A) Not a supply
-B) A supply
-C) Exempt
-D) A zero-rated supply
-✔ <b>Answer: B) A supply</b>
-Why: Schedule I para 4: import of services from a related person or own establishment outside India, in the course of business, is a supply even without consideration.
+<b>Q4 · Taxation – GST</b> – Sec 9(5) – E-commerce operator
+A small restaurant sells food through a food delivery app (e-commerce operator). The GST on this restaurant service is paid by:
+A) The restaurant
+B) The e-commerce operator
+C) The customer, under reverse charge
+D) The delivery partner
+✔ <b>Answer: B) The e-commerce operator</b>
+Why: Sec 9(5): for notified services such as restaurant service, the e-commerce operator pays tax as if it were the supplier.
 
-🧠 <b>Remember:</b> Accounts: AS 15 – actuarial gains and losses go to P&amp;L at once | Law: FEMA – up to thrice the sum involved | Income Tax: 87A – old regime ₹12,500, default regime ₹60,000 | GST: Import of service from a related person – supply even without consideration
-
+🧠 <b>Remember:</b> Accounts: Buy-back – 25% of capital + free reserves | Law: Securities premium – never for dividend | Income Tax: 45(2) – taxed in the year the stock is sold | GST: Restaurant through an app – ECO pays (Sec 9(5))
 =====
-<b>📅 Fri 1 Jan – CA Inter MCQs – Day 46 | Group 2</b>
+<b>📅 Wed 6 Jan – CA Inter MCQs – Day 50 | Group 2</b>
 
-<b>Q1 · Cost &amp; Management Accounting</b> – Flexible budget – fixed element
-Total cost at 50% capacity ₹50,000 and at 75% capacity ₹65,000. Fixed cost element:
-A) ₹30,000
-B) ₹20,000
-C) ₹15,000
-D) ₹35,000
-✔ <b>Answer: B) ₹20,000</b>
-Why: Variable cost per 1% = 15,000 ÷ 25 = ₹600. At 50%: variable = ₹30,000, so fixed = 50,000 − 30,000 = ₹20,000.
+<b>Q1 · Cost &amp; Management Accounting</b> – By-product – NRV credited
+Joint cost is ₹5,00,000. A by-product with a net realisable value of ₹20,000 is credited to the joint process. Joint cost to be shared by the main products:
+A) ₹5,20,000
+B) ₹5,00,000
+C) ₹20,000
+D) ₹4,80,000
+✔ <b>Answer: D) ₹4,80,000</b>
+Why: NRV of the by-product is deducted from the joint cost: 5,00,000 − 20,000 = ₹4,80,000.
 
-<b>Q2 · Auditing &amp; Ethics</b> – Code of Ethics – Sharing fees
-A Chartered Accountant in practice may share fees or profits with:
-A) A non-member who introduces clients
-B) An employee of the client
-C) Any professional
-D) Another member of ICAI in practice or his partner
-✔ <b>Answer: D) Another member of ICAI in practice or his partner</b>
-Why: First Schedule, Part I, Clause (2): sharing fees with anyone other than a member or partner is professional misconduct (sharing with members/partners and permitted firms is allowed).
+<b>Q2 · Auditing &amp; Ethics</b> – SA 710 – Corresponding figures
+When comparative information is presented as corresponding figures, the auditor's opinion normally refers to:
+A) The previous period only
+B) The current period only
+C) Both periods separately
+D) Neither period
+✔ <b>Answer: B) The current period only</b>
+Why: SA 710: with corresponding figures the opinion is on the current period. With comparative financial statements, it covers each period presented.
 
-<b>Q3 · Financial Management</b> – Risk-adjusted discount rate
-Under the risk-adjusted discount rate method, a riskier project is evaluated using:
-A) A higher discount rate
-B) A lower discount rate
-C) The risk-free rate
-D) No discounting
-✔ <b>Answer: A) A higher discount rate</b>
-Why: RADR adds a risk premium to the discount rate for riskier projects, lowering their NPV.
+<b>Q3 · Financial Management</b> – Working capital – Aggressive policy
+A company finances a part of its PERMANENT current assets from short-term sources. This financing approach is:
+A) Conservative
+B) Matching (hedging)
+C) Aggressive
+D) Zero working capital
+✔ <b>Answer: C) Aggressive</b>
+Why: Under the aggressive approach, short-term funds finance temporary and also a part of permanent current assets – lower cost, higher risk.
 
-<b>Q4 · Strategic Management</b> – PLC – Growth stage
-In the growth stage of the product life cycle:
-A) Sales fall and firms exit
-B) Sales are flat and the market is saturated
-C) Sales rise rapidly and competitors enter
-D) The product is just launched
-✔ <b>Answer: C) Sales rise rapidly and competitors enter</b>
-Why: Growth stage: fast rising sales, rising profits and new competitors entering.
+<b>Q4 · Strategic Management</b> – Lewin – Refreezing
+In Kurt Lewin's model, the stage in which the new behaviour becomes the normal way of working is:
+A) Refreezing
+B) Unfreezing
+C) Changing
+D) Compliance
+✔ <b>Answer: A) Refreezing</b>
+Why: Refreezing stabilises the change so that people do not go back to the old ways.
 
-🧠 <b>Remember:</b> Costing: Variable cost = Change in cost ÷ Change in activity | Audit: Share fees only with members or partners | FM: Riskier project → higher discount rate | SM: Growth stage – sales rise fast, rivals enter
-
+🧠 <b>Remember:</b> Costing: Deduct by-product NRV from joint cost | Audit: Corresponding figures – opinion on the current period | FM: Aggressive = short-term funds for permanent assets | SM: Unfreeze → Change → Refreeze
 =====
-<b>📅 Fri 1 Jan – CMA Inter 9 AM Concept of the Day</b>
+<b>📅 Wed 6 Jan – CMA Inter 9 AM Concept of the Day</b>
 
 <b>[Group 1]</b>
-🧮 <b>Formula of the Day – P8 Cost Accounting</b>
-<b>Halsey and Rowan plans</b>
-• Time wages = Time taken × Rate
-• Halsey bonus = 50% × Time saved × Rate
-• Rowan bonus = (Time saved ÷ Time allowed) × Time taken × Rate
-• Total earnings = Time wages + Bonus
-• ⚠️ When exactly half the time allowed is saved, both plans give the same bonus.
+🧠 <b>Concept of the Day – P8 Cost Accounting</b>
+<b>Common bases for apportioning overheads</b>
+• Rent, rates, lighting of building – floor area
+• Canteen, welfare, supervision – number of workers
+• Power – HP × machine hours
+• Depreciation and insurance of machines – value of machines
+• Stores expenses – value or number of requisitions
+• ⚠️ Allocation = whole cost to one department; apportionment = shared among many.
 
 💪 <i>Every concept you learn adds value – just like a CMA adds value to every business.</i>
 
 <b>[Group 2]</b>
-🧠 <b>Concept of the Day – P12 Management Accounting</b>
-<b>Relevant and irrelevant costs</b>
-• Relevant – future costs that differ between the options.
-• Opportunity cost – relevant: the benefit given up.
-• Sunk cost – irrelevant: already spent.
-• Fixed cost that continues anyway – irrelevant.
-• ⚠️ An extra fixed cost caused by the decision IS relevant.
+🧮 <b>Formula of the Day – P12 Management Accounting</b>
+<b>Functional budgets in one chain</b>
+• Production units = Sales + Closing stock − Opening stock (finished goods)
+• Material to use = Production units × Material per unit
+• Material to buy = Material to use + Closing stock − Opening stock (material)
+• Labour hours = Production units × Hours per unit
+• ⚠️ Start from the principal budget factor – usually sales, but not always.
 
 💪 <i>Every concept you learn adds value – just like a CMA adds value to every business.</i>
 =====
-<b>📅 Fri 1 Jan – CMA Inter study + tip</b>
+<b>📅 Wed 6 Jan – CMA Inter study + tip</b>
 
 <b>[Group 1]</b>
 📚 <b>Quick Notes – P8 Cost Accounting</b>
 
-<b>Abnormal loss vs abnormal gain</b>
-• Expected output = Input − Normal loss = 1,000 − 100 = 900 units
-• Actual output below expected → abnormal loss
-• Actual output above expected → abnormal gain = 920 − 900 = 20 units
-• Cost per unit = (Total cost − Scrap value of normal loss) ÷ Expected output
-• ⚠️ Abnormal gain is DEBITED to the Process Account.
-• 📖 CMA Inter P8 – Process costing
+<b>Labour turnover – two types of cost</b>
+• Preventive: welfare, medical care, good working conditions, fair wages, pension schemes
+• Replacement: recruitment, training, loss of output, more scrap and machine breakdowns
+• Spending a little more on prevention brings down the replacement cost.
+• ⚠️ These costs are generally treated as overheads.
+• 📖 CMA Inter P8 – Employee cost
 
-🔗 Linked to today's MCQ: <i>Process costing – abnormal gain</i>
+🔗 Linked to today's MCQ: <i>Labour turnover – preventive cost</i>
 💪 <i>Small daily practice = big result in the exam!</i>
 
-📝 <b>Study Tip – New year: a small plan you can keep</b>
+📝 <b>Study Tip – Costing: write the basis beside each cost</b>
 
-Happy New Year! 🎉 Fix one paper, one chapter and one hour for each day of this week. A small plan that you follow is better than a big plan that you drop.
+In overhead distribution, write the basis (area, workers, HP) in a separate column before any calculation. You get step marks even if a figure goes wrong.
 
 💪 <i>Every concept you learn adds value – just like a CMA adds value to every business.</i>
 
 <b>[Group 2]</b>
 📚 <b>Quick Notes – P12 Management Accounting</b>
 
-<b>Three control ratios</b>
-• Efficiency ratio = Standard hours for actual production ÷ Actual hours × 100
-• Capacity ratio = Actual hours ÷ Budgeted hours × 100
-• Activity ratio = Standard hours for actual production ÷ Budgeted hours × 100
-• ⚠️ Check: Activity = Efficiency × Capacity
-• 📖 CMA Inter P12 – Budgetary control
+<b>Cash break-even point</b>
+• Cash fixed cost = Fixed cost − Depreciation and other non-cash items
+• Cash BEP (units) = Cash fixed cost ÷ Contribution per unit
+• Here: 1,80,000 ÷ 20 = 9,000 units
+• Between 9,000 and 12,000 units: accounting loss, but no cash loss
+• ⚠️ This is useful in a shut-down decision.
+• 📖 CMA Inter P12 – CVP analysis
 
-🔗 Linked to today's MCQ: <i>Efficiency ratio</i>
+🔗 Linked to today's MCQ: <i>Cash break-even point</i>
 💪 <i>Small daily practice = big result in the exam!</i>
 
-📝 <b>Study Tip – New year: start a one-page formula sheet</b>
+📝 <b>Study Tip – Budgets: draw the chain</b>
 
-Happy New Year! 🎉 Open one page today for each paper. Add only two or three formulas a day. By exam time, your revision notes will be ready.
+Draw a small chain – sales → production → material → purchase → cash. Fill one box at a time. The answer to one box is the question of the next.
 
 💪 <i>Every concept you learn adds value – just like a CMA adds value to every business.</i>
 =====
-<b>📅 Fri 1 Jan – CMA Inter MCQs – Day 43 | Group 1</b>
+<b>📅 Wed 6 Jan – CMA Inter MCQs – Day 47 | Group 1</b>
 
-<b>Q1 · Cost Accounting (P8)</b> – Perpetual inventory system
-A system that records receipts, issues and the stock balance after every transaction is called:
-A) Periodic inventory system
-B) Just-in-time system
-C) Two-bin system
-D) Perpetual inventory system
-✔ <b>Answer: D) Perpetual inventory system</b>
-Why: Perpetual inventory shows the stock balance at any time through the bin card and stores ledger.
+<b>Q1 · Cost Accounting (P8)</b> – Material issue – Weighted average
+Stock: 100 kg at ₹10 per kg. A fresh purchase of 300 kg is made at ₹14 per kg. The weighted average issue price is:
+A) ₹12
+B) ₹14
+C) ₹13
+D) ₹11
+✔ <b>Answer: C) ₹13</b>
+Why: (100 × 10 + 300 × 14) ÷ 400 = 5,200 ÷ 400 = ₹13 per kg.
 
-<b>Q2 · Cost Accounting (P8)</b> – Overhead rate on direct wages
-Factory overheads are ₹1,20,000 and direct wages are ₹80,000. The overhead rate as a percentage of direct wages is:
-A) 150%
-B) 66.67%
-C) 60%
-D) 40%
-✔ <b>Answer: A) 150%</b>
-Why: Rate = Overheads ÷ Direct wages × 100 = 1,20,000 ÷ 80,000 × 100 = 150%.
+<b>Q2 · Cost Accounting (P8)</b> – Direct expenses
+The cost of a special design made only for one particular job is a:
+A) Direct expense
+B) Factory overhead
+C) Administration overhead
+D) Selling overhead
+✔ <b>Answer: A) Direct expense</b>
+Why: It can be traced fully to one job, so it is a direct (chargeable) expense and forms part of prime cost.
 
-<b>Q3 · Cost Accounting (P8)</b> – Process costing – abnormal gain
-Input is 1,000 units, normal loss is 10% and actual output is 920 units. Abnormal gain is:
-A) 80 units
-B) 100 units
-C) 20 units
+<b>Q3 · Cost Accounting (P8)</b> – Labour turnover – preventive cost
+Which of these is a PREVENTIVE cost of labour turnover?
+A) Cost of training new workers
+B) Loss of output while a new worker learns
+C) Recruitment expenses for replacements
+D) Medical and welfare facilities for workers
+✔ <b>Answer: D) Medical and welfare facilities for workers</b>
+Why: Preventive costs are spent to keep workers from leaving, such as welfare, medical care and good working conditions.
+
+<b>Q4 · Cost Accounting (P8)</b> – Apportionment of rent
+The most suitable basis to apportion factory rent among departments is:
+A) Number of workers
+B) Floor area
+C) Machine hours
+D) Direct wages
+✔ <b>Answer: B) Floor area</b>
+Why: Rent depends on the space used, so floor area is the fair basis.
+
+🧠 <b>Remember:</b> Costing: Weighted average = Total value ÷ Total quantity | Costing: Design for one job = direct expense | Costing: Welfare = preventive cost; training new staff = replacement cost | Costing: Rent → floor area
+=====
+<b>📅 Wed 6 Jan – CMA Inter MCQs – Day 47 | Group 2</b>
+
+<b>Q1 · Management Accounting (P12)</b> – Fixed overhead volume variance
+Budgeted fixed overhead is ₹1,20,000 for 6,000 units. Actual output is 6,500 units. Fixed overhead volume variance is:
+A) ₹10,000 (A)
+B) ₹20,000 (F)
+C) Nil
+D) ₹10,000 (F)
+✔ <b>Answer: D) ₹10,000 (F)</b>
+Why: Standard rate = ₹20 per unit. Volume variance = (6,500 − 6,000) × 20 = ₹10,000 Favourable.
+
+<b>Q2 · Management Accounting (P12)</b> – Cash break-even point
+Fixed cost is ₹2,40,000, including depreciation of ₹60,000. Contribution per unit is ₹20. The cash break-even point is:
+A) 12,000 units
+B) 9,000 units
+C) 15,000 units
+D) 3,000 units
+✔ <b>Answer: B) 9,000 units</b>
+Why: Cash BEP = Cash fixed cost ÷ Contribution per unit = (2,40,000 − 60,000) ÷ 20 = 9,000 units.
+
+<b>Q3 · Management Accounting (P12)</b> – Kaizen costing
+Kaizen costing aims at:
+A) One big cost cut at the design stage
+B) Fixing the price by adding a margin
+C) Continuous small cost reductions during production
+D) Recording costs only after sale
+✔ <b>Answer: C) Continuous small cost reductions during production</b>
+Why: Kaizen means continuous improvement – small savings, step by step, while the product is being made.
+
+<b>Q4 · Management Accounting (P12)</b> – Production budget
+Budgeted sales are 10,000 units. Opening stock is 1,500 units and closing stock needed is 2,000 units. Units to be produced:
+A) 10,500
+B) 9,500
+C) 10,000
+D) 13,500
+✔ <b>Answer: A) 10,500</b>
+Why: Production = Sales + Closing stock − Opening stock = 10,000 + 2,000 − 1,500 = 10,500 units.
+
+🧠 <b>Remember:</b> Mgmt. Accounting: Output above budget → volume variance (F) | Mgmt. Accounting: Cash BEP – leave out depreciation | Mgmt. Accounting: Kaizen = small savings during production | Mgmt. Accounting: Production = Sales + Closing − Opening
+=====
+<b>📅 Thu 7 Jan – CA Inter Concept of the Day</b>
+
+<b>[Group 1]</b>
+🧠 <b>CONCEPT OF THE DAY – Group 1</b>
+📘 <b>Advanced Accounting</b>
+
+<b>AS 28 – Impairment in four steps</b>
+
+• <b>Step 1:</b> look for indicators – fall in market value, damage, obsolescence, poor results.
+• <b>Step 2:</b> recoverable amount = HIGHER of net selling price and value in use.
+• <b>Step 3:</b> impairment loss = carrying amount − recoverable amount, if positive.
+• <b>Step 4:</b> charge to P&amp;L; for a revalued asset, first use its revaluation surplus.
+• <b>Cash generating unit:</b> first reduce goodwill, then the other assets in proportion to carrying amounts.
+
+📝 <b>Exam tip:</b> Future depreciation is on the reduced carrying amount over the remaining life – the examiner often asks this as the last part.
+
+🎯 <i>Every concept you master is a mark you protect.</i>
+
+<b>[Group 2]</b>
+🧠 <b>CONCEPT OF THE DAY – Group 2</b>
+📘 <b>Cost &amp; Management Accounting</b>
+
+<b>Costing formulas – exam eve card</b>
+
+• <b>EOQ:</b> √(2 × Annual demand × Ordering cost ÷ Carrying cost per unit).
+• <b>Re-order level:</b> Maximum usage × Maximum lead time.
+• <b>Halsey:</b> T × R + 50% × (S − T) × R. <b>Rowan:</b> T × R + (S − T) ÷ S × T × R.
+• <b>BEP:</b> Fixed cost ÷ P/V ratio. <b>Profit:</b> Margin of safety × P/V ratio.
+• <b>Equivalent units:</b> units × % completed, separately for material, labour and overhead.
+• <b>Material cost variance:</b> (SQ × SP) − (AQ × AP).
+
+📝 <b>Exam tip:</b> Costing paper is tomorrow. Revise formats and formulas tonight – no new chapters.
+
+🎯 <i>Every concept you master is a mark you protect.</i>
+=====
+<b>📅 Thu 7 Jan – CA Inter 4 PM study</b>
+
+<b>[Group 1] Quick Notes – Advanced Accounting</b>
+<b>AS 26 – Useful life</b>
+• Amortise over the best estimate of useful life; start when the asset is available for use.
+• Presumption: life does not exceed 10 years, unless there is persuasive evidence.
+• Method: pattern of economic benefits; if not reliable, straight line.
+• Residual value is zero, unless a third party has agreed to buy it or an active market exists.
+• ⚠️ Watch out: internally generated goodwill and brands are never recognised.
+• 📖 AS 26 – Intangible Assets
+
+<b>[Group 2] Quick Notes – Cost &amp; Management Accounting</b>
+<b>Cost control vs cost reduction</b>
+• Control: keep the actual cost within the standard. Reduction: bring the standard itself down.
+• Control looks at the past and present; reduction looks at the present and future.
+• Tools of control: budgets and standard costing.
+• Tools of reduction: value analysis, work study, standardisation.
+• ⚠️ Watch out: a saving that lowers quality is not cost reduction.
+• 📖 ICAI Study Material – Introduction to Cost and Management Accounting
+=====
+<b>📅 Thu 7 Jan – CA Inter MCQs – Day 51 | Group 1</b>
+
+<b>Q1 · Advanced Accounting</b> – AS 26 – Useful life
+Under AS 26, there is a rebuttable presumption that the useful life of an intangible asset will not exceed:
+A) 5 years
+B) 20 years
+C) 3 years
+D) 10 years
+✔ <b>Answer: D) 10 years</b>
+Why: AS 26: the useful life is presumed not to exceed 10 years from the date the asset is available for use, unless there is persuasive evidence.
+
+<b>Q2 · Corporate &amp; Other Laws</b> – Sec 100 – EGM on requisition
+In a company having a share capital, members can requisition an EGM if they hold at least what part of the paid-up capital carrying voting rights?
+A) One-fifth
+B) One-tenth
+C) One-fourth
+D) One-half
+✔ <b>Answer: B) One-tenth</b>
+Why: Sec 100(2): members holding not less than 1/10th of the paid-up share capital with voting rights on that date.
+
+<b>Q3 · Taxation – Income Tax</b> – Sec 57(iv) – Enhanced compensation
+Mr. B receives ₹4,00,000 as interest on enhanced compensation. The amount taxable under Other Sources is:
+A) ₹2,00,000
+B) ₹4,00,000
+C) ₹2,80,000
 D) Nil
-✔ <b>Answer: C) 20 units</b>
-Why: Expected output = 1,000 − 100 = 900 units. Actual output 920 − 900 = 20 units abnormal gain.
+✔ <b>Answer: A) ₹2,00,000</b>
+Why: It is taxed in the year of receipt, with a flat 50% deduction u/s 57(iv): 4,00,000 − 2,00,000 = ₹2,00,000.
 
-<b>Q4 · Cost Accounting (P8)</b> – Semi-variable cost
-A telephone bill with a fixed monthly rent plus a charge per call is a:
-A) Fixed cost
-B) Semi-variable cost
-C) Variable cost
-D) Sunk cost
-✔ <b>Answer: B) Semi-variable cost</b>
-Why: It has a fixed part (rent) and a part that changes with use (calls), so it is semi-variable.
+<b>Q4 · Taxation – GST</b> – Sec 16(2) – 180-day payment rule
+A registered recipient has taken ITC but has not paid the supplier within 180 days of the invoice date. He must:
+A) Give up the ITC permanently
+B) Cancel the invoice
+C) Pay back that ITC along with interest
+D) Do nothing until the annual return
+✔ <b>Answer: C) Pay back that ITC along with interest</b>
+Why: Proviso to Sec 16(2): an amount equal to the ITC is paid with interest. The ITC can be taken again after paying the supplier.
 
-🧠 <b>Remember:</b> Costing: Perpetual inventory = stock balance after every transaction | Costing: Overhead % on wages = Overheads ÷ Wages × 100 | Costing: Abnormal gain = Actual output − Expected output | Costing: Semi-variable = fixed part + variable part
-
+🧠 <b>Remember:</b> Accounts: AS 26 – life presumed up to 10 years | Law: EGM requisition – 1/10th of voting capital | Income Tax: Interest on enhanced compensation – 50% deduction | GST: Pay the supplier within 180 days
 =====
-<b>📅 Fri 1 Jan – CMA Inter MCQs – Day 43 | Group 2</b>
+<b>📅 Thu 7 Jan – CA Inter MCQs – Day 51 | Group 2</b>
 
-<b>Q1 · Management Accounting (P12)</b> – Special order – spare capacity
-Variable cost is ₹70 per unit and the normal price is ₹100. There is spare capacity and an export order comes at ₹80 with no extra fixed cost. The company should:
-A) Reject – the price is below ₹100
-B) Reject – it causes a loss of ₹20 per unit
-C) Accept – it adds ₹10 contribution per unit
-D) Accept only at ₹100
-✔ <b>Answer: C) Accept – it adds ₹10 contribution per unit</b>
-Why: Contribution = 80 − 70 = ₹10 per unit. With spare capacity and no extra fixed cost, the order adds to profit.
+<b>Q1 · Cost &amp; Management Accounting</b> – Cost control vs cost reduction
+A real and permanent fall in the unit cost, without harming the quality or use of the product, is:
+A) Cost control
+B) Cost absorption
+C) Cost allocation
+D) Cost reduction
+✔ <b>Answer: D) Cost reduction</b>
+Why: Cost reduction questions the standard itself and brings a permanent saving. Cost control keeps costs within the set standard.
 
-<b>Q2 · Management Accounting (P12)</b> – Efficiency ratio
-Standard hours for actual production are 1,100 and actual hours worked are 1,000. The efficiency ratio is:
-A) 90.9%
-B) 110%
-C) 100%
-D) 10%
-✔ <b>Answer: B) 110%</b>
-Why: Efficiency ratio = Standard hours for actual production ÷ Actual hours × 100 = 1,100 ÷ 1,000 × 100 = 110%.
+<b>Q2 · Auditing &amp; Ethics</b> – Sec 140(1) – Removal of auditor
+A company wants to remove its auditor before the expiry of his term. It needs:
+A) A special resolution and prior approval of the Central Government
+B) An ordinary resolution only
+C) A Board resolution only
+D) Approval of the bank
+✔ <b>Answer: A) A special resolution and prior approval of the Central Government</b>
+Why: Sec 140(1): special resolution, after getting the previous approval of the Central Government. The auditor must get a chance to be heard.
 
-<b>Q3 · Management Accounting (P12)</b> – Cost centre
-A manager is responsible only for controlling costs, not for revenue or investment. His department is a:
-A) Profit centre
-B) Investment centre
-C) Revenue centre
-D) Cost centre
-✔ <b>Answer: D) Cost centre</b>
-Why: In a cost centre, performance is judged by comparing actual costs with budgeted or standard costs.
+<b>Q3 · Financial Management</b> – MM dividend model – Year-end price
+Current share price is ₹100, Ke is 12% and the expected dividend is ₹5. Under the MM model, the price at the end of the year is:
+A) ₹112
+B) ₹107
+C) ₹117
+D) ₹105
+✔ <b>Answer: B) ₹107</b>
+Why: P1 = P0 (1 + Ke) − D1 = 100 × 1.12 − 5 = ₹107.
 
-<b>Q4 · Management Accounting (P12)</b> – Rolling budget
-A budget in which a new month is added as each month ends, so that it always covers the next 12 months, is a:
-A) Rolling budget
-B) Fixed budget
-C) Flexible budget
-D) Zero-based budget
-✔ <b>Answer: A) Rolling budget</b>
-Why: A rolling (continuous) budget is updated regularly by dropping the completed period and adding a new one.
+<b>Q4 · Strategic Management</b> – Key success factors
+The things that a firm in an industry must do well in order to win in that market are called:
+A) Strategic drivers
+B) Exit barriers
+C) Key success factors
+D) Core values
+✔ <b>Answer: C) Key success factors</b>
+Why: KSFs are the product features, skills and resources that most affect success in that industry.
 
-🧠 <b>Remember:</b> Mgmt. Accounting: Spare capacity – accept if price is above variable cost | Mgmt. Accounting: Efficiency ratio = Standard hours ÷ Actual hours | Mgmt. Accounting: Cost centre – only costs are controlled | Mgmt. Accounting: Rolling budget – always 12 months ahead
-
+🧠 <b>Remember:</b> Costing: Cost reduction = real and permanent | Audit: Removal – special resolution + CG approval | FM: MM: P1 = P0 (1 + Ke) − D1 | SM: KSF = what the industry needs to win
 =====
-<b>📅 Sat 2 Jan – CA Inter Concept of the Day</b>
+<b>📅 Thu 7 Jan – CMA Inter 9 AM Concept of the Day</b>
+
+<b>[Group 1]</b>
+🧠 <b>Concept of the Day – P5 Business Laws</b>
+<b>Five ways a contract comes to an end</b>
+• By performance – both sides do what they promised
+• By agreement – novation, alteration, rescission, remission
+• By impossibility – the act becomes impossible or unlawful (Sec 56)
+• By lapse of time – the claim becomes time-barred
+• By breach – actual or anticipatory
+• ⚠️ Difficulty or loss of profit is not impossibility.
+
+💪 <i>Small daily practice = big result in the exam!</i>
+
+<b>[Group 2]</b>
+🧠 <b>Concept of the Day – P9B Strategic Management</b>
+<b>Four retrenchment choices</b>
+• Turnaround – repair the business and bring back profit
+• Divestment – sell a part of the business
+• Liquidation – close and sell everything
+• Captive company – depend mainly on one big customer
+• ⚠️ Turnaround comes first; liquidation is the last option.
+
+💪 <i>Small daily practice = big result in the exam!</i>
+=====
+<b>📅 Thu 7 Jan – CMA Inter study + tip</b>
+
+<b>[Group 1]</b>
+📚 <b>Quick Notes – P5 Business Laws</b>
+
+<b>What an unregistered firm can and cannot do</b>
+• Cannot: sue a third party on a contract right
+• Cannot: a partner sue the firm or other partners on a contract right
+• Cannot: claim a set-off above ₹100 in a suit
+• Can: a partner sue for dissolution and for accounts of a dissolved firm
+• ⚠️ Third parties can always sue the firm.
+• 📖 Indian Partnership Act, 1932 – Sec 69
+
+🔗 Linked to today's MCQ: <i>Unregistered partnership firm</i>
+💪 <i>Every concept you learn adds value – just like a CMA adds value to every business.</i>
+
+💡 <b>Fun Fact – An advertisement that became a contract</b>
+
+In 1892–93, an English court held that a company's newspaper offer of £100 to anyone who caught flu after using its smoke ball was a real offer to the public. Mrs. Carlill used it, fell ill, and won.
+📌 <b>Link to your syllabus:</b> Offer to the public – general offer (P5).
+
+<i>Source: Carlill v. Carbolic Smoke Ball Co. (1893)</i>
+💪 <i>Small daily practice = big result in the exam!</i>
+
+<b>[Group 2]</b>
+📚 <b>Quick Notes – P9A Operations Management</b>
+
+<b>Crashing a project in 4 steps</b>
+• Find the critical path and the normal duration
+• Find the cost slope of each critical activity
+• Crash the one with the lowest cost slope first
+• Stop when the extra crash cost is more than the saving in indirect cost
+• ⚠️ After each step, check if a new critical path has come up.
+• 📖 CMA Inter P9A – Project management
+
+🔗 Linked to today's MCQ: <i>Crashing – cost slope</i>
+💪 <i>Every concept you learn adds value – just like a CMA adds value to every business.</i>
+
+💡 <b>Fun Fact – The 80–20 rule began with land</b>
+
+Economist Vilfredo Pareto noticed that about 80% of the land in Italy was owned by about 20% of the people. Later, Joseph Juran used the same idea for quality problems.
+📌 <b>Link to your syllabus:</b> ABC analysis and Pareto chart (P9A).
+
+<i>Source: CMA Inter P9A – Quality tools</i>
+💪 <i>Small daily practice = big result in the exam!</i>
+=====
+<b>📅 Thu 7 Jan – CMA Inter MCQs – Day 48 | Group 1</b>
+
+<b>Q1 · Business Laws &amp; Ethics (P5)</b> – Novation
+A owes money to B. All three parties agree that C will now pay B in place of A. This is:
+A) Alteration
+B) Remission
+C) Novation
+D) Rescission
+✔ <b>Answer: C) Novation</b>
+Why: Sec 62: a new contract replaces the old one, here with a new party. A is discharged and C becomes liable.
+
+<b>Q2 · Business Laws &amp; Ethics (P5)</b> – Unregistered partnership firm
+An unregistered partnership firm CANNOT:
+A) Be sued by a third party
+B) Carry on business
+C) Be dissolved
+D) Sue a third party to enforce a contract right
+✔ <b>Answer: D) Sue a third party to enforce a contract right</b>
+Why: Sec 69 of the Partnership Act: an unregistered firm cannot sue third parties on a right arising from a contract.
+
+<b>Q3 · Business Laws &amp; Ethics (P5)</b> – Bill of exchange – parties
+A bill of exchange has how many parties, normally?
+A) Two – maker and payee
+B) Three – drawer, drawee and payee
+C) Four – drawer, drawee, payee and banker
+D) One – the drawer
+✔ <b>Answer: B) Three – drawer, drawee and payee</b>
+Why: Sec 5 and 7 of the NI Act: drawer (makes the order), drawee (ordered to pay) and payee (gets the money).
+
+<b>Q4 · Business Laws &amp; Ethics (P5)</b> – Implied condition as to title
+X buys a second-hand car. Later it is found that the seller had no right to sell it, and the true owner takes it back. X can:
+A) Recover the full price from the seller
+B) Claim only repair costs
+C) Get nothing, as the buyer must be careful
+D) Keep the car
+✔ <b>Answer: A) Recover the full price from the seller</b>
+Why: Sec 14(a) of the Sale of Goods Act: there is an implied condition that the seller has the right to sell. On breach, the price is recovered.
+
+🧠 <b>Remember:</b> Laws: Novation – new contract, all parties agree | Laws: Unregistered firm cannot sue third parties | Laws: Bill = 3 parties; promissory note = 2 | Laws: No right to sell → buyer gets the price back
+=====
+<b>📅 Thu 7 Jan – CMA Inter MCQs – Day 48 | Group 2</b>
+
+<b>Q1 · Operations Management (P9A)</b> – MRP – Inputs
+Which of these is NOT an input to Material Requirements Planning (MRP)?
+A) Master production schedule
+B) Bill of materials
+C) Inventory records
+D) Income statement
+✔ <b>Answer: D) Income statement</b>
+Why: MRP uses three inputs: the master production schedule, the bill of materials and the inventory status records.
+
+<b>Q2 · Operations Management (P9A)</b> – Crashing – cost slope
+An activity normally takes 8 days and costs ₹4,000. It can be crashed to 6 days at a cost of ₹5,000. The cost slope is:
+A) ₹1,000 per day
+B) ₹833 per day
+C) ₹500 per day
+D) ₹250 per day
+✔ <b>Answer: C) ₹500 per day</b>
+Why: Cost slope = (Crash cost − Normal cost) ÷ (Normal time − Crash time) = 1,000 ÷ 2 = ₹500 per day.
+
+<b>Q3 · Strategic Management (P9B)</b> – Horizontal integration
+A steel company buys a competing steel company at the same stage of production. This is:
+A) Horizontal integration
+B) Backward integration
+C) Forward integration
+D) Conglomerate diversification
+✔ <b>Answer: A) Horizontal integration</b>
+Why: Joining with a business at the same stage in the same industry is horizontal integration.
+
+<b>Q4 · Strategic Management (P9B)</b> – Divestment strategy
+A company sells one loss-making division to focus on its main business. This is:
+A) Liquidation
+B) Divestment
+C) Market penetration
+D) Joint venture
+✔ <b>Answer: B) Divestment</b>
+Why: Divestment is the sale of a part of the business. It is a form of retrenchment strategy.
+
+🧠 <b>Remember:</b> OM: MRP inputs – MPS, BOM, inventory records | OM: Cost slope = Extra cost ÷ Days saved | SM: Same stage, same industry = horizontal integration | SM: Divestment = sell a part, not the whole
+=====
+<b>📅 Fri 8 Jan – CA Inter Concept of the Day</b>
 
 <b>[Group 1]</b>
 🧠 <b>CONCEPT OF THE DAY – Group 1</b>
 📘 <b>Corporate &amp; Other Laws</b>
 
-<b>General meetings – quick revision</b>
+<b>Types of prospectus</b>
 
-• <b>First AGM:</b> within 9 months of the close of the first financial year. <b>Later AGMs:</b> within 6 months of year-end, with a gap of not more than 15 months.
-• <b>Notice (Sec 101):</b> 21 clear days.
-• <b>Quorum (Sec 103) – public company:</b> 5 members present in person if members are up to 1,000; 15 if above 1,000 and up to 5,000; 30 if above 5,000. <b>Private company:</b> 2.
-• <b>Proxy (Sec 105):</b> not counted for quorum; the form is deposited at least 48 hours before the meeting.
+• <b>Red herring (Sec 32):</b> no complete particulars of quantum or price; filed with the Registrar at least 3 days before the offer opens.
+• <b>Shelf (Sec 31):</b> for one or more issues without a fresh prospectus each time; valid up to 1 year.
+• <b>Abridged (Sec 2(1)):</b> a memorandum of the salient features, given with the application form.
+• <b>Deemed (Sec 25):</b> document by which securities allotted to an intermediary are offered to the public.
 
-📝 <b>Exam tip:</b> Paper 2 (Law) is on Mon 4 Jan – write the section number only if you are sure; the reason carries the marks.
+📝 <b>Exam tip:</b> For a shelf prospectus, an information memorandum with new charges and changes in financial position is filed before the second and later offers.
+
+🎯 <i>Every concept you master is a mark you protect.</i>
+
+<b>[Group 2]</b>
+🧠 <b>CONCEPT OF THE DAY – Group 2</b>
+📘 <b>Cost &amp; Management Accounting</b>
+
+<b>Reconciliation of cost and financial profit</b>
+
+• <b>Start with costing profit</b> and move to financial profit.
+• <b>Add:</b> income only in financial books (interest, dividend received), over-absorbed overheads, closing stock valued higher in financial books.
+• <b>Less:</b> expenses only in financial books (loss on sale of asset, donations, income tax), under-absorbed overheads, closing stock valued lower in financial books.
+• <b>Notional rent or interest</b> charged only in cost books: add back.
+
+📝 <b>Exam tip:</b> Costing paper is today. Test each item with one question – did it make the costing profit lower or higher than the financial profit?
+
+🎯 <i>Every concept you master is a mark you protect.</i>
+=====
+<b>📅 Fri 8 Jan – CA Inter 4 PM study</b>
+
+<b>[Group 1] Quick Notes – Corporate &amp; Other Laws</b>
+<b>Sec 138 – Internal auditor</b>
+• Every listed company – always.
+• Unlisted public company: capital ₹50 crore, turnover ₹200 crore, loans ₹100 crore, or deposits ₹25 crore (any one, or more).
+• Private company: turnover ₹200 crore or loans ₹100 crore (any one, or more).
+• Who: a CA, a cost accountant, or another professional decided by the Board; an employee is allowed.
+• ⚠️ Watch out: capital and turnover are of the preceding year; loans and deposits are tested at any point in that year.
+• 📖 Companies Act, 2013 – Sec 138, Rule 13
+
+<b>[Group 2] Quick Notes – Auditing &amp; Ethics</b>
+<b>Sec 139(5) – Government company auditor</b>
+• First auditor – Sec 139(7): C&amp;AG within 60 days of registration.
+• If C&amp;AG does not: the Board within the next 30 days; if the Board does not: members within 60 days at an EGM.
+• Later auditors – Sec 139(5): C&amp;AG within 180 days from the start of the year.
+• ⚠️ Watch out: C&amp;AG can order a supplementary audit within 60 days of receiving the audit report (Sec 143(6)).
+• 📖 Companies Act, 2013 – Sec 139 and 143
+=====
+<b>📅 Fri 8 Jan – CA Inter MCQs – Day 52 | Group 1</b>
+
+<b>Q1 · Advanced Accounting</b> – AS 14 – Goodwill on amalgamation
+Under AS 14, goodwill arising on an amalgamation in the nature of purchase is normally amortised over a period not exceeding:
+A) 5 years
+B) 10 years
+C) 3 years
+D) 15 years
+✔ <b>Answer: A) 5 years</b>
+Why: AS 14: goodwill is amortised on a systematic basis over its useful life, not exceeding 5 years unless a longer period can be justified.
+
+<b>Q2 · Corporate &amp; Other Laws</b> – Sec 138 – Internal auditor
+An unlisted public company must appoint an internal auditor if its turnover in the preceding financial year was at least:
+A) ₹50 crore
+B) ₹100 crore
+C) ₹500 crore
+D) ₹200 crore
+✔ <b>Answer: D) ₹200 crore</b>
+Why: Rule 13: turnover ₹200 crore or more, paid-up capital ₹50 crore or more, loans ₹100 crore or more, or deposits ₹25 crore or more.
+
+<b>Q3 · Taxation – Income Tax</b> – Sec 37(1) – Penalty for breach of law
+A trader pays a penalty for breaking a law while carrying on his business. For computing business income, the penalty is:
+A) Fully deductible
+B) 50% deductible
+C) Not deductible
+D) Deductible over 5 years
+✔ <b>Answer: C) Not deductible</b>
+Why: Explanation 1 to Sec 37(1): spending for any purpose that is an offence or is prohibited by law is not treated as incurred for business.
+
+<b>Q4 · Taxation – GST</b> – Place of supply – Passenger transport
+An UNREGISTERED person books an air ticket from Hyderabad to Delhi. The place of supply is:
+A) Delhi, where the journey ends
+B) Hyderabad, where he boards for a continuous journey
+C) The airline's head office
+D) Both places equally
+✔ <b>Answer: B) Hyderabad, where he boards for a continuous journey</b>
+Why: Sec 12(9) IGST: for an unregistered person, it is the place where the passenger embarks for a continuous journey.
+
+🧠 <b>Remember:</b> Accounts: AS 14 goodwill – up to 5 years | Law: Internal audit – turnover ₹200 crore or more | Income Tax: Penalty for breach of law – disallowed | GST: Unregistered passenger – place of boarding
+=====
+<b>📅 Fri 8 Jan – CA Inter MCQs – Day 52 | Group 2</b>
+
+<b>Q1 · Cost &amp; Management Accounting</b> – Cash budget – Non-cash items
+Which of these is NOT included in a cash budget?
+A) Payment to creditors
+B) Purchase of machinery
+C) Dividend paid
+D) Depreciation on machinery
+✔ <b>Answer: D) Depreciation on machinery</b>
+Why: A cash budget has only cash receipts and payments. Depreciation is a book entry with no cash flow.
+
+<b>Q2 · Auditing &amp; Ethics</b> – Sec 139(5) – Government company auditor
+The auditor of a Government company for a financial year is appointed by:
+A) The Board, within 30 days
+B) The C&amp;AG, within 180 days from the start of the year
+C) The members, at the AGM
+D) The Central Government, within 60 days
+✔ <b>Answer: B) The C&amp;AG, within 180 days from the start of the year</b>
+Why: Sec 139(5): the C&amp;AG appoints within 180 days from the commencement of the financial year; he holds office till the conclusion of the AGM.
+
+<b>Q3 · Financial Management</b> – DuPont – Return on equity
+Net profit margin is 10%, assets turnover is 2 times and the equity multiplier is 1.5. Return on equity is:
+A) 30%
+B) 20%
+C) 13.5%
+D) 15%
+✔ <b>Answer: A) 30%</b>
+Why: DuPont: ROE = Net profit margin × Assets turnover × Equity multiplier = 10% × 2 × 1.5 = 30%.
+
+<b>Q4 · Strategic Management</b> – Mendelow matrix – Key players
+In Mendelow's stakeholder matrix, stakeholders with HIGH power and HIGH interest are:
+A) Keep satisfied
+B) Keep informed
+C) Key players – manage closely
+D) Low priority – minimum effort
+✔ <b>Answer: C) Key players – manage closely</b>
+Why: High power + high interest = key players. The firm engages with them fully and manages them closely.
+
+🧠 <b>Remember:</b> Costing: Depreciation never enters a cash budget | Audit: Government company – C&amp;AG in 180 days | FM: ROE = Margin × Turnover × Equity multiplier | SM: High power + high interest = key players
+=====
+<b>📅 Fri 8 Jan – CMA Inter 9 AM Concept of the Day</b>
+
+<b>[Group 1]</b>
+🧠 <b>Concept of the Day – P6 Financial Accounting</b>
+<b>Which book does it go to?</b>
+• Credit purchase of goods – purchases book
+• Credit sale of goods – sales book
+• Goods returned by customers – sales return book (credit note)
+• Goods returned to suppliers – purchase return book (debit note)
+• All cash and bank items – cash book
+• ⚠️ Credit purchase or sale of an ASSET, opening entries and corrections – journal proper.
+
+💪 <i>Every concept you learn adds value – just like a CMA adds value to every business.</i>
+
+<b>[Group 2]</b>
+🧮 <b>Formula of the Day – P10A Corporate Accounting</b>
+<b>Rights issue</b>
+• Ex-right price = (Old shares × Cum-right price + New shares × Issue price) ÷ Total shares
+• Value of right = Cum-right price − Ex-right price
+• Bonus factor for EPS = Fair value before rights ÷ Theoretical ex-right price
+• ⚠️ Restate last year's EPS also with this factor (AS 20).
+
+💪 <i>Every concept you learn adds value – just like a CMA adds value to every business.</i>
+=====
+<b>📅 Fri 8 Jan – CMA Inter study + tip</b>
+
+<b>[Group 1]</b>
+📚 <b>Quick Notes – P6 Financial Accounting</b>
+
+<b>Revaluation account – which side?</b>
+• Debit: fall in assets, rise in liabilities, unrecorded liabilities
+• Credit: rise in assets, fall in liabilities, unrecorded assets
+• Balance: profit or loss to all the OLD partners in the OLD ratio
+• ⚠️ At retirement, the retiring partner also gets his share.
+• 📖 CMA Inter P6 – Admission and retirement
+
+🔗 Linked to today's MCQ: <i>Revaluation account – liability not recorded</i>
+💪 <i>Small daily practice = big result in the exam!</i>
+
+📝 <b>Study Tip – Accounts: prepare a small ledger in rough</b>
+
+For any adjustment you are unsure of, draw a small T-account in rough. If you can place the opening and closing balance, the missing figure shows itself.
+
+💪 <i>Every concept you learn adds value – just like a CMA adds value to every business.</i>
+
+<b>[Group 2]</b>
+📚 <b>Quick Notes – P10B Auditing</b>
+
+<b>Joint audit – who answers for what?</b>
+• Divided work: each auditor for his own part
+• Work not divided: all jointly and severally
+• Decisions on nature, timing and extent of common work: all jointly
+• Different opinion? Give a separate report, with a cross-reference
+• ⚠️ The division of work is documented and signed before the work starts.
+• 📖 SA 299 – Joint Audit of Financial Statements
+
+🔗 Linked to today's MCQ: <i>SA 299 – Joint auditors</i>
+💪 <i>Small daily practice = big result in the exam!</i>
+
+📝 <b>Study Tip – Cash flow: three questions for each item</b>
+
+Ask: did cash move? Is it day-to-day business, an asset, or funding? Is it in or out? These three answers place almost every item in AS 3.
+
+💪 <i>Every concept you learn adds value – just like a CMA adds value to every business.</i>
+=====
+<b>📅 Fri 8 Jan – CMA Inter MCQs – Day 49 | Group 1</b>
+
+<b>Q1 · Financial Accounting (P6)</b> – Goodwill – average profit method
+Profits of the last three years are ₹40,000, ₹50,000 and ₹60,000. Goodwill at 2 years' purchase of average profit is:
+A) ₹1,50,000
+B) ₹1,00,000
+C) ₹50,000
+D) ₹1,20,000
+✔ <b>Answer: B) ₹1,00,000</b>
+Why: Average profit = 1,50,000 ÷ 3 = ₹50,000. Goodwill = 50,000 × 2 = ₹1,00,000.
+
+<b>Q2 · Financial Accounting (P6)</b> – Petty cash – Imprest system
+The imprest amount is ₹5,000. The petty cashier spent ₹3,800 during the month. At the month-end he receives:
+A) ₹3,800
+B) ₹5,000
+C) ₹1,200
+D) ₹8,800
+✔ <b>Answer: A) ₹3,800</b>
+Why: Under the imprest system, he is paid exactly what he spent, so the balance goes back to ₹5,000.
+
+<b>Q3 · Financial Accounting (P6)</b> – Journal proper – sale of old furniture
+A cloth trader sells old office furniture on credit. This is recorded in the:
+A) Sales book
+B) Cash book
+C) Sales return book
+D) Journal proper
+✔ <b>Answer: D) Journal proper</b>
+Why: The sales book records only credit sales of goods traded in. Credit sale of an asset goes to the journal proper.
+
+<b>Q4 · Financial Accounting (P6)</b> – Revaluation account – liability not recorded
+At the retirement of a partner, an unrecorded liability of ₹6,000 is now to be recorded. The Revaluation Account is:
+A) Credited by ₹6,000
+B) Not affected
+C) Debited by ₹6,000
+D) Debited by ₹3,000
+✔ <b>Answer: C) Debited by ₹6,000</b>
+Why: A new liability is a loss to the partners: Revaluation A/c Dr., To Liability A/c.
+
+🧠 <b>Remember:</b> Fin. Accounting: Goodwill = Average profit × Years' purchase | Fin. Accounting: Imprest – pay back what was spent | Fin. Accounting: Old furniture on credit – journal proper | Fin. Accounting: Unrecorded liability – debit Revaluation
+=====
+<b>📅 Fri 8 Jan – CMA Inter MCQs – Day 49 | Group 2</b>
+
+<b>Q1 · Corporate Accounting (P10A)</b> – Rights issue – value of a right
+The market price cum-right is ₹150. The company offers 1 new share for every 4 held, at ₹100. The value of a right is:
+A) ₹50
+B) ₹10
+C) ₹12.50
+D) ₹40
+✔ <b>Answer: B) ₹10</b>
+Why: Ex-right price = (4 × 150 + 1 × 100) ÷ 5 = 700 ÷ 5 = ₹140. Value of right = 150 − 140 = ₹10.
+
+<b>Q2 · Corporate Accounting (P10A)</b> – Cash flow – Depreciation
+In the indirect method of the cash flow statement, depreciation is:
+A) Deducted from net profit in operating activities
+B) Shown as an investing outflow
+C) Shown as a financing inflow
+D) Added back to net profit in operating activities
+✔ <b>Answer: D) Added back to net profit in operating activities</b>
+Why: Depreciation reduced the profit but no cash went out, so it is added back.
+
+<b>Q3 · Auditing (P10B)</b> – SA 299 – Joint auditors
+Two joint auditors divide the audit work between them. For the work divided, each one is:
+A) Responsible for all the work of both
+B) Not responsible at all
+C) Responsible only for the work allotted to him
+D) Responsible only if the client agrees
+✔ <b>Answer: C) Responsible only for the work allotted to him</b>
+Why: SA 299: each joint auditor is responsible only for the work allotted to him.
+
+<b>Q4 · Auditing (P10B)</b> – SA 520 – Analytical procedures
+Comparing this year's gross profit ratio with last year's ratio to find unusual changes is an example of:
+A) Analytical procedures
+B) Physical verification
+C) External confirmation
+D) Recalculation
+✔ <b>Answer: A) Analytical procedures</b>
+Why: SA 520: analytical procedures study relationships among financial and non-financial data and look into unusual changes.
+
+🧠 <b>Remember:</b> Corp. Accounting: Value of right = Cum-right − Ex-right price | Corp. Accounting: Depreciation – add back in operating | Audit: Joint auditors – own allotted work | Audit: Ratio comparison = analytical procedure
+=====
+<b>📅 Sat 9 Jan – CA Inter Concept of the Day</b>
+
+<b>[Group 1]</b>
+🧠 <b>CONCEPT OF THE DAY – Group 1</b>
+📘 <b>Advanced Accounting</b>
+
+<b>AS 7 – Construction contracts</b>
+
+• <b>Outcome reliable:</b> recognise revenue and costs by the percentage of completion method.
+• <b>Stage of completion:</b> cost to date ÷ total estimated cost × 100, or surveys, or physical proportion.
+• <b>Outcome not reliable:</b> revenue only up to recoverable costs; no profit.
+• <b>Expected loss:</b> recognise the whole loss at once, whatever the stage.
+• <b>Current year figure:</b> cumulative to date less recognised in earlier years.
+
+📝 <b>Exam tip:</b> Exclude cost of future activity (materials not yet used, advances to sub-contractors) while finding the stage of completion.
 
 🎯 <i>Every concept you master is a mark you protect.</i>
 
@@ -1431,266 +1430,261 @@ Why: A rolling (continuous) budget is updated regularly by dropping the complete
 🧠 <b>CONCEPT OF THE DAY – Group 2</b>
 📘 <b>Auditing &amp; Ethics</b>
 
-<b>Types of audit opinion – SA 700 and SA 705</b>
+<b>SA numbers – last look</b>
 
-• <b>Unmodified:</b> the statements are prepared, in all material respects, as per the applicable framework.
-• <b>Qualified:</b> material but NOT pervasive – misstatement, or lack of sufficient evidence.
-• <b>Adverse:</b> misstatement that is material AND pervasive.
-• <b>Disclaimer:</b> lack of sufficient evidence, and the possible effect is material AND pervasive.
+• <b>Start:</b> 200 objectives, 210 terms, 220 quality, 230 documentation, 240 fraud, 260 TCWG, 299 joint audit.
+• <b>Plan:</b> 300 planning, 315 risk assessment, 320 materiality, 330 responses, 450 misstatements.
+• <b>Evidence:</b> 500 evidence, 501 specific items, 505 confirmations, 510 opening balances, 520 analytical, 530 sampling, 550 related parties, 560 subsequent events, 570 going concern, 580 representations.
+• <b>Others and report:</b> 600, 610, 620; 700 opinion, 701 KAM, 705 modified, 706 EOM, 710 comparatives.
 
-📝 <b>Exam tip:</b> Ask two questions – is it a misstatement or a lack of evidence? Is it pervasive? The answers give you the opinion.
+📝 <b>Exam tip:</b> Audit paper is tomorrow, Sunday. If you are not sure of the SA number, write the requirement without it – a wrong number hurts more than a missing one.
 
 🎯 <i>Every concept you master is a mark you protect.</i>
 =====
-<b>📅 Sat 2 Jan – CA Inter 4 PM study</b>
+<b>📅 Sat 9 Jan – CA Inter 4 PM study</b>
 
-<b>[Group 1] Quick Notes – Corporate &amp; Other Laws</b>
-<b>Sec 118 – Minutes</b>
-• Minutes are kept for general meetings, Board meetings, committee meetings and resolutions passed by postal ballot.
-• Time limit: within 30 days of the conclusion of the meeting.
-• Minutes kept as per Sec 118 are evidence of the proceedings recorded in them.
-• ⚠️ Watch out: the chairman may leave out matter that is defamatory, irrelevant or harmful to the company's interests.
-• 📖 Companies Act, 2013 – Sec 118
+<b>[Group 1] Quick Notes – Taxation – GST</b>
+<b>Sec 27 – Casual taxable person</b>
+• Who: a person who occasionally supplies in a State where he has no fixed place of business.
+• Apply at least 5 days before starting business.
+• No threshold limit – registration is compulsory (Sec 24).
+• Validity: period applied for or 90 days, whichever is earlier; one extension of up to 90 days.
+• ⚠️ Watch out: the estimated tax is deposited in advance, and composition is not allowed.
+• 📖 CGST Act, 2017 – Sec 24 and 27
 
-<b>[Group 2] Quick Notes – Strategic Management</b>
-<b>Value chain – primary activity</b>
-• Primary (5): inbound logistics, operations, outbound logistics, marketing and sales, service.
-• Support (4): procurement, technology development, human resource management, firm infrastructure.
-• Support activities help all the primary activities.
-• ⚠️ Watch out: receiving and storing inputs = inbound logistics; buying them = procurement.
-• 📖 ICAI Study Material – Strategic Analysis: Internal Environment
+<b>[Group 2] Quick Notes – Auditing &amp; Ethics</b>
+<b>SA 530 – Stratification</b>
+• Purpose: reduce variability within each group, so that a smaller sample is enough.
+• Common basis: monetary value – more effort on large balances.
+• Can also be by risk, such as age of debtors.
+• ⚠️ Watch out: project the misstatement for each stratum separately, then add them.
+• 📖 SA 530 – Audit Sampling
 =====
-<b>📅 Sat 2 Jan – CA Inter MCQs – Day 47 | Group 1</b>
+<b>📅 Sat 9 Jan – CA Inter MCQs – Day 53 | Group 1</b>
 
-<b>Q1 · Advanced Accounting</b> – AS 22 – Deferred tax liability
-Accounting income is ₹10 lakh and taxable income is ₹8 lakh, only due to a timing difference in depreciation. Tax rate is 30%. AS 22 requires:
-A) Deferred tax asset of ₹60,000
-B) Deferred tax liability of ₹2,00,000
-C) Deferred tax liability of ₹60,000
-D) No deferred tax
-✔ <b>Answer: C) Deferred tax liability of ₹60,000</b>
-Why: Less tax is paid now and more will be paid later, so DTL = (10 − 8) lakh × 30% = ₹60,000.
+<b>Q1 · Advanced Accounting</b> – AS 19 – Sale and leaseback
+A sale and leaseback results in a FINANCE lease. The excess of sale proceeds over the carrying amount is:
+A) Credited to P&amp;L at once
+B) Taken to capital reserve
+C) Deferred and amortised over the lease term
+D) Ignored
+✔ <b>Answer: C) Deferred and amortised over the lease term</b>
+Why: AS 19: the profit is deferred and amortised over the lease term in proportion to the depreciation of the leased asset.
 
-<b>Q2 · Corporate &amp; Other Laws</b> – Sec 118 – Minutes
-Minutes of a general meeting must be prepared, signed and kept in the minutes book within:
-A) 30 days of the meeting
-B) 15 days of the meeting
-C) 60 days of the meeting
-D) 7 days of the meeting
-✔ <b>Answer: A) 30 days of the meeting</b>
-Why: Sec 118(1): minutes of every general meeting, Board meeting and committee meeting must be kept within 30 days of the conclusion of the meeting.
+<b>Q2 · Corporate &amp; Other Laws</b> – FEMA – Person resident in India
+Under FEMA, an individual is generally a person resident in India if, in the PRECEDING financial year, he resided in India for more than:
+A) 182 days
+B) 60 days
+C) 120 days
+D) 365 days
+✔ <b>Answer: A) 182 days</b>
+Why: Sec 2(v) of FEMA: residing in India for more than 182 days during the course of the preceding financial year, with exceptions based on purpose.
 
-<b>Q3 · Taxation – Income Tax</b> – Sec 80CCD(1B) – NPS
-Under the old regime, the additional deduction u/s 80CCD(1B) for an individual's own contribution to NPS is up to:
-A) ₹1,50,000
-B) ₹25,000
-C) ₹1,00,000
-D) ₹50,000
-✔ <b>Answer: D) ₹50,000</b>
-Why: Sec 80CCD(1B): up to ₹50,000, over and above the ₹1,50,000 limit of Sec 80CCE.
+<b>Q3 · Taxation – Income Tax</b> – Residential status – HUF
+An HUF is non-resident in India only if the control and management of its affairs is situated:
+A) Partly outside India
+B) Wholly outside India
+C) Wholly in India
+D) At the Karta's birthplace
+✔ <b>Answer: B) Wholly outside India</b>
+Why: Sec 6(2): an HUF is resident if control and management is wholly or partly in India. It is non-resident only if it is wholly outside.
 
-<b>Q4 · Taxation – GST</b> – Sec 44 – Annual return
-The GST annual return (GSTR-9) for a financial year is due by:
-A) 30 September following the end of that year
-B) 31 December following the end of that year
-C) 30 November following the end of that year
-D) 31 March of the same year
-✔ <b>Answer: B) 31 December following the end of that year</b>
-Why: Sec 44 read with Rule 80: on or before 31 December following the end of the financial year.
+<b>Q4 · Taxation – GST</b> – Sec 27 – Casual taxable person
+The registration of a casual taxable person is valid for the period stated in the application or how many days from the effective date, whichever is earlier?
+A) 30 days
+B) 180 days
+C) 60 days
+D) 90 days
+✔ <b>Answer: D) 90 days</b>
+Why: Sec 27(1): the period in the application or 90 days, whichever is earlier. It can be extended by up to 90 more days.
 
-🧠 <b>Remember:</b> Accounts: Accounting income above taxable income (timing) → DTL | Law: Minutes – within 30 days of the meeting | Income Tax: 80CCD(1B) – extra ₹50,000 for NPS (old regime) | GST: GSTR-9 – 31 December
-
+🧠 <b>Remember:</b> Accounts: Leaseback as finance lease – defer the profit | Law: FEMA – more than 182 days in the preceding year | Income Tax: HUF – non-resident only if control is wholly outside | GST: Casual taxable person – 90 days
 =====
-<b>📅 Sat 2 Jan – CA Inter MCQs – Day 47 | Group 2</b>
+<b>📅 Sat 9 Jan – CA Inter MCQs – Day 53 | Group 2</b>
 
-<b>Q1 · Cost &amp; Management Accounting</b> – Material usage variance
-Standard quantity for actual output 1,000 kg; actual quantity 1,100 kg; standard price ₹10 per kg. Material usage variance:
-A) ₹1,000 (F)
-B) ₹1,000 (A)
-C) ₹11,000 (A)
-D) ₹10,000 (A)
-✔ <b>Answer: B) ₹1,000 (A)</b>
-Why: MUV = (SQ − AQ) × SP = (1,000 − 1,100) × 10 = ₹1,000 Adverse.
+<b>Q1 · Cost &amp; Management Accounting</b> – Margin of safety – Profit
+Sales are ₹8,00,000, margin of safety is 25% of sales and the P/V ratio is 30%. Profit is:
+A) ₹60,000
+B) ₹2,00,000
+C) ₹2,40,000
+D) ₹1,80,000
+✔ <b>Answer: A) ₹60,000</b>
+Why: Profit = Margin of safety × P/V ratio = (8,00,000 × 25%) × 30% = ₹60,000.
 
-<b>Q2 · Auditing &amp; Ethics</b> – SA 530 – Sampling risk
-The risk that the auditor's conclusion from a sample may differ from the conclusion if the whole population were tested is:
-A) Non-sampling risk
-B) Inherent risk
-C) Control risk
-D) Sampling risk
-✔ <b>Answer: D) Sampling risk</b>
-Why: SA 530: sampling risk arises because only a part of the population is tested. A larger sample reduces it.
+<b>Q2 · Auditing &amp; Ethics</b> – SA 530 – Stratification
+Dividing a population into sub-groups with similar characteristics, such as debtors by balance size, is called:
+A) Projection
+B) Tolerable misstatement
+C) Stratification
+D) Haphazard selection
+✔ <b>Answer: C) Stratification</b>
+Why: SA 530: stratification reduces the variability within each group, so the sample can be smaller without more sampling risk.
 
-<b>Q3 · Financial Management</b> – Perpetuity – Present value
-An investment pays ₹10,000 every year forever, starting one year from now. At a discount rate of 8%, its present value is:
-A) ₹1,25,000
-B) ₹80,000
-C) ₹1,08,000
-D) ₹12,500
-✔ <b>Answer: A) ₹1,25,000</b>
-Why: PV of a perpetuity = Annual cash flow ÷ r = 10,000 ÷ 0.08 = ₹1,25,000.
+<b>Q3 · Financial Management</b> – Rule of 72 – Doubling period
+By the Rule of 72, money invested at 12% per annum compound interest doubles in about:
+A) 8.33 years
+B) 6 years
+C) 12 years
+D) 7.2 years
+✔ <b>Answer: B) 6 years</b>
+Why: Doubling period ≈ 72 ÷ Rate = 72 ÷ 12 = 6 years.
 
-<b>Q4 · Strategic Management</b> – Value chain – primary activity
-In Porter's value chain, which of these is a PRIMARY activity?
-A) Procurement
-B) Human resource management
-C) After-sales service
-D) Technology development
-✔ <b>Answer: C) After-sales service</b>
-Why: Primary: inbound logistics, operations, outbound logistics, marketing and sales, and service. The other three options are support activities.
+<b>Q4 · Strategic Management</b> – Hourglass structure
+An organisation structure with a very thin middle management layer, helped by IT, is the:
+A) Matrix structure
+B) Divisional structure
+C) Functional structure
+D) Hourglass structure
+✔ <b>Answer: D) Hourglass structure</b>
+Why: In an hourglass structure, technology does much of the work of middle managers, so that layer shrinks. Costs fall and decisions are faster.
 
-🧠 <b>Remember:</b> Costing: Material usage variance = (SQ − AQ) × SP | Audit: Larger sample → lower sampling risk | FM: PV of a perpetuity = Cash flow ÷ r | SM: Service is a primary activity; procurement is support
-
+🧠 <b>Remember:</b> Costing: Profit = Margin of safety × P/V ratio | Audit: Stratification = similar items in one group | FM: Doubling period ≈ 72 ÷ rate | SM: Hourglass = thin middle management
 =====
-<b>📅 Sat 2 Jan – CMA Inter 9 AM Concept of the Day</b>
+<b>📅 Sat 9 Jan – CMA Inter 9 AM Concept of the Day</b>
 
 <b>[Group 1]</b>
-📜 <b>Section of the Day – P5 Business Laws</b>
-<b>NI Act Sec 138 – Cheque bounce timeline</b>
-• Cheque must be presented within its validity (3 months).
-• Payee sends a written notice within 30 days of getting the dishonour information.
-• Drawer gets 15 days from receipt of the notice to pay.
-• If he does not pay, the complaint is filed within one month.
-• ⚠️ The cheque must be for a legally enforceable debt – a gift cheque is not covered.
+🧠 <b>Concept of the Day – P7A Direct Taxation</b>
+<b>Transactions not treated as a transfer</b>
+• Gift, will or irrevocable trust – by an individual or HUF
+• Distribution of assets on partition of an HUF
+• Transfer between a holding company and its wholly owned Indian subsidiary (conditions apply)
+• Conversion of debentures or bonds into shares of the same company
+• ⚠️ Later, the cost to the previous owner is used in cases such as gift, will and partition.
 
 💪 <i>Small daily practice = big result in the exam!</i>
 
 <b>[Group 2]</b>
-🧠 <b>Concept of the Day – P9A Operations Management</b>
-<b>Seven basic quality tools</b>
-• Check sheet and histogram – collect and picture the data
-• Pareto chart – find the vital few causes
-• Cause-and-effect (fishbone) diagram – list the possible causes
-• Scatter diagram – relation between two variables
-• Control chart – is the process under control?
-• Flow chart – see the steps of the process
+🧠 <b>Concept of the Day – P11B Business Data Analytics</b>
+<b>Mean, median or mode?</b>
+• Mean – uses every value; best when there are no extreme values
+• Median – middle value; best for salaries, house prices and other uneven data
+• Mode – most common value; best for sizes, brands and other categories
+• ⚠️ Arrange the data in order before finding the median.
 
 💪 <i>Small daily practice = big result in the exam!</i>
 =====
-<b>📅 Sat 2 Jan – CMA Inter study + tip</b>
+<b>📅 Sat 9 Jan – CMA Inter study + tip</b>
 
 <b>[Group 1]</b>
-📚 <b>Quick Notes – P5 Business Laws</b>
+📚 <b>Quick Notes – P7B Indirect Taxation</b>
 
-<b>Agreement without consideration – when is it valid?</b>
-• Natural love and affection – near relatives, in writing and registered (Sec 25(1))
-• Promise to pay for a past voluntary service (Sec 25(2))
-• Written and signed promise to pay a time-barred debt (Sec 25(3))
-• Completed gifts; creation of agency (Sec 185)
-• ⚠️ Otherwise the rule is: no consideration, no contract.
-• 📖 Indian Contract Act, 1872 – Sec 25
+<b>Job work – the time limits</b>
+• Inputs: back within 1 year of being sent out
+• Capital goods: back within 3 years
+• Moulds, dies, jigs, fixtures and tools: no time limit
+• Goods can also be supplied directly from the job worker's place, subject to conditions
+• ⚠️ Late? It is deemed a supply on the day the goods were sent out.
+• 📖 CGST Act, 2017 – Sec 143 and 19
 
-🔗 Linked to today's MCQ: <i>Agreement without consideration</i>
+🔗 Linked to today's MCQ: <i>Job work – time to return inputs</i>
 💪 <i>Every concept you learn adds value – just like a CMA adds value to every business.</i>
 
-💡 <b>Fun Fact – The one-person company is a 2013 idea in India</b>
+💡 <b>Fun Fact – Tax returns with friendly names</b>
 
-The J.J. Irani Committee (2005) suggested a company with a single member. It became law through the Companies Act, 2013. Earlier, even a private company needed two members.
-📌 <b>Link to your syllabus:</b> Companies Act – One Person Company (P5).
+Two common income tax return forms have Indian names – ITR-1 is called SAHAJ (easy) and ITR-4 is called SUGAM (also meaning easy to do).
+📌 <b>Link to your syllabus:</b> Filing of return of income (P7A).
 
-<i>Source: Companies Act, 2013 – Sec 2(62)</i>
+<i>Source: Income Tax Department – ITR forms</i>
 💪 <i>Small daily practice = big result in the exam!</i>
 
 <b>[Group 2]</b>
-📚 <b>Quick Notes – P9A Operations Management</b>
+📚 <b>Quick Notes – P11A Financial Management</b>
 
-<b>Exponential smoothing</b>
-• New forecast = Old forecast + α (Actual − Old forecast)
-• Here: 100 + 0.2 × (120 − 100) = 104 units
-• Same result: 0.2 × 120 + 0.8 × 100 = 24 + 80 = 104
-• High α → reacts fast to change; low α → smoother forecast.
-• ⚠️ α always lies between 0 and 1.
-• 📖 CMA Inter P9A – Demand forecasting
+<b>Economic Value Added</b>
+• EVA = NOPAT − (Capital employed × WACC)
+• NOPAT = EBIT × (1 − tax rate)
+• Here: 5,00,000 − 30,00,000 × 12% = ₹1,40,000
+• Positive EVA: the company earns more than its cost of capital
+• ⚠️ Accounting profit leaves out the cost of equity; EVA includes it.
+• 📖 CMA Inter P11A – Value measures
 
-🔗 Linked to today's MCQ: <i>Exponential smoothing</i>
+🔗 Linked to today's MCQ: <i>Economic Value Added (EVA)</i>
 💪 <i>Every concept you learn adds value – just like a CMA adds value to every business.</i>
 
-💡 <b>Fun Fact – Nine boxes made for one company</b>
+💡 <b>Fun Fact – A map that found the cause of a disease</b>
 
-The nine-cell matrix was developed around 1970 by McKinsey for General Electric, which had to compare a large number of its own businesses.
-📌 <b>Link to your syllabus:</b> Portfolio analysis (P9B).
+In 1854, Dr. John Snow marked cholera deaths on a map of London. The marks gathered around one water pump in Broad Street, which pointed to the water as the source.
+📌 <b>Link to your syllabus:</b> Data visualisation (P11B).
 
-<i>Source: CMA Inter P9B – Portfolio analysis</i>
+<i>Source: John Snow – On the Mode of Communication of Cholera (1855)</i>
 💪 <i>Small daily practice = big result in the exam!</i>
 =====
-<b>📅 Sat 2 Jan – CMA Inter MCQs – Day 44 | Group 1</b>
+<b>📅 Sat 9 Jan – CMA Inter MCQs – Day 50 | Group 1</b>
 
-<b>Q1 · Business Laws &amp; Ethics (P5)</b> – Agreement without consideration
-A father promises ₹50,000 to his son out of natural love and affection, without consideration. This is valid only if it is:
-A) Made orally before a witness
-B) In writing and registered
-C) Approved by a court
-D) Made on stamp paper only
-✔ <b>Answer: B) In writing and registered</b>
-Why: Sec 25(1): such an agreement is valid if it is in writing, registered, and made out of natural love and affection between near relatives.
+<b>Q1 · Direct Taxation (P7A)</b> – Gift of a capital asset – not a transfer
+Mr. K gifts his land to his son. For Mr. K, the capital gain on this gift is:
+A) Nil, as a gift by an individual is not a transfer
+B) Market value less cost
+C) Taxed at a special rate
+D) Taxed as business income
+✔ <b>Answer: A) Nil, as a gift by an individual is not a transfer</b>
+Why: A gift of a capital asset by an individual is specifically kept out of 'transfer', so no capital gain arises for him.
 
-<b>Q2 · Business Laws &amp; Ethics (P5)</b> – Sale by sample and description
-Goods are sold by sample as well as by description. The goods must match:
-A) The sample only
-B) The description only
-C) Either of the two
-D) Both the sample and the description
-✔ <b>Answer: D) Both the sample and the description</b>
-Why: Sec 15 of the Sale of Goods Act: in such a sale, it is not enough that the goods match the sample if they do not also match the description.
+<b>Q2 · Direct Taxation (P7A)</b> – Advance tax – senior citizen
+A resident aged 67 has only pension and bank interest, and no business income. For advance tax, he:
+A) Must pay it in 4 instalments
+B) Must pay it in 1 instalment by 15 March
+C) Need not pay advance tax
+D) Must pay only on the pension
+✔ <b>Answer: C) Need not pay advance tax</b>
+Why: A resident senior citizen (60 or more) with no income from business or profession is not liable to pay advance tax.
 
-<b>Q3 · Business Laws &amp; Ethics (P5)</b> – Sans recourse endorsement
-An endorser writes 'sans recourse' with his signature on a bill. The effect is that:
-A) He is not liable if the bill is dishonoured
-B) The bill cannot be transferred further
-C) The bill becomes invalid
-D) He becomes the acceptor
-✔ <b>Answer: A) He is not liable if the bill is dishonoured</b>
-Why: Sec 52 of the NI Act: by express words, an endorser can exclude his own liability on the instrument.
+<b>Q3 · Indirect Taxation (P7B)</b> – Customs – rate date for exports
+For goods entered for export with a shipping bill, the rate of export duty is the rate in force on the date of:
+A) The purchase order
+B) Receipt of payment from abroad
+C) Arrival of the goods in the foreign country
+D) The order permitting clearance and loading of the goods
+✔ <b>Answer: D) The order permitting clearance and loading of the goods</b>
+Why: Sec 16 of the Customs Act: the date on which the proper officer permits clearance and loading (let export order).
 
-<b>Q4 · Business Laws &amp; Ethics (P5)</b> – Private company – maximum members
-The maximum number of members in a private company (other than an OPC) is:
-A) 50
-B) 100
-C) 200
-D) No limit
-✔ <b>Answer: C) 200</b>
-Why: Sec 2(68) of the Companies Act, 2013 limits members to 200, not counting present employees, and past employees who became members while employed.
+<b>Q4 · Indirect Taxation (P7B)</b> – Job work – time to return inputs
+Inputs are sent to a job worker without payment of GST. They must be brought back or supplied from there within:
+A) 3 years
+B) 1 year
+C) 6 months
+D) 180 days
+✔ <b>Answer: B) 1 year</b>
+Why: Sec 143 of the CGST Act: inputs – 1 year; capital goods – 3 years (other than moulds, dies, jigs, fixtures and tools).
 
-🧠 <b>Remember:</b> Laws: Love and affection – in writing + registered (Sec 25) | Laws: Sample + description – goods must match both | Laws: Sans recourse = endorser is not liable | Laws: Private company – maximum 200 members
-
+🧠 <b>Remember:</b> DT: Gift by an individual – no capital gain for him | DT: Senior citizen with no business – no advance tax | IDT: Export duty rate – date of let export order | IDT: Job work – inputs 1 year, capital goods 3 years
 =====
-<b>📅 Sat 2 Jan – CMA Inter MCQs – Day 44 | Group 2</b>
+<b>📅 Sat 9 Jan – CMA Inter MCQs – Day 50 | Group 2</b>
 
-<b>Q1 · Operations Management (P9A)</b> – Johnson's rule
-Johnson's rule is used to:
-A) Find the economic order quantity
-B) Locate a new plant
-C) Measure worker fatigue
-D) Sequence jobs on two machines in the least total time
-✔ <b>Answer: D) Sequence jobs on two machines in the least total time</b>
-Why: Johnson's rule gives the order of n jobs on two machines that keeps the total elapsed time to the minimum.
+<b>Q1 · Financial Management (P11A)</b> – Economic Value Added (EVA)
+NOPAT is ₹5,00,000, capital employed is ₹30,00,000 and WACC is 12%. Economic Value Added is:
+A) ₹3,60,000
+B) ₹1,40,000
+C) ₹5,00,000
+D) ₹4,40,000
+✔ <b>Answer: B) ₹1,40,000</b>
+Why: EVA = NOPAT − (Capital employed × WACC) = 5,00,000 − 3,60,000 = ₹1,40,000.
 
-<b>Q2 · Operations Management (P9A)</b> – Exponential smoothing
-Last forecast was 100 units, actual demand was 120 units and α = 0.2. The new forecast is:
-A) 120 units
-B) 104 units
-C) 116 units
-D) 110 units
-✔ <b>Answer: B) 104 units</b>
-Why: New forecast = Old forecast + α (Actual − Old forecast) = 100 + 0.2 × 20 = 104 units.
+<b>Q2 · Financial Management (P11A)</b> – Trading on equity
+Trading on equity is favourable to equity shareholders when:
+A) Return on investment is less than the cost of debt
+B) The company has no debt
+C) Return on investment is more than the cost of debt
+D) The tax rate is zero
+✔ <b>Answer: C) Return on investment is more than the cost of debt</b>
+Why: If borrowed money earns more than its interest cost, the extra goes to equity shareholders and EPS rises.
 
-<b>Q3 · Strategic Management (P9B)</b> – Lewin's change model
-The correct order of the stages in Kurt Lewin's model of change is:
-A) Changing → Unfreezing → Refreezing
-B) Refreezing → Changing → Unfreezing
-C) Unfreezing → Changing → Refreezing
-D) Unfreezing → Refreezing → Changing
-✔ <b>Answer: C) Unfreezing → Changing → Refreezing</b>
-Why: First prepare people for change (unfreeze), then bring the change, and then make it permanent (refreeze).
+<b>Q3 · Business Data Analytics (P11B)</b> – Outlier – effect on averages
+Five salaries are ₹20,000, ₹22,000, ₹23,000, ₹25,000 and ₹5,00,000. Which measure best shows the typical salary?
+A) Mean
+B) Range
+C) Standard deviation
+D) Median
+✔ <b>Answer: D) Median</b>
+Why: The median is ₹23,000. The mean is ₹1,18,000, because it is pulled up by one extreme value.
 
-<b>Q4 · Strategic Management (P9B)</b> – GE matrix
-The two dimensions of the GE nine-cell matrix are:
-A) Industry attractiveness and business strength
-B) Market growth and market share
-C) Product and market
-D) Cost and differentiation
-✔ <b>Answer: A) Industry attractiveness and business strength</b>
-Why: The GE matrix places each business by industry attractiveness and business strength (competitive position), in nine cells.
+<b>Q4 · Business Data Analytics (P11B)</b> – Overfitting
+A model works very well on the training data but poorly on new data. This problem is called:
+A) Overfitting
+B) Underfitting
+C) Data cleaning
+D) Clustering
+✔ <b>Answer: A) Overfitting</b>
+Why: An overfitted model has learnt the noise of the training data, so it fails on data it has not seen.
 
-🧠 <b>Remember:</b> OM: Johnson's rule – n jobs on 2 machines, least total time | OM: New forecast = Old + α (Actual − Old) | SM: Lewin – Unfreeze, Change, Refreeze | SM: GE matrix – attractiveness and business strength
-
+🧠 <b>Remember:</b> FM: EVA = NOPAT − Capital × WACC | FM: Trading on equity helps when ROI is above the cost of debt | BDA: Extreme values → use the median | BDA: Overfitting – good on old data, poor on new
