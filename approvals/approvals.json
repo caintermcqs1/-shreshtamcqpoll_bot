@@ -1,6 +1,6 @@
 {
  "_how": "Add a request with status \"new\" -> workflow 18 posts it to the MCQ'S poll group with Approve/Reject buttons. Decisions are written back here (status approved/rejected, decided_by, decided_at, comments).",
- "update_offset": 780404100,
+ "update_offset": 780404104,
  "items": [
   {
    "id": "cma-mcq-changes-16nov",
@@ -110,6 +110,46 @@
    "name": "🍭 ୨୧ ابتهال ୨୧",
    "username": "@srushti_002",
    "id": 1658130302,
+   "verdict": "Spam / Banned",
+   "why": "Arabic-script name/bio, decorated name",
+   "source": "Joined with invite link https://t.me/+xCfQCNhr... (link made by CA Ram Harsha Inavolu @ramharshaca)"
+  },
+  {
+   "at": "31 Dec 10:02 PM",
+   "group": "CA Inter",
+   "name": "🌷 ೀ تقى ೀ",
+   "username": "@sara_485",
+   "id": 7018671230,
+   "verdict": "Spam / Banned",
+   "why": "Arabic-script name/bio, decorated name",
+   "source": "Joined with invite link https://t.me/+xCfQCNhr... (link made by CA Ram Harsha Inavolu @ramharshaca)"
+  },
+  {
+   "at": "31 Dec 10:02 PM",
+   "group": "CA Inter",
+   "name": "🍬 𓇼 جميلة 𓇼",
+   "username": "@dalia_372",
+   "id": 8190872040,
+   "verdict": "Spam / Banned",
+   "why": "Arabic-script name/bio, decorated name",
+   "source": "Joined with invite link https://t.me/+xCfQCNhr... (link made by CA Ram Harsha Inavolu @ramharshaca)"
+  },
+  {
+   "at": "31 Dec 10:02 PM",
+   "group": "CA Inter",
+   "name": "💞 ღ علياء ღ",
+   "username": "@alia_339",
+   "id": 9003184274,
+   "verdict": "Spam / Banned",
+   "why": "Arabic-script name/bio, decorated name",
+   "source": "Joined with invite link https://t.me/+xCfQCNhr... (link made by CA Ram Harsha Inavolu @ramharshaca)"
+  },
+  {
+   "at": "31 Dec 10:02 PM",
+   "group": "CA Inter",
+   "name": "🍡 ❦ تريزا ❦",
+   "username": "@huda_583",
+   "id": 7704667050,
    "verdict": "Spam / Banned",
    "why": "Arabic-script name/bio, decorated name",
    "source": "Joined with invite link https://t.me/+xCfQCNhr... (link made by CA Ram Harsha Inavolu @ramharshaca)"
