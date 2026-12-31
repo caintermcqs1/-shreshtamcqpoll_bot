@@ -547,13 +547,13 @@ def do_sync(d):
 #   normal student -> nothing.
 import re as _re
 RTL = _re.compile(r"[\u0590-\u08FF\uFB1D-\uFDFF\uFE70-\uFEFF]")           # Arabic / Hebrew / Persian script
-DECOR = _re.compile("[❁✧✦✩✰✿❀❥❦♡꒰꒱ꕤ୨୧𐙚𓆩𓆪𓍯₊˚ᰔ⋆༺༻꧁꧂ʚɞ⊹☁︎♥❣]")
+DECOR = _re.compile("[◈•ღ𓇼𓂃ೀ﹙﹚『』✿❁✧✦✩✰✿❀❥❦♡꒰꒱ꕤ୨୧𐙚𓆩𓆪𓍯₊˚ᰔ⋆༺༻꧁꧂ʚɞ⊹☁︎♥❣]")
 FOREIGN = _re.compile(r"[\u0400-\u04FF\u0E00-\u0E7F\u1000-\u109F\u3040-\u30FF\u4E00-\u9FFF\uAC00-\uD7AF]")  # Cyrillic, Thai, Burmese, CJK, Korean
 LETTER = _re.compile(r"[A-Za-z\u0900-\u0DFF]")                                  # Latin or Indian scripts
 SPAM_BIO = _re.compile(r"onlyfans|\bescort|\bsex|\bnude|18\+|\bdating\b|\bmy dm\b|\bdm me\b|\bdm is open|"
                        r"\bearn\b|\bearning|\bincome\b|\binvestment|\bcrypto|\bforex\b|\bbitcoin|\busdt\b|\bcasino|\bbetting\b|\bloan\b|\bwhatsapp", _re.I)
 LINK_BIO = _re.compile(r"t\.me/|https?://|www\.", _re.I)
-SPAM_USER = _re.compile(r"vip\d|_x\d|bot$", _re.I)
+SPAM_USER = _re.compile(r"vip\d|_x\d|bot$|^[a-z]+_\d{3}$")   # raid accounts: maya_vip30, sara_x80, averyabraham_269
 
 
 def screen(user, bio):
