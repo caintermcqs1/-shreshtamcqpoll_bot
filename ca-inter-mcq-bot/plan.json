@@ -7362,5 +7362,869 @@
    }
   ],
   "remember": "Costing: Material usage variance = (SQ − AQ) × SP | Audit: Larger sample → lower sampling risk | FM: PV of a perpetuity = Cash flow ÷ r | SM: Service is a primary activity; procurement is support"
+ },
+ {
+  "day": 48,
+  "group": "Group 1",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Advanced Accounting",
+    "topic": "AS 24 – Discontinuing operations",
+    "q": "Under AS 24, the initial disclosure event for a discontinuing operation is the binding sale agreement for substantially all its assets, or the Board's approval AND announcement of a detailed formal plan, whichever is:",
+    "o": [
+     "Later",
+     "Approved by the auditor",
+     "Earlier",
+     "Closer to the year-end"
+    ],
+    "ans": 2,
+    "why": "AS 24: disclosure starts from the earlier of the two – a binding sale agreement, or a detailed formal plan that is both approved and announced.",
+    "trap": "Board approval alone is not enough – the plan must also be announced.",
+    "source": "AS 24 – Discontinuing Operations",
+    "exp": "AS 24: disclosure starts from the earlier of the two – a binding sale agreement, or a detailed formal plan that is both approved and announced."
+   },
+   {
+    "subject": "Corporate & Other Laws",
+    "topic": "Sec 128 – Books of account",
+    "q": "A company must preserve its books of account, with the relevant vouchers, for a period of not less than:",
+    "o": [
+     "5 financial years",
+     "10 financial years",
+     "6 financial years",
+     "8 financial years"
+    ],
+    "ans": 3,
+    "why": "Sec 128(5): books are kept in good order for at least 8 financial years immediately before the current year (or all years, if the company is newer).",
+    "trap": "If an investigation is ordered, the Central Government may direct a longer period.",
+    "source": "Companies Act, 2013 – Sec 128(5)",
+    "exp": "Sec 128(5): books are kept in good order for at least 8 financial years immediately before the current year (or all years, if the company is newer)."
+   },
+   {
+    "subject": "Taxation – Income Tax",
+    "topic": "House property – Municipal taxes",
+    "q": "Municipal taxes on a let-out house are deducted from the gross annual value only when they are:",
+    "o": [
+     "Due for the year, even if unpaid",
+     "Paid by the owner during the previous year",
+     "Paid by the tenant",
+     "Paid before the date of filing the return"
+    ],
+    "ans": 1,
+    "why": "Proviso to Sec 23(1): only taxes borne by the owner and actually paid during the previous year are deducted.",
+    "trap": "Arrears of earlier years paid this year are also deductible this year.",
+    "source": "Income-tax Act – Sec 23(1), A.Y. 2026-27",
+    "exp": "Proviso to Sec 23(1): only taxes borne by the owner and actually paid during the previous year are deducted."
+   },
+   {
+    "subject": "Taxation – GST",
+    "topic": "Sec 36 – Retention of accounts",
+    "q": "A registered person must keep GST accounts and records until the expiry of how many months from the due date of the annual return for that year?",
+    "o": [
+     "72 months",
+     "60 months",
+     "36 months",
+     "96 months"
+    ],
+    "ans": 0,
+    "why": "Sec 36 of the CGST Act: 72 months (6 years) from the due date of furnishing the annual return for that year.",
+    "trap": "The period is counted from the due date of the annual return, not from the end of the year.",
+    "source": "CGST Act, 2017 – Sec 36",
+    "exp": "Sec 36 of the CGST Act: 72 months (6 years) from the due date of furnishing the annual return for that year."
+   }
+  ],
+  "remember": "Accounts: AS 24 – earlier of binding sale or announced plan | Law: Books of account – 8 financial years | Income Tax: Municipal tax – only if paid by the owner | GST: Records – 72 months from the annual return due date"
+ },
+ {
+  "day": 48,
+  "group": "Group 2",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Cost & Management Accounting",
+    "topic": "Marginal costing – sales for desired profit",
+    "q": "Fixed cost is ₹3,00,000 and the P/V ratio is 40%. Sales needed to earn a profit of ₹1,00,000:",
+    "o": [
+     "₹7,50,000",
+     "₹2,50,000",
+     "₹4,00,000",
+     "₹10,00,000"
+    ],
+    "ans": 3,
+    "why": "Required sales = (Fixed cost + Desired profit) ÷ P/V ratio = (3,00,000 + 1,00,000) ÷ 40% = ₹10,00,000.",
+    "trap": "₹7,50,000 is only the break-even sales – the desired profit is left out.",
+    "source": "Marginal costing – CVP analysis",
+    "exp": "Required sales = (Fixed cost + Desired profit) ÷ P/V ratio = (3,00,000 + 1,00,000) ÷ 40% = ₹10,00,000."
+   },
+   {
+    "subject": "Auditing & Ethics",
+    "topic": "SA 260 – Communication with TCWG",
+    "q": "As per SA 260, significant difficulties faced during the audit are communicated to:",
+    "o": [
+     "The Registrar of Companies",
+     "Those charged with governance",
+     "The bankers of the company",
+     "All the shareholders by post"
+    ],
+    "ans": 1,
+    "why": "SA 260 requires the auditor to communicate significant findings, including significant difficulties during the audit, to those charged with governance.",
+    "trap": "Management runs the entity; TCWG oversee its direction. They are not always the same people.",
+    "source": "SA 260 – Communication with Those Charged with Governance",
+    "exp": "SA 260 requires the auditor to communicate significant findings, including significant difficulties during the audit, to those charged with governance."
+   },
+   {
+    "subject": "Financial Management",
+    "topic": "Cost of redeemable preference shares",
+    "q": "10% preference shares of ₹100 are issued at ₹95 and redeemable after 5 years at ₹105. Using the approximation formula, their cost is:",
+    "o": [
+     "10%",
+     "10.53%",
+     "12%",
+     "11%"
+    ],
+    "ans": 2,
+    "why": "Kp = [10 + (105 − 95) ÷ 5] ÷ [(105 + 95) ÷ 2] = 12 ÷ 100 = 12%.",
+    "trap": "No tax adjustment – preference dividend is paid out of after-tax profit.",
+    "source": "Cost of capital – Preference shares",
+    "exp": "Kp = [10 + (105 − 95) ÷ 5] ÷ [(105 + 95) ÷ 2] = 12 ÷ 100 = 12%."
+   },
+   {
+    "subject": "Strategic Management",
+    "topic": "Horizontal integration",
+    "q": "A cement company takes over another cement company that sells in the same market. This is:",
+    "o": [
+     "Horizontal integration",
+     "Forward integration",
+     "Backward integration",
+     "Conglomerate diversification"
+    ],
+    "ans": 0,
+    "why": "Joining with a firm at the same stage of the same industry is horizontal integration. It adds market share and scale.",
+    "trap": "Taking over a limestone mine would be backward; taking over a dealer would be forward.",
+    "source": "Strategic choices – Integration",
+    "exp": "Joining with a firm at the same stage of the same industry is horizontal integration. It adds market share and scale."
+   }
+  ],
+  "remember": "Costing: Sales for profit = (Fixed cost + Profit) ÷ P/V ratio | Audit: SA 260 – communicate with TCWG | FM: Redeemable Kp – spread the discount and premium, no tax | SM: Same industry, same stage = horizontal integration"
+ },
+ {
+  "day": 49,
+  "group": "Group 1",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Advanced Accounting",
+    "topic": "AS 27 – Jointly controlled entity",
+    "q": "In consolidated financial statements, a venturer reports its interest in a jointly controlled entity under AS 27 by:",
+    "o": [
+     "Full consolidation with minority interest",
+     "Proportionate consolidation",
+     "Equity method",
+     "Showing it only at cost"
+    ],
+    "ans": 1,
+    "why": "AS 27: in the consolidated statements, the venturer uses proportionate consolidation – its share of each asset, liability, income and expense.",
+    "trap": "The equity method is for associates (AS 23), not for jointly controlled entities under AS 27.",
+    "source": "AS 27 – Interests in Joint Ventures",
+    "exp": "AS 27: in the consolidated statements, the venturer uses proportionate consolidation – its share of each asset, liability, income and expense."
+   },
+   {
+    "subject": "Corporate & Other Laws",
+    "topic": "Sec 77 – Registration of charge",
+    "q": "A company creates a charge on its building in favour of a bank. In the normal course, it must be registered with the Registrar within:",
+    "o": [
+     "30 days of its creation",
+     "15 days of its creation",
+     "90 days of its creation",
+     "180 days of its creation"
+    ],
+    "ans": 0,
+    "why": "Sec 77(1): particulars of the charge are filed with the Registrar within 30 days of its creation. Delay needs additional fees.",
+    "trap": "An unregistered charge is not recognised by the liquidator, but the debt itself remains payable.",
+    "source": "Companies Act, 2013 – Sec 77",
+    "exp": "Sec 77(1): particulars of the charge are filed with the Registrar within 30 days of its creation. Delay needs additional fees."
+   },
+   {
+    "subject": "Taxation – Income Tax",
+    "topic": "Sec 80E – Education loan",
+    "q": "Under the old regime, deduction u/s 80E for a loan taken for higher education is allowed for:",
+    "o": [
+     "Principal and interest up to ₹1,50,000",
+     "Interest only, up to ₹50,000",
+     "Interest only, without any upper limit",
+     "Principal only"
+    ],
+    "ans": 2,
+    "why": "Sec 80E: the whole interest paid in the year is deductible, for the first year of payment and the next 7 years.",
+    "trap": "The loan must be from a financial institution or approved charitable institution – not from a friend.",
+    "source": "Income-tax Act – Sec 80E, A.Y. 2026-27",
+    "exp": "Sec 80E: the whole interest paid in the year is deductible, for the first year of payment and the next 7 years."
+   },
+   {
+    "subject": "Taxation – GST",
+    "topic": "Sec 30 – Revocation of cancellation",
+    "q": "The proper officer cancels a GST registration on his own motion. The person may apply for revocation within how many days of service of the order?",
+    "o": [
+     "30 days",
+     "15 days",
+     "180 days",
+     "90 days"
+    ],
+    "ans": 3,
+    "why": "Sec 30 with Rule 23: the application is made within 90 days of service of the cancellation order. The time can be extended by up to 180 days.",
+    "trap": "Revocation is not for a person who himself asked for the cancellation.",
+    "source": "CGST Rules, 2017 – Rule 23",
+    "exp": "Sec 30 with Rule 23: the application is made within 90 days of service of the cancellation order. The time can be extended by up to 180 days."
+   }
+  ],
+  "remember": "Accounts: AS 27 – proportionate consolidation | Law: Charge – register within 30 days | Income Tax: 80E – interest only, no limit, 8 years | GST: Revocation – apply within 90 days"
+ },
+ {
+  "day": 49,
+  "group": "Group 2",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Cost & Management Accounting",
+    "topic": "Fixed overhead volume variance",
+    "q": "Budgeted fixed overhead is ₹2,00,000 for 10,000 units. Actual output is 9,500 units. Fixed overhead volume variance:",
+    "o": [
+     "₹10,000 (F)",
+     "₹20,000 (A)",
+     "₹10,000 (A)",
+     "Nil"
+    ],
+    "ans": 2,
+    "why": "Standard rate = ₹20 per unit. Volume variance = Absorbed (9,500 × 20 = 1,90,000) − Budgeted 2,00,000 = ₹10,000 Adverse.",
+    "trap": "Actual fixed overhead is not needed here – it is used for the expenditure variance.",
+    "source": "Standard costing – Overhead variances",
+    "exp": "Standard rate = ₹20 per unit. Volume variance = Absorbed (9,500 × 20 = 1,90,000) − Budgeted 2,00,000 = ₹10,000 Adverse."
+   },
+   {
+    "subject": "Auditing & Ethics",
+    "topic": "SA 701 – Key audit matters",
+    "q": "As per SA 701, key audit matters are selected from:",
+    "o": [
+     "Matters listed by the shareholders",
+     "Matters communicated with those charged with governance",
+     "Points raised by the internal auditor only",
+     "Items below the materiality level"
+    ],
+    "ans": 1,
+    "why": "SA 701: KAM are those matters of most significance in the current audit, selected from matters communicated with TCWG.",
+    "trap": "KAM is not a substitute for a modified opinion or for needed disclosures.",
+    "source": "SA 701 – Communicating Key Audit Matters",
+    "exp": "SA 701: KAM are those matters of most significance in the current audit, selected from matters communicated with TCWG."
+   },
+   {
+    "subject": "Financial Management",
+    "topic": "IRR – Interpolation",
+    "q": "A project has an NPV of +₹6,000 at 10% and −₹2,000 at 14%. By interpolation, its IRR is:",
+    "o": [
+     "13%",
+     "12%",
+     "11%",
+     "14%"
+    ],
+    "ans": 0,
+    "why": "IRR = 10% + [6,000 ÷ (6,000 + 2,000)] × (14% − 10%) = 10% + 3% = 13%.",
+    "trap": "Add the two NPVs in the denominator (ignore the minus sign) – do not subtract them.",
+    "source": "Investment decisions – IRR",
+    "exp": "IRR = 10% + [6,000 ÷ (6,000 + 2,000)] × (14% − 10%) = 10% + 3% = 13%."
+   },
+   {
+    "subject": "Strategic Management",
+    "topic": "McKinsey 7S – Hard elements",
+    "q": "In the McKinsey 7S framework, which of these is a HARD element?",
+    "o": [
+     "Style",
+     "Staff",
+     "Shared values",
+     "Systems"
+    ],
+    "ans": 3,
+    "why": "Hard elements: Strategy, Structure and Systems. Soft elements: Shared values, Style, Staff and Skills.",
+    "trap": "Hard = easy to see and define; it does not mean difficult.",
+    "source": "Strategy implementation – McKinsey 7S",
+    "exp": "Hard elements: Strategy, Structure and Systems. Soft elements: Shared values, Style, Staff and Skills."
+   }
+  ],
+  "remember": "Costing: Volume variance = Absorbed − Budgeted | Audit: KAM come from matters told to TCWG | FM: IRR = Lower rate + (NPV₁ ÷ total gap) × rate difference | SM: Hard S = Strategy, Structure, Systems"
+ },
+ {
+  "day": 50,
+  "group": "Group 1",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Advanced Accounting",
+    "topic": "Buy-back – 25% resource limit",
+    "q": "Paid-up capital is ₹40 lakh and free reserves (including securities premium) are ₹60 lakh. With a special resolution, the maximum amount for buy-back under the resource test is:",
+    "o": [
+     "₹25 lakh",
+     "₹10 lakh",
+     "₹15 lakh",
+     "₹40 lakh"
+    ],
+    "ans": 0,
+    "why": "Sec 68: up to 25% of paid-up capital + free reserves = 25% × (40 + 60) lakh = ₹25 lakh.",
+    "trap": "With only a Board resolution the limit is 10% = ₹10 lakh.",
+    "source": "Companies Act, 2013 – Sec 68",
+    "exp": "Sec 68: up to 25% of paid-up capital + free reserves = 25% × (40 + 60) lakh = ₹25 lakh."
+   },
+   {
+    "subject": "Corporate & Other Laws",
+    "topic": "Sec 52 – Securities premium",
+    "q": "For which purpose can the securities premium account NOT be used?",
+    "o": [
+     "Issuing fully paid bonus shares",
+     "Writing off preliminary expenses",
+     "Paying a dividend",
+     "Buying back its own shares"
+    ],
+    "ans": 2,
+    "why": "Sec 52(2) allows bonus shares, preliminary and issue expenses, premium on redemption, and buy-back. Dividend is not in the list.",
+    "trap": "Premium is a capital receipt – think of it as paid-up capital, not profit.",
+    "source": "Companies Act, 2013 – Sec 52",
+    "exp": "Sec 52(2) allows bonus shares, preliminary and issue expenses, premium on redemption, and buy-back. Dividend is not in the list."
+   },
+   {
+    "subject": "Taxation – Income Tax",
+    "topic": "Sec 45(2) – Conversion into stock",
+    "q": "Mr. A converts his land (capital asset) into stock-in-trade in P.Y. 2024-25 and sells it in P.Y. 2025-26. The capital gain on conversion is taxed in:",
+    "o": [
+     "P.Y. 2024-25, the year of conversion",
+     "Both years equally",
+     "Neither year",
+     "P.Y. 2025-26, the year of sale"
+    ],
+    "ans": 3,
+    "why": "Sec 45(2): conversion is a transfer, but the capital gain is taxed in the year in which the stock is actually sold.",
+    "trap": "Full value of consideration = FMV on the date of conversion; the rest is business income.",
+    "source": "Income-tax Act – Sec 45(2), A.Y. 2026-27",
+    "exp": "Sec 45(2): conversion is a transfer, but the capital gain is taxed in the year in which the stock is actually sold."
+   },
+   {
+    "subject": "Taxation – GST",
+    "topic": "Sec 9(5) – E-commerce operator",
+    "q": "A small restaurant sells food through a food delivery app (e-commerce operator). The GST on this restaurant service is paid by:",
+    "o": [
+     "The restaurant",
+     "The e-commerce operator",
+     "The customer, under reverse charge",
+     "The delivery partner"
+    ],
+    "ans": 1,
+    "why": "Sec 9(5): for notified services such as restaurant service, the e-commerce operator pays tax as if it were the supplier.",
+    "trap": "This is different from TCS u/s 52, where the supplier pays the tax and the ECO only collects a part.",
+    "source": "CGST Act, 2017 – Sec 9(5)",
+    "exp": "Sec 9(5): for notified services such as restaurant service, the e-commerce operator pays tax as if it were the supplier."
+   }
+  ],
+  "remember": "Accounts: Buy-back – 25% of capital + free reserves | Law: Securities premium – never for dividend | Income Tax: 45(2) – taxed in the year the stock is sold | GST: Restaurant through an app – ECO pays (Sec 9(5))"
+ },
+ {
+  "day": 50,
+  "group": "Group 2",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Cost & Management Accounting",
+    "topic": "By-product – NRV credited",
+    "q": "Joint cost is ₹5,00,000. A by-product with a net realisable value of ₹20,000 is credited to the joint process. Joint cost to be shared by the main products:",
+    "o": [
+     "₹5,20,000",
+     "₹5,00,000",
+     "₹20,000",
+     "₹4,80,000"
+    ],
+    "ans": 3,
+    "why": "NRV of the by-product is deducted from the joint cost: 5,00,000 − 20,000 = ₹4,80,000.",
+    "trap": "NRV = sale value less further processing and selling costs, not the gross sale value.",
+    "source": "Joint products and by-products",
+    "exp": "NRV of the by-product is deducted from the joint cost: 5,00,000 − 20,000 = ₹4,80,000."
+   },
+   {
+    "subject": "Auditing & Ethics",
+    "topic": "SA 710 – Corresponding figures",
+    "q": "When comparative information is presented as corresponding figures, the auditor's opinion normally refers to:",
+    "o": [
+     "The previous period only",
+     "The current period only",
+     "Both periods separately",
+     "Neither period"
+    ],
+    "ans": 1,
+    "why": "SA 710: with corresponding figures the opinion is on the current period. With comparative financial statements, it covers each period presented.",
+    "trap": "An unresolved modification of last year can still affect this year's report.",
+    "source": "SA 710 – Comparative Information",
+    "exp": "SA 710: with corresponding figures the opinion is on the current period. With comparative financial statements, it covers each period presented."
+   },
+   {
+    "subject": "Financial Management",
+    "topic": "Working capital – Aggressive policy",
+    "q": "A company finances a part of its PERMANENT current assets from short-term sources. This financing approach is:",
+    "o": [
+     "Conservative",
+     "Matching (hedging)",
+     "Aggressive",
+     "Zero working capital"
+    ],
+    "ans": 2,
+    "why": "Under the aggressive approach, short-term funds finance temporary and also a part of permanent current assets – lower cost, higher risk.",
+    "trap": "Conservative is the reverse: long-term funds finance even a part of temporary current assets.",
+    "source": "Working capital – Financing approaches",
+    "exp": "Under the aggressive approach, short-term funds finance temporary and also a part of permanent current assets – lower cost, higher risk."
+   },
+   {
+    "subject": "Strategic Management",
+    "topic": "Lewin – Refreezing",
+    "q": "In Kurt Lewin's model, the stage in which the new behaviour becomes the normal way of working is:",
+    "o": [
+     "Refreezing",
+     "Unfreezing",
+     "Changing",
+     "Compliance"
+    ],
+    "ans": 0,
+    "why": "Refreezing stabilises the change so that people do not go back to the old ways.",
+    "trap": "Compliance, identification and internalisation are methods within the changing stage.",
+    "source": "Strategy implementation – Strategic change",
+    "exp": "Refreezing stabilises the change so that people do not go back to the old ways."
+   }
+  ],
+  "remember": "Costing: Deduct by-product NRV from joint cost | Audit: Corresponding figures – opinion on the current period | FM: Aggressive = short-term funds for permanent assets | SM: Unfreeze → Change → Refreeze"
+ },
+ {
+  "day": 51,
+  "group": "Group 1",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Advanced Accounting",
+    "topic": "AS 26 – Useful life",
+    "q": "Under AS 26, there is a rebuttable presumption that the useful life of an intangible asset will not exceed:",
+    "o": [
+     "5 years",
+     "20 years",
+     "3 years",
+     "10 years"
+    ],
+    "ans": 3,
+    "why": "AS 26: the useful life is presumed not to exceed 10 years from the date the asset is available for use, unless there is persuasive evidence.",
+    "trap": "If a longer life is used, test for impairment every year and disclose the reasons.",
+    "source": "AS 26 – Intangible Assets",
+    "exp": "AS 26: the useful life is presumed not to exceed 10 years from the date the asset is available for use, unless there is persuasive evidence."
+   },
+   {
+    "subject": "Corporate & Other Laws",
+    "topic": "Sec 100 – EGM on requisition",
+    "q": "In a company having a share capital, members can requisition an EGM if they hold at least what part of the paid-up capital carrying voting rights?",
+    "o": [
+     "One-fifth",
+     "One-tenth",
+     "One-fourth",
+     "One-half"
+    ],
+    "ans": 1,
+    "why": "Sec 100(2): members holding not less than 1/10th of the paid-up share capital with voting rights on that date.",
+    "trap": "The Board must proceed within 21 days to call the EGM, on a day not later than 45 days from the requisition.",
+    "source": "Companies Act, 2013 – Sec 100",
+    "exp": "Sec 100(2): members holding not less than 1/10th of the paid-up share capital with voting rights on that date."
+   },
+   {
+    "subject": "Taxation – Income Tax",
+    "topic": "Sec 57(iv) – Enhanced compensation",
+    "q": "Mr. B receives ₹4,00,000 as interest on enhanced compensation. The amount taxable under Other Sources is:",
+    "o": [
+     "₹2,00,000",
+     "₹4,00,000",
+     "₹2,80,000",
+     "Nil"
+    ],
+    "ans": 0,
+    "why": "It is taxed in the year of receipt, with a flat 50% deduction u/s 57(iv): 4,00,000 − 2,00,000 = ₹2,00,000.",
+    "trap": "No other deduction is allowed from this income, not even legal expenses.",
+    "source": "Income-tax Act – Sec 56(2)(viii), 57(iv), A.Y. 2026-27",
+    "exp": "It is taxed in the year of receipt, with a flat 50% deduction u/s 57(iv): 4,00,000 − 2,00,000 = ₹2,00,000."
+   },
+   {
+    "subject": "Taxation – GST",
+    "topic": "Sec 16(2) – 180-day payment rule",
+    "q": "A registered recipient has taken ITC but has not paid the supplier within 180 days of the invoice date. He must:",
+    "o": [
+     "Give up the ITC permanently",
+     "Cancel the invoice",
+     "Pay back that ITC along with interest",
+     "Do nothing until the annual return"
+    ],
+    "ans": 2,
+    "why": "Proviso to Sec 16(2): an amount equal to the ITC is paid with interest. The ITC can be taken again after paying the supplier.",
+    "trap": "The rule does not apply to reverse charge supplies.",
+    "source": "CGST Act, 2017 – Sec 16(2)",
+    "exp": "Proviso to Sec 16(2): an amount equal to the ITC is paid with interest. The ITC can be taken again after paying the supplier."
+   }
+  ],
+  "remember": "Accounts: AS 26 – life presumed up to 10 years | Law: EGM requisition – 1/10th of voting capital | Income Tax: Interest on enhanced compensation – 50% deduction | GST: Pay the supplier within 180 days"
+ },
+ {
+  "day": 51,
+  "group": "Group 2",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Cost & Management Accounting",
+    "topic": "Cost control vs cost reduction",
+    "q": "A real and permanent fall in the unit cost, without harming the quality or use of the product, is:",
+    "o": [
+     "Cost control",
+     "Cost absorption",
+     "Cost allocation",
+     "Cost reduction"
+    ],
+    "ans": 3,
+    "why": "Cost reduction questions the standard itself and brings a permanent saving. Cost control keeps costs within the set standard.",
+    "trap": "A saving because of a fall in market prices is not cost reduction.",
+    "source": "Introduction to cost and management accounting",
+    "exp": "Cost reduction questions the standard itself and brings a permanent saving. Cost control keeps costs within the set standard."
+   },
+   {
+    "subject": "Auditing & Ethics",
+    "topic": "Sec 140(1) – Removal of auditor",
+    "q": "A company wants to remove its auditor before the expiry of his term. It needs:",
+    "o": [
+     "A special resolution and prior approval of the Central Government",
+     "An ordinary resolution only",
+     "A Board resolution only",
+     "Approval of the bank"
+    ],
+    "ans": 0,
+    "why": "Sec 140(1): special resolution, after getting the previous approval of the Central Government. The auditor must get a chance to be heard.",
+    "trap": "The application goes to the Central Government within 30 days of the Board resolution.",
+    "source": "Companies Act, 2013 – Sec 140(1)",
+    "exp": "Sec 140(1): special resolution, after getting the previous approval of the Central Government. The auditor must get a chance to be heard."
+   },
+   {
+    "subject": "Financial Management",
+    "topic": "MM dividend model – Year-end price",
+    "q": "Current share price is ₹100, Ke is 12% and the expected dividend is ₹5. Under the MM model, the price at the end of the year is:",
+    "o": [
+     "₹112",
+     "₹107",
+     "₹117",
+     "₹105"
+    ],
+    "ans": 1,
+    "why": "P1 = P0 (1 + Ke) − D1 = 100 × 1.12 − 5 = ₹107.",
+    "trap": "If no dividend is paid, P1 is ₹112 – the shareholder's total wealth is the same.",
+    "source": "Dividend decisions – MM approach",
+    "exp": "P1 = P0 (1 + Ke) − D1 = 100 × 1.12 − 5 = ₹107."
+   },
+   {
+    "subject": "Strategic Management",
+    "topic": "Key success factors",
+    "q": "The things that a firm in an industry must do well in order to win in that market are called:",
+    "o": [
+     "Strategic drivers",
+     "Exit barriers",
+     "Key success factors",
+     "Core values"
+    ],
+    "ans": 2,
+    "why": "KSFs are the product features, skills and resources that most affect success in that industry.",
+    "trap": "KSFs belong to the industry; core competence belongs to the firm.",
+    "source": "Strategic analysis – Industry environment",
+    "exp": "KSFs are the product features, skills and resources that most affect success in that industry."
+   }
+  ],
+  "remember": "Costing: Cost reduction = real and permanent | Audit: Removal – special resolution + CG approval | FM: MM: P1 = P0 (1 + Ke) − D1 | SM: KSF = what the industry needs to win"
+ },
+ {
+  "day": 52,
+  "group": "Group 1",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Advanced Accounting",
+    "topic": "AS 14 – Goodwill on amalgamation",
+    "q": "Under AS 14, goodwill arising on an amalgamation in the nature of purchase is normally amortised over a period not exceeding:",
+    "o": [
+     "5 years",
+     "10 years",
+     "3 years",
+     "15 years"
+    ],
+    "ans": 0,
+    "why": "AS 14: goodwill is amortised on a systematic basis over its useful life, not exceeding 5 years unless a longer period can be justified.",
+    "trap": "In the pooling of interests method there is no goodwill at all.",
+    "source": "AS 14 – Accounting for Amalgamations",
+    "exp": "AS 14: goodwill is amortised on a systematic basis over its useful life, not exceeding 5 years unless a longer period can be justified."
+   },
+   {
+    "subject": "Corporate & Other Laws",
+    "topic": "Sec 138 – Internal auditor",
+    "q": "An unlisted public company must appoint an internal auditor if its turnover in the preceding financial year was at least:",
+    "o": [
+     "₹50 crore",
+     "₹100 crore",
+     "₹500 crore",
+     "₹200 crore"
+    ],
+    "ans": 3,
+    "why": "Rule 13: turnover ₹200 crore or more, paid-up capital ₹50 crore or more, loans ₹100 crore or more, or deposits ₹25 crore or more.",
+    "trap": "Every listed company needs one. A private company is tested only on turnover and loans.",
+    "source": "Companies Act, 2013 – Sec 138, Rule 13",
+    "exp": "Rule 13: turnover ₹200 crore or more, paid-up capital ₹50 crore or more, loans ₹100 crore or more, or deposits ₹25 crore or more."
+   },
+   {
+    "subject": "Taxation – Income Tax",
+    "topic": "Sec 37(1) – Penalty for breach of law",
+    "q": "A trader pays a penalty for breaking a law while carrying on his business. For computing business income, the penalty is:",
+    "o": [
+     "Fully deductible",
+     "50% deductible",
+     "Not deductible",
+     "Deductible over 5 years"
+    ],
+    "ans": 2,
+    "why": "Explanation 1 to Sec 37(1): spending for any purpose that is an offence or is prohibited by law is not treated as incurred for business.",
+    "trap": "Damages for breach of a trade contract are different – they are normally deductible.",
+    "source": "Income-tax Act – Sec 37(1), A.Y. 2026-27",
+    "exp": "Explanation 1 to Sec 37(1): spending for any purpose that is an offence or is prohibited by law is not treated as incurred for business."
+   },
+   {
+    "subject": "Taxation – GST",
+    "topic": "Place of supply – Passenger transport",
+    "q": "An UNREGISTERED person books an air ticket from Hyderabad to Delhi. The place of supply is:",
+    "o": [
+     "Delhi, where the journey ends",
+     "Hyderabad, where he boards for a continuous journey",
+     "The airline's head office",
+     "Both places equally"
+    ],
+    "ans": 1,
+    "why": "Sec 12(9) IGST: for an unregistered person, it is the place where the passenger embarks for a continuous journey.",
+    "trap": "For a registered person, it is the location of that person.",
+    "source": "IGST Act, 2017 – Sec 12(9)",
+    "exp": "Sec 12(9) IGST: for an unregistered person, it is the place where the passenger embarks for a continuous journey."
+   }
+  ],
+  "remember": "Accounts: AS 14 goodwill – up to 5 years | Law: Internal audit – turnover ₹200 crore or more | Income Tax: Penalty for breach of law – disallowed | GST: Unregistered passenger – place of boarding"
+ },
+ {
+  "day": 52,
+  "group": "Group 2",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Cost & Management Accounting",
+    "topic": "Cash budget – Non-cash items",
+    "q": "Which of these is NOT included in a cash budget?",
+    "o": [
+     "Payment to creditors",
+     "Purchase of machinery",
+     "Dividend paid",
+     "Depreciation on machinery"
+    ],
+    "ans": 3,
+    "why": "A cash budget has only cash receipts and payments. Depreciation is a book entry with no cash flow.",
+    "trap": "Buying the machine is included, even though it is capital expenditure.",
+    "source": "Budgetary control – Cash budget",
+    "exp": "A cash budget has only cash receipts and payments. Depreciation is a book entry with no cash flow."
+   },
+   {
+    "subject": "Auditing & Ethics",
+    "topic": "Sec 139(5) – Government company auditor",
+    "q": "The auditor of a Government company for a financial year is appointed by:",
+    "o": [
+     "The Board, within 30 days",
+     "The C&AG, within 180 days from the start of the year",
+     "The members, at the AGM",
+     "The Central Government, within 60 days"
+    ],
+    "ans": 1,
+    "why": "Sec 139(5): the C&AG appoints within 180 days from the commencement of the financial year; he holds office till the conclusion of the AGM.",
+    "trap": "The FIRST auditor is different: C&AG within 60 days of registration (Sec 139(7)).",
+    "source": "Companies Act, 2013 – Sec 139(5)",
+    "exp": "Sec 139(5): the C&AG appoints within 180 days from the commencement of the financial year; he holds office till the conclusion of the AGM."
+   },
+   {
+    "subject": "Financial Management",
+    "topic": "DuPont – Return on equity",
+    "q": "Net profit margin is 10%, assets turnover is 2 times and the equity multiplier is 1.5. Return on equity is:",
+    "o": [
+     "30%",
+     "20%",
+     "13.5%",
+     "15%"
+    ],
+    "ans": 0,
+    "why": "DuPont: ROE = Net profit margin × Assets turnover × Equity multiplier = 10% × 2 × 1.5 = 30%.",
+    "trap": "20% is only the return on total assets (margin × turnover).",
+    "source": "Ratio analysis – DuPont",
+    "exp": "DuPont: ROE = Net profit margin × Assets turnover × Equity multiplier = 10% × 2 × 1.5 = 30%."
+   },
+   {
+    "subject": "Strategic Management",
+    "topic": "Mendelow matrix – Key players",
+    "q": "In Mendelow's stakeholder matrix, stakeholders with HIGH power and HIGH interest are:",
+    "o": [
+     "Keep satisfied",
+     "Keep informed",
+     "Key players – manage closely",
+     "Low priority – minimum effort"
+    ],
+    "ans": 2,
+    "why": "High power + high interest = key players. The firm engages with them fully and manages them closely.",
+    "trap": "High power but low interest → keep satisfied. Low power but high interest → keep informed.",
+    "source": "Strategic analysis – Stakeholders",
+    "exp": "High power + high interest = key players. The firm engages with them fully and manages them closely."
+   }
+  ],
+  "remember": "Costing: Depreciation never enters a cash budget | Audit: Government company – C&AG in 180 days | FM: ROE = Margin × Turnover × Equity multiplier | SM: High power + high interest = key players"
+ },
+ {
+  "day": 53,
+  "group": "Group 1",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Advanced Accounting",
+    "topic": "AS 19 – Sale and leaseback",
+    "q": "A sale and leaseback results in a FINANCE lease. The excess of sale proceeds over the carrying amount is:",
+    "o": [
+     "Credited to P&L at once",
+     "Taken to capital reserve",
+     "Deferred and amortised over the lease term",
+     "Ignored"
+    ],
+    "ans": 2,
+    "why": "AS 19: the profit is deferred and amortised over the lease term in proportion to the depreciation of the leased asset.",
+    "trap": "In an operating lease at fair value, the profit or loss is recognised immediately.",
+    "source": "AS 19 – Leases",
+    "exp": "AS 19: the profit is deferred and amortised over the lease term in proportion to the depreciation of the leased asset."
+   },
+   {
+    "subject": "Corporate & Other Laws",
+    "topic": "FEMA – Person resident in India",
+    "q": "Under FEMA, an individual is generally a person resident in India if, in the PRECEDING financial year, he resided in India for more than:",
+    "o": [
+     "182 days",
+     "60 days",
+     "120 days",
+     "365 days"
+    ],
+    "ans": 0,
+    "why": "Sec 2(v) of FEMA: residing in India for more than 182 days during the course of the preceding financial year, with exceptions based on purpose.",
+    "trap": "FEMA looks at the preceding year; income tax looks at the current previous year.",
+    "source": "FEMA, 1999 – Sec 2(v)",
+    "exp": "Sec 2(v) of FEMA: residing in India for more than 182 days during the course of the preceding financial year, with exceptions based on purpose."
+   },
+   {
+    "subject": "Taxation – Income Tax",
+    "topic": "Residential status – HUF",
+    "q": "An HUF is non-resident in India only if the control and management of its affairs is situated:",
+    "o": [
+     "Partly outside India",
+     "Wholly outside India",
+     "Wholly in India",
+     "At the Karta's birthplace"
+    ],
+    "ans": 1,
+    "why": "Sec 6(2): an HUF is resident if control and management is wholly or partly in India. It is non-resident only if it is wholly outside.",
+    "trap": "The Karta's own stay matters only for deciding ROR or RNOR.",
+    "source": "Income-tax Act – Sec 6(2)",
+    "exp": "Sec 6(2): an HUF is resident if control and management is wholly or partly in India. It is non-resident only if it is wholly outside."
+   },
+   {
+    "subject": "Taxation – GST",
+    "topic": "Sec 27 – Casual taxable person",
+    "q": "The registration of a casual taxable person is valid for the period stated in the application or how many days from the effective date, whichever is earlier?",
+    "o": [
+     "30 days",
+     "180 days",
+     "60 days",
+     "90 days"
+    ],
+    "ans": 3,
+    "why": "Sec 27(1): the period in the application or 90 days, whichever is earlier. It can be extended by up to 90 more days.",
+    "trap": "He applies at least 5 days before starting business and deposits the estimated tax in advance.",
+    "source": "CGST Act, 2017 – Sec 27",
+    "exp": "Sec 27(1): the period in the application or 90 days, whichever is earlier. It can be extended by up to 90 more days."
+   }
+  ],
+  "remember": "Accounts: Leaseback as finance lease – defer the profit | Law: FEMA – more than 182 days in the preceding year | Income Tax: HUF – non-resident only if control is wholly outside | GST: Casual taxable person – 90 days"
+ },
+ {
+  "day": 53,
+  "group": "Group 2",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Cost & Management Accounting",
+    "topic": "Margin of safety – Profit",
+    "q": "Sales are ₹8,00,000, margin of safety is 25% of sales and the P/V ratio is 30%. Profit is:",
+    "o": [
+     "₹60,000",
+     "₹2,00,000",
+     "₹2,40,000",
+     "₹1,80,000"
+    ],
+    "ans": 0,
+    "why": "Profit = Margin of safety × P/V ratio = (8,00,000 × 25%) × 30% = ₹60,000.",
+    "trap": "₹2,40,000 is the total contribution; fixed cost of ₹1,80,000 is still to be deducted.",
+    "source": "Marginal costing – Margin of safety",
+    "exp": "Profit = Margin of safety × P/V ratio = (8,00,000 × 25%) × 30% = ₹60,000."
+   },
+   {
+    "subject": "Auditing & Ethics",
+    "topic": "SA 530 – Stratification",
+    "q": "Dividing a population into sub-groups with similar characteristics, such as debtors by balance size, is called:",
+    "o": [
+     "Projection",
+     "Tolerable misstatement",
+     "Stratification",
+     "Haphazard selection"
+    ],
+    "ans": 2,
+    "why": "SA 530: stratification reduces the variability within each group, so the sample can be smaller without more sampling risk.",
+    "trap": "Results of one stratum can be projected only to that stratum.",
+    "source": "SA 530 – Audit Sampling",
+    "exp": "SA 530: stratification reduces the variability within each group, so the sample can be smaller without more sampling risk."
+   },
+   {
+    "subject": "Financial Management",
+    "topic": "Rule of 72 – Doubling period",
+    "q": "By the Rule of 72, money invested at 12% per annum compound interest doubles in about:",
+    "o": [
+     "8.33 years",
+     "6 years",
+     "12 years",
+     "7.2 years"
+    ],
+    "ans": 1,
+    "why": "Doubling period ≈ 72 ÷ Rate = 72 ÷ 12 = 6 years.",
+    "trap": "8.33 years (100 ÷ 12) is the answer for simple interest.",
+    "source": "Time value of money – Doubling period",
+    "exp": "Doubling period ≈ 72 ÷ Rate = 72 ÷ 12 = 6 years."
+   },
+   {
+    "subject": "Strategic Management",
+    "topic": "Hourglass structure",
+    "q": "An organisation structure with a very thin middle management layer, helped by IT, is the:",
+    "o": [
+     "Matrix structure",
+     "Divisional structure",
+     "Functional structure",
+     "Hourglass structure"
+    ],
+    "ans": 3,
+    "why": "In an hourglass structure, technology does much of the work of middle managers, so that layer shrinks. Costs fall and decisions are faster.",
+    "trap": "The weakness: fewer promotion chances for lower-level staff.",
+    "source": "Strategy implementation – Organisation structure",
+    "exp": "In an hourglass structure, technology does much of the work of middle managers, so that layer shrinks. Costs fall and decisions are faster."
+   }
+  ],
+  "remember": "Costing: Profit = Margin of safety × P/V ratio | Audit: Stratification = similar items in one group | FM: Doubling period ≈ 72 ÷ rate | SM: Hourglass = thin middle management"
  }
 ]

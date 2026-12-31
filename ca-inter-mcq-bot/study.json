@@ -622,5 +622,101 @@
    "body": "• Primary (5): inbound logistics, operations, outbound logistics, marketing and sales, service.\n• Support (4): procurement, technology development, human resource management, firm infrastructure.\n• Support activities help all the primary activities.\n• ⚠️ Watch out: receiving and storing inputs = inbound logistics; buying them = procurement.\n• 📖 ICAI Study Material – Strategic Analysis: Internal Environment",
    "link": "Linked to today's MCQ: Value chain – primary activity"
   }
+ },
+ "2027-01-04": {
+  "g1": {
+   "format": "Quick Notes",
+   "subject": "Corporate & Other Laws",
+   "title": "Sec 128 – Books of account",
+   "body": "• Kept at the registered office, on accrual basis and double entry system.\n• Kept at another place in India? File a notice with the Registrar within 7 days of the Board decision.\n• Preserve for at least 8 financial years immediately before the current year.\n• ⚠️ Watch out: books can be kept in electronic mode, but must remain accessible in India.\n• 📖 Companies Act, 2013 – Sec 128",
+   "link": "Linked to today's MCQ: Sec 128 – Books of account"
+  },
+  "g2": {
+   "format": "Quick Notes",
+   "subject": "Cost & Management Accounting",
+   "title": "Marginal costing – sales for desired profit",
+   "body": "• Sales in ₹ = (Fixed cost + Desired profit) ÷ P/V ratio.\n• Sales in units = (Fixed cost + Desired profit) ÷ Contribution per unit.\n• Here: (3,00,000 + 1,00,000) ÷ 40% = ₹10,00,000.\n• ⚠️ Watch out: if profit is given AFTER tax, first convert it – Profit before tax = Profit after tax ÷ (1 − t).\n• 📖 ICAI Study Material – Marginal Costing",
+   "link": "Linked to today's MCQ: Marginal costing – sales for desired profit"
+  }
+ },
+ "2027-01-05": {
+  "g1": {
+   "format": "Quick Notes",
+   "subject": "Taxation – Income Tax",
+   "title": "Sec 80E – Education loan",
+   "body": "• Who: an individual only, under the old regime.\n• For whom: self, spouse, children, or a student of whom he is the legal guardian.\n• What: interest on the loan for higher education – full amount, no limit.\n• How long: the first year of paying interest + the next 7 years, or till the interest is fully paid, whichever is earlier.\n• ⚠️ Watch out: repayment of principal gets no deduction under 80E.\n• 📖 Income-tax Act – Sec 80E",
+   "link": "Linked to today's MCQ: Sec 80E – Education loan"
+  },
+  "g2": {
+   "format": "Quick Notes",
+   "subject": "Cost & Management Accounting",
+   "title": "Fixed overhead volume variance",
+   "body": "• Volume variance = Absorbed overhead − Budgeted overhead.\n• Same result: (Actual output − Budgeted output) × Standard rate per unit.\n• Here: (9,500 − 10,000) × ₹20 = ₹10,000 Adverse.\n• Output below budget → Adverse; output above budget → Favourable.\n• ⚠️ Watch out: it splits further into efficiency and capacity variances.\n• 📖 ICAI Study Material – Standard Costing",
+   "link": "Linked to today's MCQ: Fixed overhead volume variance"
+  }
+ },
+ "2027-01-06": {
+  "g1": {
+   "format": "Quick Notes",
+   "subject": "Taxation – GST",
+   "title": "Sec 9(5) – E-commerce operator",
+   "body": "• The Government notifies services on which the ECO pays the tax as if it were the supplier.\n• Examples: passenger transport by cab, restaurant service (other than at specified premises), and accommodation or housekeeping by persons not liable to register.\n• The ECO pays this tax in cash; ITC cannot be used for it.\n• ⚠️ Watch out: no TCS u/s 52 on supplies covered by Sec 9(5).\n• 📖 CGST Act, 2017 – Sec 9(5)",
+   "link": "Linked to today's MCQ: Sec 9(5) – E-commerce operator"
+  },
+  "g2": {
+   "format": "Quick Notes",
+   "subject": "Financial Management",
+   "title": "Working capital – Aggressive policy",
+   "body": "• Matching: long-term funds for fixed + permanent current assets; short-term funds for temporary assets.\n• Conservative: long-term funds also finance a part of temporary assets – low risk, low return.\n• Aggressive: short-term funds also finance a part of permanent assets – high risk, high return.\n• ⚠️ Watch out: permanent current assets are the minimum level always needed, though each item keeps changing.\n• 📖 ICAI Study Material – Management of Working Capital",
+   "link": "Linked to today's MCQ: Working capital – Aggressive policy"
+  }
+ },
+ "2027-01-07": {
+  "g1": {
+   "format": "Quick Notes",
+   "subject": "Advanced Accounting",
+   "title": "AS 26 – Useful life",
+   "body": "• Amortise over the best estimate of useful life; start when the asset is available for use.\n• Presumption: life does not exceed 10 years, unless there is persuasive evidence.\n• Method: pattern of economic benefits; if not reliable, straight line.\n• Residual value is zero, unless a third party has agreed to buy it or an active market exists.\n• ⚠️ Watch out: internally generated goodwill and brands are never recognised.\n• 📖 AS 26 – Intangible Assets",
+   "link": "Linked to today's MCQ: AS 26 – Useful life"
+  },
+  "g2": {
+   "format": "Quick Notes",
+   "subject": "Cost & Management Accounting",
+   "title": "Cost control vs cost reduction",
+   "body": "• Control: keep the actual cost within the standard. Reduction: bring the standard itself down.\n• Control looks at the past and present; reduction looks at the present and future.\n• Tools of control: budgets and standard costing.\n• Tools of reduction: value analysis, work study, standardisation.\n• ⚠️ Watch out: a saving that lowers quality is not cost reduction.\n• 📖 ICAI Study Material – Introduction to Cost and Management Accounting",
+   "link": "Linked to today's MCQ: Cost control vs cost reduction"
+  }
+ },
+ "2027-01-08": {
+  "g1": {
+   "format": "Quick Notes",
+   "subject": "Corporate & Other Laws",
+   "title": "Sec 138 – Internal auditor",
+   "body": "• Every listed company – always.\n• Unlisted public company: capital ₹50 crore, turnover ₹200 crore, loans ₹100 crore, or deposits ₹25 crore (any one, or more).\n• Private company: turnover ₹200 crore or loans ₹100 crore (any one, or more).\n• Who: a CA, a cost accountant, or another professional decided by the Board; an employee is allowed.\n• ⚠️ Watch out: capital and turnover are of the preceding year; loans and deposits are tested at any point in that year.\n• 📖 Companies Act, 2013 – Sec 138, Rule 13",
+   "link": "Linked to today's MCQ: Sec 138 – Internal auditor"
+  },
+  "g2": {
+   "format": "Quick Notes",
+   "subject": "Auditing & Ethics",
+   "title": "Sec 139(5) – Government company auditor",
+   "body": "• First auditor – Sec 139(7): C&AG within 60 days of registration.\n• If C&AG does not: the Board within the next 30 days; if the Board does not: members within 60 days at an EGM.\n• Later auditors – Sec 139(5): C&AG within 180 days from the start of the year.\n• ⚠️ Watch out: C&AG can order a supplementary audit within 60 days of receiving the audit report (Sec 143(6)).\n• 📖 Companies Act, 2013 – Sec 139 and 143",
+   "link": "Linked to today's MCQ: Sec 139(5) – Government company auditor"
+  }
+ },
+ "2027-01-09": {
+  "g1": {
+   "format": "Quick Notes",
+   "subject": "Taxation – GST",
+   "title": "Sec 27 – Casual taxable person",
+   "body": "• Who: a person who occasionally supplies in a State where he has no fixed place of business.\n• Apply at least 5 days before starting business.\n• No threshold limit – registration is compulsory (Sec 24).\n• Validity: period applied for or 90 days, whichever is earlier; one extension of up to 90 days.\n• ⚠️ Watch out: the estimated tax is deposited in advance, and composition is not allowed.\n• 📖 CGST Act, 2017 – Sec 24 and 27",
+   "link": "Linked to today's MCQ: Sec 27 – Casual taxable person"
+  },
+  "g2": {
+   "format": "Quick Notes",
+   "subject": "Auditing & Ethics",
+   "title": "SA 530 – Stratification",
+   "body": "• Purpose: reduce variability within each group, so that a smaller sample is enough.\n• Common basis: monetary value – more effort on large balances.\n• Can also be by risk, such as age of debtors.\n• ⚠️ Watch out: project the misstatement for each stratum separately, then add them.\n• 📖 SA 530 – Audit Sampling",
+   "link": "Linked to today's MCQ: SA 530 – Stratification"
+  }
  }
 }
