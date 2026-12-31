@@ -1,6 +1,6 @@
 {
  "_how": "Add a request with status \"new\" -> workflow 18 posts it to the MCQ'S poll group with Approve/Reject buttons. Decisions are written back here (status approved/rejected, decided_by, decided_at, comments).",
- "update_offset": 780404128,
+ "update_offset": 780404149,
  "items": [
   {
    "id": "cma-mcq-changes-16nov",
@@ -310,6 +310,16 @@
    "name": "💖 ꧁ أديبة ꧂",
    "username": "@zahra_vip38",
    "id": 6439560653,
+   "verdict": "Spam / Banned",
+   "why": "Arabic-script name/bio, decorated name",
+   "source": "Joined with invite link https://t.me/+xCfQCNhr... (link made by CA Ram Harsha Inavolu @ramharshaca)"
+  },
+  {
+   "at": "31 Dec 10:06 PM",
+   "group": "CA Inter",
+   "name": "🪻 ୨୧ سلطانة ୨୧",
+   "username": "@alia_460",
+   "id": 8937048297,
    "verdict": "Spam / Banned",
    "why": "Arabic-script name/bio, decorated name",
    "source": "Joined with invite link https://t.me/+xCfQCNhr... (link made by CA Ram Harsha Inavolu @ramharshaca)"
