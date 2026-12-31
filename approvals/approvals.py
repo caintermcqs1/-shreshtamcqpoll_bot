@@ -599,11 +599,26 @@ def _block(d, cid, user, verdict, why, source=""):
     """Ban silently and log it for the daily PDF report (user, 31 Dec: nothing in any group,
     one PDF a day with who was blocked, why, and through which link / whose link they came)."""
     gname = SCREEN.get(cid, cid).split(" ENROLLED")[0]
-    api("banChatMember", chat_id=cid, user_id=user["id"], revoke_messages=True)
+    # user, 31 Dec 12:17: a banned genuine student never comes back, so only CLEAR spam is banned.
+    # Doubtful accounts are only muted (enrolled groups) or their join request is left waiting
+    # (FRATERNITY), and listed in the 9 PM PDF so the team can verify them first.
+    if verdict == "spam":
+        api("banChatMember", chat_id=cid, user_id=user["id"], revoke_messages=True)
+        action = "Banned"
+    elif source.startswith("Join request"):
+        action = "Request left waiting – verify"
+    else:
+        api("restrictChatMember", chat_id=cid, user_id=user["id"],
+            permissions={"can_send_messages": False, "can_send_audios": False, "can_send_documents": False,
+                         "can_send_photos": False, "can_send_videos": False, "can_send_video_notes": False,
+                         "can_send_voice_notes": False, "can_send_polls": False,
+                         "can_send_other_messages": False, "can_add_web_page_previews": False},
+            use_independent_chat_permissions=True)
+        action = "Muted – verify"
     name, uname = person(user)
     d.setdefault("blocked_log", []).append({
         "at": dt.datetime.now(IST).strftime("%d %b %I:%M %p"), "group": gname, "name": name,
-        "username": uname, "id": user["id"], "verdict": "Spam" if verdict == "spam" else "Doubtful",
+        "username": uname, "id": user["id"], "verdict": ("Spam" if verdict == "spam" else "Doubtful") + " / " + action,
         "why": ", ".join(why), "source": source or "–"})
 
 
@@ -619,7 +634,8 @@ def join_request(d, jr):
     if verdict == "ok":
         safe("approveChatJoinRequest", chat_id=cid, user_id=user["id"])
         return False
-    safe("declineChatJoinRequest", chat_id=cid, user_id=user["id"])
+    if verdict == "spam":
+        safe("declineChatJoinRequest", chat_id=cid, user_id=user["id"])
     lk = jr.get("invite_link") or {}
     source = "Join request" + (" via link " + (lk.get("name") or lk.get("invite_link", "")) if lk
                                else " (public link t.me/shreshtaforca)")
@@ -682,7 +698,7 @@ def build_block_pdf(path, rows, period):
             ("BACKGROUND", (0, 0), (-1, 0), colors.HexColor("#e8eef7")),
             ("GRID", (0, 0), (-1, -1), 0.3, colors.grey), ("VALIGN", (0, 0), (-1, -1), "TOP")]
     P = lambda x: Paragraph(html.escape(str(x)), cell)
-    story = [Paragraph("Spam accounts blocked by the bot", ss["Title"]), Paragraph(period, ss["Normal"]),
+    story = [Paragraph("Spam / doubtful accounts – bot report", ss["Title"]), Paragraph(period, ss["Normal"]),
              Spacer(1, 4 * mm)]
     # 1. where they came from – so the link can be restricted
     by_src, by_grp = {}, {}
@@ -698,15 +714,17 @@ def build_block_pdf(path, rows, period):
               colWidths=[50 * mm, 190 * mm, 20 * mm], repeatRows=1)
     t.setStyle(TableStyle(grid))
     story += [t, Spacer(1, 5 * mm), Paragraph("2. Every blocked account", ss["Heading2"])]
-    data = [["#", "Time (IST)", "Group", "Name", "Username", "Telegram ID", "Type", "Why", "Joined through"]]
+    data = [["#", "Time (IST)", "Group", "Name", "Username", "Telegram ID", "Type / action", "Why", "Joined through"]]
     for i, x in enumerate(rows):
         data.append([str(i + 1), P(x["at"]), P(x["group"]), P(x["name"]), P(x["username"]), P(x["id"]),
                      P(x["verdict"]), P(x["why"]), P(x["source"])])
-    t = Table(data, colWidths=[8 * mm, 22 * mm, 26 * mm, 38 * mm, 30 * mm, 22 * mm, 19 * mm, 40 * mm, 72 * mm],
+    t = Table(data, colWidths=[8 * mm, 20 * mm, 24 * mm, 36 * mm, 28 * mm, 22 * mm, 30 * mm, 38 * mm, 71 * mm],
               repeatRows=1)
     t.setStyle(TableStyle(grid))
     story += [t, Spacer(1, 4 * mm),
-              Paragraph("Type 'Doubtful' = not sure it was spam. If any of them is our student, tell Claude to unban.",
+              Paragraph("'Spam / Banned' = clear spam, removed for good. 'Doubtful' = NOT banned: muted in the group, or "
+                        "the FRATERNITY join request is still waiting. Check these and approve / unmute our students "
+                        "(or tell Claude).",
                         ss["Normal"])]
     SimpleDocTemplate(path, pagesize=landscape(A4), leftMargin=8 * mm, rightMargin=8 * mm,
                       topMargin=8 * mm, bottomMargin=8 * mm, title="Spam accounts blocked").build(story)
