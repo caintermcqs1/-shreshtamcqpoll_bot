@@ -1,7 +1,7 @@
 {
   "fact_index": 1,
-  "last_fact_date": "2026-12-30",
-  "icai_fail_count": 24,
+  "last_fact_date": "2026-12-31",
+  "icai_fail_count": 25,
   "yt_channel_id": "UCWknnb47A6xz1vXUaheVm0g",
   "icai_seen": [
     "Results of the Chartered Accountants Foundation Examination held in September 2026 declared. - (06-11-2026)",
@@ -141,9 +141,9 @@
     "khPaAFLQVIU",
     "TRglnQZ3tRg"
   ],
-  "next_kind_g1": "fact",
-  "next_kind_g2": "fact",
-  "fact_cycle": 43,
+  "next_kind_g1": "tip",
+  "next_kind_g2": "tip",
+  "fact_cycle": 44,
   "motivation_index": 10,
   "tip_index_g1": 8,
   "promo_index": 2,
@@ -151,8 +151,8 @@
   "study_last_date": "2026-12-31",
   "tip_index_g2": 8,
   "yt_page_seeded": true,
-  "fact_index_g1": 7,
-  "fact_index_g2": 7,
+  "fact_index_g1": 8,
+  "fact_index_g2": 8,
   "icai_seeded": [
     "https://www.icai.org/category/announcements",
     "https://www.icai.org/category/bos-important-announcements"
