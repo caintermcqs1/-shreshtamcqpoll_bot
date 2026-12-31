@@ -6222,5 +6222,869 @@
    }
   ],
   "remember": "OM: Johnson's rule – n jobs on 2 machines, least total time | OM: New forecast = Old + α (Actual − Old) | SM: Lewin – Unfreeze, Change, Refreeze | SM: GE matrix – attractiveness and business strength"
+ },
+ {
+  "day": 45,
+  "group": "Group 1",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Financial Accounting (P6)",
+    "topic": "Goods sent on approval",
+    "q": "Goods sent to a customer on sale-or-return basis are not yet approved, and the return period is still open at the year-end. In the final accounts they are:",
+    "o": [
+     "Treated as sales at invoice price",
+     "Included in closing stock at cost",
+     "Included in closing stock at selling price",
+     "Ignored completely"
+    ],
+    "ans": 1,
+    "why": "Until approval (or expiry of the period) there is no sale. If recorded as a sale, reverse it and include the goods in stock at cost.",
+    "trap": "If the return period has already expired without a return, it is a sale.",
+    "source": "CMA Inter P6 – Goods sent on approval",
+    "exp": "Until approval (or expiry of the period) there is no sale. If recorded as a sale, reverse it and include the goods in stock at cost."
+   },
+   {
+    "subject": "Financial Accounting (P6)",
+    "topic": "Provision for doubtful debts",
+    "q": "Debtors are ₹2,10,000. Further bad debts of ₹10,000 are to be written off and a 5% provision is needed on debtors. The provision required is:",
+    "o": [
+     "₹10,500",
+     "₹11,000",
+     "₹10,000",
+     "₹20,000"
+    ],
+    "ans": 2,
+    "why": "First deduct the further bad debts: 2,10,000 − 10,000 = 2,00,000. Provision = 5% × 2,00,000 = ₹10,000.",
+    "trap": "₹10,500 comes from taking 5% before removing the further bad debts.",
+    "source": "CMA Inter P6 – Final accounts adjustments",
+    "exp": "First deduct the further bad debts: 2,10,000 − 10,000 = 2,00,000. Provision = 5% × 2,00,000 = ₹10,000."
+   },
+   {
+    "subject": "Financial Accounting (P6)",
+    "topic": "Interest on drawings",
+    "q": "A partner draws ₹5,000 at the BEGINNING of every month of the year. Interest on drawings at 12% p.a. is:",
+    "o": [
+     "₹3,600",
+     "₹3,300",
+     "₹7,200",
+     "₹3,900"
+    ],
+    "ans": 3,
+    "why": "Total drawings ₹60,000; average period = 6.5 months. Interest = 60,000 × 12% × 6.5/12 = ₹3,900.",
+    "trap": "End of every month → 5.5 months (₹3,300); middle of the month → 6 months (₹3,600).",
+    "source": "CMA Inter P6 – Partnership accounts",
+    "exp": "Total drawings ₹60,000; average period = 6.5 months. Interest = 60,000 × 12% × 6.5/12 = ₹3,900."
+   },
+   {
+    "subject": "Financial Accounting (P6)",
+    "topic": "Hire purchase – first year interest",
+    "q": "Cash price of a machine is ₹50,000 and down payment is ₹10,000. Interest is 10% p.a. on the outstanding cash price. Interest for the first year:",
+    "o": [
+     "₹4,000",
+     "₹5,000",
+     "₹1,000",
+     "₹6,000"
+    ],
+    "ans": 0,
+    "why": "Interest is on the cash price outstanding after the down payment: (50,000 − 10,000) × 10% = ₹4,000.",
+    "trap": "The down payment made on the date of agreement carries no interest.",
+    "source": "CMA Inter P6 – Hire purchase",
+    "exp": "Interest is on the cash price outstanding after the down payment: (50,000 − 10,000) × 10% = ₹4,000."
+   }
+  ],
+  "remember": "Fin. Accounting: Goods on approval – stock at cost | Fin. Accounting: Write off bad debts first, then the provision | Fin. Accounting: Drawings at month start – 6.5 months | Fin. Accounting: HP interest – on cash price outstanding"
+ },
+ {
+  "day": 45,
+  "group": "Group 2",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Corporate Accounting (P10A)",
+    "topic": "Redemption of preference shares – condition",
+    "q": "As per Sec 55 of the Companies Act, 2013, preference shares can be redeemed only if they are:",
+    "o": [
+     "Fully paid-up",
+     "Partly paid-up",
+     "Listed on a stock exchange",
+     "Held for at least 10 years"
+    ],
+    "ans": 0,
+    "why": "Sec 55: only fully paid preference shares can be redeemed, out of profits available for dividend or a fresh issue of shares.",
+    "trap": "If some shares are partly paid, first make the final call and then redeem.",
+    "source": "Companies Act, 2013 – Sec 55",
+    "exp": "Sec 55: only fully paid preference shares can be redeemed, out of profits available for dividend or a fresh issue of shares."
+   },
+   {
+    "subject": "Corporate Accounting (P10A)",
+    "topic": "Buy-back – transfer to CRR",
+    "q": "A company buys back 10,000 equity shares of ₹10 each at ₹15, wholly out of free reserves. The amount transferred to Capital Redemption Reserve is:",
+    "o": [
+     "₹1,50,000",
+     "₹50,000",
+     "Nil",
+     "₹1,00,000"
+    ],
+    "ans": 3,
+    "why": "Sec 69: a sum equal to the NOMINAL value of the shares bought back goes to CRR = 10,000 × ₹10 = ₹1,00,000.",
+    "trap": "The premium of ₹50,000 is adjusted against securities premium or free reserves, not CRR.",
+    "source": "Companies Act, 2013 – Sec 69",
+    "exp": "Sec 69: a sum equal to the NOMINAL value of the shares bought back goes to CRR = 10,000 × ₹10 = ₹1,00,000."
+   },
+   {
+    "subject": "Auditing (P10B)",
+    "topic": "Verification vs vouching",
+    "q": "Checking the existence, ownership and value of assets at the balance sheet date is called:",
+    "o": [
+     "Vouching",
+     "Verification",
+     "Test checking",
+     "Routine checking"
+    ],
+    "ans": 1,
+    "why": "Verification deals with assets and liabilities in the balance sheet. Vouching deals with the transactions in the books.",
+    "trap": "Valuation is a part of verification, not a separate substitute for it.",
+    "source": "CMA Inter P10B – Verification of assets and liabilities",
+    "exp": "Verification deals with assets and liabilities in the balance sheet. Vouching deals with the transactions in the books."
+   },
+   {
+    "subject": "Auditing (P10B)",
+    "topic": "Teeming and lading",
+    "q": "A cashier keeps the cash received from one customer and covers it later with money received from another customer. This fraud is called:",
+    "o": [
+     "Window dressing",
+     "Secret reserve",
+     "Teeming and lading",
+     "Kite flying"
+    ],
+    "ans": 2,
+    "why": "Teeming and lading (lapping) hides a misuse of cash by using later receipts to cover earlier ones.",
+    "trap": "Window dressing shows a better picture in the accounts – it is not theft of cash.",
+    "source": "CMA Inter P10B – Frauds and errors",
+    "exp": "Teeming and lading (lapping) hides a misuse of cash by using later receipts to cover earlier ones."
+   }
+  ],
+  "remember": "Corp. Accounting: Only fully paid preference shares are redeemed | Corp. Accounting: Buy-back – CRR = nominal value | Audit: Verification = assets; vouching = transactions | Audit: Teeming and lading – later receipts hide earlier theft"
+ },
+ {
+  "day": 46,
+  "group": "Group 1",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Direct Taxation (P7A)",
+    "topic": "Self-occupied house – annual value",
+    "q": "Mr. R owns one house and lives in it for the whole year. Its annual value for income tax is:",
+    "o": [
+     "Fair rent",
+     "Municipal value",
+     "Standard rent",
+     "Nil"
+    ],
+    "ans": 3,
+    "why": "The annual value of a self-occupied house is nil. This benefit is available for up to two houses.",
+    "trap": "A third such house is treated as deemed let-out and becomes taxable.",
+    "source": "CMA Inter P7A – Income from house property",
+    "exp": "The annual value of a self-occupied house is nil. This benefit is available for up to two houses."
+   },
+   {
+    "subject": "Direct Taxation (P7A)",
+    "topic": "Presumptive income – professionals",
+    "q": "A doctor (resident individual) has gross receipts of ₹40 lakh and opts for the presumptive scheme for professionals. His presumptive income is at least:",
+    "o": [
+     "₹3.2 lakh",
+     "₹2.4 lakh",
+     "₹20 lakh",
+     "₹12 lakh"
+    ],
+    "ans": 2,
+    "why": "For specified professionals, presumptive income is 50% of gross receipts: 50% × 40 lakh = ₹20 lakh.",
+    "trap": "8% and 6% are for eligible businesses, not for professionals.",
+    "source": "CMA Inter P7A – Presumptive taxation",
+    "exp": "For specified professionals, presumptive income is 50% of gross receipts: 50% × 40 lakh = ₹20 lakh."
+   },
+   {
+    "subject": "Indirect Taxation (P7B)",
+    "topic": "Aggregate turnover – exclusions",
+    "q": "Which of these is NOT included in 'aggregate turnover' under GST?",
+    "o": [
+     "Exempt supplies",
+     "Inward supplies taxed under reverse charge",
+     "Exports",
+     "Inter-State supplies between units with the same PAN"
+    ],
+    "ans": 1,
+    "why": "Sec 2(6): aggregate turnover excludes inward supplies on which tax is paid under reverse charge, and also excludes the GST itself.",
+    "trap": "Exempt supplies and exports are both included.",
+    "source": "CGST Act, 2017 – Sec 2(6)",
+    "exp": "Sec 2(6): aggregate turnover excludes inward supplies on which tax is paid under reverse charge, and also excludes the GST itself."
+   },
+   {
+    "subject": "Indirect Taxation (P7B)",
+    "topic": "Customs – rate date for imports",
+    "q": "For goods entered for home consumption, the import duty rate is generally the rate in force on the date of:",
+    "o": [
+     "Presentation of the bill of entry",
+     "Order placed with the supplier",
+     "Payment to the supplier",
+     "Sale of goods in India"
+    ],
+    "ans": 0,
+    "why": "Sec 15 of the Customs Act: the date on which the bill of entry for home consumption is presented.",
+    "trap": "If it is filed before the vessel arrives, take the date of entry inwards.",
+    "source": "Customs Act, 1962 – Sec 15",
+    "exp": "Sec 15 of the Customs Act: the date on which the bill of entry for home consumption is presented."
+   }
+  ],
+  "remember": "DT: Self-occupied house – nil, up to two houses | DT: Presumptive income of professionals – 50% | IDT: Aggregate turnover leaves out inward RCM supplies | IDT: Import duty rate – date of bill of entry"
+ },
+ {
+  "day": 46,
+  "group": "Group 2",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Financial Management (P11A)",
+    "topic": "Average collection period",
+    "q": "Annual credit sales are ₹12,00,000 and average debtors are ₹1,00,000. Taking 360 days in a year, the average collection period is:",
+    "o": [
+     "12 days",
+     "30 days",
+     "36 days",
+     "45 days"
+    ],
+    "ans": 1,
+    "why": "Debtors turnover = 12,00,000 ÷ 1,00,000 = 12 times. Collection period = 360 ÷ 12 = 30 days.",
+    "trap": "12 is the turnover in times, not the number of days.",
+    "source": "CMA Inter P11A – Ratio analysis",
+    "exp": "Debtors turnover = 12,00,000 ÷ 1,00,000 = 12 times. Collection period = 360 ÷ 12 = 30 days."
+   },
+   {
+    "subject": "Financial Management (P11A)",
+    "topic": "CAPM – Cost of equity",
+    "q": "Risk-free rate is 6%, market return is 14% and beta is 1.5. Cost of equity as per CAPM is:",
+    "o": [
+     "18%",
+     "21%",
+     "20%",
+     "12%"
+    ],
+    "ans": 0,
+    "why": "Ke = Rf + β (Rm − Rf) = 6 + 1.5 × (14 − 6) = 18%.",
+    "trap": "If the question gives the market risk PREMIUM, do not subtract Rf again.",
+    "source": "CMA Inter P11A – Cost of capital",
+    "exp": "Ke = Rf + β (Rm − Rf) = 6 + 1.5 × (14 − 6) = 18%."
+   },
+   {
+    "subject": "Business Data Analytics (P11B)",
+    "topic": "Histogram",
+    "q": "Which chart shows the frequency distribution of continuous data using bars with no gap between them?",
+    "o": [
+     "Pie chart",
+     "Scatter plot",
+     "Histogram",
+     "Line chart"
+    ],
+    "ans": 2,
+    "why": "A histogram groups continuous data into class intervals; the touching bars show the frequency of each class.",
+    "trap": "A bar chart is for categories and has gaps between the bars.",
+    "source": "CMA Inter P11B – Data visualisation",
+    "exp": "A histogram groups continuous data into class intervals; the touching bars show the frequency of each class."
+   },
+   {
+    "subject": "Business Data Analytics (P11B)",
+    "topic": "Clustering – unsupervised learning",
+    "q": "A company groups its customers into segments without any pre-defined labels. The technique used is:",
+    "o": [
+     "Classification",
+     "Linear regression",
+     "Logistic regression",
+     "Clustering"
+    ],
+    "ans": 3,
+    "why": "Clustering is unsupervised learning – it finds natural groups in data that has no labels.",
+    "trap": "Classification needs labelled data to learn from.",
+    "source": "CMA Inter P11B – Machine learning basics",
+    "exp": "Clustering is unsupervised learning – it finds natural groups in data that has no labels."
+   }
+  ],
+  "remember": "FM: Collection period = Days ÷ Debtors turnover | FM: CAPM – Ke = Rf + β (Rm − Rf) | BDA: Histogram – continuous data, no gaps | BDA: Clustering = no labels"
+ },
+ {
+  "day": 47,
+  "group": "Group 1",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Cost Accounting (P8)",
+    "topic": "Material issue – Weighted average",
+    "q": "Stock: 100 kg at ₹10 per kg. A fresh purchase of 300 kg is made at ₹14 per kg. The weighted average issue price is:",
+    "o": [
+     "₹12",
+     "₹14",
+     "₹13",
+     "₹11"
+    ],
+    "ans": 2,
+    "why": "(100 × 10 + 300 × 14) ÷ 400 = 5,200 ÷ 400 = ₹13 per kg.",
+    "trap": "₹12 is the simple average, which ignores the quantities.",
+    "source": "CMA Inter P8 – Material cost",
+    "exp": "(100 × 10 + 300 × 14) ÷ 400 = 5,200 ÷ 400 = ₹13 per kg."
+   },
+   {
+    "subject": "Cost Accounting (P8)",
+    "topic": "Direct expenses",
+    "q": "The cost of a special design made only for one particular job is a:",
+    "o": [
+     "Direct expense",
+     "Factory overhead",
+     "Administration overhead",
+     "Selling overhead"
+    ],
+    "ans": 0,
+    "why": "It can be traced fully to one job, so it is a direct (chargeable) expense and forms part of prime cost.",
+    "trap": "A design cost that serves all the jobs in general is an overhead.",
+    "source": "CMA Inter P8 – Direct expenses",
+    "exp": "It can be traced fully to one job, so it is a direct (chargeable) expense and forms part of prime cost."
+   },
+   {
+    "subject": "Cost Accounting (P8)",
+    "topic": "Labour turnover – preventive cost",
+    "q": "Which of these is a PREVENTIVE cost of labour turnover?",
+    "o": [
+     "Cost of training new workers",
+     "Loss of output while a new worker learns",
+     "Recruitment expenses for replacements",
+     "Medical and welfare facilities for workers"
+    ],
+    "ans": 3,
+    "why": "Preventive costs are spent to keep workers from leaving, such as welfare, medical care and good working conditions.",
+    "trap": "Training and recruitment after someone leaves are replacement costs.",
+    "source": "CMA Inter P8 – Employee cost",
+    "exp": "Preventive costs are spent to keep workers from leaving, such as welfare, medical care and good working conditions."
+   },
+   {
+    "subject": "Cost Accounting (P8)",
+    "topic": "Apportionment of rent",
+    "q": "The most suitable basis to apportion factory rent among departments is:",
+    "o": [
+     "Number of workers",
+     "Floor area",
+     "Machine hours",
+     "Direct wages"
+    ],
+    "ans": 1,
+    "why": "Rent depends on the space used, so floor area is the fair basis.",
+    "trap": "Canteen and welfare costs go by number of workers; power goes by HP × hours.",
+    "source": "CMA Inter P8 – Overheads: primary distribution",
+    "exp": "Rent depends on the space used, so floor area is the fair basis."
+   }
+  ],
+  "remember": "Costing: Weighted average = Total value ÷ Total quantity | Costing: Design for one job = direct expense | Costing: Welfare = preventive cost; training new staff = replacement cost | Costing: Rent → floor area"
+ },
+ {
+  "day": 47,
+  "group": "Group 2",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Management Accounting (P12)",
+    "topic": "Fixed overhead volume variance",
+    "q": "Budgeted fixed overhead is ₹1,20,000 for 6,000 units. Actual output is 6,500 units. Fixed overhead volume variance is:",
+    "o": [
+     "₹10,000 (A)",
+     "₹20,000 (F)",
+     "Nil",
+     "₹10,000 (F)"
+    ],
+    "ans": 3,
+    "why": "Standard rate = ₹20 per unit. Volume variance = (6,500 − 6,000) × 20 = ₹10,000 Favourable.",
+    "trap": "Output above the budget means more overhead is absorbed → Favourable.",
+    "source": "CMA Inter P12 – Standard costing",
+    "exp": "Standard rate = ₹20 per unit. Volume variance = (6,500 − 6,000) × 20 = ₹10,000 Favourable."
+   },
+   {
+    "subject": "Management Accounting (P12)",
+    "topic": "Cash break-even point",
+    "q": "Fixed cost is ₹2,40,000, including depreciation of ₹60,000. Contribution per unit is ₹20. The cash break-even point is:",
+    "o": [
+     "12,000 units",
+     "9,000 units",
+     "15,000 units",
+     "3,000 units"
+    ],
+    "ans": 1,
+    "why": "Cash BEP = Cash fixed cost ÷ Contribution per unit = (2,40,000 − 60,000) ÷ 20 = 9,000 units.",
+    "trap": "12,000 units is the ordinary break-even point – it includes depreciation.",
+    "source": "CMA Inter P12 – CVP analysis",
+    "exp": "Cash BEP = Cash fixed cost ÷ Contribution per unit = (2,40,000 − 60,000) ÷ 20 = 9,000 units."
+   },
+   {
+    "subject": "Management Accounting (P12)",
+    "topic": "Kaizen costing",
+    "q": "Kaizen costing aims at:",
+    "o": [
+     "One big cost cut at the design stage",
+     "Fixing the price by adding a margin",
+     "Continuous small cost reductions during production",
+     "Recording costs only after sale"
+    ],
+    "ans": 2,
+    "why": "Kaizen means continuous improvement – small savings, step by step, while the product is being made.",
+    "trap": "Target costing works mainly at the design stage, before production.",
+    "source": "CMA Inter P12 – Modern costing techniques",
+    "exp": "Kaizen means continuous improvement – small savings, step by step, while the product is being made."
+   },
+   {
+    "subject": "Management Accounting (P12)",
+    "topic": "Production budget",
+    "q": "Budgeted sales are 10,000 units. Opening stock is 1,500 units and closing stock needed is 2,000 units. Units to be produced:",
+    "o": [
+     "10,500",
+     "9,500",
+     "10,000",
+     "13,500"
+    ],
+    "ans": 0,
+    "why": "Production = Sales + Closing stock − Opening stock = 10,000 + 2,000 − 1,500 = 10,500 units.",
+    "trap": "9,500 comes from adding the opening stock and deducting the closing stock.",
+    "source": "CMA Inter P12 – Functional budgets",
+    "exp": "Production = Sales + Closing stock − Opening stock = 10,000 + 2,000 − 1,500 = 10,500 units."
+   }
+  ],
+  "remember": "Mgmt. Accounting: Output above budget → volume variance (F) | Mgmt. Accounting: Cash BEP – leave out depreciation | Mgmt. Accounting: Kaizen = small savings during production | Mgmt. Accounting: Production = Sales + Closing − Opening"
+ },
+ {
+  "day": 48,
+  "group": "Group 1",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Business Laws & Ethics (P5)",
+    "topic": "Novation",
+    "q": "A owes money to B. All three parties agree that C will now pay B in place of A. This is:",
+    "o": [
+     "Alteration",
+     "Remission",
+     "Novation",
+     "Rescission"
+    ],
+    "ans": 2,
+    "why": "Sec 62: a new contract replaces the old one, here with a new party. A is discharged and C becomes liable.",
+    "trap": "Novation needs the consent of all the parties, including the creditor.",
+    "source": "Indian Contract Act, 1872 – Sec 62",
+    "exp": "Sec 62: a new contract replaces the old one, here with a new party. A is discharged and C becomes liable."
+   },
+   {
+    "subject": "Business Laws & Ethics (P5)",
+    "topic": "Unregistered partnership firm",
+    "q": "An unregistered partnership firm CANNOT:",
+    "o": [
+     "Be sued by a third party",
+     "Carry on business",
+     "Be dissolved",
+     "Sue a third party to enforce a contract right"
+    ],
+    "ans": 3,
+    "why": "Sec 69 of the Partnership Act: an unregistered firm cannot sue third parties on a right arising from a contract.",
+    "trap": "Registration is not compulsory, but non-registration has these disabilities. Others can still sue the firm.",
+    "source": "Indian Partnership Act, 1932 – Sec 69",
+    "exp": "Sec 69 of the Partnership Act: an unregistered firm cannot sue third parties on a right arising from a contract."
+   },
+   {
+    "subject": "Business Laws & Ethics (P5)",
+    "topic": "Bill of exchange – parties",
+    "q": "A bill of exchange has how many parties, normally?",
+    "o": [
+     "Two – maker and payee",
+     "Three – drawer, drawee and payee",
+     "Four – drawer, drawee, payee and banker",
+     "One – the drawer"
+    ],
+    "ans": 1,
+    "why": "Sec 5 and 7 of the NI Act: drawer (makes the order), drawee (ordered to pay) and payee (gets the money).",
+    "trap": "A promissory note has two parties – maker and payee.",
+    "source": "Negotiable Instruments Act, 1881 – Sec 5 and 7",
+    "exp": "Sec 5 and 7 of the NI Act: drawer (makes the order), drawee (ordered to pay) and payee (gets the money)."
+   },
+   {
+    "subject": "Business Laws & Ethics (P5)",
+    "topic": "Implied condition as to title",
+    "q": "X buys a second-hand car. Later it is found that the seller had no right to sell it, and the true owner takes it back. X can:",
+    "o": [
+     "Recover the full price from the seller",
+     "Claim only repair costs",
+     "Get nothing, as the buyer must be careful",
+     "Keep the car"
+    ],
+    "ans": 0,
+    "why": "Sec 14(a) of the Sale of Goods Act: there is an implied condition that the seller has the right to sell. On breach, the price is recovered.",
+    "trap": "Caveat emptor does not protect a seller who has no title.",
+    "source": "Sale of Goods Act, 1930 – Sec 14(a)",
+    "exp": "Sec 14(a) of the Sale of Goods Act: there is an implied condition that the seller has the right to sell. On breach, the price is recovered."
+   }
+  ],
+  "remember": "Laws: Novation – new contract, all parties agree | Laws: Unregistered firm cannot sue third parties | Laws: Bill = 3 parties; promissory note = 2 | Laws: No right to sell → buyer gets the price back"
+ },
+ {
+  "day": 48,
+  "group": "Group 2",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Operations Management (P9A)",
+    "topic": "MRP – Inputs",
+    "q": "Which of these is NOT an input to Material Requirements Planning (MRP)?",
+    "o": [
+     "Master production schedule",
+     "Bill of materials",
+     "Inventory records",
+     "Income statement"
+    ],
+    "ans": 3,
+    "why": "MRP uses three inputs: the master production schedule, the bill of materials and the inventory status records.",
+    "trap": "The outputs of MRP are planned orders – what to order, how much and when.",
+    "source": "CMA Inter P9A – Production planning",
+    "exp": "MRP uses three inputs: the master production schedule, the bill of materials and the inventory status records."
+   },
+   {
+    "subject": "Operations Management (P9A)",
+    "topic": "Crashing – cost slope",
+    "q": "An activity normally takes 8 days and costs ₹4,000. It can be crashed to 6 days at a cost of ₹5,000. The cost slope is:",
+    "o": [
+     "₹1,000 per day",
+     "₹833 per day",
+     "₹500 per day",
+     "₹250 per day"
+    ],
+    "ans": 2,
+    "why": "Cost slope = (Crash cost − Normal cost) ÷ (Normal time − Crash time) = 1,000 ÷ 2 = ₹500 per day.",
+    "trap": "Crash the CRITICAL activity with the lowest cost slope first.",
+    "source": "CMA Inter P9A – Project management",
+    "exp": "Cost slope = (Crash cost − Normal cost) ÷ (Normal time − Crash time) = 1,000 ÷ 2 = ₹500 per day."
+   },
+   {
+    "subject": "Strategic Management (P9B)",
+    "topic": "Horizontal integration",
+    "q": "A steel company buys a competing steel company at the same stage of production. This is:",
+    "o": [
+     "Horizontal integration",
+     "Backward integration",
+     "Forward integration",
+     "Conglomerate diversification"
+    ],
+    "ans": 0,
+    "why": "Joining with a business at the same stage in the same industry is horizontal integration.",
+    "trap": "Buying an iron ore mine would be backward integration.",
+    "source": "CMA Inter P9B – Corporate level strategy",
+    "exp": "Joining with a business at the same stage in the same industry is horizontal integration."
+   },
+   {
+    "subject": "Strategic Management (P9B)",
+    "topic": "Divestment strategy",
+    "q": "A company sells one loss-making division to focus on its main business. This is:",
+    "o": [
+     "Liquidation",
+     "Divestment",
+     "Market penetration",
+     "Joint venture"
+    ],
+    "ans": 1,
+    "why": "Divestment is the sale of a part of the business. It is a form of retrenchment strategy.",
+    "trap": "Liquidation closes the whole business – it is the last option.",
+    "source": "CMA Inter P9B – Retrenchment strategies",
+    "exp": "Divestment is the sale of a part of the business. It is a form of retrenchment strategy."
+   }
+  ],
+  "remember": "OM: MRP inputs – MPS, BOM, inventory records | OM: Cost slope = Extra cost ÷ Days saved | SM: Same stage, same industry = horizontal integration | SM: Divestment = sell a part, not the whole"
+ },
+ {
+  "day": 49,
+  "group": "Group 1",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Financial Accounting (P6)",
+    "topic": "Goodwill – average profit method",
+    "q": "Profits of the last three years are ₹40,000, ₹50,000 and ₹60,000. Goodwill at 2 years' purchase of average profit is:",
+    "o": [
+     "₹1,50,000",
+     "₹1,00,000",
+     "₹50,000",
+     "₹1,20,000"
+    ],
+    "ans": 1,
+    "why": "Average profit = 1,50,000 ÷ 3 = ₹50,000. Goodwill = 50,000 × 2 = ₹1,00,000.",
+    "trap": "Number of years averaged and number of years' purchase are two different figures.",
+    "source": "CMA Inter P6 – Valuation of goodwill",
+    "exp": "Average profit = 1,50,000 ÷ 3 = ₹50,000. Goodwill = 50,000 × 2 = ₹1,00,000."
+   },
+   {
+    "subject": "Financial Accounting (P6)",
+    "topic": "Petty cash – Imprest system",
+    "q": "The imprest amount is ₹5,000. The petty cashier spent ₹3,800 during the month. At the month-end he receives:",
+    "o": [
+     "₹3,800",
+     "₹5,000",
+     "₹1,200",
+     "₹8,800"
+    ],
+    "ans": 0,
+    "why": "Under the imprest system, he is paid exactly what he spent, so the balance goes back to ₹5,000.",
+    "trap": "₹1,200 is the balance in hand before the reimbursement.",
+    "source": "CMA Inter P6 – Subsidiary books",
+    "exp": "Under the imprest system, he is paid exactly what he spent, so the balance goes back to ₹5,000."
+   },
+   {
+    "subject": "Financial Accounting (P6)",
+    "topic": "Journal proper – sale of old furniture",
+    "q": "A cloth trader sells old office furniture on credit. This is recorded in the:",
+    "o": [
+     "Sales book",
+     "Cash book",
+     "Sales return book",
+     "Journal proper"
+    ],
+    "ans": 3,
+    "why": "The sales book records only credit sales of goods traded in. Credit sale of an asset goes to the journal proper.",
+    "trap": "If the furniture were sold for cash, it would go to the cash book.",
+    "source": "CMA Inter P6 – Subsidiary books",
+    "exp": "The sales book records only credit sales of goods traded in. Credit sale of an asset goes to the journal proper."
+   },
+   {
+    "subject": "Financial Accounting (P6)",
+    "topic": "Revaluation account – liability not recorded",
+    "q": "At the retirement of a partner, an unrecorded liability of ₹6,000 is now to be recorded. The Revaluation Account is:",
+    "o": [
+     "Credited by ₹6,000",
+     "Not affected",
+     "Debited by ₹6,000",
+     "Debited by ₹3,000"
+    ],
+    "ans": 2,
+    "why": "A new liability is a loss to the partners: Revaluation A/c Dr., To Liability A/c.",
+    "trap": "An unrecorded ASSET is a gain and is credited to the Revaluation Account.",
+    "source": "CMA Inter P6 – Retirement of a partner",
+    "exp": "A new liability is a loss to the partners: Revaluation A/c Dr., To Liability A/c."
+   }
+  ],
+  "remember": "Fin. Accounting: Goodwill = Average profit × Years' purchase | Fin. Accounting: Imprest – pay back what was spent | Fin. Accounting: Old furniture on credit – journal proper | Fin. Accounting: Unrecorded liability – debit Revaluation"
+ },
+ {
+  "day": 49,
+  "group": "Group 2",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Corporate Accounting (P10A)",
+    "topic": "Rights issue – value of a right",
+    "q": "The market price cum-right is ₹150. The company offers 1 new share for every 4 held, at ₹100. The value of a right is:",
+    "o": [
+     "₹50",
+     "₹10",
+     "₹12.50",
+     "₹40"
+    ],
+    "ans": 1,
+    "why": "Ex-right price = (4 × 150 + 1 × 100) ÷ 5 = 700 ÷ 5 = ₹140. Value of right = 150 − 140 = ₹10.",
+    "trap": "₹50 is only the discount on the new share, not the value of one right.",
+    "source": "CMA Inter P10A – Rights issue",
+    "exp": "Ex-right price = (4 × 150 + 1 × 100) ÷ 5 = 700 ÷ 5 = ₹140. Value of right = 150 − 140 = ₹10."
+   },
+   {
+    "subject": "Corporate Accounting (P10A)",
+    "topic": "Cash flow – Depreciation",
+    "q": "In the indirect method of the cash flow statement, depreciation is:",
+    "o": [
+     "Deducted from net profit in operating activities",
+     "Shown as an investing outflow",
+     "Shown as a financing inflow",
+     "Added back to net profit in operating activities"
+    ],
+    "ans": 3,
+    "why": "Depreciation reduced the profit but no cash went out, so it is added back.",
+    "trap": "Purchase of the asset itself is an investing outflow.",
+    "source": "AS 3 – Cash Flow Statements",
+    "exp": "Depreciation reduced the profit but no cash went out, so it is added back."
+   },
+   {
+    "subject": "Auditing (P10B)",
+    "topic": "SA 299 – Joint auditors",
+    "q": "Two joint auditors divide the audit work between them. For the work divided, each one is:",
+    "o": [
+     "Responsible for all the work of both",
+     "Not responsible at all",
+     "Responsible only for the work allotted to him",
+     "Responsible only if the client agrees"
+    ],
+    "ans": 2,
+    "why": "SA 299: each joint auditor is responsible only for the work allotted to him.",
+    "trap": "For undivided work, joint decisions and disclosure requirements, they are jointly responsible.",
+    "source": "SA 299 – Joint Audit of Financial Statements",
+    "exp": "SA 299: each joint auditor is responsible only for the work allotted to him."
+   },
+   {
+    "subject": "Auditing (P10B)",
+    "topic": "SA 520 – Analytical procedures",
+    "q": "Comparing this year's gross profit ratio with last year's ratio to find unusual changes is an example of:",
+    "o": [
+     "Analytical procedures",
+     "Physical verification",
+     "External confirmation",
+     "Recalculation"
+    ],
+    "ans": 0,
+    "why": "SA 520: analytical procedures study relationships among financial and non-financial data and look into unusual changes.",
+    "trap": "They point to a problem area; they do not prove the error by themselves.",
+    "source": "SA 520 – Analytical Procedures",
+    "exp": "SA 520: analytical procedures study relationships among financial and non-financial data and look into unusual changes."
+   }
+  ],
+  "remember": "Corp. Accounting: Value of right = Cum-right − Ex-right price | Corp. Accounting: Depreciation – add back in operating | Audit: Joint auditors – own allotted work | Audit: Ratio comparison = analytical procedure"
+ },
+ {
+  "day": 50,
+  "group": "Group 1",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Direct Taxation (P7A)",
+    "topic": "Gift of a capital asset – not a transfer",
+    "q": "Mr. K gifts his land to his son. For Mr. K, the capital gain on this gift is:",
+    "o": [
+     "Nil, as a gift by an individual is not a transfer",
+     "Market value less cost",
+     "Taxed at a special rate",
+     "Taxed as business income"
+    ],
+    "ans": 0,
+    "why": "A gift of a capital asset by an individual is specifically kept out of 'transfer', so no capital gain arises for him.",
+    "trap": "When the son sells it later, the cost to the father is taken as the son's cost.",
+    "source": "CMA Inter P7A – Capital gains",
+    "exp": "A gift of a capital asset by an individual is specifically kept out of 'transfer', so no capital gain arises for him."
+   },
+   {
+    "subject": "Direct Taxation (P7A)",
+    "topic": "Advance tax – senior citizen",
+    "q": "A resident aged 67 has only pension and bank interest, and no business income. For advance tax, he:",
+    "o": [
+     "Must pay it in 4 instalments",
+     "Must pay it in 1 instalment by 15 March",
+     "Need not pay advance tax",
+     "Must pay only on the pension"
+    ],
+    "ans": 2,
+    "why": "A resident senior citizen (60 or more) with no income from business or profession is not liable to pay advance tax.",
+    "trap": "He still pays any balance as self-assessment tax before filing the return.",
+    "source": "CMA Inter P7A – Advance tax",
+    "exp": "A resident senior citizen (60 or more) with no income from business or profession is not liable to pay advance tax."
+   },
+   {
+    "subject": "Indirect Taxation (P7B)",
+    "topic": "Customs – rate date for exports",
+    "q": "For goods entered for export with a shipping bill, the rate of export duty is the rate in force on the date of:",
+    "o": [
+     "The purchase order",
+     "Receipt of payment from abroad",
+     "Arrival of the goods in the foreign country",
+     "The order permitting clearance and loading of the goods"
+    ],
+    "ans": 3,
+    "why": "Sec 16 of the Customs Act: the date on which the proper officer permits clearance and loading (let export order).",
+    "trap": "For imports, the date is linked to the bill of entry (Sec 15).",
+    "source": "Customs Act, 1962 – Sec 16",
+    "exp": "Sec 16 of the Customs Act: the date on which the proper officer permits clearance and loading (let export order)."
+   },
+   {
+    "subject": "Indirect Taxation (P7B)",
+    "topic": "Job work – time to return inputs",
+    "q": "Inputs are sent to a job worker without payment of GST. They must be brought back or supplied from there within:",
+    "o": [
+     "3 years",
+     "1 year",
+     "6 months",
+     "180 days"
+    ],
+    "ans": 1,
+    "why": "Sec 143 of the CGST Act: inputs – 1 year; capital goods – 3 years (other than moulds, dies, jigs, fixtures and tools).",
+    "trap": "If they are not returned in time, it is treated as a supply on the day they were sent out.",
+    "source": "CGST Act, 2017 – Sec 143",
+    "exp": "Sec 143 of the CGST Act: inputs – 1 year; capital goods – 3 years (other than moulds, dies, jigs, fixtures and tools)."
+   }
+  ],
+  "remember": "DT: Gift by an individual – no capital gain for him | DT: Senior citizen with no business – no advance tax | IDT: Export duty rate – date of let export order | IDT: Job work – inputs 1 year, capital goods 3 years"
+ },
+ {
+  "day": 50,
+  "group": "Group 2",
+  "kind": "general",
+  "items": [
+   {
+    "subject": "Financial Management (P11A)",
+    "topic": "Economic Value Added (EVA)",
+    "q": "NOPAT is ₹5,00,000, capital employed is ₹30,00,000 and WACC is 12%. Economic Value Added is:",
+    "o": [
+     "₹3,60,000",
+     "₹1,40,000",
+     "₹5,00,000",
+     "₹4,40,000"
+    ],
+    "ans": 1,
+    "why": "EVA = NOPAT − (Capital employed × WACC) = 5,00,000 − 3,60,000 = ₹1,40,000.",
+    "trap": "₹3,60,000 is only the capital charge.",
+    "source": "CMA Inter P11A – Value measures",
+    "exp": "EVA = NOPAT − (Capital employed × WACC) = 5,00,000 − 3,60,000 = ₹1,40,000."
+   },
+   {
+    "subject": "Financial Management (P11A)",
+    "topic": "Trading on equity",
+    "q": "Trading on equity is favourable to equity shareholders when:",
+    "o": [
+     "Return on investment is less than the cost of debt",
+     "The company has no debt",
+     "Return on investment is more than the cost of debt",
+     "The tax rate is zero"
+    ],
+    "ans": 2,
+    "why": "If borrowed money earns more than its interest cost, the extra goes to equity shareholders and EPS rises.",
+    "trap": "If the return falls below the interest rate, the same debt pulls EPS down.",
+    "source": "CMA Inter P11A – Capital structure",
+    "exp": "If borrowed money earns more than its interest cost, the extra goes to equity shareholders and EPS rises."
+   },
+   {
+    "subject": "Business Data Analytics (P11B)",
+    "topic": "Outlier – effect on averages",
+    "q": "Five salaries are ₹20,000, ₹22,000, ₹23,000, ₹25,000 and ₹5,00,000. Which measure best shows the typical salary?",
+    "o": [
+     "Mean",
+     "Range",
+     "Standard deviation",
+     "Median"
+    ],
+    "ans": 3,
+    "why": "The median is ₹23,000. The mean is ₹1,18,000, because it is pulled up by one extreme value.",
+    "trap": "Range and standard deviation measure spread, not the centre.",
+    "source": "CMA Inter P11B – Descriptive statistics",
+    "exp": "The median is ₹23,000. The mean is ₹1,18,000, because it is pulled up by one extreme value."
+   },
+   {
+    "subject": "Business Data Analytics (P11B)",
+    "topic": "Overfitting",
+    "q": "A model works very well on the training data but poorly on new data. This problem is called:",
+    "o": [
+     "Overfitting",
+     "Underfitting",
+     "Data cleaning",
+     "Clustering"
+    ],
+    "ans": 0,
+    "why": "An overfitted model has learnt the noise of the training data, so it fails on data it has not seen.",
+    "trap": "An underfitted model performs poorly on both training and new data.",
+    "source": "CMA Inter P11B – Model evaluation",
+    "exp": "An overfitted model has learnt the noise of the training data, so it fails on data it has not seen."
+   }
+  ],
+  "remember": "FM: EVA = NOPAT − Capital × WACC | FM: Trading on equity helps when ROI is above the cost of debt | BDA: Extreme values → use the median | BDA: Overfitting – good on old data, poor on new"
  }
 ]
