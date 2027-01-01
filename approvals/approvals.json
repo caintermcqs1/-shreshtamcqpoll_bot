@@ -1,6 +1,6 @@
 {
  "_how": "Add a request with status \"new\" -> workflow 18 posts it to the MCQ'S poll group with Approve/Reject buttons. Decisions are written back here (status approved/rejected, decided_by, decided_at, comments).",
- "update_offset": 780404271,
+ "update_offset": 780404272,
  "items": [
   {
    "id": "cma-mcq-changes-16nov",
@@ -631,7 +631,8 @@
   "-1001311488542:8280859368": 1799391261,
   "-1001311488542:1277786538": 1799392344,
   "-1001311488542:405107408": 1800000131,
-  "-1001311488542:8317593230": 1799395697
+  "-1001311488542:8317593230": 1799395697,
+  "-1001311488542:8410738482": 1799400251
  },
  "spam_summary_sent": "2026-12-31"
 }
