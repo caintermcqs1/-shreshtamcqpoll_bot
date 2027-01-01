@@ -246,10 +246,9 @@ def style_poll_q(q, total):
     if not m:
         return q
     n, item, body = m.groups()
-    tag = ubold(f"Q{n} of {total}" + (f" · Case ({item})" if item else ""))
-    tag = "🎯 " + tag
-    stem, sep, rest = body.partition("\n\n")
-    for cand in (tag + "\n\n" + ubold(stem) + sep + rest, tag + "\n\n" + body):
+    # 1 Jan: user found the Unicode-bold poll font hard to read -> plain Telegram font
+    tag = "🎯 " + f"Q{n} of {total}" + (f" · Case ({item})" if item else "")
+    for cand in (tag + "\n\n" + body,):
         if _u16(cand) <= 300:
             return cand
     return q
