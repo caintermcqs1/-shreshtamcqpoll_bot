@@ -3106,5 +3106,593 @@
    "Written rep: all known RPs/RPTs disclosed AND properly accounted for and disclosed."
   ],
   "remember": "SA 550 → Understand · Alert · Share with team | Undisclosed → Confirm · Communicate · Request · Inquire · Test · Reassess | Outside normal course → Rationale · Terms · Authorisation | Reps → Disclosed + Accounted"
+ },
+ {
+  "day": 38,
+  "date": "2027-01-11",
+  "subject": "Audit",
+  "morning": [
+   {
+    "type": "text",
+    "text": "🟩 <b>CA FINAL AUDIT – Daily MCQ | Day 38</b>\n\n📚 <b>Ch 6 Completion &amp; Review – SA 560 – subsequent events across the three periods</b>\n\n👇 Read the case below, then answer the 5 quiz polls.\n\n🎯 Vote once and see instantly if you are right – only you can see your answer. Tap 💡 for why.\n\n⏰ Full answers at <b>4:00 PM</b>"
+   },
+   {
+    "type": "text",
+    "text": "📝 <b>Case Scenario</b>\n\nYear end 31 March 2026. Auditor's report dated 20 July 2026; financial statements issued on 10 August 2026; AGM on 25 September 2026.\n\n<b>(a)</b>  Move Fast Ltd. shows an insurance claim receivable of ₹1 crore for stock damaged by floods in September 2025. In April 2026 the surveyor recommended ₹45 lakh; the company accepted it and was paid on 15 May 2026. Substantive work ended in late May.\nA: The receivable must be reduced to ₹45 lakh in the 2025-26 accounts.\nR: The settlement gives evidence of conditions that existed at the balance sheet date.\n\n<b>(b)</b>  At another client, the Board proposed a dividend of ₹1 crore on 17 April 2026.\nA: The auditor must see that the proposed dividend is disclosed in the notes.\nR: Because it will very likely be approved at the AGM, it is a liability at 31 March 2026.\n\n<b>(c)</b>  On 1 August 2026 (after the report, before issue) the auditor of Rare (P) Ltd. learns of a factory incident of January 2026 that may lead to a heavy penalty. Management amends the statements and approves them on 6 August 2026. Consider: (i) discuss with management and TCWG; (ii) determine whether amendment is needed; (iii) issue a new report dated 20 July 2026; (iv) extend procedures up to the new report date.\n\n<b>(d)</b>  Management of Rare (P) Ltd. proposes only a one-line contingent-liability footnote, saying the auditor's Emphasis of Matter paragraph will describe the case fully.\n\n<b>(e)</b>  After 10 August 2026, the auditor of another client learns of a fact that would have changed his report. Management refuses to amend the issued statements and has not informed anyone who received them.\n\n👇 <i>Answer the 5 polls below</i>"
+   },
+   {
+    "type": "quiz",
+    "question": "Q1. Item (a): Evaluate Assertion (A) and Reason (R) in the case. Which is correct?",
+    "options": [
+     "Both A and R are true, and R explains A",
+     "Both A and R are true, but R does not explain A",
+     "A is true, but R is false",
+     "A is false, but R is true"
+    ],
+    "correct": 0,
+    "explanation": "Adjusting event: settlement confirms the condition at year end (the flood loss existed on 31 March) – so adjust to ₹45 lakh. R explains A.\n📖 ICAI SM Ch 6, Para 1 (TYU 1)"
+   },
+   {
+    "type": "quiz",
+    "question": "Q2. Item (b): Evaluate Assertion (A) and Reason (R) in the case. Which is correct?",
+    "options": [
+     "Both A and R are true, and R explains A",
+     "Both A and R are true, but R does not explain A",
+     "A is true, but R is false",
+     "A is false, but R is true"
+    ],
+    "correct": 2,
+    "explanation": "A true: dividend proposed after year end is non-adjusting – disclose in notes. R false: no obligation at the reporting date, however likely approval is.\n📖 ICAI SM Ch 6, Para 1 (TYU 2)"
+   },
+   {
+    "type": "quiz",
+    "question": "Q3. Item (c): Which of steps (i)–(iv) are correct for the auditor of Rare (P) Ltd.?",
+    "options": [
+     "(i) and (ii) only",
+     "(i), (ii) and (iii) only",
+     "All of (i) to (iv)",
+     "(i), (ii) and (iv) only"
+    ],
+    "correct": 3,
+    "explanation": "(iii) wrong: the new report cannot be dated earlier than approval of the amended FS (6 Aug). Discuss, determine, extend procedures to the new date – correct.\n📖 ICAI SM Ch 6, Para 1 (TYK Q7)"
+   },
+   {
+    "type": "quiz",
+    "question": "Q4. Item (d): Is management's proposal acceptable?",
+    "options": [
+     "No – an Emphasis of Matter never substitutes for disclosures the framework requires",
+     "Yes – an Emphasis of Matter paragraph fully informs users of the case",
+     "Yes – disclosure of contingencies is optional if the auditor reports them",
+     "No – the auditor must instead give a Material Uncertainty section"
+    ],
+    "correct": 0,
+    "explanation": "SA 706: EOM is not a substitute for required FS disclosures, a modified opinion, or SA 570 reporting. Disclosure is management's responsibility.\n📖 ICAI SM Ch 6, Para 1 (TYK Q7)"
+   },
+   {
+    "type": "quiz",
+    "question": "Q5. Item (e): After issue, with management refusing to act, the auditor should:",
+    "options": [
+     "Do nothing – SA 560 imposes no duties after the FS are issued",
+     "Notify management/TCWG he will seek to prevent future reliance on his report, then take such action",
+     "Withdraw his report from the ROC and reissue a fresh opinion himself",
+     "Wait for the AGM and make an oral statement there only"
+    ],
+    "correct": 1,
+    "explanation": "After issue: no obligation to perform procedures, but if a fact becomes known and management doesn't act → notify them, then act to prevent reliance on the report.\n📖 ICAI SM Ch 6, Para 1"
+   }
+  ],
+  "evening": "✅ <b>CA FINAL AUDIT – Day 38 Answers</b>\n\n📚 <b>Ch 6 Completion &amp; Review – SA 560 – subsequent events across the three periods</b>\n\n━━━━━━━━━━━━━━\n\n<b>Q1  ➜  Answer (A)</b>\n✔️ <b>Both A and R are true, and R explains A</b>\n\nEvents between the date of the FS and the date of the auditor's report that provide evidence of conditions existing at the FS date are adjusting events. The flood and the damage happened in September 2025; the April settlement merely quantifies the recoverable amount. As the report is not yet issued, the receivable must be adjusted to ₹45 lakh (₹55 lakh written off). R correctly explains A (ICAI TYU 1).\n\n📖 <i>ICAI SM (May 27), Ch 6, Para 1 (TYU 1)</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q2  ➜  Answer (C)</b>\n✔️ <b>A is true, but R is false</b>\n\nConditions that arose after the reporting period do not require adjustment. A dividend proposed on 17 April creates no obligation at 31 March; it is not recognised as a liability, however likely shareholder approval is. It must be disclosed in the notes, and the auditor checks under SA 560 that it is. So A is true and R is false.\n\n📖 <i>ICAI SM (May 27), Ch 6, Para 1 (TYU 2)</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q3  ➜  Answer (D)</b>\n✔️ <b>(i), (ii) and (iv) only</b>\n\nFor facts known after the report but before issue, SA 560 requires the auditor to discuss with management/TCWG, determine whether amendment is needed and inquire how management will address it. If management amends, the auditor audits the amendment, extends procedures to the date of the new report, and issues a new report not dated earlier than the date of approval of the amended FS – so 20 July is impossible.\n\n📖 <i>ICAI SM (May 27), Ch 6, Para 1 (TYK Q7)</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q4  ➜  Answer (A)</b>\n✔️ <b>No – an Emphasis of Matter never substitutes for disclosures the framework requires</b>\n\nICAI's Rare (P) Ltd. answer: an Emphasis of Matter paragraph cannot substitute for (a) a modified opinion when required, (b) disclosures the framework requires or that are necessary for fair presentation, or (c) SA 570 reporting for material uncertainty. Full disclosure of the court case is management's job; a Material Uncertainty section relates only to going concern.\n\n📖 <i>ICAI SM (May 27), Ch 6, Para 1 (TYK Q7)</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q5  ➜  Answer (B)</b>\n✔️ <b>Notify management/TCWG he will seek to prevent future reliance on his report, then take such action</b>\n\nAfter the FS are issued, the auditor has no obligation to perform procedures. But if a fact becomes known that would have caused him to amend his report, he discusses it, determines whether amendment is needed, and inquires how management will address it. If management does not take necessary steps to inform those who received the FS and does not amend them, the auditor notifies management and TCWG that he will seek to prevent future reliance on his report, and then takes appropriate action, considering legal advice.\n\n📖 <i>ICAI SM (May 27), Ch 6, Para 1</i>",
+  "traps": [
+   "Adjusting = condition existed at year end (flood → settlement). Non-adjusting = arose later (dividend proposed).",
+   "Proposed dividend: no liability at year end however likely the approval – disclose only.",
+   "New report can never be dated before approval of the amended FS; extend procedures to that date.",
+   "EOM never replaces required disclosures, a modified opinion, or SA 570 reporting.",
+   "After issue + management inaction → notify, then act to prevent reliance."
+  ],
+  "remember": "SA 560 → Period 1 (to report): Active procedures | Period 2 (report → issue): Discuss · Determine · Amend · New report ≥ approval date | Period 3 (after issue): No duty to search; Prevent reliance"
+ },
+ {
+  "day": 39,
+  "date": "2027-01-12",
+  "subject": "Audit",
+  "morning": [
+   {
+    "type": "text",
+    "text": "🟩 <b>CA FINAL AUDIT – Daily MCQ | Day 39</b>\n\n📚 <b>Ch 6 Completion &amp; Review – SA 570 – going concern: procedures, cash flow forecast &amp; reporting</b>\n\n👇 Read the case below, then answer the 5 quiz polls.\n\n🎯 Vote once and see instantly if you are right – only you can see your answer. Tap 💡 for why.\n\n⏰ Full answers at <b>4:00 PM</b>"
+   },
+   {
+    "type": "text",
+    "text": "📝 <b>Case Scenario</b>\n\nCA Somya audits Poultry Pride Ltd. (eggs) for FY 2025-26. Sales fell from ₹50 crore to ₹10 crore after bird-flu outbreaks; most livestock was lost. Bank loans were restructured; repayments start next year; no fresh credit. Management gives a cash flow forecast assuming new batches of birds and longer credit from feed suppliers.\n\n<b>(a)</b>  Somya's checklist: (i) evaluate reliability of the data behind the forecast; (ii) check support for assumptions like longer supplier credit; (iii) consider facts that arose after management's assessment; (iv) accept the forecast if management gives a written representation on feasibility.\n\n<b>(b)</b>  A: Somya should obtain written representations on management's plans and their feasibility.\nR: Such representations are sufficient evidence on their own to conclude that no material uncertainty exists.\n\n<b>(c)</b>  Suppose Somya concludes the going concern basis is appropriate, a material uncertainty exists and the notes disclose it adequately.\n\n<b>(d)</b>  Suppose instead she concludes the going concern basis is inappropriate, and management agrees to disclose that inappropriateness while still using the going concern basis.\n\n<b>(e)</b>  Suppose a material uncertainty exists but management, despite her request, refuses to assess going concern beyond 3 months after year end.\n\n👇 <i>Answer the 5 polls below</i>"
+   },
+   {
+    "type": "quiz",
+    "question": "Q1. Item (a): Which of Somya's checklist items (i)–(iv) are correct?",
+    "options": [
+     "(i) and (ii) only",
+     "(ii), (iii) and (iv) only",
+     "(i), (ii) and (iii) only",
+     "All of (i) to (iv)"
+    ],
+    "correct": 2,
+    "explanation": "(iv) wrong: written reps support but never replace evidence on the forecast. (i)–(iii) are SA 570 additional procedures.\n📖 ICAI SM Ch 6, Para 2 (TYU 3)"
+   },
+   {
+    "type": "quiz",
+    "question": "Q2. Item (b): Evaluate Assertion (A) and Reason (R) in the case. Which is correct?",
+    "options": [
+     "Both A and R are true, and R explains A",
+     "Both A and R are true, but R does not explain A",
+     "A is true, but R is false",
+     "A is false, but R is true"
+    ],
+    "correct": 2,
+    "explanation": "A true: SA 570 requires written reps on plans and feasibility. R false: reps are necessary but not sufficient on their own (SA 580).\n📖 ICAI SM Ch 6, Para 2"
+   },
+   {
+    "type": "quiz",
+    "question": "Q3. Item (c): In this case, Somya's report should contain:",
+    "options": [
+     "Qualified opinion, as a material uncertainty exists",
+     "Unmodified opinion + a separate 'Material Uncertainty Related to Going Concern' section",
+     "Unmodified opinion + an Emphasis of Matter paragraph on going concern",
+     "Unmodified opinion with no reference, as the notes already disclose it"
+    ],
+    "correct": 1,
+    "explanation": "Adequate disclosure → unmodified + separate MUGC section drawing attention to the note and stating opinion is not modified. Not EOM.\n📖 ICAI SM Ch 6, Para 2 (TYK Q2)"
+   },
+   {
+    "type": "quiz",
+    "question": "Q4. Item (d): With the basis inappropriate but disclosed by management, Somya must give:",
+    "options": [
+     "An unmodified opinion with an Emphasis of Matter, since it is disclosed",
+     "A qualified opinion, since management has been transparent",
+     "A disclaimer, as going concern cannot be audited",
+     "An adverse opinion – disclosure of inappropriateness does not change it"
+    ],
+    "correct": 3,
+    "explanation": "Basis inappropriate but FS prepared on it → adverse opinion, regardless of any disclosure of the inappropriateness (ICAI TYU 4).\n📖 ICAI SM Ch 6, Para 2 (TYU 4)"
+   },
+   {
+    "type": "quiz",
+    "question": "Q5. Item (e): Management's refusal to extend its assessment period is best treated as:",
+    "options": [
+     "Possibly a scope limitation – consider the implications for the auditor's report",
+     "Irrelevant – the period of assessment is management's choice",
+     "Automatically requiring an adverse opinion",
+     "A matter to be fixed by the auditor's own 12-month forecast"
+    ],
+    "correct": 0,
+    "explanation": "Assessment under 12 months from FS date → request extension; refusal may be a scope limitation → consider report implications.\n📖 ICAI SM Ch 6, Para 2"
+   }
+  ],
+  "evening": "✅ <b>CA FINAL AUDIT – Day 39 Answers</b>\n\n📚 <b>Ch 6 Completion &amp; Review – SA 570 – going concern: procedures, cash flow forecast &amp; reporting</b>\n\n━━━━━━━━━━━━━━\n\n<b>Q1  ➜  Answer (C)</b>\n✔️ <b>(i), (ii) and (iii) only</b>\n\nWhen events cast significant doubt, SA 570 requires additional procedures: request management's assessment if not made; evaluate management's plans and their feasibility; where a cash flow forecast is significant, evaluate reliability of underlying data and whether assumptions are adequately supported; consider facts available since management's assessment; and request written representations on plans and feasibility. A representation supplements, it does not substitute, for evaluating the forecast.\n\n📖 <i>ICAI SM (May 27), Ch 6, Para 2 (TYU 3)</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q2  ➜  Answer (C)</b>\n✔️ <b>A is true, but R is false</b>\n\nSA 570 includes, among additional procedures, requesting written representations from management (and TCWG where appropriate) regarding their plans for future actions and the feasibility of these plans. But SA 580 is clear that written representations do not provide sufficient appropriate evidence on their own about any matter. So A is true and R is false.\n\n📖 <i>ICAI SM (May 27), Ch 6, Para 2</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q3  ➜  Answer (B)</b>\n✔️ <b>Unmodified opinion + a separate 'Material Uncertainty Related to Going Concern' section</b>\n\nWhere the basis is appropriate but a material uncertainty exists and is adequately disclosed, SA 570 requires an unmodified opinion and a separate section headed 'Material Uncertainty Related to Going Concern' that draws attention to the note and states that the opinion is not modified. If disclosure is inadequate, the opinion is qualified or adverse under SA 705.\n\n📖 <i>ICAI SM (May 27), Ch 6, Para 2 (TYK Q2)</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q4  ➜  Answer (D)</b>\n✔️ <b>An adverse opinion – disclosure of inappropriateness does not change it</b>\n\nIf the FS are prepared on the going concern basis but, in the auditor's judgment, its use is inappropriate, SA 570 requires an adverse opinion. This applies whether or not the FS include disclosure of the inappropriateness. Disclosure cannot cure the use of a wrong basis of accounting.\n\n📖 <i>ICAI SM (May 27), Ch 6, Para 2 (TYU 4)</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q5  ➜  Answer (A)</b>\n✔️ <b>Possibly a scope limitation – consider the implications for the auditor's report</b>\n\nSA 570 requires the auditor to cover the same period as management's assessment; if it is less than twelve months from the date of the FS, he requests management to extend it. If management is unwilling to make or extend its evaluation when requested, the auditor considers the implications for his report – this may amount to a limitation on scope (qualified or disclaimer under SA 705). The auditor does not make the assessment on management's behalf.\n\n📖 <i>ICAI SM (May 27), Ch 6, Para 2</i>",
+  "traps": [
+   "Cash flow forecast: test reliability of data + support for assumptions; reps only supplement.",
+   "Written reps are necessary but never sufficient on their own.",
+   "Appropriate basis + material uncertainty + adequate disclosure → Unmodified + MUGC section (not EOM).",
+   "Inappropriate basis → ADVERSE, even if management discloses the inappropriateness.",
+   "Management won't assess 12 months → request extension; refusal may be a scope limitation."
+  ],
+  "remember": "SA 570 → Assess · Plans · Forecast (data + assumptions) · Later facts · Reps | Report → MUGC (adequate) · Qualified/Adverse (inadequate) · Adverse (wrong basis) · Scope limitation"
+ },
+ {
+  "day": 40,
+  "date": "2027-01-13",
+  "subject": "Audit",
+  "morning": [
+   {
+    "type": "text",
+    "text": "🟩 <b>CA FINAL AUDIT – Daily MCQ | Day 40</b>\n\n📚 <b>Ch 6 Completion &amp; Review – SA 580 – written representations: dating, periods, reliability &amp; refusal</b>\n\n👇 Read the case below, then answer the 5 quiz polls.\n\n🎯 Vote once and see instantly if you are right – only you can see your answer. Tap 💡 for why.\n\n⏰ Full answers at <b>4:00 PM</b>"
+   },
+   {
+    "type": "text",
+    "text": "📝 <b>Case Scenario</b>\n\nCTK &amp; Associates audit RES Ltd. for FY 2025-26; their report is dated 31 July 2026. CA N separately audits BQR Ltd.'s restated FS for 2023-24 to 2025-26 for an IPO, reporting on 5 August 2026.\n\n<b>(a)</b>  RES Ltd.'s representation letter is dated 15 April 2026.\nA: The letter's date is an anomaly the auditor should correct.\nR: Reps must be dated as near as practicable to, but not after, the date of the auditor's report.\n\n<b>(b)</b>  BQR's new management gives a letter covering only 2025-26, saying it wasn't in office earlier.\n\n<b>(c)</b>  Fun Journey Ltd.'s management says verbal confirmations during the audit, documented in the audit file, are enough; it refuses the letter after repeated requests.\n\n<b>(d)</b>  At another client, the auditor has serious doubts about management's integrity after finding forged board minutes. Management readily signs every representation requested.\n\n<b>(e)</b>  The auditor's draft list of representations to request: (i) management has fulfilled its responsibility for preparing the FS; (ii) all relevant information and access were provided; (iii) all transactions are recorded and reflected; (iv) the auditor has performed the audit in accordance with SAs.\n\n👇 <i>Answer the 5 polls below</i>"
+   },
+   {
+    "type": "quiz",
+    "question": "Q1. Item (a): Evaluate Assertion (A) and Reason (R) in the case. Which is correct?",
+    "options": [
+     "Both A and R are true, and R explains A",
+     "Both A and R are true, but R does not explain A",
+     "A is true, but R is false",
+     "A is false, but R is true"
+    ],
+    "correct": 0,
+    "explanation": "15 April vs report 31 July: the letter misses events up to the report date. Reps are dated near to, not after, the report date. R explains A.\n📖 ICAI SM Ch 6, Para 3 (TYU 5)"
+   },
+   {
+    "type": "quiz",
+    "question": "Q2. Item (b): How should CA N respond to BQR's letter?",
+    "options": [
+     "Accept it – reps can only be given for periods management was in office",
+     "Accept it, and get reps for the earlier years from the previous auditors",
+     "Skip reps for earlier years, as they were audited before",
+     "Request reps covering all three years; new management's absence doesn't reduce its responsibility"
+    ],
+    "correct": 3,
+    "explanation": "Reps cover all periods in the report; new management's absence doesn't reduce its responsibility. Refusal → discuss, re-evaluate integrity, SA 705.\n📖 ICAI SM Ch 6, Para 3 (TYK Q5)"
+   },
+   {
+    "type": "quiz",
+    "question": "Q3. Item (c): If Fun Journey's management still refuses the letter, the auditor should:",
+    "options": [
+     "Accept the documented verbal confirmations as equivalent",
+     "Give a qualified opinion limited to the matters discussed verbally",
+     "Disclaim an opinion – required reps not provided (after discussion and re-evaluating integrity)",
+     "Report the refusal only in an Other Matter paragraph"
+    ],
+    "correct": 2,
+    "explanation": "SA 580: required reps (FS responsibility, info & access, completeness) not given → disclaim under SA 705. Reps must be a letter to the auditor.\n📖 ICAI SM Ch 6, Para 3 (TYK Q8)"
+   },
+   {
+    "type": "quiz",
+    "question": "Q4. Item (d): Given the forged minutes, the signed representations are:",
+    "options": [
+     "Reliable – management signed everything without hesitation",
+     "Unreliable – with sufficient doubt about integrity, the auditor disclaims an opinion",
+     "Reliable, if TCWG also sign them",
+     "Irrelevant – reps are never used as audit evidence"
+    ],
+    "correct": 1,
+    "explanation": "SA 580: if there is sufficient doubt about integrity such that the required reps are not reliable → disclaimer, whatever is signed.\n📖 ICAI SM Ch 6, Para 3"
+   },
+   {
+    "type": "quiz",
+    "question": "Q5. Item (e): Which items (i)–(iv) belong in the representations the auditor requests?",
+    "options": [
+     "(i), (ii) and (iii) only",
+     "(i) and (iii) only",
+     "(ii), (iii) and (iv) only",
+     "All of (i) to (iv)"
+    ],
+    "correct": 0,
+    "explanation": "(iv) wrong: reps are management's statements about management's responsibilities, not about the auditor's work. (i)–(iii) are SA 580 requirements.\n📖 ICAI SM Ch 6, Para 3"
+   }
+  ],
+  "evening": "✅ <b>CA FINAL AUDIT – Day 40 Answers</b>\n\n📚 <b>Ch 6 Completion &amp; Review – SA 580 – written representations: dating, periods, reliability &amp; refusal</b>\n\n━━━━━━━━━━━━━━\n\n<b>Q1  ➜  Answer (A)</b>\n✔️ <b>Both A and R are true, and R explains A</b>\n\nBecause the auditor is concerned with events up to the date of his report, written representations are dated as near as practicable to, but not after, the report date; the opinion cannot be dated before them. RES's letter of 15 April leaves a gap of three and a half months – subsequent events may not be covered. ICAI treats this as an anomaly (TYU 5); an updated letter is needed.\n\n📖 <i>ICAI SM (May 27), Ch 6, Para 3 (TYU 5)</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q2  ➜  Answer (D)</b>\n✔️ <b>Request reps covering all three years; new management's absence doesn't reduce its responsibility</b>\n\nSA 580: written representations are for all periods referred to in the auditor's report, as management must reaffirm prior representations remain appropriate. Where current management was not present during all periods, this does not diminish their responsibilities for the FS as a whole, so the auditor still requests representations covering the whole period. If not provided, he discusses, re-evaluates integrity and considers SA 705.\n\n📖 <i>ICAI SM (May 27), Ch 6, Para 3 (TYK Q5)</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q3  ➜  Answer (C)</b>\n✔️ <b>Disclaim an opinion – required reps not provided (after discussion and re-evaluating integrity)</b>\n\nThe required written representations – fulfilment of responsibility for preparing the FS, provision of information and access, and completeness of transactions – must be in the form of a representation letter addressed to the auditor. If management does not provide them, the auditor discusses the matter, re-evaluates management's integrity, and SA 580 requires a disclaimer of opinion in accordance with SA 705. Verbal confirmations are not a substitute.\n\n📖 <i>ICAI SM (May 27), Ch 6, Para 3 (TYK Q8)</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q4  ➜  Answer (B)</b>\n✔️ <b>Unreliable – with sufficient doubt about integrity, the auditor disclaims an opinion</b>\n\nConcerns about competence, integrity, ethical values or diligence of management may cause the auditor to conclude that the risk of management misrepresentation is such that representations cannot be relied on. SA 580 requires a disclaimer of opinion where there is sufficient doubt about management's integrity such that the required written representations are not reliable. Willingness to sign does not restore reliability.\n\n📖 <i>ICAI SM (May 27), Ch 6, Para 3</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q5  ➜  Answer (A)</b>\n✔️ <b>(i), (ii) and (iii) only</b>\n\nSA 580 requires management to represent that it has fulfilled its responsibility for preparing the FS per the framework (including fair presentation) as set out in the engagement terms; that it has provided all relevant information and access; and that all transactions have been recorded and reflected. Written representations do not include the auditor's own compliance with SAs – that is stated by the auditor in his report.\n\n📖 <i>ICAI SM (May 27), Ch 6, Para 3</i>",
+  "traps": [
+   "Reps dated as near as practicable to, but NOT after, the report date; the report can't predate them.",
+   "Reps cover ALL periods in the report – new management's absence doesn't reduce its responsibility.",
+   "Verbal ≠ written. Required reps refused → disclaimer.",
+   "Sufficient doubt on integrity → reps unreliable → disclaimer, however willingly signed.",
+   "Required reps: FS responsibility · information & access · completeness of transactions."
+  ],
+  "remember": "SA 580 → Letter to auditor · Date ≤ report date · All periods | Required → Preparation · Info & access · Completeness | Refused / Unreliable → Disclaimer"
+ },
+ {
+  "day": 41,
+  "date": "2027-01-14",
+  "subject": "Audit",
+  "morning": [
+   {
+    "type": "text",
+    "text": "🟩 <b>CA FINAL AUDIT – Daily MCQ | Day 41</b>\n\n📚 <b>Ch 6 Completion &amp; Review – Integrated case – fire after the report, re-dated report, going concern &amp; representations</b>\n\n👇 Read the case below, then answer the 5 quiz polls.\n\n🎯 Vote once and see instantly if you are right – only you can see your answer. Tap 💡 for why.\n\n⏰ Full answers at <b>4:00 PM</b>"
+   },
+   {
+    "type": "text",
+    "text": "📝 <b>Case Scenario</b>\n\nCA Sneha audited Bright Lights Ltd. (energy-saving lamps) for FY 2025-26; her report was dated 15 July 2026 with an unmodified opinion. Insurance covers only 60% of asset losses.\n\n<b>(a)</b>  A fire destroyed the plant on 27 June 2026. Sneha learnt of it only on 20 July 2026, before the FS were issued. Assets destroyed: ₹50 crore. Net worth at 31 March 2026: ₹45 crore.\nA: The fire is a non-adjusting event for FY 2025-26.\nR: Sneha had no obligation to perform procedures after 15 July 2026.\n\n<b>(b)</b>  Management amends the notes to disclose the fire; the Board approves the amended FS on 5 August 2026. Sneha completes her procedures on 8 August 2026.\n\n<b>(c)</b>  After the fire, operations stop; customers shift to other suppliers; the promoters' property sales fail. Sneha concludes that a material uncertainty exists but the going concern basis is still appropriate.\n\n<b>(d)</b>  Sneha computes the uninsured loss as a share of net worth to judge significance.\n\n<b>(e)</b>  Sneha plans her representations for the new report.\n\n👇 <i>Answer the 5 polls below</i>"
+   },
+   {
+    "type": "quiz",
+    "question": "Q1. Item (a): Evaluate Assertion (A) and Reason (R) in the case. Which is correct?",
+    "options": [
+     "Both A and R are true, and R explains A",
+     "Both A and R are true, but R does not explain A",
+     "A is true, but R is false",
+     "A is false, but R is true"
+    ],
+    "correct": 1,
+    "explanation": "A true: fire after year end = condition arising later → non-adjusting. R true (no duty after report date) but it isn't why the fire is non-adjusting.\n📖 ICAI SM Ch 6, Para 1 (Ch 6 case)"
+   },
+   {
+    "type": "quiz",
+    "question": "Q2. Item (b): The earliest date Sneha's new report can carry is:",
+    "options": [
+     "15 July 2026",
+     "20 July 2026",
+     "5 August 2026",
+     "8 August 2026"
+    ],
+    "correct": 3,
+    "explanation": "New report not earlier than approval of amended FS (5 Aug), and procedures extended to its date – completed on 8 Aug, so 8 Aug.\n📖 ICAI SM Ch 6, Para 1"
+   },
+   {
+    "type": "quiz",
+    "question": "Q3. Item (c): If the notes adequately disclose the fire and the uncertainty, the new report should have:",
+    "options": [
+     "Adverse opinion, as the plant is destroyed",
+     "Qualified opinion + Emphasis of Matter on the fire",
+     "Unmodified opinion + 'Material Uncertainty Related to Going Concern' section",
+     "Disclaimer of opinion, as the future is uncertain"
+    ],
+    "correct": 2,
+    "explanation": "Basis still appropriate + material uncertainty adequately disclosed → unmodified + MUGC section.\n📖 ICAI SM Ch 6, Para 2"
+   },
+   {
+    "type": "quiz",
+    "question": "Q4. Item (d): What is the uninsured loss as a percentage of net worth (nearest whole number)?",
+    "options": [
+     "44%",
+     "111%",
+     "67%",
+     "40%"
+    ],
+    "correct": 0,
+    "explanation": "Uninsured = 40% × ₹50 cr = ₹20 cr. ₹20 cr ÷ ₹45 cr net worth = 44.4% ≈ 44%.\n📖 ICAI SM Ch 6, Para 2"
+   },
+   {
+    "type": "quiz",
+    "question": "Q5. Item (e): Which is NOT required in Sneha's representations for the new report?",
+    "options": [
+     "Reps dated as near as practicable to, but not after, 8 August 2026",
+     "A rep that all subsequent events requiring adjustment or disclosure have been dealt with",
+     "Reps on management's plans for future actions and their feasibility",
+     "A representation dated 15 July 2026, as given for the original report"
+    ],
+    "correct": 3,
+    "explanation": "Reps must be updated to near the new report date; the old 15 July letter is stale. Subsequent-events rep (SA 560) and going-concern plans rep (SA 570) are required.\n📖 ICAI SM Ch 6, Para 3"
+   }
+  ],
+  "evening": "✅ <b>CA FINAL AUDIT – Day 41 Answers</b>\n\n📚 <b>Ch 6 Completion &amp; Review – Integrated case – fire after the report, re-dated report, going concern &amp; representations</b>\n\n━━━━━━━━━━━━━━\n\n<b>Q1  ➜  Answer (B)</b>\n✔️ <b>Both A and R are true, but R does not explain A</b>\n\nThe fire on 27 June 2026 did not exist at 31 March 2026, so it is a non-adjusting event requiring disclosure, possibly with going concern implications. Separately, SA 560 says the auditor has no obligation to perform procedures after the report date – true, but it is about the auditor's duties, not the classification of the event. Both true; R does not explain A.\n\n📖 <i>ICAI SM (May 27), Ch 6, Para 1 (Ch 6 case)</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q2  ➜  Answer (D)</b>\n✔️ <b>8 August 2026</b>\n\nSA 560: on amendment, the auditor extends procedures to the date of the new report, which shall not be dated earlier than the date of approval of the amended FS. Approval was 5 August, but Sneha completed the extended procedures only on 8 August; she cannot date the report before she has sufficient evidence (SA 700). So 8 August is the earliest appropriate date.\n\n📖 <i>ICAI SM (May 27), Ch 6, Para 1</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q3  ➜  Answer (C)</b>\n✔️ <b>Unmodified opinion + 'Material Uncertainty Related to Going Concern' section</b>\n\nUnder SA 570, an unmodified opinion with a separate MUGC section applies where the going concern basis is appropriate, a material uncertainty exists and disclosure is adequate. Adverse applies only if the basis is inappropriate (or disclosure is misleading and the effect pervasive); a disclaimer is for inability to obtain evidence, not for uncertainty that is properly disclosed.\n\n📖 <i>ICAI SM (May 27), Ch 6, Para 2</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q4  ➜  Answer (A)</b>\n✔️ <b>44%</b>\n\nInsurance covers 60%, so the uninsured portion is 40% of ₹50 crore = ₹20 crore. Against net worth of ₹45 crore, that is 44%. (111% wrongly uses the full ₹50 crore; 67% uses the insured ₹30 crore; 40% is just the uninsured proportion.) A loss wiping out ~44% of net worth, with operations halted, supports the significant doubt on going concern.\n\n📖 <i>ICAI SM (May 27), Ch 6, Para 2</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q5  ➜  Answer (D)</b>\n✔️ <b>A representation dated 15 July 2026, as given for the original report</b>\n\nBecause the new report is dated 8 August, representations must be dated as near as practicable to, but not after, that date – an old letter dated 15 July no longer covers the period to the report date. SA 560 requires a representation that all subsequent events requiring adjustment or disclosure have been adjusted or disclosed, and SA 570 requires representations on management's plans and their feasibility.\n\n📖 <i>ICAI SM (May 27), Ch 6, Para 3</i>",
+  "traps": [
+   "Event after year end that didn't exist at year end = non-adjusting (disclose), even if huge.",
+   "New report date ≥ approval of amended FS AND ≥ completion of extended procedures.",
+   "Appropriate basis + adequately disclosed material uncertainty → unmodified + MUGC.",
+   "Compute with the uninsured share only: 40% × ₹50 cr = ₹20 cr → 44% of net worth.",
+   "New report → fresh reps dated near it; include subsequent events and going concern plans."
+  ],
+  "remember": "Ch 6 chain → SA 560 (event timing · new report date) → SA 570 (uncertainty · MUGC) → SA 580 (fresh reps)"
+ },
+ {
+  "day": 42,
+  "date": "2027-01-15",
+  "subject": "Audit",
+  "morning": [
+   {
+    "type": "text",
+    "text": "🟩 <b>CA FINAL AUDIT – Daily MCQ | Day 42</b>\n\n📚 <b>Ch 7 Reporting – SA 705 – material vs pervasive: choosing the modified opinion</b>\n\n👇 Read the case below, then answer the 5 quiz polls.\n\n🎯 Vote once and see instantly if you are right – only you can see your answer. Tap 💡 for why.\n\n⏰ Full answers at <b>4:00 PM</b>"
+   },
+   {
+    "type": "text",
+    "text": "📝 <b>Case Scenario</b>\n\nYou review five draft audit reports for FY 2025-26.\n\n<b>(a)</b>  ABC Ltd. overstated closing inventory by ₹8.75 crore (obsolete stock) and did not disclose a ₹12 crore environmental litigation. Evidence is sufficient; both are material but not pervasive.\n\n<b>(b)</b>  Nandini Ltd. (profit ₹49 crore, turnover ₹120 crore) has an NGT show-cause notice for a ₹700 crore penalty for dumping toxic waste since 2011. Its footnote says its legal department expects to win, so no provision is made. The auditor has evidence the outflow is probable.\n\n<b>(c)</b>  Records of one material (not pervasive) transaction of Rexlon Ltd. were destroyed in a flood with no duplicate; no alternative evidence exists.\nA: The auditor should give a qualified opinion.\nR: The possible effects of undetected misstatements are material but not pervasive.\n\n<b>(d)</b>  At another client, the auditor cannot obtain evidence on several elements – inventory, receivables and related parties – each material, and together pervasive.\n\n<b>(e)</b>  The auditor of Neptune Ltd. qualified FY 2024-25 for non-provision of ₹70 lakh diminution in investments. In FY 2025-26 the company makes the full provision.\n\n👇 <i>Answer the 5 polls below</i>"
+   },
+   {
+    "type": "quiz",
+    "question": "Q1. Item (a): How should ABC Ltd.'s auditor report?",
+    "options": [
+     "Adverse opinion, as there are two separate material misstatements",
+     "Qualified; Basis section quantifies the inventory effect and describes the omitted disclosure",
+     "Qualified opinion, with only the inventory matter in the Basis paragraph",
+     "Unmodified opinion with two Emphasis of Matter paragraphs"
+    ],
+    "correct": 1,
+    "explanation": "Material not pervasive → qualified. Basis: describe and quantify financial effects (inventory) and describe omitted disclosure (include it if practicable).\n📖 ICAI SM Ch 7, Para 5 (TYK Q20)"
+   },
+   {
+    "type": "quiz",
+    "question": "Q2. Item (b): The most appropriate opinion for Nandini Ltd. is:",
+    "options": [
+     "Adverse – a ₹700 crore unprovided probable liability is material and pervasive",
+     "Qualified – the footnote partly discloses the matter",
+     "Unmodified with an Emphasis of Matter on the NGT notice",
+     "Disclaimer – litigation outcomes can't be audited"
+    ],
+    "correct": 0,
+    "explanation": "₹700 cr vs profit ₹49 cr / turnover ₹120 cr: wipes out the FS's representation – pervasive. Evidence obtained, misstatement exists → adverse.\n📖 ICAI SM Ch 7, Para 5 (TYK Q16)"
+   },
+   {
+    "type": "quiz",
+    "question": "Q3. Item (c): Evaluate Assertion (A) and Reason (R) in the case. Which is correct?",
+    "options": [
+     "Both A and R are true, and R explains A",
+     "Both A and R are true, but R does not explain A",
+     "A is true, but R is false",
+     "A is false, but R is true"
+    ],
+    "correct": 0,
+    "explanation": "Scope limitation + possible effects material but not pervasive → qualified. R states exactly the SA 705 test, so it explains A.\n📖 ICAI SM Ch 7, Para 5 (TYK Q17)"
+   },
+   {
+    "type": "quiz",
+    "question": "Q4. Item (d): For the pervasive inability to obtain evidence on multiple elements, the auditor should:",
+    "options": [
+     "Give an adverse opinion",
+     "Give a qualified opinion listing each element",
+     "Withdraw only if law permits, otherwise give a qualified opinion",
+     "Disclaim an opinion"
+    ],
+    "correct": 3,
+    "explanation": "Cannot obtain evidence + possible effects material AND pervasive → disclaimer (also where multiple uncertainties interact). Adverse needs evidence of misstatement.\n📖 ICAI SM Ch 7, Para 5"
+   },
+   {
+    "type": "quiz",
+    "question": "Q5. Item (e): In FY 2025-26, Neptune's auditor should:",
+    "options": [
+     "Repeat the qualification, as the comparative figure was qualified",
+     "Give an adverse opinion for the prior-year misstatement",
+     "Give an unmodified opinion – the prior qualification no longer affects current figures",
+     "Qualify only the current-year figures for the provision"
+    ],
+    "correct": 2,
+    "explanation": "SA 710: matter resolved and properly accounted for this year → no modification; may be mentioned in an Other Matter para if relevant.\n📖 ICAI SM Ch 7, Para 7 (TYK Q11)"
+   }
+  ],
+  "evening": "✅ <b>CA FINAL AUDIT – Day 42 Answers</b>\n\n📚 <b>Ch 7 Reporting – SA 705 – material vs pervasive: choosing the modified opinion</b>\n\n━━━━━━━━━━━━━━\n\n<b>Q1  ➜  Answer (B)</b>\n✔️ <b>Qualified; Basis section quantifies the inventory effect and describes the omitted disclosure</b>\n\nTwo material misstatements do not by themselves make the effect pervasive. With sufficient evidence and material but not pervasive misstatements, SA 705 requires a qualified opinion. The Basis for Qualified Opinion section describes and quantifies the financial effects of the inventory misstatement, and for omitted disclosure describes its nature and includes it if practicable and evidence is sufficient. EOM cannot substitute for a modification.\n\n📖 <i>ICAI SM (May 27), Ch 7, Para 5 (TYK Q20)</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q2  ➜  Answer (A)</b>\n✔️ <b>Adverse – a ₹700 crore unprovided probable liability is material and pervasive</b>\n\nPervasive effects are not confined to specific elements, or represent a substantial proportion of the FS, or are fundamental to users' understanding. A probable ₹700 crore penalty against profit of ₹49 crore and turnover of ₹120 crore is fundamental. As the auditor has sufficient evidence that a provision is required and management refuses, the misstatement is material and pervasive – adverse opinion. A misleading footnote cannot be 'emphasised' into compliance.\n\n📖 <i>ICAI SM (May 27), Ch 7, Para 5 (TYK Q16)</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q3  ➜  Answer (A)</b>\n✔️ <b>Both A and R are true, and R explains A</b>\n\nWhen the auditor cannot obtain sufficient appropriate evidence, SA 705 requires a qualified opinion if possible effects of undetected misstatements could be material but not pervasive, and a disclaimer if they could be both material and pervasive. Rexlon's destroyed records relate to one material, non-pervasive transaction – qualified opinion, with the reason in the Basis for Qualified Opinion section.\n\n📖 <i>ICAI SM (May 27), Ch 7, Para 5 (TYK Q17)</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q4  ➜  Answer (D)</b>\n✔️ <b>Disclaim an opinion</b>\n\nA disclaimer is required when the auditor cannot obtain sufficient appropriate evidence and concludes the possible effects of undetected misstatements could be both material and pervasive. Adverse is for misstatements actually found that are material and pervasive. If the limitation is imposed by management after acceptance and is pervasive, the auditor withdraws where practicable and legally possible, otherwise disclaims – never a qualified opinion for pervasive effects.\n\n📖 <i>ICAI SM (May 27), Ch 7, Para 5</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q5  ➜  Answer (C)</b>\n✔️ <b>Give an unmodified opinion – the prior qualification no longer affects current figures</b>\n\nUnder SA 710 (corresponding figures), if the prior-period modification is resolved – here the full provision is made in 2025-26 and properly accounted for – the current opinion need not refer to it, though an Other Matter paragraph may be used if relevant. Had the provision still not been made, the auditor would modify the current opinion for both current and corresponding figures.\n\n📖 <i>ICAI SM (May 27), Ch 7, Para 7 (TYK Q11)</i>",
+  "traps": [
+   "Several material-but-not-pervasive misstatements → still qualified, not adverse.",
+   "Pervasive = substantial proportion / fundamental – ₹700 cr against profit ₹49 cr is pervasive.",
+   "Scope limitation: material only → qualified; material + pervasive → disclaimer.",
+   "Adverse needs evidence of misstatement; disclaimer is for lack of evidence.",
+   "Prior qualification resolved this year → unmodified (Other Matter if relevant)."
+  ],
+  "remember": "SA 705 → Misstatement: Material = Qualified · Pervasive = Adverse | No evidence: Material = Qualified · Pervasive = Disclaimer | Basis section → describe + quantify"
+ },
+ {
+  "day": 43,
+  "date": "2027-01-16",
+  "subject": "Audit",
+  "morning": [
+   {
+    "type": "text",
+    "text": "🟩 <b>CA FINAL AUDIT – Daily MCQ | Day 43</b>\n\n📚 <b>Ch 7 Reporting – SA 701 Key Audit Matters vs SA 706 Emphasis of Matter &amp; Other Matter</b>\n\n👇 Read the case below, then answer the 5 quiz polls.\n\n🎯 Vote once and see instantly if you are right – only you can see your answer. Tap 💡 for why.\n\n⏰ Full answers at <b>4:00 PM</b>"
+   },
+   {
+    "type": "text",
+    "text": "📝 <b>Case Scenario</b>\n\nCA Riya audits Vega Ltd., a listed company, for FY 2025-26.\n\n<b>(a)</b>  Riya plans KAMs: (i) revenue recognition on long-term contracts – a significant risk discussed at length with TCWG; (ii) a material uncertainty related to going concern, described in the KAM section; (iii) a matter that gives rise to a qualified opinion, described in the KAM section; (iv) impairment of goodwill – most significant judgment area.\n\n<b>(b)</b>  Vega's unlisted subsidiary's auditor wonders whether he must communicate KAMs.\nA: He is not required to communicate KAMs.\nR: SA 701 applies to audits of complete general-purpose FS of listed entities, and where the auditor decides or law requires.\n\n<b>(c)</b>  Riya wants to draw attention to a major fire at a warehouse, fully disclosed, that is fundamental to users' understanding. It is not a KAM.\n\n<b>(d)</b>  Riya plans to tell users in an Other Matter paragraph that the prior-year FS were audited by another auditor who gave an unmodified opinion.\n\n<b>(e)</b>  A director asks Riya to replace the qualification for an inventory misstatement with an Emphasis of Matter paragraph 'to look softer'.\n\n👇 <i>Answer the 5 polls below</i>"
+   },
+   {
+    "type": "quiz",
+    "question": "Q1. Item (a): Which of Riya's planned KAMs (i)–(iv) are proper for the KAM section?",
+    "options": [
+     "(i), (ii) and (iv) only",
+     "(i) and (iv) only",
+     "(i), (iii) and (iv) only",
+     "All of (i) to (iv)"
+    ],
+    "correct": 1,
+    "explanation": "MUGC (ii) and matters causing a modified opinion (iii) are KAMs by nature but are reported in their own sections, not described in the KAM section.\n📖 ICAI SM Ch 7, Para 4"
+   },
+   {
+    "type": "quiz",
+    "question": "Q2. Item (b): Evaluate Assertion (A) and Reason (R) in the case. Which is correct?",
+    "options": [
+     "Both A and R are true, and R explains A",
+     "Both A and R are true, but R does not explain A",
+     "A is true, but R is false",
+     "A is false, but R is true"
+    ],
+    "correct": 0,
+    "explanation": "SA 701 is mandatory for listed entities (complete general-purpose FS), and otherwise when the auditor decides or law requires. Unlisted sub → not required, R explains A.\n📖 ICAI SM Ch 7, Para 4"
+   },
+   {
+    "type": "quiz",
+    "question": "Q3. Item (c): For the fire, Riya should include:",
+    "options": [
+     "An Other Matter paragraph describing the fire",
+     "A qualified opinion, as the fire is fundamental",
+     "A KAM, since everything fundamental must be a KAM",
+     "An Emphasis of Matter paragraph referring to the note, stating the opinion is not modified"
+    ],
+    "correct": 3,
+    "explanation": "SA 706 EOM: matter appropriately presented/disclosed, fundamental to users' understanding, not a KAM → EOM referring to the note; opinion not modified.\n📖 ICAI SM Ch 7, Para 6"
+   },
+   {
+    "type": "quiz",
+    "question": "Q4. Item (d): Is Riya's Other Matter paragraph appropriate?",
+    "options": [
+     "No – Other Matter paragraphs are only for going concern issues",
+     "No – the predecessor's opinion must be stated in an Emphasis of Matter",
+     "Yes – a predecessor's audit of comparatives is a typical Other Matter under SA 710",
+     "Yes – but only if the predecessor's opinion was modified"
+    ],
+    "correct": 2,
+    "explanation": "SA 710: if prior period FS were audited by a predecessor, the auditor may state this in an Other Matter paragraph with the type of opinion and the report date.\n📖 ICAI SM Ch 7, Para 6"
+   },
+   {
+    "type": "quiz",
+    "question": "Q5. Item (e): The director's request should be:",
+    "options": [
+     "Refused – an EOM is never a substitute for a modified opinion",
+     "Accepted, if the inventory note is expanded",
+     "Accepted, as EOM and qualification have the same effect",
+     "Refused, but only because EOM is reserved for listed entities"
+    ],
+    "correct": 0,
+    "explanation": "SA 706: EOM is not a substitute for a modified opinion, required disclosures, or SA 570 reporting. EOM applies to all entities.\n📖 ICAI SM Ch 7, Para 6 (TYK Q4)"
+   }
+  ],
+  "evening": "✅ <b>CA FINAL AUDIT – Day 43 Answers</b>\n\n📚 <b>Ch 7 Reporting – SA 701 Key Audit Matters vs SA 706 Emphasis of Matter &amp; Other Matter</b>\n\n━━━━━━━━━━━━━━\n\n<b>Q1  ➜  Answer (B)</b>\n✔️ <b>(i) and (iv) only</b>\n\nKAMs are matters that, in the auditor's judgment, were of most significance, selected from matters communicated with TCWG – e.g. significant risks, significant judgments like goodwill impairment and revenue on long-term contracts. SA 701 says a matter giving rise to a modified opinion, or a material uncertainty related to going concern, is by nature a KAM, but it is reported under SA 705 / SA 570 – the KAM section only refers to those sections.\n\n📖 <i>ICAI SM (May 27), Ch 7, Para 4</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q2  ➜  Answer (A)</b>\n✔️ <b>Both A and R are true, and R explains A</b>\n\nSA 701 applies to audits of complete sets of general-purpose financial statements of listed entities, and to circumstances when the auditor otherwise decides to communicate KAMs or is required by law or regulation. An unlisted subsidiary's auditor is therefore not required to communicate KAMs unless he chooses to or law requires it. R correctly explains A.\n\n📖 <i>ICAI SM (May 27), Ch 7, Para 4</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q3  ➜  Answer (D)</b>\n✔️ <b>An Emphasis of Matter paragraph referring to the note, stating the opinion is not modified</b>\n\nAn Emphasis of Matter paragraph draws attention to a matter appropriately presented or disclosed in the FS that, in the auditor's judgment, is fundamental to users' understanding – e.g. a major catastrophe with significant effect. It must not be a KAM already, must reference the note, and state that the opinion is not modified. An Other Matter paragraph is for matters NOT presented or disclosed in the FS. A disclosed event is no ground to qualify.\n\n📖 <i>ICAI SM (May 27), Ch 7, Para 6</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q4  ➜  Answer (C)</b>\n✔️ <b>Yes – a predecessor's audit of comparatives is a typical Other Matter under SA 710</b>\n\nAn Other Matter paragraph refers to matters not presented or disclosed in the FS that are relevant to users' understanding of the audit, the auditor's responsibilities or report. SA 710 allows the auditor, where prior-period FS were audited by a predecessor, to state in an Other Matter paragraph that they were audited by the predecessor, the type of opinion expressed (and reasons if modified), and the date of that report – whether the opinion was modified or not.\n\n📖 <i>ICAI SM (May 27), Ch 7, Para 6</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q5  ➜  Answer (A)</b>\n✔️ <b>Refused – an EOM is never a substitute for a modified opinion</b>\n\nAn Emphasis of Matter paragraph is not a substitute for (a) a modified opinion under SA 705 when required, (b) disclosures required by the framework, or (c) SA 570 reporting for a material uncertainty. A qualification says the FS are misstated; an EOM only highlights a properly disclosed matter – they are fundamentally different. EOM is available for all entities.\n\n📖 <i>ICAI SM (May 27), Ch 7, Para 6 (TYK Q4)</i>",
+  "traps": [
+   "KAM = most significant matters from those communicated to TCWG; MUGC and modification matters go in their own sections.",
+   "SA 701 mandatory for listed entities (complete general-purpose FS) – otherwise by choice or law.",
+   "EOM = disclosed + fundamental + not a KAM; OM = NOT disclosed but relevant.",
+   "Predecessor audited comparatives → Other Matter (opinion type + date).",
+   "EOM never replaces a qualification."
+  ],
+  "remember": "SA 701 → KAM from TCWG matters · not for MUGC/modification | SA 706 → EOM (in FS, fundamental, not KAM) · OM (not in FS) · Never a substitute"
+ },
+ {
+  "day": 44,
+  "date": "2027-01-17",
+  "subject": "Audit",
+  "morning": [
+   {
+    "type": "text",
+    "text": "🟩 <b>CA FINAL AUDIT – Daily MCQ | Day 44</b>\n\n📚 <b>Ch 7 Reporting – Integrated reporting case – going concern, comparatives, KAM &amp; modification</b>\n\n👇 Read the case below, then answer the 5 quiz polls.\n\n🎯 Vote once and see instantly if you are right – only you can see your answer. Tap 💡 for why.\n\n⏰ Full answers at <b>4:00 PM</b>"
+   },
+   {
+    "type": "text",
+    "text": "📝 <b>Case Scenario</b>\n\nCA Karan audits Sun Moon Power Ltd., a listed coal-based power company, for FY 2025-26. In December 2025, the coal-block allotments were cancelled in a scam probe; generation stopped, key staff left, salaries are delayed, and banks refused further funding. Management has no mitigation plan; none of this is disclosed.\n\n<b>(a)</b>  Karan concludes a material uncertainty exists, but the going concern basis may still be appropriate. The FS contain no disclosure of it.\n\n<b>(b)</b>  A: Karan must give an adverse opinion as soon as a material uncertainty exists.\nR: SA 570 requires a qualified or adverse opinion when a material uncertainty is not adequately disclosed.\n\n<b>(c)</b>  Sun Moon's prior-year FS, audited by Karan, had a qualified opinion on plant valuation; the matter is unresolved and material this year too.\n\n<b>(d)</b>  Karan asks which matters to describe in the KAM section.\n\n<b>(e)</b>  Karan calculates: plant carrying value ₹900 crore; recoverable amount ₹540 crore; profit before tax reported ₹150 crore.\n\n👇 <i>Answer the 5 polls below</i>"
+   },
+   {
+    "type": "quiz",
+    "question": "Q1. Item (a): With no disclosure of the material uncertainty, Karan should give:",
+    "options": [
+     "Unmodified opinion + MUGC section",
+     "Unmodified opinion + Emphasis of Matter",
+     "A disclaimer, since no plan was given",
+     "A qualified or adverse opinion, as appropriate, stating the uncertainty exists and is not disclosed"
+    ],
+    "correct": 3,
+    "explanation": "Material uncertainty not adequately disclosed → qualified or adverse (SA 705), and state in Basis section that uncertainty exists and isn't disclosed.\n📖 ICAI SM Ch 7, Para 2 (Ch 6) / 5"
+   },
+   {
+    "type": "quiz",
+    "question": "Q2. Item (b): Evaluate Assertion (A) and Reason (R) in the case. Which is correct?",
+    "options": [
+     "Both A and R are true, and R explains A",
+     "Both A and R are true, but R does not explain A",
+     "A is true, but R is false",
+     "A is false, but R is true"
+    ],
+    "correct": 3,
+    "explanation": "A false: material uncertainty alone doesn't force adverse – adequately disclosed → unmodified + MUGC. R true: inadequate disclosure → qualified or adverse.\n📖 ICAI SM Ch 7, Para 2 (Ch 6)"
+   },
+   {
+    "type": "quiz",
+    "question": "Q3. Item (c): For the unresolved prior-year qualification, Karan should:",
+    "options": [
+     "Modify the current opinion, referring to both current and corresponding figures",
+     "Refer to the prior qualification only in an Other Matter paragraph",
+     "Give an unmodified opinion, as the qualification was already given last year",
+     "Qualify only the corresponding figures, not the current year"
+    ],
+    "correct": 0,
+    "explanation": "SA 710: prior modification unresolved → modify current opinion; Basis section refers to both current and corresponding figures (or only comparatives if effect is only there).\n📖 ICAI SM Ch 7, Para 7"
+   },
+   {
+    "type": "quiz",
+    "question": "Q4. Item (d): Which is NOT to be described in the KAM section of this listed company?",
+    "options": [
+     "Other significant risks with the most auditor attention, if any",
+     "The material uncertainty and the plant-valuation matter causing the modification",
+     "Areas of significant auditor judgment, if any, not causing modification",
+     "An introductory statement that KAMs were addressed in the audit as a whole"
+    ],
+    "correct": 1,
+    "explanation": "Matters causing modification and going-concern uncertainty are KAMs by nature but reported in Basis/MUGC sections; KAM section only cross-refers.\n📖 ICAI SM Ch 7, Para 4"
+   },
+   {
+    "type": "quiz",
+    "question": "Q5. Item (e): If no impairment was booked, the overstatement as a % of reported PBT is:",
+    "options": [
+     "60%",
+     "40%",
+     "240%",
+     "167%"
+    ],
+    "correct": 2,
+    "explanation": "Impairment = ₹900 cr − ₹540 cr = ₹360 cr. ₹360 cr ÷ ₹150 cr = 240% – turns profit into a loss; pervasive.\n📖 ICAI SM Ch 7, Para 5"
+   }
+  ],
+  "evening": "✅ <b>CA FINAL AUDIT – Day 44 Answers</b>\n\n📚 <b>Ch 7 Reporting – Integrated reporting case – going concern, comparatives, KAM &amp; modification</b>\n\n━━━━━━━━━━━━━━\n\n<b>Q1  ➜  Answer (D)</b>\n✔️ <b>A qualified or adverse opinion, as appropriate, stating the uncertainty exists and is not disclosed</b>\n\nSA 570: if adequate disclosure about a material uncertainty is not made, the auditor expresses a qualified or adverse opinion as appropriate under SA 705, and in the Basis for Qualified (Adverse) Opinion section states that a material uncertainty exists that may cast significant doubt and that the FS do not adequately disclose it. MUGC and EOM apply only when disclosure is adequate. ICAI's Sun Moon answer takes this route.\n\n📖 <i>ICAI SM (May 27), Ch 7, Para 2 (Ch 6) / 5</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q2  ➜  Answer (D)</b>\n✔️ <b>A is false, but R is true</b>\n\nA material uncertainty by itself leads to an unmodified opinion with a MUGC section if adequately disclosed. Only if disclosure is inadequate does SA 570 require a qualified or adverse opinion as appropriate; only an inappropriate going concern basis requires an adverse opinion regardless. So A is false and R is true.\n\n📖 <i>ICAI SM (May 27), Ch 7, Para 2 (Ch 6)</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q3  ➜  Answer (A)</b>\n✔️ <b>Modify the current opinion, referring to both current and corresponding figures</b>\n\nUnder SA 710 (corresponding figures), if the prior-period opinion was modified and the matter remains unresolved, the auditor modifies the opinion on the current FS. The Basis for Modification refers to both the current period's figures and the corresponding figures where the matter affects both, or only to the corresponding figures where the effect on current figures is not material.\n\n📖 <i>ICAI SM (May 27), Ch 7, Para 7</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q4  ➜  Answer (B)</b>\n✔️ <b>The material uncertainty and the plant-valuation matter causing the modification</b>\n\nSA 701: matters giving rise to a modified opinion (SA 705) or a material uncertainty relating to going concern (SA 570) are by their nature KAMs but must not be described in the KAM section; the KAM section includes a reference to the Basis for Qualified/Adverse Opinion or MUGC section. Other significant matters are described with an introduction that they were addressed in the context of the audit as a whole, and no separate opinion is given on them.\n\n📖 <i>ICAI SM (May 27), Ch 7, Para 4</i>\n\n━━━━━━━━━━━━━━\n\n<b>Q5  ➜  Answer (C)</b>\n✔️ <b>240%</b>\n\nImpairment = carrying value ₹900 crore − recoverable amount ₹540 crore = ₹360 crore. Against reported PBT of ₹150 crore, that is 240% – profit of ₹150 crore becomes a loss of ₹210 crore. Such an effect is fundamental to users' understanding, pointing to an adverse opinion along with the undisclosed going concern uncertainty. (60% = recoverable/carrying; 40% = impairment/carrying; 167% = carrying value/recoverable.)\n\n📖 <i>ICAI SM (May 27), Ch 7, Para 5</i>",
+  "traps": [
+   "Material uncertainty NOT disclosed → qualified or adverse with Basis section saying so.",
+   "Material uncertainty alone ≠ adverse; adequate disclosure → unmodified + MUGC.",
+   "Prior modification unresolved → modify current opinion, referencing current and corresponding figures.",
+   "KAM section never describes modification matters or MUGC – it cross-refers.",
+   "Impairment ₹360 cr vs PBT ₹150 cr = 240% – profit turns to loss."
+  ],
+  "remember": "Reporting chain → SA 570 (uncertainty · disclosure) → SA 705 (qualified/adverse) → SA 710 (unresolved prior) → SA 701 (KAM cross-refers)"
  }
 ]
