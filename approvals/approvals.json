@@ -1,6 +1,6 @@
 {
  "_how": "Add a request with status \"new\" -> workflow 18 posts it to the MCQ'S poll group with Approve/Reject buttons. Decisions are written back here (status approved/rejected, decided_by, decided_at, comments).",
- "update_offset": 780404421,
+ "update_offset": 780404422,
  "items": [
   {
    "id": "cma-mcq-changes-16nov",
@@ -173,6 +173,16 @@
    "verdict": "Spam / Banned",
    "why": "Arabic-script name/bio, decorated name",
    "source": "Joined with invite link https://t.me/+xCfQCNhr... (link made by CA Ram Harsha Inavolu @ramharshaca)"
+  },
+  {
+   "at": "02 Jan 07:26 PM",
+   "group": "SHRESHTA's FRATERNITY!",
+   "name": ".正-品-水-果18-手-机-全-糸. ⋆",
+   "username": "@imv6jygpqe",
+   "id": 7680177455,
+   "verdict": "Doubtful / Allowed – watching",
+   "why": "decorated name, foreign-script name, no normal letters in name, link in bio",
+   "source": "Join request (public link t.me/shreshtaforca)"
   }
  ],
  "watch": {
@@ -226,7 +236,8 @@
   "-1001311488542:6043205686": 1799492303,
   "-1001311488542:7656381091": 1799493634,
   "-1001311488542:8101425894": 1799497935,
-  "-1001311488542:1232069760": 1799500708
+  "-1001311488542:1232069760": 1799500708,
+  "-1001311488542:7680177455": 1800107798
  },
  "spam_summary_sent": "2027-01-01"
 }
