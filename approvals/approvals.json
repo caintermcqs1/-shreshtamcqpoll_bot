@@ -103,98 +103,7 @@
  "join_report_upto": 1798381842,
  "join_report_pin": 423,
  "join_holds": {},
- "blocked_log": [
-  {
-   "at": "01 Jan 11:00 PM",
-   "group": "CA Inter",
-   "name": "🐥 ღ Sutton ღ",
-   "username": "@sutton_143",
-   "id": 9200833951,
-   "verdict": "Spam / Banned",
-   "why": "Arabic-script name/bio, decorated name",
-   "source": "Joined with invite link https://t.me/+xCfQCNhr... (link made by CA Ram Harsha Inavolu @ramharshaca)"
-  },
-  {
-   "at": "01 Jan 11:02 PM",
-   "group": "CA Inter",
-   "name": "『ربيعة』",
-   "username": "@rana_x65",
-   "id": 9223643570,
-   "verdict": "Spam / Banned",
-   "why": "Arabic-script name/bio, decorated name",
-   "source": "Joined with invite link https://t.me/+xCfQCNhr... (link made by CA Ram Harsha Inavolu @ramharshaca)"
-  },
-  {
-   "at": "01 Jan 11:02 PM",
-   "group": "CA Inter",
-   "name": "🐱 ༄ سها ༄",
-   "username": "@alia4105",
-   "id": 9250274903,
-   "verdict": "Spam / Banned",
-   "why": "Arabic-script name/bio",
-   "source": "Joined with invite link https://t.me/+xCfQCNhr... (link made by CA Ram Harsha Inavolu @ramharshaca)"
-  },
-  {
-   "at": "01 Jan 11:08 PM",
-   "group": "CA Inter",
-   "name": "💕 ღ مها ღ",
-   "username": "@dalia_701",
-   "id": 9031155507,
-   "verdict": "Spam / Banned",
-   "why": "Arabic-script name/bio, decorated name",
-   "source": "Joined with invite link https://t.me/+xCfQCNhr... (link made by CA Ram Harsha Inavolu @ramharshaca)"
-  },
-  {
-   "at": "01 Jan 11:22 PM",
-   "group": "CA Inter",
-   "name": "🪷 ღ Rachel ღ",
-   "username": "@rachel_285",
-   "id": 9063552675,
-   "verdict": "Spam / Banned",
-   "why": "Arabic-script name/bio, decorated name",
-   "source": "Joined with invite link https://t.me/+xCfQCNhr... (link made by CA Ram Harsha Inavolu @ramharshaca)"
-  },
-  {
-   "at": "01 Jan 11:28 PM",
-   "group": "CA Inter",
-   "name": "🐰 『لوجين』",
-   "username": "@Zeb4ks",
-   "id": 9087485649,
-   "verdict": "Spam / Banned",
-   "why": "Arabic-script name/bio, decorated name",
-   "source": "Joined with invite link https://t.me/+xCfQCNhr... (link made by CA Ram Harsha Inavolu @ramharshaca)"
-  },
-  {
-   "at": "01 Jan 11:56 PM",
-   "group": "CA Inter",
-   "name": "🍒 ୨୧ Cora ୨୧",
-   "username": "@cora_422",
-   "id": 9290875164,
-   "verdict": "Spam / Banned",
-   "why": "Arabic-script name/bio, decorated name",
-   "source": "Joined with invite link https://t.me/+xCfQCNhr... (link made by CA Ram Harsha Inavolu @ramharshaca)"
-  },
-  {
-   "at": "02 Jan 07:26 PM",
-   "group": "SHRESHTA's FRATERNITY!",
-   "name": ".正-品-水-果18-手-机-全-糸. ⋆",
-   "username": "@imv6jygpqe",
-   "id": 7680177455,
-   "verdict": "Doubtful / Allowed – watching",
-   "why": "decorated name, foreign-script name, no normal letters in name, link in bio",
-   "source": "Join request (public link t.me/shreshtaforca)"
-  },
-  {
-   "at": "02 Jan 08:00 PM",
-   "group": "SHRESHTA's FRATERNITY!",
-   "name": ".",
-   "username": "",
-   "id": 6042169801,
-   "verdict": "Doubtful / Allowed – watching",
-   "why": "no normal letters in name",
-   "source": "Join request (public link t.me/shreshtaforca)"
-  }
- ],
+ "blocked_log": [],
  "watch": {
   "-1002303769901:1460406985": 1799308226,
   "-1001311488542:867257098": 1799310037,
@@ -256,5 +165,5 @@
   "-1001311488542:1603358810": 1799505380,
   "-1001311488542:1401492276": 1799506830
  },
- "spam_summary_sent": "2027-01-01"
+ "spam_summary_sent": "2027-01-02"
 }
